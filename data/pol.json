@@ -4,7 +4,7 @@
   "status": "draft",
   "reviewed_by": null,
   "last_reviewed": null,
-  "last_refresh": "2026-10-13",
+  "last_refresh": "2026-12-07",
   "sources": [
     {
       "id": "s1",
@@ -4278,6 +4278,124 @@
   },
   "signals": [
     {
+      "date": "2026-12",
+      "headline": "On 4 Dec 2026 the Sejm passed the 2027 state budget (236 votes to 206). It allocates PLN 198.1bn, or 4.51% of GDP, to national defence, counting the off-budget Armed Forces Support Fund. The bill now goes to the Senate.",
+      "short": "Sejm passes 2027 budget: 4.51% GDP defence",
+      "event_date": "2026-12-04",
+      "sowhat": "Defence spending holds near 4.5% of GDP, slightly below the 2026 plan, so Poland's big modernisation programmes stay funded through 2027: a stable baseline for SAF engagement and industry talks.",
+      "url": "https://www.pap.pl/aktualnosci/budzet-na-2027-rok-sejm-uchwalil-ustawe",
+      "publisher": "Polish Press Agency (PAP)",
+      "tier": "press",
+      "auto": true
+    },
+    {
+      "date": "2026-12",
+      "headline": "On 1 Dec 2026 Gen. Wiesław Kukuła presented the General Staff's 'Theory of Victory' at the Portal Obronny conference in Warsaw. It puts deterrence first and holds that Russian aggression can be defeated by conventional means, with allies or alone if necessary.",
+      "short": "Kukuła unveils Theory of Victory",
+      "event_date": "2026-12-01",
+      "sowhat": "Poland's clearest public statement yet of how it would fight Russia: a reference point for SAF planners and a natural opener for staff-to-staff talks.",
+      "url": "https://defence24.pl/polityka-obronna/strategia-gen-kukuly-jak-wojsko-polskie-planuje-pokonac-rosje",
+      "publisher": "Defence24",
+      "tier": "press",
+      "auto": true
+    },
+    {
+      "date": "2026-11",
+      "headline": "On 30 Nov 2026 in Poznań, WZM S.A. and the 2nd Regional Logistics Base signed a framework agreement to repair, verify and service Poland's Abrams M1A1 FEP and M1A2 SEPv3 tanks. The defence minister described it as a 10-year agreement covering the fleet of 366 Abrams.",
+      "short": "10-year Abrams sustainment deal signed",
+      "event_date": "2026-11-30",
+      "sowhat": "Poland is moving heavy-armour sustainment home instead of relying on US depots, a model relevant to how the SAF supports its own foreign-built fleets.",
+      "url": "https://www.gov.pl/web/obrona-narodowa/czolgi-abrams-z-polskim-zapleczem-serwisowym-w-poznaniu",
+      "publisher": "Ministry of National Defence (gov.pl)",
+      "tier": "official",
+      "auto": true
+    },
+    {
+      "date": "2026-11",
+      "headline": "On 27 Nov 2026 the Ministry of National Defence signed an agreement with Palantir Technologies Poland for AI decision-support software. It will fuse data, build a situational picture and propose courses of action to commanders in all branches. The software runs on military infrastructure, and the ministry says decisions stay with a human.",
+      "short": "Palantir AI decision-support deal signed",
+      "event_date": "2026-11-27",
+      "sowhat": "Poland is fielding AI-enabled command support across the force while building its own tools (AIRON, NEFRYT). It is a live case study for the SAF's own choices on AI in command and on data sovereignty.",
+      "url": "https://www.gov.pl/web/obrona-narodowa/wojsko-polskie-siega-po-nowoczesne-i-sprawdzone-technologie-wykorzystujace-sztuczna-inteligencje",
+      "publisher": "Ministry of National Defence (gov.pl)",
+      "tier": "official",
+      "auto": true
+    },
+    {
+      "date": "2026-11",
+      "headline": "On 20 Nov 2026, during one of Russia's largest strikes on Ukraine, objects entered Polish airspace and came down at Nowy Lipowiec, where a Kh-101 cruise missile was found, and at Rudnik nad Sanem and Mołodycz. No one was hurt. Patriot, Poprad and Pilica+ systems were activated and F-16s and Swedish Gripens flew. Kosiniak-Kamysz called it another Russian provocation, deliberately timed to the coalition exercise nearby, and said he would ask NATO for more Eastern Sentry forces.",
+      "short": "Russian missile and debris land in Poland",
+      "event_date": "2026-11-20",
+      "sowhat": "Objects from a Russian strike on Ukraine reached Polish soil without being shot down, despite layered air defence; a live case for SAF thinking on air defence and engagement rules.",
+      "url": "https://www.gov.pl/web/obrona-narodowa/wicepremier-w-kosiniak-kamysz-o-naruszeniu-polskiej-przestrzeni-powietrznej",
+      "publisher": "Ministry of National Defence (gov.pl)",
+      "tier": "official",
+      "auto": true
+    },
+    {
+      "date": "2026-11",
+      "headline": "On 16 Nov 2026 the Brave Hussar-26 command-post exercise opened at the Armed Forces Operational Command, testing readiness for a multi-domain defensive operation.",
+      "short": "Brave Hussar-26 command exercise opens",
+      "event_date": "2026-11-16",
+      "sowhat": "Poland's top national command exercise now centres on multi-domain defence against a peer adversary, a useful benchmark for SAF joint command-post training.",
+      "url": "https://defence24.pl/polityka-obronna/wojsko-sprawdzi-gotowosc-do-obrony-rozpoczynaja-sie-cwiczenia-brave-hussar-26",
+      "publisher": "Defence24",
+      "tier": "press",
+      "auto": true
+    },
+    {
+      "date": "2026-11",
+      "headline": "At the 11 Nov 2026 Independence Day ceremonies, Gen. Wiesław Kukuła received the decision giving him a further term as Chief of the General Staff. Ten officers received general nominations, including Operational Commander Ireneusz Nowak's promotion to lieutenant general (generał broni).",
+      "short": "Nowak promoted to lieutenant general",
+      "event_date": "2026-11-11",
+      "sowhat": "The top of the Polish military (Kukuła, Nowak, Sokołowski) stays the same into 2027, so existing SAF contacts and channels remain valid.",
+      "url": "https://www.gov.pl/web/obrona-narodowa/narodowe-swieto-niepodleglosci4",
+      "publisher": "Ministry of National Defence (gov.pl)",
+      "tier": "official",
+      "auto": true
+    },
+    {
+      "date": "2026-11",
+      "headline": "On 10 Nov 2026 Defence Minister Kosiniak-Kamysz held talks at the Pentagon with US Secretary of War Pete Hegseth and signed a declaration of intent to expand defence-industrial cooperation. He said the Pentagon had approved a permanent US presence in Poland and that a White House decision was expected in early December.",
+      "short": "Pentagon talks; US base decision pending",
+      "event_date": "2026-11-10",
+      "sowhat": "A permanent US garrison would lock in Poland's role as NATO's eastern-flank hub. 'Pentagon approval' is the minister's claim, not yet a US decision, so treat it as Claimed.",
+      "url": "https://www.gov.pl/web/national-defence/deputy-prime-minister-kosniak-kamysz-poland-is-not-only-a-model-ally-of-the-us-but-also-became-their-strategic-partner",
+      "publisher": "Ministry of National Defence (gov.pl)",
+      "tier": "official",
+      "auto": true
+    },
+    {
+      "date": "2026-11",
+      "headline": "In November 2026 Poland hosted KOALICJA 26.2 at Nowa Dęba, the first exercise of the Coalition of the Willing's Multinational Force–Ukraine. It involved 5,000–6,000 troops from 11 countries. Poland provided host-nation support and ran coalition logistics through a new Coalition Forces Support Command.",
+      "short": "First Coalition of the Willing exercise",
+      "sowhat": "Poland is making itself the logistics hub for any post-ceasefire Ukraine force without sending troops into Ukraine. This 'enable, not deploy' model is worth noting for SAF expeditionary planning.",
+      "url": "https://www.gov.pl/web/national-defence/The-first-exercise-of-the-coalition-of-the-willing-forces",
+      "publisher": "Ministry of National Defence (gov.pl)",
+      "tier": "official",
+      "auto": true
+    },
+    {
+      "date": "2026-10",
+      "headline": "Gen. Kukuła listed to open the Italian-Polish Defence & Dual Use Forum (28 Oct 2026), themed on land warfare after Ukraine.",
+      "short": "Kukuła keynote, Italian-Polish forum",
+      "event_date": "2026-10-28",
+      "sowhat": "A fresh primary-voice source on Polish counter-UAS/MDI thinking is imminent — refresh the leadership rail after the event.",
+      "url": "https://italianpolishdefenceforum.com/",
+      "auto": true
+    },
+    {
+      "date": "2026-10",
+      "headline": "On 27 Oct 2026 in Warsaw, Kosiniak-Kamysz and UK Defence Secretary Wes Streeting signed a Three-Year Defence Cooperation Plan (the Warsaw Defence Plan). It covers AI, drones and counter-drone systems, long-range precision strike and joint training, plus industry links on Miecznik frigates, Narew/Pilica+ air defence and a 155 mm ammunition line.",
+      "short": "Poland–UK three-year defence plan signed",
+      "event_date": "2026-10-27",
+      "sowhat": "Poland is widening its partnerships beyond the US toward Europe in the same areas the SAF is prioritising: drones, counter-drone systems and long-range strike.",
+      "url": "https://www.gov.pl/web/national-defence/strategic-partnership-of-poland-and-great-britain-three-year-defence-cooperation-plan-signed",
+      "publisher": "Ministry of National Defence (gov.pl)",
+      "tier": "official",
+      "auto": true
+    },
+    {
       "date": "2026-10",
       "headline": "Gen. Kukuła reappointed Chief of the General Staff for a further three-year term from 10 Oct 2026.",
       "short": "Kukuła reappointed CGS",
@@ -4293,15 +4411,6 @@
       "event_date": "2026-06-02",
       "sowhat": "New owner of Poland's ANAKONDA exercise series. Update contact plans that named Gen. Klisz.",
       "url": "https://www.gazetaprawna.pl/wiadomosci/kraj/artykuly/11255835,gen-ireneusz-nowak-dowodca-operacyjny-rodzajow-sil-zbrojnych.html",
-      "auto": true
-    },
-    {
-      "date": "2026-10",
-      "headline": "Gen. Kukuła listed to open the Italian-Polish Defence & Dual Use Forum (28 Oct 2026), themed on land warfare after Ukraine.",
-      "short": "Kukuła keynote, Italian-Polish forum",
-      "event_date": "2026-10-28",
-      "sowhat": "A fresh primary-voice source on Polish counter-UAS/MDI thinking is imminent — refresh the leadership rail after the event.",
-      "url": "https://italianpolishdefenceforum.com/",
       "auto": true
     }
   ],

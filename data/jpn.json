@@ -9,7 +9,7 @@
   "status": "draft",
   "reviewed_by": null,
   "last_reviewed": null,
-  "last_refresh": "2026-10-14",
+  "last_refresh": "2026-12-07",
   "sources": [
     {
       "id": "s1",
@@ -7530,37 +7530,90 @@
   },
   "signals": [
     {
-      "date": "2026-08",
-      "headline": "Defense of Japan 2026 white paper names China the primary concern among China, North Korea and Russia. It puts drones and domestic defence production at the centre of the build-up.",
-      "short": "Defense white paper 2026",
-      "sowhat": "Sets the official threat picture and priorities the SAF will hear in Japanese briefings this year.",
-      "url": "https://news.usni.org/2026/08/04/japans-2026-defense-white-paper-digest",
+      "date": "2026-12",
+      "headline": "MOD moved launchers for the GSDF's Type 25 hyper-velocity gliding projectile into Camp Kamifurano, Hokkaido, on 3 December and says the unit deploys there on 11 December. It is the second long-range missile site after Camp Fuji and the first in Hokkaido; Camp Ebino (Miyazaki) is due later in FY2026.",
+      "short": "Glide-missile unit to Hokkaido 11 Dec",
+      "event_date": "2026-12-11",
+      "sowhat": "Japan's stand-off strike force is spreading north as well as southwest, so SAF planners should read Japan's 'denial' posture as national, not only a Taiwan-front story.",
+      "url": "https://kumanichi.com/articles/2064625",
+      "publisher": "Kyodo News (via Kumamoto Nichinichi Shimbun)",
+      "tier": "press",
       "auto": true
     },
     {
-      "date": "2026-08",
-      "headline": "MOD requests a record ¥8.89 trillion (about US$55.6B) for FY2027, prioritising unmanned systems, AI, long-range strike, air and missile defence, space and cyber.",
-      "short": "Record ¥8.89T budget request",
-      "sowhat": "Shows where Japanese money and industry will go in 2027. Drones and stand-off fires are also the SAF's main learning areas.",
-      "url": "https://news.usni.org/2026/09/01/japan-budget-requests-record-55-6b-for-unmanned-long-range-strike-capabilities",
+      "date": "2026-12",
+      "headline": "China's Eastern Theater Command announced combat-readiness air patrols over the East China Sea on 2 December, presenting them as a response to Japanese 'provocations', an unusually explicit naming of Japan. Japan rejected the claim.",
+      "short": "PLA air patrols aimed at Japan",
+      "event_date": "2026-12-02",
+      "sowhat": "China-Japan military friction is rising into the year-end strategy rewrite; SAF assets transiting or exercising near the East China Sea should expect more intercepts and more pointed messaging.",
+      "url": "https://jen.jiji.com/japan/politics/2026120300517/",
+      "publisher": "Jiji Press",
+      "tier": "press",
       "auto": true
     },
     {
-      "date": "2026-09",
-      "headline": "PM Takaichi reshuffles her cabinet on 17 September and keeps Defence Minister Koizumi Shinjiro to lead the security-document rewrite.",
-      "short": "Koizumi kept in reshuffle",
-      "event_date": "2026-09-17",
-      "sowhat": "Continuity: Koizumi remains the ministerial counterpart through the strategy revision.",
-      "url": "https://abcnews.com/International/wireStory/takaichi-shuffles-japans-cabinet-revive-sagging-support-key-136518441",
+      "date": "2026-11",
+      "headline": "MOD published its 'Defense AI Vision' on 27 November, replacing its July 2024 AI basic policy. It states that humans keep final command authority and responsibility for military use of AI, and warns against over-dependence on any single technology or vendor.",
+      "short": "Defense AI Vision published",
+      "event_date": "2026-11-27",
+      "sowhat": "A ready comparator for the SAF's own AI governance, and a natural agenda item for the Japan-Singapore work on labour-saving and unmanned solutions agreed two days earlier.",
+      "url": "https://www.mod.go.jp/j/press/news/2026/11/27b.pdf",
+      "publisher": "Japan Ministry of Defense",
+      "tier": "official",
+      "auto": true
+    },
+    {
+      "date": "2026-11",
+      "headline": "Singapore's Defence Minister Chan Chun Sing met Defense Minister Koizumi in Tokyo on 25 November during his introductory visit. They agreed to hold Exercise Singapan regularly, study submarine-rescue exercises, start a GSDF-Singapore Army CBRN expert exchange, arrange a JGSDF special-forces visit to SAFTI City, cooperate on unmanned and labour-saving solutions, and hold a second Defence Industry Day at DSEI Japan in April 2027.",
+      "short": "Chan and Koizumi meet in Tokyo",
+      "event_date": "2026-11-25",
+      "sowhat": "Opens the first army-to-army and special-forces tracks with Japan and puts the first Japan-ASEAN tabletop exercise in Singapore this December; these are the concrete SAF engagement hooks for 2027, when Singapore chairs ASEAN.",
+      "url": "https://www.mindef.gov.sg/news-and-events/latest-releases/25nov26-fs/",
+      "publisher": "MINDEF Singapore",
+      "tier": "official",
+      "auto": true
+    },
+    {
+      "date": "2026-11",
+      "headline": "Two aircraft presumed to be Russian violated Japanese airspace northwest of Okinoshima, off Fukuoka, early on 17 November; ASDF fighters scrambled and Tokyo lodged a strong protest. It was the first Russian airspace violation since September 2024.",
+      "short": "Russian aircraft violate airspace",
+      "event_date": "2026-11-17",
+      "sowhat": "Japan's air defence is stretched between Russia and China at once; expect Tokyo to cite this two-front load when partners ask for more presence in Southeast Asia.",
+      "url": "https://www.stripes.com/theaters/asia_pacific/2026-11-18/russia-aircraft-japan-airspace-23501814.html",
+      "publisher": "Stars and Stripes",
+      "tier": "press",
+      "auto": true
+    },
+    {
+      "date": "2026-11",
+      "headline": "The LDP and its coalition partner Ishin opened ruling-party talks on 10 November on rewriting the National Security Strategy, National Defense Strategy and Defense Buildup Program, with nuclear-powered submarines and the three non-nuclear principles among the hardest issues. Cabinet approval is expected in mid-to-late December.",
+      "short": "Ruling bloc starts security-doc talks",
+      "event_date": "2026-11-10",
+      "sowhat": "The documents due this month will define Japan's strategy, force design and partner priorities to about 2031; SAF engagement plans for 2027 should be checked against them.",
+      "url": "https://www.nippon.com/en/articles/-/57180",
+      "publisher": "Jiji Press (via nippon.com)",
+      "tier": "press",
       "auto": true
     },
     {
       "date": "2026-10",
-      "headline": "Active cyber defence operations begin on 1 October. In serious cases the SDF and police may access and neutralise servers used in attacks.",
-      "short": "Active cyber defence begins",
-      "event_date": "2026-10-01",
-      "sowhat": "A new legal model for peacetime cyber defence that is worth studying alongside Singapore's own arrangements.",
-      "url": "https://english.adnkronos.com/2026/03/17/japan-to-begin-active-cyber-defense-operations-in-oct/",
+      "headline": "Meeting on the sidelines of the ADMM-Plus in the Philippines on 28 October, Koizumi and US Secretary of War Hegseth agreed to set up an AMRAAM final assembly and checkout facility in Japan and to share technical information to raise SM-3 Block IIA output, under the 'Operation Supercharge' equipment initiative.",
+      "short": "AMRAAM assembly line for Japan",
+      "event_date": "2026-10-28",
+      "sowhat": "Japan is becoming a regional producer of US-standard missiles that the RSAF also uses, which could matter for future munitions supply resilience.",
+      "url": "https://www.mod.go.jp/en/article/2026/10/8dbc5c2ef47ef3843a13f3bb48dc6b00fff7ba03.html",
+      "publisher": "Japan Ministry of Defense",
+      "tier": "official",
+      "auto": true
+    },
+    {
+      "date": "2026-10",
+      "headline": "Keen Sword 2026 (19-29 October) rehearses Southwest Islands defence. US Marines will bring NMESIS and MADIS to Yonaguni for the first time.",
+      "short": "Keen Sword 2026",
+      "event_date": "2026-10-19",
+      "event_end": "2026-10-29",
+      "sowhat": "The alliance's distributed sea-denial concept in practice. Watch for lessons on island logistics and dispersal.",
+      "url": "https://news.usni.org/2026/10/06/u-s-japanese-forces-to-rehearse-defense-of-japans-southwest-islands",
       "auto": true
     },
     {
@@ -7574,12 +7627,46 @@
     },
     {
       "date": "2026-10",
-      "headline": "Keen Sword 2026 (19-29 October) rehearses Southwest Islands defence. US Marines will bring NMESIS and MADIS to Yonaguni for the first time.",
-      "short": "Keen Sword 2026",
-      "event_date": "2026-10-19",
-      "event_end": "2026-10-29",
-      "sowhat": "The alliance's distributed sea-denial concept in practice. Watch for lessons on island logistics and dispersal.",
-      "url": "https://news.usni.org/2026/10/06/u-s-japanese-forces-to-rehearse-defense-of-japans-southwest-islands",
+      "headline": "Active cyber defence operations begin on 1 October. In serious cases the SDF and police may access and neutralise servers used in attacks.",
+      "short": "Active cyber defence begins",
+      "event_date": "2026-10-01",
+      "sowhat": "A new legal model for peacetime cyber defence that is worth studying alongside Singapore's own arrangements.",
+      "url": "https://english.adnkronos.com/2026/03/17/japan-to-begin-active-cyber-defense-operations-in-oct/",
+      "auto": true
+    },
+    {
+      "date": "2026-10",
+      "headline": "A China Coast Guard ship passed through the Osumi Strait off Kagoshima into the Pacific together with three Chinese navy ships, including missile destroyers. MOD said it was the first time it had disclosed coast guard and naval ships transiting a strait around Japan together.",
+      "short": "China coast guard sails with navy",
+      "sowhat": "Closer PLA Navy-coast guard teaming is the same grey-zone pattern Southeast Asian navies meet in the South China Sea; Japan's tracking and public-disclosure practice is worth comparing notes on.",
+      "url": "https://www.nippon.com/en/articles/-/56550",
+      "publisher": "Jiji Press (via nippon.com)",
+      "tier": "press",
+      "auto": true
+    },
+    {
+      "date": "2026-09",
+      "headline": "PM Takaichi reshuffles her cabinet on 17 September and keeps Defence Minister Koizumi Shinjiro to lead the security-document rewrite.",
+      "short": "Koizumi kept in reshuffle",
+      "event_date": "2026-09-17",
+      "sowhat": "Continuity: Koizumi remains the ministerial counterpart through the strategy revision.",
+      "url": "https://abcnews.com/International/wireStory/takaichi-shuffles-japans-cabinet-revive-sagging-support-key-136518441",
+      "auto": true
+    },
+    {
+      "date": "2026-08",
+      "headline": "Defense of Japan 2026 white paper names China the primary concern among China, North Korea and Russia. It puts drones and domestic defence production at the centre of the build-up.",
+      "short": "Defense white paper 2026",
+      "sowhat": "Sets the official threat picture and priorities the SAF will hear in Japanese briefings this year.",
+      "url": "https://news.usni.org/2026/08/04/japans-2026-defense-white-paper-digest",
+      "auto": true
+    },
+    {
+      "date": "2026-08",
+      "headline": "MOD requests a record ¥8.89 trillion (about US$55.6B) for FY2027, prioritising unmanned systems, AI, long-range strike, air and missile defence, space and cyber.",
+      "short": "Record ¥8.89T budget request",
+      "sowhat": "Shows where Japanese money and industry will go in 2027. Drones and stand-off fires are also the SAF's main learning areas.",
+      "url": "https://news.usni.org/2026/09/01/japan-budget-requests-record-55-6b-for-unmanned-long-range-strike-capabilities",
       "auto": true
     }
   ],

@@ -11,7 +11,7 @@
       "file": "jpn.json",
       "flag": "img/sym-flag-jpn.svg",
       "status": "draft",
-      "last_refresh": "2026-10-14",
+      "last_refresh": "2026-12-07",
       "sources": 480,
       "coverage": 9,
       "engagement": {
@@ -73,22 +73,45 @@
       ],
       "signals": [
         {
-          "date": "2026-08",
-          "short": "Defense white paper 2026"
+          "date": "2026-12",
+          "short": "Glide-missile unit to Hokkaido 11 Dec",
+          "event_date": "2026-12-11"
         },
         {
-          "date": "2026-08",
-          "short": "Record ¥8.89T budget request"
+          "date": "2026-12",
+          "short": "PLA air patrols aimed at Japan",
+          "event_date": "2026-12-02"
         },
         {
-          "date": "2026-09",
-          "short": "Koizumi kept in reshuffle",
-          "event_date": "2026-09-17"
+          "date": "2026-11",
+          "short": "Defense AI Vision published",
+          "event_date": "2026-11-27"
+        },
+        {
+          "date": "2026-11",
+          "short": "Chan and Koizumi meet in Tokyo",
+          "event_date": "2026-11-25"
+        },
+        {
+          "date": "2026-11",
+          "short": "Russian aircraft violate airspace",
+          "event_date": "2026-11-17"
+        },
+        {
+          "date": "2026-11",
+          "short": "Ruling bloc starts security-doc talks",
+          "event_date": "2026-11-10"
         },
         {
           "date": "2026-10",
-          "short": "Active cyber defence begins",
-          "event_date": "2026-10-01"
+          "short": "AMRAAM assembly line for Japan",
+          "event_date": "2026-10-28"
+        },
+        {
+          "date": "2026-10",
+          "short": "Keen Sword 2026",
+          "event_date": "2026-10-19",
+          "event_end": "2026-10-29"
         },
         {
           "date": "2026-10",
@@ -97,9 +120,25 @@
         },
         {
           "date": "2026-10",
-          "short": "Keen Sword 2026",
-          "event_date": "2026-10-19",
-          "event_end": "2026-10-29"
+          "short": "Active cyber defence begins",
+          "event_date": "2026-10-01"
+        },
+        {
+          "date": "2026-10",
+          "short": "China coast guard sails with navy"
+        },
+        {
+          "date": "2026-09",
+          "short": "Koizumi kept in reshuffle",
+          "event_date": "2026-09-17"
+        },
+        {
+          "date": "2026-08",
+          "short": "Defense white paper 2026"
+        },
+        {
+          "date": "2026-08",
+          "short": "Record ¥8.89T budget request"
         }
       ]
     },
@@ -113,7 +152,7 @@
       "file": "pol.json",
       "flag": "img/sym-flag-pol.svg",
       "status": "draft",
-      "last_refresh": "2026-10-13",
+      "last_refresh": "2026-12-07",
       "sources": 214,
       "coverage": 9,
       "engagement": {
@@ -175,6 +214,60 @@
       ],
       "signals": [
         {
+          "date": "2026-12",
+          "short": "Sejm passes 2027 budget: 4.51% GDP defence",
+          "event_date": "2026-12-04"
+        },
+        {
+          "date": "2026-12",
+          "short": "Kukuła unveils Theory of Victory",
+          "event_date": "2026-12-01"
+        },
+        {
+          "date": "2026-11",
+          "short": "10-year Abrams sustainment deal signed",
+          "event_date": "2026-11-30"
+        },
+        {
+          "date": "2026-11",
+          "short": "Palantir AI decision-support deal signed",
+          "event_date": "2026-11-27"
+        },
+        {
+          "date": "2026-11",
+          "short": "Russian missile and debris land in Poland",
+          "event_date": "2026-11-20"
+        },
+        {
+          "date": "2026-11",
+          "short": "Brave Hussar-26 command exercise opens",
+          "event_date": "2026-11-16"
+        },
+        {
+          "date": "2026-11",
+          "short": "Nowak promoted to lieutenant general",
+          "event_date": "2026-11-11"
+        },
+        {
+          "date": "2026-11",
+          "short": "Pentagon talks; US base decision pending",
+          "event_date": "2026-11-10"
+        },
+        {
+          "date": "2026-11",
+          "short": "First Coalition of the Willing exercise"
+        },
+        {
+          "date": "2026-10",
+          "short": "Kukuła keynote, Italian-Polish forum",
+          "event_date": "2026-10-28"
+        },
+        {
+          "date": "2026-10",
+          "short": "Poland–UK three-year defence plan signed",
+          "event_date": "2026-10-27"
+        },
+        {
           "date": "2026-10",
           "short": "Kukuła reappointed CGS",
           "event_date": "2026-10-10"
@@ -183,11 +276,6 @@
           "date": "2026-06",
           "short": "Nowak takes Operational Command",
           "event_date": "2026-06-02"
-        },
-        {
-          "date": "2026-10",
-          "short": "Kukuła keynote, Italian-Polish forum",
-          "event_date": "2026-10-28"
         }
       ]
     }

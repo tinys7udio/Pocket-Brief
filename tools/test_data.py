@@ -74,8 +74,10 @@ class Refresh(Repo):
         self.assertEqual(after["last_refresh"], "2026-12-07")
         self.assertEqual((after["status"], after.get("reviewed_by"), after.get("last_reviewed")),
                          (before["status"], before.get("reviewed_by"), before.get("last_reviewed")))
-        self.assertEqual(after["signals"][0]["url"], SIGNAL["url"])
-        self.assertTrue(after["signals"][0]["auto"])
+        added = next(s for s in after["signals"] if s["url"] == SIGNAL["url"])
+        self.assertTrue(added["auto"])
+        dates = [refresh.when(s) for s in after["signals"]]
+        self.assertEqual(dates, sorted(dates, reverse=True))
         self.assertEqual(len(after["signals"]), len(before["signals"]) + 1)
         m = check_data.read_json(os.path.join(self.dir, "data", "countries.json"))
         self.assertEqual(next(c for c in m["countries"] if c["iso3"] == "pol")["last_refresh"], "2026-12-07")
