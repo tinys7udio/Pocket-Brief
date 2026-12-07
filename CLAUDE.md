@@ -72,5 +72,10 @@ and `DESIGN-BRIEF.md`.
 - Maps come from Natural Earth via `tools/geo` (`npm ci`, then `node build-world.mjs ../../data/geo/world.json` or
   `node build-country.mjs ISO3`). Every land cell carries its ISO3 code, so a new brief lights up without a rebuild.
 - URLs: no query = world overview, `?r=<region id>` = a region, `?c=<iso3>#<stage or part>` = a brief.
+- **Daily refresh (December 2026, owner's decision):** every brief is swept once a day by following
+  `tools/REFRESH.md`: new signals are added with `tools/refresh.py`, which also stamps `last_refresh`. A sweep never
+  validates, never edits claims or leaders, and lists anything an officer must check in its pull request.
+- Before any data change goes live: `python3 -I tools/check_data.py` and
+  `python3 -I -m unittest discover -s tools -p 'test_*.py'` must pass.
 - Dates ISO `YYYY-MM-DD`. Confidence is `claimed | assessed`. Status is `draft | validated`.
 - Keep commits small and labelled. Write tests for the data loader and the confidence/currency logic.

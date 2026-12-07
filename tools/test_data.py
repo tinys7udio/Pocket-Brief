@@ -1,0 +1,133 @@
+"""Tests for the data rules and the daily refresh. Usage: python3 -I -m unittest discover -s tools -p 'test_*.py'
+Each test works on a temporary copy of data/, so the real files are never touched."""
+import datetime, json, os, re, shutil, subprocess, sys, tempfile, unittest
+
+HERE = os.path.dirname(os.path.abspath(__file__))
+REPO = os.path.dirname(HERE)
+sys.path.insert(0, HERE)
+import check_data, refresh  # noqa: E402
+
+TODAY = datetime.date(2026, 12, 7)
+
+
+class Repo(unittest.TestCase):
+    def setUp(self):
+        self.dir = tempfile.mkdtemp()
+        shutil.copytree(os.path.join(REPO, "data"), os.path.join(self.dir, "data"), ignore=shutil.ignore_patterns("img"))
+        os.symlink(os.path.join(REPO, "data", "img"), os.path.join(self.dir, "data", "img"))
+
+    def tearDown(self):
+        shutil.rmtree(self.dir)
+
+    def load(self, iso):
+        return check_data.read_json(os.path.join(self.dir, "data", f"{iso}.json"))
+
+    def save(self, iso, d):
+        with open(os.path.join(self.dir, "data", f"{iso}.json"), "w", encoding="utf-8") as f:
+            json.dump(d, f, ensure_ascii=False, indent=2)
+
+    def problems(self):
+        return check_data.check(self.dir, TODAY)
+
+
+class CheckData(Repo):
+    def test_real_data_passes(self):
+        self.assertEqual(check_data.check(REPO, TODAY), [])
+
+    def test_unknown_source_is_caught(self):
+        d = self.load("pol"); d["snapshot"]["bluf"]["sourceIds"] = ["s99999"]; self.save("pol", d)
+        self.assertTrue(any("unknown source s99999" in p for p in self.problems()))
+
+    def test_state_media_cannot_stand_alone(self):
+        d = self.load("pol"); sid = d["snapshot"]["bluf"]["sourceIds"][0]
+        next(s for s in d["sources"] if s["id"] == sid)["tier"] = "state-media"
+        d["snapshot"]["bluf"]["sourceIds"] = [sid]; self.save("pol", d)
+        self.assertTrue(any("state media alone" in p for p in self.problems()))
+
+    def test_confidence_label_required(self):
+        d = self.load("jpn"); d["snapshot"]["bluf"]["confidence"] = "certain"; self.save("jpn", d)
+        self.assertTrue(any("confidence must be" in p for p in self.problems()))
+
+    def test_future_sweep_date_is_caught(self):
+        d = self.load("jpn"); d["last_refresh"] = "2027-03-01"; self.save("jpn", d)
+        self.assertTrue(any("in the future" in p for p in self.problems()))
+
+    def test_validated_needs_an_officer_and_a_date(self):
+        d = self.load("pol"); d["status"] = "validated"; d["reviewed_by"] = None; self.save("pol", d)
+        self.assertTrue(any("reviewed_by" in p for p in self.problems()))
+
+    def test_stale_manifest_is_caught(self):
+        d = self.load("pol"); d["name"] = "Poland (changed)"; self.save("pol", d)
+        self.assertTrue(any("countries.json is out of date" in p for p in self.problems()))
+
+
+SIGNAL = {"date": "2026-12", "event_date": "2026-12-03", "headline": "Test headline for the sweep.", "short": "Test signal",
+          "sowhat": "Why it matters.", "url": "https://example.org/test-signal", "publisher": "Example", "tier": "press"}
+
+
+class Refresh(Repo):
+    def test_sweep_adds_signals_and_moves_currency_only(self):
+        before = self.load("pol")
+        problems, _ = refresh.apply(self.dir, [{"country": "pol", "swept": "2026-12-07", "signals": [SIGNAL]}], TODAY)
+        self.assertEqual(problems, [])
+        after = self.load("pol")
+        self.assertEqual(after["last_refresh"], "2026-12-07")
+        self.assertEqual((after["status"], after.get("reviewed_by"), after.get("last_reviewed")),
+                         (before["status"], before.get("reviewed_by"), before.get("last_reviewed")))
+        self.assertEqual(after["signals"][0]["url"], SIGNAL["url"])
+        self.assertTrue(after["signals"][0]["auto"])
+        self.assertEqual(len(after["signals"]), len(before["signals"]) + 1)
+        m = check_data.read_json(os.path.join(self.dir, "data", "countries.json"))
+        self.assertEqual(next(c for c in m["countries"] if c["iso3"] == "pol")["last_refresh"], "2026-12-07")
+
+    def test_empty_sweep_still_records_the_sweep(self):
+        problems, _ = refresh.apply(self.dir, [{"country": "jpn", "swept": "2026-12-07", "signals": []}], TODAY)
+        self.assertEqual(problems, [])
+        self.assertEqual(self.load("jpn")["last_refresh"], "2026-12-07")
+
+    def test_duplicates_are_skipped(self):
+        refresh.apply(self.dir, [{"country": "pol", "swept": "2026-12-07", "signals": [SIGNAL]}], TODAY)
+        n = len(self.load("pol")["signals"])
+        refresh.apply(self.dir, [{"country": "pol", "swept": "2026-12-08", "signals": [SIGNAL]}], TODAY + datetime.timedelta(days=1))
+        self.assertEqual(len(self.load("pol")["signals"]), n)
+
+    def test_malformed_sweep_writes_nothing(self):
+        before = self.load("pol")
+        bad = dict(SIGNAL, url="http://insecure.example.org", short="")
+        problems, _ = refresh.apply(self.dir, [{"country": "pol", "swept": "2026-12-07", "signals": [bad]}], TODAY)
+        self.assertTrue(problems)
+        self.assertEqual(self.load("pol"), before)
+
+    def test_old_signals_are_archived(self):
+        many = [dict(SIGNAL, url=f"https://example.org/s{i}", short=f"Signal {i}", event_date=f"2026-11-{i % 28 + 1:02d}") for i in range(refresh.MAX_SIGNALS + 5)]
+        problems, _ = refresh.apply(self.dir, [{"country": "pol", "swept": "2026-12-07", "signals": many}], TODAY)
+        self.assertEqual(problems, [])
+        self.assertEqual(len(self.load("pol")["signals"]), refresh.MAX_SIGNALS)
+        self.assertTrue(os.path.exists(os.path.join(self.dir, "data", "archive", "pol-signals.json")))
+
+
+@unittest.skipUnless(shutil.which("node"), "node is not installed")
+class AppCurrencyLogic(unittest.TestCase):
+    """The app's freshness() reads only last_refresh; validation() reads only status, reviewed_by and last_reviewed."""
+    def run_js(self, expr):
+        with open(os.path.join(REPO, "web", "index.html"), encoding="utf-8") as f:
+            page = f.read()
+        consts = re.search(r"const FRESH_DAYS = \d+, AGING_DAYS = \d+;", page).group(0)
+        helpers = [re.search(rf"  const {n} = .*;\n", page).group(0) for n in ("parseISO", "daysBetween")]
+        fns = [re.search(rf"  function {n}\(.*\n", page).group(0) for n in ("freshness", "validation")]
+        js = consts + "".join(helpers + fns) + f"\nconsole.log(JSON.stringify({expr}));"
+        return json.loads(subprocess.run(["node", "-e", js], capture_output=True, text=True, check=True).stdout)
+
+    def test_fresh_aging_stale(self):
+        self.assertEqual(self.run_js("freshness('2026-12-06', parseISO('2026-12-07'))"), {"age": 1, "level": "fresh"})
+        self.assertEqual(self.run_js("freshness('2026-11-20', parseISO('2026-12-07'))")["level"], "aging")
+        self.assertEqual(self.run_js("freshness('2026-10-13', parseISO('2026-12-07'))")["level"], "stale")
+
+    def test_a_new_sweep_never_validates(self):
+        self.assertEqual(self.run_js("validation({ status: 'draft', last_refresh: '2026-12-07' }, parseISO('2026-12-07'))"), {"state": "draft"})
+        v = self.run_js("validation({ status: 'validated', reviewed_by: 'Officer', last_reviewed: '2026-11-01', last_refresh: '2026-12-07' }, parseISO('2026-12-07'))")
+        self.assertEqual((v["state"], v["on"], v["age"]), ("validated", "2026-11-01", 36))
+
+
+if __name__ == "__main__":
+    unittest.main()

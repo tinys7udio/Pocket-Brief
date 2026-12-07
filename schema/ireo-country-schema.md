@@ -124,7 +124,10 @@ Claim       = { text: string, confidence: Confidence, sourceIds: string[], asOf?
                  "short": string,                     // about five words, for Pulse on the home page
                  "event_date"?: "YYYY-MM-DD",          // the day the headline names; later than today = "coming up"
                  "event_end"?: "YYYY-MM-DD",           // last day of a multi-day event
-                 "sowhat": string, "url": string, "auto": boolean } ]
+                 "sowhat": string, "url": string,      // url: https, never state media alone
+                 "publisher"?: string, "tier"?: SourceTier,
+                 "auto": boolean } ]                   // true = added by the daily sweep (tools/refresh.py),
+                                                       // newest first; older ones move to data/archive/<iso3>-signals.json
 }
 ```
 

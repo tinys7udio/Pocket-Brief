@@ -1,0 +1,52 @@
+# Daily OSINT refresh
+
+Every brief is swept once a day so the app's **currency** chip stays honest. A sweep looks for what changed since
+the brief's `last_refresh`, adds new **signals**, and records that the sweep ran. It is AI-drafted: it never
+validates anything, and it never rewrites a sourced claim. An officer still signs off (`status`, `reviewed_by`,
+`last_reviewed`), and that stays separate from currency.
+
+Run it at about 06:00 Singapore time so commanders open a fresh app in the morning.
+
+## Steps
+
+1. Start from the latest `main`. Read `data/countries.json`: one sweep per country, from its `last_refresh` to today.
+2. For each country, search the open web for what happened since `last_refresh`, plus anything scheduled in the next
+   30 days. Read the country file's `leadership` (names and posts), `outlets` and existing `signals` first, so you
+   search with the right names and do not repeat a signal. What counts, most important first:
+   - senior defence and military leadership changes (check each of the six key leaders is still in post);
+   - defence budget and spending; strategy, doctrine and law;
+   - major exercises, deployments and incidents;
+   - capability deliveries, contracts and fielding; defence industry and exports;
+   - anything involving Singapore or the SAF.
+3. Write one sweep file per country (in a scratch folder, not the repo):
+
+   ```json
+   {"country": "pol", "swept": "YYYY-MM-DD", "signals": [
+     {"date": "YYYY-MM", "event_date": "YYYY-MM-DD", "event_end": "YYYY-MM-DD",
+      "headline": "One or two plain factual sentences: who, what, when.",
+      "short": "About five words, at most 44 characters",
+      "sowhat": "One sentence: why it matters to an SAF commander (our judgement).",
+      "url": "https://...", "publisher": "Outlet name", "tier": "official|reference|press|think-tank|academic"}]}
+   ```
+
+   `event_date` only when the source states the day (a later date shows as "coming up" in Pulse); `event_end` only for
+   multi-day events. An empty `signals` list is a valid sweep: nothing new, but the sweep still ran.
+4. Apply and check: `python3 -I tools/refresh.py <sweep files>` then
+   `python3 -I -m unittest discover -s tools -p 'test_*.py'`. Both must pass; fix the sweep file, never the checks.
+5. Commit on a branch `refresh/YYYY-MM-DD` as `Daily sweep YYYY-MM-DD: N new signals`, push, open a pull request
+   whose description lists each new signal and anything **for officer review** (below), then merge it unless the
+   owner has asked to review sweeps first. Railway deploys `main`. Check the live `data/countries.json` shows the
+   new `last_refresh`.
+
+## Rules (from CLAUDE.md, non-negotiable)
+
+- **Open sources only.** Every signal links to the page that reports it. Prefer official government and military
+  sites, then reference works (Janes, IISS), then reputable defence press. **Never use state media as a signal's
+  only source**; for Poland and Japan that rules out Russian, Belarusian, Chinese and North Korean state outlets.
+- **Report, do not invent.** Only what the source says, in plain words. If a fact cannot be confirmed, leave it out.
+  `sowhat` is our judgement and reads as one.
+- **People: public role information only.** No family, home or private details.
+- **Do not edit the rest of the brief.** If a key leader has changed, a budget or personnel figure is out of date, or
+  a signal contradicts a claim, add the signal and list it under **For officer review** in the pull request. Do not
+  change `leadership`, claims, `status`, `reviewed_by` or `last_reviewed`.
+- **No new countries.** The owner adds countries; the sweep covers only the files in `data/`.
