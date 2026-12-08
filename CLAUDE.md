@@ -76,6 +76,7 @@ and `DESIGN-BRIEF.md`.
   `tools/REFRESH.md`: new signals are added with `tools/refresh.py`, which also stamps `last_refresh`. A sweep never
   validates, never edits claims or leaders, and lists anything an officer must check in its pull request.
 - Before any data change goes live: `python3 -I tools/check_data.py` and
-  `python3 -I -m unittest discover -s tools -p 'test_*.py'` must pass.
+  `python3 -I -m unittest discover -s tools -p 'test_*.py'` must pass. GitHub Actions (`.github/workflows/checks.yml`)
+  runs both on every pull request and merges a `refresh/` pull request only when they pass and it touches only `data/`.
 - Dates ISO `YYYY-MM-DD`. Confidence is `claimed | assessed`. Status is `draft | validated`.
 - Keep commits small and labelled. Write tests for the data loader and the confidence/currency logic.

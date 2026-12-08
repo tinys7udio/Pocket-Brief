@@ -35,10 +35,11 @@ Run it at about 06:00 Singapore time so commanders open a fresh app in the morni
    multi-day events. An empty `signals` list is a valid sweep: nothing new, but the sweep still ran.
 4. Apply and check: `python3 -I tools/refresh.py <sweep files>` then
    `python3 -I -m unittest discover -s tools -p 'test_*.py'`. Both must pass; fix the sweep file, never the checks.
-5. Commit on a branch `refresh/YYYY-MM-DD` as `Daily sweep YYYY-MM-DD: N new signals`, push, open a pull request
-   whose description lists each new signal and anything **for officer review** (below), then merge it unless the
-   owner has asked to review sweeps first. Railway deploys `main`. Check the live `data/countries.json` shows the
-   new `last_refresh`.
+5. Commit on a branch `refresh/YYYY-MM-DD` as `Daily sweep YYYY-MM-DD: N new signals`, push, and open a pull request
+   whose description lists each new signal and anything **for officer review** (below). Do not merge it yourself:
+   GitHub's **Checks** workflow (`.github/workflows/checks.yml`) runs the data check and tests and merges a `refresh/`
+   pull request when they pass and it changes only files under `data/`. Railway then deploys `main`. A few minutes
+   later, confirm the pull request merged; if the checks failed, read the failing step and report it.
 
 ## Rules (from CLAUDE.md, non-negotiable)
 
