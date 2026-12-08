@@ -4,7 +4,7 @@
   "status": "draft",
   "reviewed_by": null,
   "last_reviewed": null,
-  "last_refresh": "2026-12-08",
+  "last_refresh": "2026-12-09",
   "sources": [
     {
       "id": "s1",
@@ -4329,6 +4329,16 @@
       "sowhat": "Poland's clearest public statement yet of how it would fight Russia: a reference point for SAF planners and a natural opener for staff-to-staff talks.",
       "url": "https://defence24.pl/polityka-obronna/strategia-gen-kukuly-jak-wojsko-polskie-planuje-pokonac-rosje",
       "publisher": "Defence24",
+      "tier": "press",
+      "auto": true
+    },
+    {
+      "date": "2026-12",
+      "headline": "Defence Minister Kosiniak-Kamysz told Polsat News that Poland will not shoot down Russian missiles over Ukraine on its own, because NATO has no common position on it. He added that the US 'will not dictate to Poland' what to decide, after US comments that Poland could intercept missiles threatening its territory in coordination with Kyiv.",
+      "short": "No unilateral shoot-downs over Ukraine",
+      "sowhat": "Poland is keeping its air defence inside NATO consensus even under pressure: a cue for SAF readers that Warsaw's hawkish tone has firm alliance limits.",
+      "url": "https://www.pravda.com.ua/eng/news/2026/12/08/8066591/",
+      "publisher": "Ukrainska Pravda (citing Polsat News)",
       "tier": "press",
       "auto": true
     },
