@@ -4,7 +4,7 @@
   "status": "draft",
   "reviewed_by": null,
   "last_reviewed": null,
-  "last_refresh": "2026-12-07",
+  "last_refresh": "2026-12-08",
   "sources": [
     {
       "id": "s1",
@@ -4279,12 +4279,45 @@
   "signals": [
     {
       "date": "2026-12",
+      "headline": "On 7 Dec 2026 President Nawrocki met Defence Minister Kosiniak-Kamysz, Chief of the General Staff Gen. Kukuła and BBN head Grodecki at the Presidential Palace after Gen. Kukuła's letter to NATO leaked. Grodecki said they discussed airspace protection and the US troop presence, and that the letter carried a classification marking.",
+      "short": "President convenes defence chiefs on letter",
+      "event_date": "2026-12-07",
+      "sowhat": "The leak has opened a visible gap between the presidency and the government on air defence and US basing, so SAF interlocutors should expect mixed messaging from Warsaw until a US base decision lands.",
+      "url": "https://www.polsatnews.pl/wiadomosc/2026-12-07/ochrona-polskiego-nieba-i-obecnosc-wojskowa-kulisy-rozmowy-prezydenta-i-wicepremiera/",
+      "publisher": "Polsat News",
+      "tier": "press",
+      "auto": true
+    },
+    {
+      "date": "2026-12",
       "headline": "On 4 Dec 2026 the Sejm passed the 2027 state budget (236 votes to 206). It allocates PLN 198.1bn, or 4.51% of GDP, to national defence, counting the off-budget Armed Forces Support Fund. The bill now goes to the Senate.",
       "short": "Sejm passes 2027 budget: 4.51% GDP defence",
       "event_date": "2026-12-04",
       "sowhat": "Defence spending holds near 4.5% of GDP, slightly below the 2026 plan, so Poland's big modernisation programmes stay funded through 2027: a stable baseline for SAF engagement and industry talks.",
       "url": "https://www.pap.pl/aktualnosci/budzet-na-2027-rok-sejm-uchwalil-ustawe",
       "publisher": "Polish Press Agency (PAP)",
+      "tier": "press",
+      "auto": true
+    },
+    {
+      "date": "2026-12",
+      "headline": "Reuters reported on 3 Dec 2026 that Gen. Kukuła wrote to NATO counterparts on 30 Nov, after three Russian Kh-101 cruise missiles entered Polish airspace, warning that NATO lacks the air defence and surveillance resources to carry out SACEUR's airspace defence plans. NATO has since sent an AWACS aircraft.",
+      "short": "Kukuła warns NATO air defence is short",
+      "event_date": "2026-12-03",
+      "sowhat": "Poland's top soldier is saying publicly what many allies avoid: plans without resources do not stop cruise missiles. A useful reference point for SAF debates on layered air defence depth versus inventory.",
+      "url": "https://www.usnews.com/news/world/articles/2026-12-03/exclusive-polish-defence-chief-warns-nato-lacks-air-defence-to-handle-russia-threats-letter-shows",
+      "publisher": "Reuters (via US News)",
+      "tier": "press",
+      "auto": true
+    },
+    {
+      "date": "2026-12",
+      "headline": "On 3 Dec 2026 the Armed Forces Support Inspectorate signed four contracts with three Polish firms for about 3,000 reconnaissance and training drones worth PLN 130m, for delivery by the end of 2026. Kosiniak-Kamysz said drone and counter-drone contracts in 2026 total PLN 26bn.",
+      "short": "~3,000 drones ordered for PLN 130m",
+      "event_date": "2026-12-03",
+      "sowhat": "Poland is buying drones in thousands from domestic suppliers on short delivery times: a model worth studying for SAF drone mass and local supply chains.",
+      "url": "https://defence24.pl/przemysl/kolejne-bezzalogowce-dla-wojska-polskiego-cztery-nowe-umowy",
+      "publisher": "Defence24.pl",
       "tier": "press",
       "auto": true
     },
