@@ -1,0 +1,62 @@
+# Data checks on every pull request, and the hands-off merge of the daily refresh.
+# The daily sweep (tools/REFRESH.md) opens a pull request from a refresh/YYYY-MM-DD branch. When the checks pass and the
+# pull request changes nothing outside data/, this workflow merges it, and Railway deploys main. Anything else (code,
+# docs, a branch with another name, a fork) is checked but always left for a person to merge.
+name: Checks
+
+on:
+  pull_request:
+    branches: [main]
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+concurrency:
+  group: checks-${{ github.event.pull_request.number || github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  data:
+    name: Data check and tests
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - name: Data check
+        run: python3 -I tools/check_data.py .
+      - name: Tests
+        run: python3 -I -m unittest discover -s tools -p 'test_*.py' -v
+
+  merge-refresh:
+    name: Merge the daily refresh
+    needs: data
+    if: >-
+      github.event_name == 'pull_request' &&
+      startsWith(github.head_ref, 'refresh/') &&
+      github.event.pull_request.head.repo.full_name == github.repository
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+      pull-requests: write
+    env:
+      GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      PR: ${{ github.event.pull_request.number }}
+      REPO: ${{ github.repository }}
+    steps:
+      - name: Only data files changed
+        run: |
+          files=$(gh api "repos/$REPO/pulls/$PR/files?per_page=100" --jq '.[].filename')
+          echo "$files"
+          if echo "$files" | grep -v '^data/'; then
+            echo "This refresh pull request changes files outside data/, so a person must merge it."
+            exit 1
+          fi
+      - name: Merge
+        run: gh api -X PUT "repos/$REPO/pulls/$PR/merge" -f merge_method=merge -f sha="${{ github.event.pull_request.head.sha }}"
