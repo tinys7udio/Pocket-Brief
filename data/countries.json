@@ -11,7 +11,7 @@
       "file": "jpn.json",
       "flag": "img/sym-flag-jpn.svg",
       "status": "draft",
-      "last_refresh": "2026-12-08",
+      "last_refresh": "2026-12-09",
       "sources": 480,
       "coverage": 9,
       "engagement": {
@@ -84,8 +84,17 @@
         },
         {
           "date": "2026-12",
+          "short": "Japan-ASEAN vice-ministers meet in Tokyo",
+          "event_date": "2026-12-02"
+        },
+        {
+          "date": "2026-12",
           "short": "PLA air patrols aimed at Japan",
           "event_date": "2026-12-02"
+        },
+        {
+          "date": "2026-12",
+          "short": "Up to ¥70T five-year plan weighed"
         },
         {
           "date": "2026-12",
@@ -169,7 +178,7 @@
       "file": "pol.json",
       "flag": "img/sym-flag-pol.svg",
       "status": "draft",
-      "last_refresh": "2026-12-08",
+      "last_refresh": "2026-12-09",
       "sources": 214,
       "coverage": 9,
       "engagement": {
@@ -254,6 +263,10 @@
           "date": "2026-12",
           "short": "Kukuła unveils Theory of Victory",
           "event_date": "2026-12-01"
+        },
+        {
+          "date": "2026-12",
+          "short": "No unilateral shoot-downs over Ukraine"
         },
         {
           "date": "2026-11",

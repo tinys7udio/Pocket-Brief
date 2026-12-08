@@ -9,7 +9,7 @@
   "status": "draft",
   "reviewed_by": null,
   "last_reviewed": null,
-  "last_refresh": "2026-12-08",
+  "last_refresh": "2026-12-09",
   "sources": [
     {
       "id": "s1",
@@ -7553,12 +7553,33 @@
     },
     {
       "date": "2026-12",
+      "headline": "On 2 Dec 2026 MOD hosted the 15th Japan-ASEAN Defense Vice-Ministerial Forum in Tokyo, chaired by Vice-Minister for International Affairs Ando, with Singapore among the participants. It discussed the future of regional cooperation under the ADMM-Plus, an agenda Japan raised at the October Japan-ASEAN defence ministers' meeting.",
+      "short": "Japan-ASEAN vice-ministers meet in Tokyo",
+      "event_date": "2026-12-02",
+      "sowhat": "Japan is trying to shape how ADMM-Plus evolves; Singapore sits at that table, which gives the SAF a direct channel into Japan's regional agenda.",
+      "url": "https://www.mod.go.jp/en/article/2026/12/924eabbdc4c5a842a531c7ad7916efdee5e22628.html",
+      "publisher": "Ministry of Defense, Japan",
+      "tier": "official",
+      "auto": true
+    },
+    {
+      "date": "2026-12",
       "headline": "China's Eastern Theater Command announced combat-readiness air patrols over the East China Sea on 2 December, presenting them as a response to Japanese 'provocations', an unusually explicit naming of Japan. Japan rejected the claim.",
       "short": "PLA air patrols aimed at Japan",
       "event_date": "2026-12-02",
       "sowhat": "China-Japan military friction is rising into the year-end strategy rewrite; SAF assets transiting or exercising near the East China Sea should expect more intercepts and more pointed messaging.",
       "url": "https://jen.jiji.com/japan/politics/2026120300517/",
       "publisher": "Jiji Press",
+      "tier": "press",
+      "auto": true
+    },
+    {
+      "date": "2026-12",
+      "headline": "Jiji reported that the government is weighing up to ¥70 trillion for the five years from FY2027, up from an initial ~¥60 trillion after ruling-party pressure; the current plan is ¥43 trillion. PM Takaichi has said the total is not decided, and the security-document revision has slipped as talks stall.",
+      "short": "Up to ¥70T five-year plan weighed",
+      "sowhat": "If adopted, a ~60% jump over the current plan would lock in Japan's build-up through 2031, shaping how much it can offer partners in exercises and industry.",
+      "url": "https://mb.com.ph/article/10947600/world/takaichi-administration-eyes-5-year-defense-budget-of-70-t-yen",
+      "publisher": "Manila Bulletin (citing Jiji Press)",
       "tier": "press",
       "auto": true
     },
