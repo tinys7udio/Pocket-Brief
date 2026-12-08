@@ -9,7 +9,7 @@
   "status": "draft",
   "reviewed_by": null,
   "last_reviewed": null,
-  "last_refresh": "2026-12-07",
+  "last_refresh": "2026-12-08",
   "sources": [
     {
       "id": "s1",
@@ -7542,12 +7542,53 @@
     },
     {
       "date": "2026-12",
+      "headline": "MSDF Chief of Staff Adm. Saito Akira travelled to Hawaii (6-9 Dec) at a US admiral's invitation to attend the 7 December Pearl Harbor remembrance ceremony, reported by Kyodo as the first such attendance by an MSDF chief.",
+      "short": "MSDF chief at Pearl Harbor remembrance",
+      "event_date": "2026-12-07",
+      "sowhat": "A symbolic step in alliance reconciliation that signals how close JMSDF-US Navy ties now are.",
+      "url": "https://dzieje.pl/node/171479",
+      "publisher": "PAP (dzieje.pl), citing Kyodo",
+      "tier": "press",
+      "auto": true
+    },
+    {
+      "date": "2026-12",
       "headline": "China's Eastern Theater Command announced combat-readiness air patrols over the East China Sea on 2 December, presenting them as a response to Japanese 'provocations', an unusually explicit naming of Japan. Japan rejected the claim.",
       "short": "PLA air patrols aimed at Japan",
       "event_date": "2026-12-02",
       "sowhat": "China-Japan military friction is rising into the year-end strategy rewrite; SAF assets transiting or exercising near the East China Sea should expect more intercepts and more pointed messaging.",
       "url": "https://jen.jiji.com/japan/politics/2026120300517/",
       "publisher": "Jiji Press",
+      "tier": "press",
+      "auto": true
+    },
+    {
+      "date": "2026-12",
+      "headline": "Kyodo and Jiji reported in early December 2026 that MOD has drafted a plan to cut the GSDF's authorised strength by about 10,000, to roughly 139,000, over ten years, citing more than 20,000 vacancies, and to lean on drones and AI. It is expected in the security documents due this month; MOD says no decision has been made.",
+      "short": "Plan to cut GSDF cap by 10,000 reported",
+      "sowhat": "Japan, like Singapore, is designing around a shrinking manpower pool; how it trades soldiers for unmanned systems is directly relevant to SAF force-design thinking.",
+      "url": "https://www.stripes.com/theaters/asia_pacific/2026-12-03/japan-ground-force-recruiting-23657402.html",
+      "publisher": "Stars and Stripes",
+      "tier": "press",
+      "auto": true
+    },
+    {
+      "date": "2026-12",
+      "headline": "US Forces Japan opened an upgraded Bilateral Joint Operations Coordination Center at Yokota Air Base, letting US and Japanese forces share real-time information and run operations around the clock from one facility. It will work closely with the JSDF Joint Operations Command at Ichigaya.",
+      "short": "US-Japan ops centre opens at Yokota",
+      "sowhat": "Alliance command and control is moving from liaison to shared operations, so any SAF exercise with Japan will increasingly touch a combined US-Japan C2 system.",
+      "url": "https://www.stripes.com/theaters/asia_pacific/2026-12-03/us-forces-japan-modern-command-center-23648012.html",
+      "publisher": "Stars and Stripes",
+      "tier": "press",
+      "auto": true
+    },
+    {
+      "date": "2026-12",
+      "headline": "Defense Minister Koizumi told an Upper House committee that Japan should not inflate its next five-year defence spending plan by widening what counts as defence spending, and stressed 'core' defence funding, as talks on the plan's size intensify.",
+      "short": "Koizumi: protect core defence funding",
+      "sowhat": "The real size of Japan's next build-up will turn on how spending is counted; SAF analysts should read headline figures alongside the core MOD budget.",
+      "url": "https://www.japantimes.co.jp/news/2026/12/01/japan/politics/japan-defense-minister-koizumi-defense-spending/",
+      "publisher": "The Japan Times",
       "tier": "press",
       "auto": true
     },
