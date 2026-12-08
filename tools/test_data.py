@@ -7,7 +7,10 @@ REPO = os.path.dirname(HERE)
 sys.path.insert(0, HERE)
 import check_data, refresh  # noqa: E402
 
-TODAY = datetime.date(2026, 12, 7)
+# The real date, so the tests keep passing as the data moves on. Sweeps use the Singapore date, which can be a day
+# ahead of the container's UTC clock, so expected values are taken from the data rather than assumed.
+TODAY = datetime.date.today()
+NEXT = TODAY + datetime.timedelta(days=1)
 
 
 class Repo(unittest.TestCase):
@@ -49,7 +52,7 @@ class CheckData(Repo):
         self.assertTrue(any("confidence must be" in p for p in self.problems()))
 
     def test_future_sweep_date_is_caught(self):
-        d = self.load("jpn"); d["last_refresh"] = "2027-03-01"; self.save("jpn", d)
+        d = self.load("jpn"); d["last_refresh"] = (TODAY + datetime.timedelta(days=90)).isoformat(); self.save("jpn", d)
         self.assertTrue(any("in the future" in p for p in self.problems()))
 
     def test_validated_needs_an_officer_and_a_date(self):
@@ -66,12 +69,16 @@ SIGNAL = {"date": "2026-12", "event_date": "2026-12-03", "headline": "Test headl
 
 
 class Refresh(Repo):
+    def swept(self, iso):
+        """A sweep date no earlier than the brief's own last_refresh: today, or the brief's date if it is a day ahead."""
+        return max(self.load(iso)["last_refresh"], TODAY.isoformat())
+
     def test_sweep_adds_signals_and_moves_currency_only(self):
-        before = self.load("pol")
-        problems, _ = refresh.apply(self.dir, [{"country": "pol", "swept": "2026-12-07", "signals": [SIGNAL]}], TODAY)
+        before, day = self.load("pol"), self.swept("pol")
+        problems, _ = refresh.apply(self.dir, [{"country": "pol", "swept": day, "signals": [SIGNAL]}], TODAY)
         self.assertEqual(problems, [])
         after = self.load("pol")
-        self.assertEqual(after["last_refresh"], "2026-12-07")
+        self.assertEqual(after["last_refresh"], day)
         self.assertEqual((after["status"], after.get("reviewed_by"), after.get("last_reviewed")),
                          (before["status"], before.get("reviewed_by"), before.get("last_reviewed")))
         added = next(s for s in after["signals"] if s["url"] == SIGNAL["url"])
@@ -80,29 +87,35 @@ class Refresh(Repo):
         self.assertEqual(dates, sorted(dates, reverse=True))
         self.assertEqual(len(after["signals"]), len(before["signals"]) + 1)
         m = check_data.read_json(os.path.join(self.dir, "data", "countries.json"))
-        self.assertEqual(next(c for c in m["countries"] if c["iso3"] == "pol")["last_refresh"], "2026-12-07")
+        self.assertEqual(next(c for c in m["countries"] if c["iso3"] == "pol")["last_refresh"], day)
 
     def test_empty_sweep_still_records_the_sweep(self):
-        problems, _ = refresh.apply(self.dir, [{"country": "jpn", "swept": "2026-12-07", "signals": []}], TODAY)
+        d = self.load("jpn"); d["last_refresh"] = (TODAY - datetime.timedelta(days=3)).isoformat(); self.save("jpn", d)
+        problems, _ = refresh.apply(self.dir, [{"country": "jpn", "swept": TODAY.isoformat(), "signals": []}], TODAY)
         self.assertEqual(problems, [])
-        self.assertEqual(self.load("jpn")["last_refresh"], "2026-12-07")
+        self.assertEqual(self.load("jpn")["last_refresh"], TODAY.isoformat())
+
+    def test_a_sweep_a_day_ahead_is_accepted(self):
+        problems, _ = refresh.apply(self.dir, [{"country": "jpn", "swept": NEXT.isoformat(), "signals": []}], TODAY)
+        self.assertEqual(problems, [])
+        self.assertEqual(self.load("jpn")["last_refresh"], NEXT.isoformat())
 
     def test_duplicates_are_skipped(self):
-        refresh.apply(self.dir, [{"country": "pol", "swept": "2026-12-07", "signals": [SIGNAL]}], TODAY)
+        refresh.apply(self.dir, [{"country": "pol", "swept": self.swept("pol"), "signals": [SIGNAL]}], TODAY)
         n = len(self.load("pol")["signals"])
-        refresh.apply(self.dir, [{"country": "pol", "swept": "2026-12-08", "signals": [SIGNAL]}], TODAY + datetime.timedelta(days=1))
+        refresh.apply(self.dir, [{"country": "pol", "swept": self.swept("pol"), "signals": [SIGNAL]}], TODAY)
         self.assertEqual(len(self.load("pol")["signals"]), n)
 
     def test_malformed_sweep_writes_nothing(self):
         before = self.load("pol")
         bad = dict(SIGNAL, url="http://insecure.example.org", short="")
-        problems, _ = refresh.apply(self.dir, [{"country": "pol", "swept": "2026-12-07", "signals": [bad]}], TODAY)
+        problems, _ = refresh.apply(self.dir, [{"country": "pol", "swept": self.swept("pol"), "signals": [bad]}], TODAY)
         self.assertTrue(problems)
         self.assertEqual(self.load("pol"), before)
 
     def test_old_signals_are_archived(self):
         many = [dict(SIGNAL, url=f"https://example.org/s{i}", short=f"Signal {i}", event_date=f"2026-11-{i % 28 + 1:02d}") for i in range(refresh.MAX_SIGNALS + 5)]
-        problems, _ = refresh.apply(self.dir, [{"country": "pol", "swept": "2026-12-07", "signals": many}], TODAY)
+        problems, _ = refresh.apply(self.dir, [{"country": "pol", "swept": self.swept("pol"), "signals": many}], TODAY)
         self.assertEqual(problems, [])
         self.assertEqual(len(self.load("pol")["signals"]), refresh.MAX_SIGNALS)
         self.assertTrue(os.path.exists(os.path.join(self.dir, "data", "archive", "pol-signals.json")))
