@@ -10,6 +10,8 @@ Run it at about 06:00 Singapore time so commanders open a fresh app in the morni
 ## Steps
 
 1. Start from the latest `main`. Read `data/countries.json`: one sweep per country, from its `last_refresh` to today.
+   "Today" is the date in Singapore (`TZ=Asia/Singapore date +%F`): at 06:00 there the container's UTC clock still
+   shows the day before. `swept` is that Singapore date.
 2. For each country, search the open web for what happened since `last_refresh`, plus anything scheduled in the next
    30 days. Read the country file's `leadership` (names and posts), `outlets` and existing `signals` first, so you
    search with the right names and do not repeat a signal. What counts, most important first:
