@@ -2908,7 +2908,8 @@
             "s110"
           ]
         }
-      ]
+      ],
+      "photo": "kdl-khm-seiha"
     },
     {
       "name": "Gen Vong Pisen",
@@ -3707,7 +3708,8 @@
             "s13"
           ]
         }
-      ]
+      ],
+      "photo": "kdl-khm-manet"
     }
   ],
   "outlets": [
@@ -5826,6 +5828,32 @@
       "src": "img/sym-flag-khm.svg",
       "w": 1000,
       "h": 640
+    },
+    {
+      "key": "kdl-khm-seiha",
+      "subject": "Seiha",
+      "kind": "kdl",
+      "file_page": "https://commons.wikimedia.org/wiki/File:Cambodian_Minister_of_Defense_Tea_Seiha_(53769050865)_(cropped).jpg",
+      "author": "U.S. Secretary of Defense (U.S. Department of Defense photo)",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "caption": "Gen Tea Seiha, Deputy Prime Minister and Minister of National Defence, during the US Secretary of Defense's visit to Phnom Penh, 4 June 2024 (cropped)",
+      "src": "img/kdl-khm-seiha.jpg",
+      "w": 500,
+      "h": 667
+    },
+    {
+      "key": "kdl-khm-manet",
+      "subject": "Manet",
+      "kind": "kdl",
+      "file_page": "https://commons.wikimedia.org/wiki/File:Hun_Manet_in_Australia_on_March_5,_2024.jpg",
+      "author": "BPMI Setpres/Muchlis Jr (Press Bureau, Indonesian Presidential Secretariat)",
+      "license": "Public domain",
+      "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "caption": "Prime Minister Hun Manet in Australia, 5 March 2024",
+      "src": "img/kdl-khm-manet.jpg",
+      "w": 500,
+      "h": 667
     }
   ],
   "hero_photo": "hero-khm-khaanquest",

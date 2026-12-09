@@ -1974,7 +1974,8 @@
             "s75"
           ]
         }
-      ]
+      ],
+      "photo": "kdl-tls-ramoshorta"
     },
     {
       "name": "Xanana Gusmão",
@@ -4510,6 +4511,19 @@
       "caption": "F-FDTL Land Component infantry on parade, 3 March 2019",
       "w": 1200,
       "h": 830
+    },
+    {
+      "key": "kdl-tls-ramoshorta",
+      "subject": "Ramos-Horta",
+      "kind": "kdl",
+      "file_page": "https://commons.wikimedia.org/wiki/File:2019-05-24_Jos%C3%A9_Ramos-Horta_(cropped).jpg",
+      "author": "Office of the Prime Minister of Timor-Leste (Gabinete Primeiru-Ministru); crop by Pv21",
+      "license": "Public domain",
+      "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "caption": "José Ramos-Horta, 24 May 2019 (cropped)",
+      "src": "img/kdl-tls-ramoshorta.jpg",
+      "w": 500,
+      "h": 667
     }
   ],
   "hero_photo": "hero-tls-infantry",

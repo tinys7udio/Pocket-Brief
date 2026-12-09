@@ -2985,7 +2985,8 @@
             "s184"
           ]
         }
-      ]
+      ],
+      "photo": "kdl-brn-aldi"
     },
     {
       "name": "Sahibul Bahari Zainal Abidin",
@@ -3108,7 +3109,8 @@
             "s107"
           ]
         }
-      ]
+      ],
+      "photo": "kdl-brn-sahibul"
     },
     {
       "name": "Haszahaidi Ahmad Daud",
@@ -5296,6 +5298,32 @@
       "caption": "The Royal Brunei Armed Forces Band leads the formation at the opening of Exercise Pahlawan Warrior 26, Tutong Camp, August 2026",
       "w": 1500,
       "h": 1001
+    },
+    {
+      "key": "kdl-brn-aldi",
+      "subject": "Aldi",
+      "kind": "kdl",
+      "file_page": "https://commons.wikimedia.org/wiki/File:General_Ronald_Clark_and_Brigadier_General_Aldi_bin_Haji_Hassan.jpg",
+      "author": "U.S. Embassy in Brunei Darussalam",
+      "license": "Public domain",
+      "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "caption": "Brig Gen Aldi Hassan, Commander of the Royal Brunei Land Forces, at the 14th Indo-Pacific Armies Chiefs Conference (cropped)",
+      "src": "img/kdl-brn-aldi.jpg",
+      "w": 500,
+      "h": 667
+    },
+    {
+      "key": "kdl-brn-sahibul",
+      "subject": "Sahibul",
+      "kind": "kdl",
+      "file_page": "https://commons.wikimedia.org/wiki/File:COMPACFLT_travels_to_Brunei_Darussalam_(9942717).jpg",
+      "author": "Petty Officer 2nd Class Christopher Sypert, U.S. Navy",
+      "license": "Public domain",
+      "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "caption": "First Admiral Sahibul Bahari, Commander of the Royal Brunei Navy, with the US Pacific Fleet commander at RBN headquarters, September 2026 (cropped)",
+      "src": "img/kdl-brn-sahibul.jpg",
+      "w": 500,
+      "h": 667
     }
   ],
   "hero_photo": "hero-brn-pahlawanwarrior",

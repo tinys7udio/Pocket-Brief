@@ -58,13 +58,13 @@
           "name": "Aldi Hassan",
           "short": "Aldi",
           "role": "Commander RBLF",
-          "photo": null
+          "photo": "img/kdl-brn-aldi.jpg"
         },
         {
           "name": "Sahibul Bahari Zainal Abidin",
           "short": "Sahibul",
           "role": "Commander RBN",
-          "photo": null
+          "photo": "img/kdl-brn-sahibul.jpg"
         },
         {
           "name": "Haszahaidi Ahmad Daud",
@@ -510,7 +510,7 @@
           "name": "Gen Tea Seiha",
           "short": "Seiha",
           "role": "Minister of National Defence",
-          "photo": null
+          "photo": "img/kdl-khm-seiha.jpg"
         },
         {
           "name": "Gen Vong Pisen",
@@ -540,7 +540,7 @@
           "name": "Hun Manet",
           "short": "Manet",
           "role": "Prime Minister",
-          "photo": null
+          "photo": "img/kdl-khm-manet.jpg"
         }
       ],
       "signals": [
@@ -692,7 +692,7 @@
           "name": "Thongloun Sisoulith",
           "short": "Thongloun",
           "role": "President and Party chief",
-          "photo": null
+          "photo": "img/kdl-lao-thongloun.jpg"
         }
       ],
       "signals": [
@@ -1564,7 +1564,7 @@
           "name": "José Ramos-Horta",
           "short": "Ramos-Horta",
           "role": "President, Supreme Commander",
-          "photo": null
+          "photo": "img/kdl-tls-ramoshorta.jpg"
         },
         {
           "name": "Xanana Gusmão",

@@ -3152,7 +3152,8 @@
             "s192"
           ]
         }
-      ]
+      ],
+      "photo": "kdl-lao-thongloun"
     }
   ],
   "outlets": [
@@ -5033,6 +5034,19 @@
       "src": "img/sym-flag-lao.svg",
       "w": 900,
       "h": 600
+    },
+    {
+      "key": "kdl-lao-thongloun",
+      "subject": "Thongloun",
+      "kind": "kdl",
+      "file_page": "https://commons.wikimedia.org/wiki/File:Thongloun_Sisoulith_in_Kazan_-_2024_(cropped_2).jpg",
+      "author": "Press Service of the President of the Republic of Azerbaijan",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "caption": "President Thongloun Sisoulith in Kazan, October 2024 (cropped)",
+      "src": "img/kdl-lao-thongloun.jpg",
+      "w": 500,
+      "h": 667
     }
   ],
   "hero_photo": "hero-lao-admm",
