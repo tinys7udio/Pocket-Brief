@@ -2584,6 +2584,7 @@
   "leadership": [
     {
       "name": "Mohamed Khaled Nordin",
+      "short_name": "Khaled",
       "name_local": "Mohamed Khaled bin Nordin",
       "appointment": "Minister of Defence (Menteri Pertahanan)",
       "role_short": "Defence Minister",
@@ -2743,10 +2744,12 @@
             "s106"
           ]
         }
-      ]
+      ],
+      "photo": "kdl-mys-khaled"
     },
     {
       "name": "Malek Razak Sulaiman",
+      "short_name": "Malek",
       "name_local": "Malek Razak bin Sulaiman",
       "appointment": "Chief of Defence Force (Panglima Angkatan Tentera)",
       "role_short": "CDF",
@@ -2918,7 +2921,8 @@
     },
     {
       "name": "Azhan Md Othman",
-      "name_local": "Jeneral Azhan Md Othman",
+      "short_name": "Azhan",
+      "name_local": "Azhan bin Md Othman",
       "appointment": "Chief of Army (Panglima Tentera Darat)",
       "role_short": "Army Chief",
       "since": "2026-01-01",
@@ -3062,7 +3066,8 @@
     },
     {
       "name": "Zulhelmy Ithnain",
-      "name_local": "Laksamana Zulhelmy Ithnain",
+      "short_name": "Zulhelmy",
+      "name_local": "Zulhelmy bin Ithnain",
       "appointment": "Chief of Navy (Panglima Tentera Laut)",
       "role_short": "Navy Chief",
       "since": "2024-09-23",
@@ -3228,7 +3233,8 @@
     },
     {
       "name": "Muhamad Norazlan Aris",
-      "name_local": "Jeneral Muhamad Norazlan Aris",
+      "short_name": "Norazlan",
+      "name_local": "Muhamad Norazlan bin Aris",
       "appointment": "Chief of Air Force (Panglima Tentera Udara)",
       "role_short": "Air Force Chief",
       "since": "2025-06-26",
@@ -3350,7 +3356,8 @@
     },
     {
       "name": "Tengku Muhammad Fauzi Tengku Ibrahim",
-      "name_local": "Leftenan Jeneral Tengku Muhammad Fauzi Tengku Ibrahim",
+      "short_name": "Tengku Fauzi",
+      "name_local": "Tengku Muhammad Fauzi bin Tengku Ibrahim",
       "appointment": "Joint Forces Commander (Panglima Angkatan Bersama)",
       "role_short": "Joint Forces Commander",
       "since": "2026-01-01",
@@ -5459,8 +5466,59 @@
       ]
     }
   ],
-  "photos": [],
-  "symbols": [],
+  "photos": [
+    {
+      "key": "sym-flag-mys",
+      "subject": "Malaysia",
+      "kind": "symbol",
+      "src": "img/sym-flag-mys.svg",
+      "file_page": "https://commons.wikimedia.org/wiki/File:Flag_of_Malaysia.svg",
+      "author": "MapGrid (earlier versions SKopp, Zscout370)",
+      "license": "Public domain",
+      "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "caption": "Flag of Malaysia (Jalur Gemilang)",
+      "w": 1200,
+      "h": 600
+    },
+    {
+      "key": "hero-mys-kerisstrike",
+      "subject": "Malaysian Army artillery, Exercise Keris Strike 26",
+      "kind": "hero",
+      "src": "img/hero-mys-kerisstrike.jpg",
+      "file_page": "https://commons.wikimedia.org/wiki/File:Guam_National_Guard_and_Malaysian_Army_artillery_live_fire_(9821938).jpg",
+      "author": "U.S. Army photo by Sgt. Nicholas Bushey, 204th Public Affairs Detachment",
+      "license": "Public domain",
+      "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "caption": "Malaysian Army 105mm pack howitzer live fire with US forces during Exercise Keris Strike 26 near Kota Belud, Sabah, July 2026",
+      "w": 1600,
+      "h": 1063
+    },
+    {
+      "key": "kdl-mys-khaled",
+      "subject": "Mohamed Khaled Nordin",
+      "kind": "kdl",
+      "src": "img/kdl-mys-khaled.jpg",
+      "file_page": "https://commons.wikimedia.org/wiki/File:2026_Mohamed_Khaled_Nordin_(cropped).jpg",
+      "author": "U.S. Department of War photo by U.S. Air Force Master Sgt. Brycen Guerrero",
+      "license": "Public domain",
+      "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "caption": "Defence Minister Mohamed Khaled Nordin at the ADMM-Plus in Cebu, Philippines, 28 October 2026",
+      "w": 500,
+      "h": 664
+    }
+  ],
+  "hero_photo": "hero-mys-kerisstrike",
+  "symbols": [
+    {
+      "key": "sym-flag-mys",
+      "role": "flag",
+      "type": "flag",
+      "label": "National flag",
+      "name": "Malaysia",
+      "name_local": "Jalur Gemilang",
+      "lang": "ms"
+    }
+  ],
   "scholars": [
     {
       "name": "Kuik Cheng-Chwee",
@@ -5638,7 +5696,11 @@
     },
     {
       "part": "leaders",
-      "text": "No freely licensed portrait was accepted for Gen Malek (the Commons file's public-domain tag is doubtful), Gen Azhan (Commons file copied from an MAF site, not the author's) or Gen Norazlan (none found)."
+      "text": "Only Khaled Nordin has a portrait. Public-domain US Navy portraits of Adm Zulhelmy (File:Zulhelmy Ithnain November 2025.jpg) and Lt Gen Tengku Fauzi (File:Tengku Muhammad Fauzi September 2026.jpg) exist on Commons but could not be downloaded (Commons rate limit), nor could the Armed Forces flag. No acceptable file was found for Gen Malek (the Commons portrait's public-domain tag is doubtful), Gen Azhan (Commons file copied from an MAF site, not the uploader's own work) or Gen Norazlan."
+    },
+    {
+      "part": "leaders",
+      "text": "The hero photo's US Army caption (Keris Strike 26, July 2026) names the gunner as 'Maj. Gen. Malek Razak Sulaiman, commanding general, 5th Infantry Division', which conflicts with Gen Malek being CDF since February 2026. The brief's caption names no one; check before reuse."
     },
     {
       "part": "scholars",
