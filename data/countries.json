@@ -463,6 +463,146 @@
       ]
     },
     {
+      "iso3": "lao",
+      "name": "Laos",
+      "name_local": "ລາວ",
+      "lang": "lo",
+      "region": "Indo-Pacific",
+      "sub_region": "Southeast Asia",
+      "file": "lao.json",
+      "flag": "img/sym-flag-lao.svg",
+      "status": "draft",
+      "last_refresh": "2026-12-09",
+      "sources": 191,
+      "coverage": 9,
+      "engagement": {
+        "level": 1,
+        "label": "Knowledge exchange",
+        "target": 5
+      },
+      "bluf": "Laos fields a small, poorly funded, Party-run army of about 30,000 regulars backed by some 100,000 village militia, built for internal security, border control, unexploded-ordnance clearance and disaster relief rather than for conventional war. The big change is China: a China-Laos air training centre opened at Ban Keun in September 2026, on top of Laos's heavy debt to Beijing, while Viet Nam stays the closest military partner and Russia a supplier and trainer. For the SAF this is a thin, friendly, ASEAN-based relationship with practical openings in disaster relief, military medicine, courses and mine action.",
+      "spend": {
+        "pct_gdp": 0.19,
+        "year": 2013,
+        "basis": "SIPRI",
+        "estimate": false
+      },
+      "personnel": {
+        "value": 29100,
+        "year": 2025
+      },
+      "hero": {
+        "src": "img/hero-lao-admm.jpg",
+        "alt": "Lao People's Army officers greet US Secretary of Defense Lloyd Austin on his arrival for the 18th ADMM and 11th ADMM-Plus, Vientiane, 21 November 2024 (cropped)",
+        "credit": "U.S. Secretary of Defense · CC BY 2.0"
+      },
+      "leaders": [
+        {
+          "name": "Khamlieng Outhakaysone",
+          "short": "Khamlieng",
+          "role": "Minister of National Defence",
+          "photo": "img/kdl-lao-khamlieng.jpg"
+        },
+        {
+          "name": "Saichay Kommasith",
+          "short": "Saichay",
+          "role": "Chief of the General Staff",
+          "photo": null
+        },
+        {
+          "name": "Vongsone Inpanphim",
+          "short": "Vongsone",
+          "role": "Director, General Department of Politics",
+          "photo": null
+        },
+        {
+          "name": "Khamlek Sengphachanh",
+          "short": "Khamlek",
+          "role": "Air Force Commander",
+          "photo": null
+        },
+        {
+          "name": "Vongxay Inthakham",
+          "short": "Vongxay",
+          "role": "Director-General, Foreign Relations",
+          "photo": null
+        },
+        {
+          "name": "Thongloun Sisoulith",
+          "short": "Thongloun",
+          "role": "President and Party chief",
+          "photo": null
+        }
+      ],
+      "signals": [
+        {
+          "date": "2026-11",
+          "short": "Hanoi comments on China-Laos military ties",
+          "event_date": "2026-11-05"
+        },
+        {
+          "date": "2026-10",
+          "short": "Chan meets Lao side at 20th ADMM",
+          "event_date": "2026-10-28"
+        },
+        {
+          "date": "2026-10",
+          "short": "AP: Ban Keun airfield still being built",
+          "event_date": "2026-10-15"
+        },
+        {
+          "date": "2026-10",
+          "short": "Thai air force to watch Ban Keun",
+          "event_date": "2026-10-12"
+        },
+        {
+          "date": "2026-10",
+          "short": "Diplomat Saleumxay becomes Lao PM",
+          "event_date": "2026-10-05"
+        },
+        {
+          "date": "2026-09",
+          "short": "China opens air training centre in Laos",
+          "event_date": "2026-09-29"
+        },
+        {
+          "date": "2026-07",
+          "short": "Russians train Lao special forces"
+        },
+        {
+          "date": "2026-07",
+          "short": "Second Singapore-Laos consultations",
+          "event_date": "2026-07-21"
+        },
+        {
+          "date": "2026-06",
+          "short": "Xi, Thongloun set 'all-weather' ties",
+          "event_date": "2026-06-05"
+        },
+        {
+          "date": "2026-04",
+          "short": "US and Laos sign defence vision statement",
+          "event_date": "2026-03-31",
+          "event_end": "2026-04-01"
+        },
+        {
+          "date": "2026-03",
+          "short": "Thongloun re-elected President",
+          "event_date": "2026-03-23"
+        },
+        {
+          "date": "2026-02",
+          "short": "US boosts UXO clearance in Luang Prabang",
+          "event_date": "2026-02-04"
+        },
+        {
+          "date": "2026-01",
+          "short": "Party Congress keeps Thongloun on top",
+          "event_date": "2026-01-08"
+        }
+      ]
+    },
+    {
       "iso3": "mys",
       "name": "Malaysia",
       "name_local": "Malaysia",
