@@ -4,7 +4,7 @@
   "status": "draft",
   "reviewed_by": null,
   "last_reviewed": null,
-  "last_refresh": "2026-12-09",
+  "last_refresh": "2026-12-10",
   "sources": [
     {
       "id": "s1",
@@ -4330,6 +4330,16 @@
       "url": "https://defence24.pl/polityka-obronna/strategia-gen-kukuly-jak-wojsko-polskie-planuje-pokonac-rosje",
       "publisher": "Defence24",
       "tier": "press",
+      "auto": true
+    },
+    {
+      "date": "2026-12",
+      "headline": "The Swedish Armed Forces deployed a Patriot unit (Luftvärnssystem 103, about 100 personnel) to protect the NATO logistics hub at Rzeszów, taking over from the Netherlands. It is Sweden's first NATO mission with its own Patriot system; the mission runs from early December to the end of 2026, with preparations to extend it into 2027.",
+      "short": "Swedish Patriots take over at Rzeszów",
+      "sowhat": "Allies are rotating scarce Patriot units to guard Ukraine's main supply hub, the same air-defence shortfall Gen. Kukuła flagged to NATO.",
+      "url": "https://mynewsdesk.com/forsvarsmakten/pressreleases/sweden-deploys-patriot-to-strengthen-natos-eastern-flank-3471049",
+      "publisher": "Swedish Armed Forces (Försvarsmakten)",
+      "tier": "official",
       "auto": true
     },
     {

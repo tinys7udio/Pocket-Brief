@@ -9,7 +9,7 @@
   "status": "draft",
   "reviewed_by": null,
   "last_reviewed": null,
-  "last_refresh": "2026-12-09",
+  "last_refresh": "2026-12-10",
   "sources": [
     {
       "id": "s1",
@@ -4162,6 +4162,16 @@
     ]
   },
   "signals": [
+    {
+      "date": "2026-12",
+      "headline": "Australian Defence reported on 8 Dec 2026 that ADF gender advisers, legal officers and maritime experts held workshops with Royal Brunei Armed Forces and government personnel on emerging maritime-domain challenges, under Indo-Pacific Endeavour 2026.",
+      "short": "ADF maritime workshops with RBAF",
+      "sowhat": "Australia is investing in Brunei's maritime and legal know-how, a niche that complements Singapore's long-standing training presence there.",
+      "url": "https://www.defence.gov.au/news-events/news/2026-12-08/workshops-build-shared-understanding",
+      "publisher": "Australian Department of Defence",
+      "tier": "official",
+      "auto": true
+    },
     {
       "date": "2026-11",
       "headline": "Brunei and China co-hosted an ADMM-Plus peacekeeping field training exercise at Binturan Range, Penanjong Garrison, with more than 450 personnel.",

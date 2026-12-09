@@ -9,7 +9,7 @@
   "status": "draft",
   "reviewed_by": null,
   "last_reviewed": null,
-  "last_refresh": "2026-12-09",
+  "last_refresh": "2026-12-10",
   "sources": [
     {
       "id": "s1",
@@ -4663,16 +4663,14 @@
   },
   "signals": [
     {
-      "date": "2026-11",
-      "event_date": "2026-11-25",
-      "event_end": "2026-12-09",
-      "headline": "The eighth China-Cambodia Golden Dragon exercise, the largest yet with nearly 3,000 troops, ran around Ream; Chinese tanks came ashore from a Type 071 amphibious ship.",
-      "short": "Largest Golden Dragon drill with China",
-      "sowhat": "China remains Cambodia's main training partner; expect questions on Ream when Singapore leads ASEAN in 2027.",
-      "url": "https://www.yahoo.com/news/cambodia-hosts-china-latest-largest-120613678.html",
-      "publisher": "Associated Press",
+      "date": "2026-12",
+      "headline": "Cambodia's government protested Thai military activities along the border and urged Thailand to resume border talks and de-escalation measures.",
+      "short": "Phnom Penh urges Thailand back to talks",
+      "sowhat": "Cambodia is casting itself as the party seeking talks ahead of the observer mission Singapore is due to lead; SAF observers will inherit this contested narrative.",
+      "url": "https://www.khmertimeskh.com/502068671/cambodia-urges-thailand-to-resume-border-talks-and-de-escalation-measures",
+      "publisher": "Khmer Times",
       "tier": "press",
-      "auto": false
+      "auto": true
     },
     {
       "date": "2026-11",
@@ -4682,6 +4680,18 @@
       "sowhat": "Local military channels are working; the observer team should support them, not replace them.",
       "url": "https://asianews.network/cambodian-thai-military-stage-talks-to-protect-fragile-border-ceasefire/",
       "publisher": "Asia News Network",
+      "tier": "press",
+      "auto": false
+    },
+    {
+      "date": "2026-11",
+      "event_date": "2026-11-25",
+      "event_end": "2026-12-09",
+      "headline": "The eighth China-Cambodia Golden Dragon exercise, the largest yet with nearly 3,000 troops, ran around Ream; Chinese tanks came ashore from a Type 071 amphibious ship.",
+      "short": "Largest Golden Dragon drill with China",
+      "sowhat": "China remains Cambodia's main training partner; expect questions on Ream when Singapore leads ASEAN in 2027.",
+      "url": "https://www.yahoo.com/news/cambodia-hosts-china-latest-largest-120613678.html",
+      "publisher": "Associated Press",
       "tier": "press",
       "auto": false
     },

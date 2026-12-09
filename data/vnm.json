@@ -9,7 +9,7 @@
   "status": "draft",
   "reviewed_by": null,
   "last_reviewed": null,
-  "last_refresh": "2026-12-09",
+  "last_refresh": "2026-12-10",
   "sources": [
     {
       "id": "s1",
@@ -4603,16 +4603,15 @@
       "auto": false
     },
     {
-      "date": "2026-11",
-      "event_date": "2026-11-04",
-      "event_end": "2026-11-05",
-      "headline": "Chief of the General Staff Gen Nguyen Tan Cuong made an introductory visit to Singapore, met Minister Chan and CDF VADM Aaron Beng, and visited ST Engineering Hub.",
-      "short": "VPA chief visits Singapore",
-      "sowhat": "Opens a CDF-level channel; a return visit to Hanoi would be the next step.",
-      "url": "https://www.mindef.gov.sg/news-and-events/latest-releases/5nov26-nr/",
-      "publisher": "MINDEF Singapore",
-      "tier": "official",
-      "auto": false
+      "date": "2026-12",
+      "headline": "Defence Minister Phan Van Giang and Philippine Defence Secretary Teodoro signed a memorandum of understanding on mutual logistics support in Hanoi, alongside the Viet Nam International Defence Expo; they also discussed the South China Sea, with Giang calling for disputes to be settled under UNCLOS.",
+      "short": "Logistics pact signed with the Philippines",
+      "event_date": "2026-12-09",
+      "sowhat": "Viet Nam is deepening hands-on defence ties with a fellow claimant, a sign of growing ASEAN-internal cooperation the SAF can build on.",
+      "url": "https://mb.com.ph/2026/12/09/first-asean-logistics-pact-signed-as-ph-vietnam-deepen-defense-cooperation",
+      "publisher": "Manila Bulletin",
+      "tier": "press",
+      "auto": true
     },
     {
       "date": "2026-11",
@@ -4622,6 +4621,18 @@
       "sowhat": "Japan is becoming a serious partner for Viet Nam's navy; watch the landing craft project.",
       "url": "https://www.mod.go.jp/en/article/2026/11/944820541eaa85daf05c0b2efba6adb52bc0f474.html",
       "publisher": "Ministry of Defense, Japan",
+      "tier": "official",
+      "auto": false
+    },
+    {
+      "date": "2026-11",
+      "event_date": "2026-11-04",
+      "event_end": "2026-11-05",
+      "headline": "Chief of the General Staff Gen Nguyen Tan Cuong made an introductory visit to Singapore, met Minister Chan and CDF VADM Aaron Beng, and visited ST Engineering Hub.",
+      "short": "VPA chief visits Singapore",
+      "sowhat": "Opens a CDF-level channel; a return visit to Hanoi would be the next step.",
+      "url": "https://www.mindef.gov.sg/news-and-events/latest-releases/5nov26-nr/",
+      "publisher": "MINDEF Singapore",
       "tier": "official",
       "auto": false
     },
@@ -4694,22 +4705,22 @@
     },
     {
       "date": "2026-05",
-      "headline": "India's Defence Secretary confirmed a signed deal to supply BrahMos supersonic anti-ship missiles to Viet Nam, and India identified patrol vessels under its credit line.",
-      "short": "BrahMos deal with India confirmed",
-      "sowhat": "Viet Nam gains a modern coastal strike weapon from a non-Russian supplier.",
-      "url": "https://www.navalnews.com/naval-news/2026/05/vietnam-slated-to-order-brahmos-and-naval-vessels-from-india/",
-      "publisher": "Naval News",
-      "tier": "press",
-      "auto": false
-    },
-    {
-      "date": "2026-05",
       "event_date": "2026-05-09",
       "headline": "AMTI data show Viet Nam added about 534 acres in the Spratlys in a year, for about 2,771 acres in all.",
       "short": "534 acres added in Spratlys",
       "sowhat": "Viet Nam is closing the gap with China's island bases, raising the stakes at sea.",
       "url": "https://www.bloomberg.com/news/articles/2026-05-09/vietnam-expands-south-china-sea-outposts-as-beijing-widens-lead",
       "publisher": "Bloomberg",
+      "tier": "press",
+      "auto": false
+    },
+    {
+      "date": "2026-05",
+      "headline": "India's Defence Secretary confirmed a signed deal to supply BrahMos supersonic anti-ship missiles to Viet Nam, and India identified patrol vessels under its credit line.",
+      "short": "BrahMos deal with India confirmed",
+      "sowhat": "Viet Nam gains a modern coastal strike weapon from a non-Russian supplier.",
+      "url": "https://www.navalnews.com/naval-news/2026/05/vietnam-slated-to-order-brahmos-and-naval-vessels-from-india/",
+      "publisher": "Naval News",
       "tier": "press",
       "auto": false
     },

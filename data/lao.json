@@ -9,7 +9,7 @@
   "status": "draft",
   "reviewed_by": null,
   "last_reviewed": null,
-  "last_refresh": "2026-12-09",
+  "last_refresh": "2026-12-10",
   "sources": [
     {
       "id": "s1",
@@ -4078,16 +4078,6 @@
     },
     {
       "date": "2026-07",
-      "headline": "Russian instructors train Lao special forces, drawing on Russia's combat experience in Ukraine.",
-      "short": "Russians train Lao special forces",
-      "sowhat": "Russia keeps a training foothold even as China's grows; Lao special forces absorb lessons from Ukraine.",
-      "url": "https://profile.ru/news/abroad/rossijskie-instruktory-trenirujut-specnaz-v-laose-na-osnove-opyta-svo-1867674/amp/",
-      "publisher": "Profile (Russia)",
-      "tier": "press",
-      "auto": false
-    },
-    {
-      "date": "2026-07",
       "event_date": "2026-07-21",
       "headline": "Singapore and Laos hold their second Bilateral Consultations between foreign ministries.",
       "short": "Second Singapore-Laos consultations",
@@ -4095,6 +4085,16 @@
       "url": "https://www.mfa.gov.sg/newsroom/press-statements-transcripts-and-photos/second-singapore-lao-pdr-bilateral-consultations--21-july-2026/",
       "publisher": "Ministry of Foreign Affairs, Singapore",
       "tier": "official",
+      "auto": false
+    },
+    {
+      "date": "2026-07",
+      "headline": "Russian instructors train Lao special forces, drawing on Russia's combat experience in Ukraine.",
+      "short": "Russians train Lao special forces",
+      "sowhat": "Russia keeps a training foothold even as China's grows; Lao special forces absorb lessons from Ukraine.",
+      "url": "https://profile.ru/news/abroad/rossijskie-instruktory-trenirujut-specnaz-v-laose-na-osnove-opyta-svo-1867674/amp/",
+      "publisher": "Profile (Russia)",
+      "tier": "press",
       "auto": false
     },
     {

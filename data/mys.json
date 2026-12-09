@@ -9,7 +9,7 @@
   "status": "draft",
   "reviewed_by": null,
   "last_reviewed": null,
-  "last_refresh": "2026-12-09",
+  "last_refresh": "2026-12-10",
   "sources": [
     {
       "id": "s1",
@@ -4700,6 +4700,16 @@
       "publisher": "New Straits Times",
       "tier": "press",
       "auto": false
+    },
+    {
+      "date": "2026-12",
+      "headline": "Malaysian Army troops detained seven Filipino nationals in a boat with firearms, including a grenade launcher, off Tanjung Batu, Lahad Datu, Sabah; two wore clothing resembling Philippine police uniforms. Chief of Defence Force Gen. Malek Razak Sulaiman ordered Joint Task Force 2 and border units to raise intelligence and readiness.",
+      "short": "Armed Filipinos held off Lahad Datu",
+      "sowhat": "Eastern Sabah's sea border remains a live security problem a decade after the 2013 incursion, which shapes where Malaysia puts troops and attention.",
+      "url": "https://www.bharian.com.my/berita/nasional/2026/12/1751915/penahanan-7-warga-filipina-bersenjata-atm-tingkat-risikan-anggota",
+      "publisher": "Berita Harian",
+      "tier": "press",
+      "auto": true
     },
     {
       "date": "2026-11",
