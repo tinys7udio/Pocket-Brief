@@ -209,6 +209,9 @@ engagement += {
   "precedents": Event[] (+ partner)                          // how the SAF engages comparable militaries
 }
 "gaps": [ { part, text } ]                                   // known research gaps, shown in the app
+"review"?: [ { part, text } ]                              // officer-review flags: shown as "For officer review" at the top
+                                                             // of that section (part = a section id the app renders, e.g. engage,
+                                                             // trade, venues); for judgements an officer must clear before use
 ```
 
 The app derives the reading time of the 3-minute layer (bottom line, so-what, overview, talking

@@ -779,6 +779,7 @@ button.rail-country[aria-expanded="true"] { box-shadow: 0 0 0 1.5px var(--accent
 .gap-more > summary svg { width: 16px; height: 16px; }
 .gap-more[open] > summary { margin-bottom: 8px; }
 .gap-more .gap { margin-top: 8px; }
+.gap.rv { margin: 2px 0 20px; box-shadow: inset 3px 0 0 var(--warn), inset 0 0 0 1px color-mix(in srgb, var(--warn) 30%, transparent); }
 .pal-in { display: flex; align-items: center; gap: 10px; padding: 6px 8px 6px 14px; box-shadow: 0 1px 0 var(--line); }
 .pal-in .ic { color: var(--fg-3); }
 .pal-in input { flex: 1; min-width: 0; height: 44px; font: 400 16px/1 var(--font-body); background: none; border: 0; color: var(--fg); outline: none; }
@@ -1386,6 +1387,8 @@ button.rail-country:hover { background: var(--bg-hover); }
     const years = []; sorted.forEach(x => { const y = yearOf(x.c.date); let g = years.find(z => z.y === y); if (!g) years.push(g = { y, items: [] }); g.items.push(x); });
     return `<ol class="tl">${years.map(g => `<li><div class="tl-year">${g.y}</div><div class="tl-items">${g.items.map(x => claimEl(x.c, `${prefix}.${x.i}`, { variant: 'row', label: fmtDate(x.c.date) + (x.c.partner ? ' · ' + x.c.partner : '') })).join('')}</div></li>`).join('')}</ol>`;
   }
+  // Officer-review flags for a part sit above its content, so a sensitive judgement is read as one before it is used.
+  const reviewNotes = id => (S.d.review || []).filter(r => r.part === id).map(r => `<div class="gap rv" role="note">${icon('pencil')}<span><b>For officer review.</b> ${esc(r.text)}</span></div>`).join('');
   // Known research gaps for a part: the first shows in full; the rest fold away so a long list never buries the content.
   const gapNotes = id => {
     const gs = (S.d.gaps || []).filter(g => g.part === id), one = g => `<div class="gap">${icon('alert')}<span><b>Coverage gap.</b> ${esc(g.text)}</span></div>`;
@@ -1477,7 +1480,7 @@ button.rail-country:hover { background: var(--bg-hover); }
     return `<div class="stage-foot">${prev ? `<a class="nextbtn prev" href="#${prev.id}" data-act="stage" data-id="${prev.id}" data-top="1"><small>Back</small><span>${icon('arrowLeft')}${esc(prev.title)}</span></a>` : ''}
       ${next ? `<a class="nextbtn next" href="#${next.id}" data-act="stage" data-id="${next.id}" data-top="1"><small>${next.n ? `Stage ${next.n}` : 'Reference'}</small><span>${esc(next.title)}${icon('arrowRight')}</span></a>` : `<a class="nextbtn next" href="#brief" data-act="stage" data-id="brief" data-top="1"><small>End of brief</small><span>Back to the start${icon('arrowRight')}</span></a>`}</div>`;
   }
-  function partHtml(st, p, i) { return `<section class="part" data-part="${p.id}" aria-labelledby="ph-${p.id}"><h2 class="part-h" id="ph-${p.id}"><span class="k">${st.n}.${i + 1}</span>${esc(p.title)}</h2>${R[p.id](S.d)}${gapNotes(p.id)}</section>`; }
+  function partHtml(st, p, i) { return `<section class="part" data-part="${p.id}" aria-labelledby="ph-${p.id}"><h2 class="part-h" id="ph-${p.id}"><span class="k">${st.n}.${i + 1}</span>${esc(p.title)}</h2>${reviewNotes(p.id)}${R[p.id](S.d)}${gapNotes(p.id)}</section>`; }
   function renderStage(animate) { const st = stageById(S.stage); $('#main').innerHTML = `<div class="stage${animate ? ' enter' : ''}">${stageHead(st)}${st.id === 'sources' ? R.sources(S.d) : stageParts(st).map((p, i) => partHtml(st, p, i)).join('')}${stageFoot(st)}</div>`; syncOnlyDesktop(); }
   function rerenderPart(id) { const el = $(`.part[data-part="${id}"]`); if (!el) return; const st = stageById(PART_STAGE[id]), ps = stageParts(st), i = ps.findIndex(p => p.id === id); el.outerHTML = partHtml(st, ps[i], i); syncOnlyDesktop(); }
   function syncOnlyDesktop() { $$('.only-d').forEach(el => { el.style.display = isDesktop() ? '' : 'none'; }); }
@@ -2086,18 +2089,26 @@ button.rail-country:hover { background: var(--bg-hover); }
     const pins = [...cv.querySelectorAll('.hm-pin')]; if (!pins.length) return;
     const box = cv.getBoundingClientRect(), over = (a, b) => a.left < b.right && a.right > b.left && a.top < b.bottom && a.bottom > b.top;
     const taken = [...cv.querySelectorAll('.hm-sgp, .hm-sgp-l, .hm-edge')].map(e => e.getBoundingClientRect());
-    pins.forEach(p => { if (p.dataset.l0 === undefined) p.dataset.l0 = p.classList.contains('l') ? '1' : ''; p.classList.remove('c'); p.classList.toggle('l', !!p.dataset.l0); });
+    pins.forEach(p => { if (p.dataset.l0 === undefined) p.dataset.l0 = p.classList.contains('l') ? '1' : ''; p.classList.remove('c'); p.classList.toggle('l', !!p.dataset.l0); p.style.translate = ''; });
     // A full label must not cover another brief's point; one that cannot fit becomes a flag badge on its own point.
     const at = p => [p.offsetLeft, p.offsetTop], near = p => { const [x, y] = at(p); return pins.filter(o => o !== p && Math.hypot(at(o)[0] - x, at(o)[1] - y) < 90).length; };
     const anchor = p => { const [x, y] = at(p), cr = cv.getBoundingClientRect(); return { p, left: cr.left + x - 9, right: cr.left + x + 9, top: cr.top + y - 9, bottom: cr.top + y + 9 }; };
-    const anchors = pins.map(anchor);
+    const anchors = pins.map(anchor), fits = (q, p) => q.left >= box.left && q.right <= box.right && q.top >= box.top && q.bottom <= box.bottom && !taken.some(t => over(q, t)) && !anchors.some(t => t.p !== p && over(q, t));
     pins.map(p => [p, near(p)]).sort((a, b) => a[1] - b[1]).forEach(([p]) => {
       const l0 = !!p.dataset.l0; let r = null;
       for (const l of [l0, !l0]) {
         p.classList.toggle('l', l); const q = p.getBoundingClientRect();
-        if (q.left >= box.left && q.right <= box.right && q.top >= box.top && q.bottom <= box.bottom && !taken.some(t => over(q, t)) && !anchors.some(t => t.p !== p && over(q, t))) { r = q; break; }
+        if (fits(q, p)) { r = q; break; }
       }
-      if (!r) { p.classList.toggle('c', !p.classList.contains('clu')); p.classList.toggle('l', l0); r = p.getBoundingClientRect(); }
+      if (!r) {
+        p.classList.toggle('c', !p.classList.contains('clu')); p.classList.toggle('l', l0); r = p.getBoundingClientRect();
+        // Two badges can land on one spot (Brunei sits inside Malaysia's Borneo): step the later one beside its point.
+        if (taken.some(t => over(r, t))) {
+          const s = r.width + 2, step = [[1, 0], [-1, 0], [0, -1], [0, 1], [1, -1], [-1, -1], [1, 1], [-1, 1]].find(([dx, dy]) => { p.style.translate = `${dx * s}px ${dy * s}px`; return fits(p.getBoundingClientRect(), p); });
+          if (!step) p.style.translate = '';
+          r = p.getBoundingClientRect();
+        }
+      }
       taken.push(r);
     });
   }

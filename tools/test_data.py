@@ -70,6 +70,18 @@ class CheckData(Repo):
         self.assertEqual(leaders[0].get("short"), "Short")
         self.assertTrue(all("short" not in L for L in leaders[1:]))
 
+    def test_review_flag_needs_a_section_the_app_shows(self):
+        d = self.load("pol"); d["review"] = [{"part": "engage", "text": "Clear before use."}, {"part": "nowhere", "text": "Lost."}]
+        self.save("pol", d)
+        found = [p for p in self.problems() if "review[" in p]
+        self.assertEqual(len(found), 1)
+        self.assertIn("pol.review[1]", found[0])
+
+    def test_review_sections_match_the_app(self):
+        with open(os.path.join(REPO, "web", "index.html"), encoding="utf-8") as f:
+            stages = f.read().split("const STAGES = [", 1)[1].split("];", 1)[0]
+        self.assertEqual(set(re.findall(r"\{ id: '([a-z]+)', title:", stages)), check_data.PARTS)
+
 
 SIGNAL = {"date": "2026-12", "event_date": "2026-12-03", "headline": "Test headline for the sweep.", "short": "Test signal",
           "sowhat": "Why it matters.", "url": "https://example.org/test-signal", "publisher": "Example", "tier": "press"}

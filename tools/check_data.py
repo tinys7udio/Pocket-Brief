@@ -2,8 +2,8 @@
 Exits 1 and lists every problem if any file breaks the COMPASS rules the app depends on:
 every claim cites known sources and carries a confidence label, state media never stands alone,
 currency (last_refresh) and validation (status, last_reviewed) are well formed and kept apart,
-signals carry a source link and a short headline, photos exist and carry a licence, and
-data/countries.json matches the country files."""
+signals carry a source link and a short headline, photos exist and carry a licence, officer-review
+flags name a section the app shows, and data/countries.json matches the country files."""
 import datetime, glob, json, os, re, sys
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
@@ -13,6 +13,9 @@ TIERS = {"official", "reference", "press", "state-media", "think-tank", "academi
 DATE = re.compile(r"^\d{4}-\d{2}-\d{2}$")
 MONTH = re.compile(r"^\d{4}-\d{2}(-\d{2})?$")
 SHORT_MAX = 48
+# The section ids the app renders (web/index.html STAGES); a review flag on any other id would never be seen.
+PARTS = {"bluf", "now", "talk", "frame", "facts", "signals", "force", "doctrine", "capabilities", "leaders", "ties", "scholars",
+         "budget", "manpower", "conops", "relations", "learn", "engage", "units", "venues", "trade"}
 
 
 def read_json(path):
@@ -130,6 +133,9 @@ def check_country(repo, f, today):
             p.append(f"{name}: {L.get('name')}'s photo {L['photo']!r} is not in photos")
     if d.get("geo") and not os.path.exists(os.path.join(repo, "data", d["geo"])):
         p.append(f"{name}: map file {d['geo']} is missing")
+    for i, r in enumerate(d.get("review", [])):
+        if not isinstance(r, dict) or r.get("part") not in PARTS or not str(r.get("text") or "").strip():
+            p.append(f"{iso}.review[{i}]: an officer-review flag needs a known section id and text")
     return p
 
 
