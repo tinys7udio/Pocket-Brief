@@ -12,11 +12,14 @@ Owner: Sham. Primary user: commanders (SAF). Built on **open sources only**.
 A **modern, responsive web app** (desktop-first that must read beautifully on a phone) covering **ONE
 country first: Poland**. Prove the experience and the data model on one country, then scale.
 Japan was added in October 2026 at the owner's request, at the same depth; readers switch countries from the
-country card.
+country card. In December 2026 the owner asked for every ASEAN member except Singapore at the same depth (Brunei, Cambodia,
+Indonesia, Laos, Malaysia, Myanmar, the Philippines, Thailand, Timor-Leste, Viet Nam), released in waves. Singapore has
+no brief of its own: it is the SAF's side of every brief. Myanmar's engagement sections are flagged for officer
+review because ASEAN limits the junta to non-political representation.
 
 **Home page (October 2026, owner's decision):** the app opens on a whole-world dot map with five region tiles and
 Pulse (each brief's short signal headlines by month). Region → country cards → the full brief. The map shows the
-whole world but lights up only countries IREO has researched in full. Do NOT research or add other countries yet:
+whole world but lights up only countries IREO has researched in full. Beyond those above, do NOT research or add countries:
 depth on each country still beats breadth, and new countries come only when the owner asks.
 
 The nine research areas IREO covers per country (this is the spine of the app):

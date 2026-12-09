@@ -33,6 +33,9 @@ Run it at about 06:00 Singapore time so commanders open a fresh app in the morni
 
    `event_date` only when the source states the day (a later date shows as "coming up" in Pulse); `event_end` only for
    multi-day events. An empty `signals` list is a valid sweep: nothing new, but the sweep still ran.
+   Write a sweep file only for a country you actually swept: with a dozen briefs the search budget can run short, and a
+   country left out keeps its old `last_refresh`, so its currency chip stays honest. Name any skipped country in the
+   pull request.
 4. Apply and check: `python3 -I tools/refresh.py <sweep files>` then
    `python3 -I -m unittest discover -s tools -p 'test_*.py'`. Both must pass; fix the sweep file, never the checks.
 5. Commit on a branch `refresh/YYYY-MM-DD` as `Daily sweep YYYY-MM-DD: N new signals`, push, and open a pull request
@@ -45,7 +48,10 @@ Run it at about 06:00 Singapore time so commanders open a fresh app in the morni
 
 - **Open sources only.** Every signal links to the page that reports it. Prefer official government and military
   sites, then reference works (Janes, IISS), then reputable defence press. **Never use state media as a signal's
-  only source**; for Poland and Japan that rules out Russian, Belarusian, Chinese and North Korean state outlets.
+  only source**. State media means party-state, junta and propaganda outlets: Russian, Belarusian, Chinese and North
+  Korean state outlets; Viet Nam's VNA, Nhân Dân, Quân đội nhân dân and VTV; Laos's KPL and Vientiane Times; Cambodia's
+  AKP; Myanmar junta outlets (Global New Light of Myanmar, MRTV, Myawady). A one-party state's own defence ministry
+  site is official; government-owned agencies in pluralist states (Bernama, Antara, Philippine News Agency) are press.
 - **Report, do not invent.** Only what the source says, in plain words. If a fact cannot be confirmed, leave it out.
   `sowhat` is our judgement and reads as one.
 - **People: public role information only.** No family, home or private details.
