@@ -1709,6 +1709,129 @@
       "tier": "press",
       "publisher": "Moemaka",
       "date": "2026-06"
+    },
+    {
+      "id": "s218",
+      "title": "Yar Pyae: commander record (Bureau of Special Operations 2)",
+      "url": "https://myanmar.securityforcemonitor.org/mm/explore/fa497aae",
+      "tier": "think-tank",
+      "publisher": "Security Force Monitor (Human Rights Institute, Columbia Law School)"
+    },
+    {
+      "id": "s219",
+      "title": "Myanmar junta shoots to revive peace talks, replaces top negotiator",
+      "url": "https://www.irrawaddy.com/news/burma/myanmar-junta-shoots-to-revive-peace-talks-replaces-top-negotiator.html",
+      "tier": "press",
+      "publisher": "The Irrawaddy",
+      "date": "2024-02-06"
+    },
+    {
+      "id": "s220",
+      "title": "Ye Win Oo",
+      "url": "https://en.wikipedia.org/wiki/Ye_Win_Oo",
+      "tier": "reference",
+      "publisher": "Wikipedia"
+    },
+    {
+      "id": "s221",
+      "title": "Myanmar junta boss' 'eyes and ears' Ye Win Oo promoted to army chief",
+      "url": "https://irrawaddy.com/news/burma/myanmar-junta-chiefs-eyes-and-ears-ye-win-oo-promoted-to-army-leader.html",
+      "tier": "press",
+      "publisher": "The Irrawaddy",
+      "date": "2026-03-05"
+    },
+    {
+      "id": "s222",
+      "title": "Ye Win Oo: Southwestern Regional Military Command record",
+      "url": "https://myanmar.securityforcemonitor.org/explore/521ebf18",
+      "tier": "think-tank",
+      "publisher": "Security Force Monitor (Human Rights Institute, Columbia Law School)"
+    },
+    {
+      "id": "s223",
+      "title": "Report on Vice-Admiral Htein Win replacing Zwe Win Myint as navy chief",
+      "url": "https://www.irrawaddy.com/?p=138264",
+      "tier": "press",
+      "publisher": "The Irrawaddy",
+      "date": "2024-07"
+    },
+    {
+      "id": "s224",
+      "title": "Myanmar junta chief calls for a stronger air force as new aircraft commissioned",
+      "url": "https://www.bnionline.net/en/news/myanmar-junta-chief-calls-stronger-air-force-new-aircraft-commissioned",
+      "tier": "press",
+      "publisher": "BNI Multimedia Group",
+      "date": "2026-03"
+    },
+    {
+      "id": "s225",
+      "title": "Min Aung Hlaing",
+      "url": "https://en.wikipedia.org/wiki/Min_Aung_Hlaing",
+      "tier": "reference",
+      "publisher": "Wikipedia"
+    },
+    {
+      "id": "s226",
+      "title": "Myanmar coup: Who is army Chief Min Aung Hlaing?",
+      "url": "https://www.tbsnews.net/world/myanmar-coup-who-army-chief-min-aung-hlaing-194995",
+      "tier": "press",
+      "publisher": "The Business Standard (Bangladesh)",
+      "date": "2021-02"
+    },
+    {
+      "id": "s227",
+      "title": "Myanmar's military chief named acting president",
+      "url": "https://www.aljazeera.com/news/2024/7/22/myanmars-military-chief-named-acting-president",
+      "tier": "press",
+      "publisher": "Al Jazeera",
+      "date": "2024-07-22"
+    },
+    {
+      "id": "s228",
+      "title": "Myanmar forms caretaker govt with Min Aung Hlaing as Prime Minister",
+      "url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2021/08/01/myanmar-forms-caretaker-govt-with-min-aung-hlaing-as-prime-minister",
+      "tier": "press",
+      "publisher": "The Star (Malaysia)",
+      "date": "2021-08-01"
+    },
+    {
+      "id": "s229",
+      "title": "Biographical profile of Min Aung Hlaing, President of Myanmar",
+      "url": "https://vientianetimes.org.la/freefreenews/freecontent_125_Biographical_y26.php",
+      "tier": "state-media",
+      "publisher": "Vientiane Times (Lao state-run daily)",
+      "date": "2026-07-03"
+    },
+    {
+      "id": "s230",
+      "title": "Myanmar send army chief for talks, golf",
+      "url": "https://www.phnompenhpost.com/national/myanmar-send-army-chief-talks-golf",
+      "tier": "press",
+      "publisher": "The Phnom Penh Post"
+    },
+    {
+      "id": "s231",
+      "title": "United States Targets Leaders of Burma's Military Coup Under New Executive Order",
+      "url": "https://home.treasury.gov/news/press-releases/jy0024",
+      "tier": "official",
+      "publisher": "US Department of the Treasury",
+      "date": "2021-02-11"
+    },
+    {
+      "id": "s232",
+      "title": "Myanmar/Burma: EU sanctions 11 people over the recent military coup and ensuing repression",
+      "url": "https://www.consilium.europa.eu/en/press/press-releases/2021/03/22/myanmar-burma-eu-sanctions-11-people-over-the-recent-military-coup-and-ensuing-repression/",
+      "tier": "official",
+      "publisher": "Council of the European Union",
+      "date": "2021-03-22"
+    },
+    {
+      "id": "s233",
+      "title": "Myanmar: EU restrictive measures extended until April 2027",
+      "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/04/27/myanmar-eu-restrictive-measures-extended-until-april-2027/",
+      "tier": "official",
+      "publisher": "Council of the European Union",
+      "date": "2026-04-27"
     }
   ],
   "snapshot": {
@@ -2545,32 +2668,62 @@
       },
       "career": [
         {
-          "years": "earlier career",
-          "role": "Army officer, Defence Services Academy 22nd intake"
+          "years": "2015–2016",
+          "start": "2015-08",
+          "end": "2016",
+          "rank": "Lieutenant General",
+          "role": "Commander, Bureau of Special Operations 2 (recorded in post from August 2015 to at least November 2016)",
+          "kind": "command"
         },
         {
-          "years": "until January 2024",
-          "role": "National Security Advisor"
+          "years": "2021–2024",
+          "start": "2021",
+          "end": "2024-01",
+          "rank": "Lieutenant General",
+          "role": "Chairman, National Solidarity and Peacemaking Negotiation Committee, the junta's peace-talks body set up after the 2021 coup",
+          "kind": "political"
         },
         {
-          "years": "2023-2025",
-          "role": "Union Minister for Home Affairs"
+          "years": "2021–2024",
+          "start": "2021-05",
+          "end": "2024-01",
+          "role": "National Security Advisor to the chairman of the State Administration Council",
+          "kind": "staff"
         },
         {
-          "years": "2025-2026",
-          "role": "Union Minister for Border Affairs"
+          "years": "2023–2025",
+          "start": "2023-08",
+          "end": "2025-01",
+          "rank": "Lieutenant General",
+          "role": "Union Minister for Home Affairs",
+          "kind": "political"
         },
         {
-          "years": "2026-",
-          "role": "Union Minister for Defence (Order No. 82/2026)"
+          "years": "2025–2026",
+          "start": "2025-01",
+          "end": "2026-04",
+          "role": "Union Minister for Border Affairs (swapped posts with Tun Tun Naung; stepped down in the April 2026 cabinet)",
+          "kind": "political"
+        },
+        {
+          "years": "2026–present",
+          "start": "2026-10",
+          "rank": "Lieutenant General",
+          "role": "Union Minister for Defence (Order No. 82/2026)",
+          "kind": "political"
         }
       ],
       "careerSourceIds": [
         "s65",
+        "s218",
+        "s219",
         "s21",
         "s105",
         "s104",
-        "s29"
+        "s211",
+        "s28",
+        "s29",
+        "s30"
       ],
       "education": [
         {
@@ -2662,7 +2815,8 @@
         }
       ],
       "note": "Spelling varies (Yar Pyae, Ya Pyae). Sources differ on the exact dates of his home affairs and border affairs posts; the National Security Advisor post rests on Wikipedia only.",
-      "photo": null
+      "photo": null,
+      "gifts": []
     },
     {
       "name": "Ye Win Oo",
@@ -2685,32 +2839,61 @@
       },
       "career": [
         {
-          "years": "earlier career",
-          "role": "Officers Training School graduate; military intelligence officer"
+          "years": "1989",
+          "start": "1989",
+          "role": "Commissioned from the Officers Training School, Bahtoo (77th intake), not the Defence Services Academy",
+          "kind": "education"
         },
         {
-          "years": "earlier career",
-          "role": "Commandant, Defence Services Medical Academy; Commander, Southwestern Command"
+          "years": "2018–2020",
+          "start": "2018",
+          "end": "2020",
+          "role": "Commander, Southwestern Command (Ayeyarwady Region)",
+          "kind": "command"
         },
         {
-          "years": "2021-",
-          "role": "Chief of Military Security Affairs (OCMSA) and Joint Secretary, State Administration Council"
+          "years": "2020–2026",
+          "start": "2020-02",
+          "end": "2026-03",
+          "rank": "Lieutenant General",
+          "role": "Chief of Military Security Affairs (OCMSA), the military intelligence service",
+          "kind": "staff"
         },
         {
-          "years": "March 2026",
-          "role": "Commander-in-Chief (Army)"
+          "years": "2021–2025",
+          "start": "2021-02",
+          "end": "2025-07",
+          "role": "Joint Secretary, State Administration Council (the junta's ruling body)",
+          "kind": "political"
         },
         {
-          "years": "2026-",
-          "role": "Commander-in-Chief of Defence Services (from 30 March 2026)"
+          "years": "2026",
+          "start": "2026-03",
+          "end": "2026-03",
+          "rank": "General",
+          "role": "Commander-in-Chief (Army), replacing Soe Win",
+          "kind": "command"
+        },
+        {
+          "years": "2026–present",
+          "start": "2026-03",
+          "rank": "General",
+          "role": "Commander-in-Chief of Defence Services (from 30 March 2026), the first intelligence chief to lead the military",
+          "kind": "command"
         }
       ],
       "careerSourceIds": [
+        "s220",
+        "s221",
+        "s35",
         "s37",
         "s14",
         "s107",
-        "s15",
-        "s109"
+        "s222",
+        "s31",
+        "s108",
+        "s109",
+        "s15"
       ],
       "education": [
         {
@@ -2829,7 +3012,8 @@
         }
       ],
       "note": "Commons has portraits of him, but their 'own work' licences look doubtful (likely copied from military media), so none is used.",
-      "photo": null
+      "photo": null,
+      "gifts": []
     },
     {
       "name": "Kyaw Swar Lin",
@@ -2851,31 +3035,43 @@
       },
       "career": [
         {
-          "years": "earlier career",
-          "role": "Defence Services Academy, 35th intake; personal staff officer to Vice-Senior General Maung Aye"
+          "years": "2018–2020",
+          "start": "2018",
+          "end": "2020",
+          "role": "Commander, Central Command (Mandalay)",
+          "kind": "command"
         },
         {
-          "years": "earlier career",
-          "role": "Commander, Central Command (Mandalay)"
+          "years": "2020–2024",
+          "start": "2020-05",
+          "end": "2024-12",
+          "rank": "Lieutenant General",
+          "role": "Quartermaster General, with oversight of the military-owned Myanmar Economic Corporation",
+          "kind": "staff"
         },
         {
-          "years": "until 2024",
-          "role": "Quartermaster General"
+          "years": "2024–2026",
+          "start": "2024-12",
+          "end": "2026-03",
+          "rank": "General",
+          "role": "Chief of General Staff (Army, Navy and Air)",
+          "kind": "staff"
         },
         {
-          "years": "2024-2026",
-          "role": "Chief of General Staff (Army, Navy and Air)"
-        },
-        {
-          "years": "2026-",
-          "role": "Deputy Commander-in-Chief of Defence Services and Commander-in-Chief (Army)"
+          "years": "2026–present",
+          "start": "2026-03",
+          "rank": "General",
+          "role": "Deputy Commander-in-Chief of Defence Services and Commander-in-Chief (Army), from 30 March 2026, replacing Soe Win",
+          "kind": "command"
         }
       ],
       "careerSourceIds": [
-        "s41",
         "s39",
+        "s41",
+        "s15",
+        "s108",
         "s116",
-        "s15"
+        "s14"
       ],
       "education": [
         {
@@ -2959,7 +3155,14 @@
         }
       ],
       "note": "Whether he formally holds the Commander-in-Chief (Army) title rests on Wikipedia and the past practice shown in MINDEF's 2014 release on Soe Win; confirm before use. Commons portraits of him have doubtful licences and are not used.",
-      "photo": null
+      "photo": null,
+      "promotions": [
+        {
+          "rank": "General",
+          "date": "2024"
+        }
+      ],
+      "gifts": []
     },
     {
       "name": "Htein Win",
@@ -2979,25 +3182,24 @@
       },
       "career": [
         {
-          "years": "earlier career",
-          "role": "Defence Services Academy, 29th intake; naval officer"
-        },
-        {
-          "years": "earlier career",
-          "role": "Commander, Mawrawaddy Naval Region Command"
-        },
-        {
           "years": "2024",
-          "role": "Chief of Staff (Navy)"
+          "start": "2024-01",
+          "end": "2024-07",
+          "rank": "Vice Admiral",
+          "role": "Chief of Staff (Navy), after commanding the Mawrawaddy naval base in Yebyu Township, Tanintharyi Region",
+          "kind": "staff"
         },
         {
-          "years": "2024-",
-          "role": "Commander-in-Chief (Navy)"
+          "years": "2024–present",
+          "start": "2024-07",
+          "role": "Commander-in-Chief (Navy), from 14 July 2024, after his predecessor Zwe Win Myint was removed",
+          "kind": "command"
         }
       ],
       "careerSourceIds": [
         "s66",
-        "s51"
+        "s51",
+        "s223"
       ],
       "education": [
         {
@@ -3074,7 +3276,14 @@
         }
       ],
       "note": "Career details rest mainly on Wikipedia, which cites Myanmar-language reports; dates of his chief-of-staff post differ between sources.",
-      "photo": null
+      "photo": null,
+      "promotions": [
+        {
+          "rank": "Admiral",
+          "date": "2025-01"
+        }
+      ],
+      "gifts": []
     },
     {
       "name": "Tun Win",
@@ -3096,25 +3305,37 @@
       },
       "career": [
         {
-          "years": "earlier career",
-          "role": "Defence Services Academy, 34th intake; air force officer"
+          "years": "2021",
+          "start": "2021",
+          "rank": "Brigadier General",
+          "role": "Commander, Pathein Air Base (at the time of the February 2021 coup)",
+          "kind": "command"
         },
         {
-          "years": "earlier career",
-          "role": "Commander, Western Air Command"
+          "years": "2024",
+          "start": "2024",
+          "role": "Deputy Chief of Staff (Air)",
+          "kind": "staff"
         },
         {
-          "years": "2025-2026",
-          "role": "Chief of Staff (Air)"
+          "years": "2025–2026",
+          "start": "2025-11",
+          "end": "2026-04",
+          "rank": "Lieutenant General",
+          "role": "Chief of Staff (Air)",
+          "kind": "staff"
         },
         {
-          "years": "2026-",
-          "role": "Commander-in-Chief (Air)"
+          "years": "2026–present",
+          "start": "2026-04",
+          "role": "Commander-in-Chief (Air), from 21 April 2026, succeeding Gen Tun Aung",
+          "kind": "command"
         }
       ],
       "careerSourceIds": [
         "s58",
         "s67",
+        "s224",
         "s59"
       ],
       "education": [
@@ -3191,7 +3412,8 @@
         }
       ],
       "note": "One Wikipedia entry says Gen Tun Aung returned to the air force after leaving the defence ministry in October 2026; Reuters-sourced reports say he moved to another ministry. Confirm who commands the air force before use.",
-      "photo": null
+      "photo": null,
+      "gifts": []
     },
     {
       "name": "Min Aung Hlaing",
@@ -3215,35 +3437,93 @@
       },
       "career": [
         {
-          "years": "early 1970s",
-          "role": "Law student, Rangoon Arts and Science University"
+          "years": "1973–1974",
+          "start": "1973",
+          "end": "1974",
+          "role": "Law student, Rangoon Arts and Science University",
+          "kind": "education"
         },
         {
-          "years": "1974-1977",
-          "role": "Defence Services Academy, 19th intake"
+          "years": "1974–1977",
+          "start": "1974-01",
+          "end": "1977-12",
+          "role": "Defence Services Academy, 19th intake; commissioned December 1977",
+          "kind": "education"
         },
         {
-          "years": "2011-2026",
-          "role": "Commander-in-Chief of Defence Services"
+          "years": "2002",
+          "start": "2002",
+          "role": "Commander, Triangle Region Command, eastern Shan State (appointed 2002; sources differ on when he left)",
+          "kind": "command"
         },
         {
-          "years": "2021-2025",
-          "role": "Chairman, State Administration Council (after the February 2021 coup)"
+          "years": "2008–2010",
+          "start": "2008",
+          "end": "2010",
+          "role": "Chief, Bureau of Special Operations 2, including the 2009 Kokang operation against the MNDAA",
+          "kind": "command"
         },
         {
-          "years": "2025-2026",
-          "role": "Acting President and Chairman, State Security and Peace Commission"
+          "years": "2010–2011",
+          "start": "2010-06",
+          "end": "2011-03",
+          "role": "Joint Chief of Staff (Army, Navy and Air), replacing Shwe Mann",
+          "kind": "staff"
         },
         {
-          "years": "2026-",
-          "role": "President"
+          "years": "2011–2026",
+          "start": "2011-03",
+          "end": "2026-03",
+          "role": "Commander-in-Chief of Defence Services",
+          "kind": "command"
+        },
+        {
+          "years": "2021–2025",
+          "start": "2021-02",
+          "end": "2025-07",
+          "role": "Chairman, State Administration Council (after the February 2021 coup)",
+          "kind": "political"
+        },
+        {
+          "years": "2021–2025",
+          "start": "2021-08",
+          "end": "2025",
+          "role": "Prime Minister of the caretaker (provisional) government",
+          "kind": "political"
+        },
+        {
+          "years": "2024–2026",
+          "start": "2024-07",
+          "end": "2026-04",
+          "role": "Acting President (duties transferred from the ailing Myint Swe on 22 July 2024)",
+          "kind": "political"
+        },
+        {
+          "years": "2025–2026",
+          "start": "2025-07",
+          "end": "2026-04",
+          "role": "Chairman, State Security and Peace Commission",
+          "kind": "political"
+        },
+        {
+          "years": "2026–present",
+          "start": "2026-04",
+          "role": "President (sworn in 10 April 2026)",
+          "kind": "political"
         }
       ],
       "careerSourceIds": [
         "s125",
+        "s225",
+        "s226",
         "s64",
+        "s107",
+        "s109",
         "s31",
-        "s5"
+        "s228",
+        "s227",
+        "s5",
+        "s126"
       ],
       "education": [
         {
@@ -3339,7 +3619,16 @@
         }
       ],
       "social": [],
-      "interests": [],
+      "interests": [
+        {
+          "text": "Lists reading, golf and walking as his hobbies in the biographical profile published by the Vientiane Times (updated July 2026); the Phnom Penh Post reported a Royal Cambodian Armed Forces agenda that scheduled a 'friendly' round of golf at Phnom Penh's Garden City Golf Club during his official visit as commander-in-chief.",
+          "confidence": "claimed",
+          "sourceIds": [
+            "s229",
+            "s230"
+          ]
+        }
+      ],
       "family": null,
       "hooks": [
         {
@@ -3359,7 +3648,26 @@
         }
       ],
       "note": "Included as the person who still matters most to the military. The ICC application is for a warrant; no warrant had been reported issued as of December 2026 in the sources checked.",
-      "photo": "kdl-mmr-minaunghlaing"
+      "photo": "kdl-mmr-minaunghlaing",
+      "promotions": [
+        {
+          "rank": "Second Lieutenant",
+          "date": "1977-12"
+        },
+        {
+          "rank": "General",
+          "date": "2011"
+        },
+        {
+          "rank": "Vice-Senior General",
+          "date": "2012"
+        },
+        {
+          "rank": "Senior General",
+          "date": "2013"
+        }
+      ],
+      "gifts": []
     }
   ],
   "outlets": [
@@ -5818,5 +6126,16 @@
       "part": "talk",
       "text": "The talking points assume ASEAN's current restrictions; re-check them against the latest ASEAN leaders' decision before each meeting."
     }
-  ]
+  ],
+  "gift_protocol": {
+    "text": "Personal gifts to Myanmar's military-led leadership are not appropriate. The EU has kept a travel ban and asset freeze on Myanmar's top commanders, Min Aung Hlaing among them, since March 2021 and in April 2026 extended its measures to April 2027; the US Treasury designated Min Aung Hlaing in 2019 and again after the 2021 coup. ASEAN still limits Myanmar to non-political representation, a restriction its leaders kept in November 2026, so this brief lists no gift ideas for any Myanmar leader.",
+    "confidence": "claimed",
+    "sourceIds": [
+      "s232",
+      "s233",
+      "s231",
+      "s6",
+      "s191"
+    ]
+  }
 }

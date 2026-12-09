@@ -1853,6 +1853,336 @@
       "tier": "official",
       "publisher": "MINDEF Singapore",
       "date": "2026-10-28"
+    },
+    {
+      "id": "s235",
+      "title": "Sjafrie Sjamsoeddin",
+      "url": "https://en.wikipedia.org/wiki/Sjafrie_Sjamsoeddin",
+      "tier": "reference",
+      "publisher": "Wikipedia"
+    },
+    {
+      "id": "s236",
+      "title": "Profil Menteri Pertahanan Sjafrie Sjamsoeddin, kolega Prabowo lulusan Akabri 1974",
+      "url": "https://www.tempo.co/politik/profil-menteri-pertahanan-sjafrie-sjamsoeddin-kolega-prabowo-lulusan-akabri-1974-774738",
+      "tier": "press",
+      "publisher": "Tempo",
+      "date": "2024-10"
+    },
+    {
+      "id": "s237",
+      "title": "Profil Sjafrie Sjamsoeddin: ajudan Soeharto kini Menteri Pertahanan",
+      "url": "https://www.cnbcindonesia.com/research/20241020185745-128-581410/profil-sjafrie-sjamsoeddin-ajudan-soeharto-kini-menteri-pertahanan",
+      "tier": "press",
+      "publisher": "CNBC Indonesia",
+      "date": "2024-10-20"
+    },
+    {
+      "id": "s238",
+      "title": "Profil Letjen Sjafrie Sjamsoeddin, Menteri Pertahanan dengan banyak jabatan mentereng",
+      "url": "https://nasional.sindonews.com/read/1494081/14/profil-letjen-sjafrie-sjamsoeddin-menteri-pertahanan-dengan-banyak-jabatan-mentereng-1732583500",
+      "tier": "press",
+      "publisher": "SINDOnews",
+      "date": "2024-11"
+    },
+    {
+      "id": "s239",
+      "title": "Menhan Sjafrie dianugerahi pangkat Jenderal Kehormatan bintang empat",
+      "url": "https://www.kemhan.go.id/2025/08/11/menhan-sjafrie-dianugerahi-pangkat-jenderal-kehormatan-bintang-empat.html",
+      "tier": "official",
+      "publisher": "Ministry of Defence, Indonesia",
+      "date": "2025-08-11"
+    },
+    {
+      "id": "s240",
+      "title": "Sosok Sjafrie Sjamsoeddin, Menteri Pertahanan RI, teman dekat Prabowo sejak muda yang hobi menulis dan lulus S-3 summa cumlaude",
+      "url": "https://www.merdeka.com/jatim/sosok-sjafrie-sjamsoeddin-menteri-pertahanan-ri-teman-dekat-prabowo-sejak-muda-yang-hobi-menulis-dan-lulus-s-3-summa-cumlaude-219615-mvk.html",
+      "tier": "press",
+      "publisher": "Merdeka.com",
+      "date": "2024-10"
+    },
+    {
+      "id": "s241",
+      "title": "Profil Agus Subiyanto, jenderal Kopassus yang kini jabat Panglima TNI",
+      "url": "https://nasional.kompas.com/read/2023/11/22/09234481/profil-agus-subiyanto-jenderal-kopassus-yang-kini-jabat-panglima-tni",
+      "tier": "press",
+      "publisher": "Kompas",
+      "date": "2023-11-22"
+    },
+    {
+      "id": "s242",
+      "title": "Jejak Agus Subiyanto: Dandim Solo, Paspampres, hingga Panglima TNI",
+      "url": "https://www.cnnindonesia.com/nasional/20231122085906-20-1027366/jejak-agus-subiyanto-dandim-solo-paspampres-hingga-panglima-tni",
+      "tier": "press",
+      "publisher": "CNN Indonesia",
+      "date": "2023-11-22"
+    },
+    {
+      "id": "s243",
+      "title": "Mengenal Jenderal Agus Subiyanto, Kasad baru pengganti Dudung",
+      "url": "https://sulteng.antaranews.com/berita/288090/mengenal-jenderal-agus-subiyanto-kasad-baru-pengganti-dudung",
+      "tier": "press",
+      "publisher": "Antara",
+      "date": "2023-10"
+    },
+    {
+      "id": "s244",
+      "title": "Danpaspampres Agus Subiyanto resmi bintang 2",
+      "url": "https://www.inews.id/news/nasional/danpaspampres-agus-subiyanto-resmi-bintang-2",
+      "tier": "press",
+      "publisher": "iNews",
+      "date": "2020-12"
+    },
+    {
+      "id": "s245",
+      "title": "Presiden Jokowi lantik Agus Subiyanto jadi KSAD",
+      "url": "https://setkab.go.id/presiden-jokowi-lantik-agus-subiyanto-jadi-ksad/",
+      "tier": "official",
+      "publisher": "Cabinet Secretariat, Indonesia",
+      "date": "2023-10-25"
+    },
+    {
+      "id": "s246",
+      "title": "Momen motoran calon Panglima TNI Jenderal Agus Subiyanto",
+      "url": "https://oto.detik.com/profil/d-7015093/momen-motoran-calon-panglima-tni-jenderal-agus-subiyanto",
+      "tier": "press",
+      "publisher": "detikOto",
+      "date": "2023-11"
+    },
+    {
+      "id": "s247",
+      "title": "Jenderal Agus: Babinsa adalah ujung tombak TNI",
+      "url": "https://rmol.id/pertahanan/read/2025/05/24/667563/jenderal-agus-babinsa-adalah-ujung-tombak-tni",
+      "tier": "press",
+      "publisher": "RMOL",
+      "date": "2025-05-24"
+    },
+    {
+      "id": "s248",
+      "title": "Rekam jejak Jenderal Tandyo Budi Revita, KSAD baru yang dilantik Prabowo",
+      "url": "https://nasional.kompas.com/read/2026/10/15/15363631/rekam-jejak-jenderal-tandyo-budi-revita-ksad-baru-yang-dilantik-prabowo",
+      "tier": "press",
+      "publisher": "Kompas",
+      "date": "2026-10-15"
+    },
+    {
+      "id": "s249",
+      "title": "Jejak karier Tandyo Budi Revita, anak guru yang kini jadi Wakil Panglima TNI",
+      "url": "https://www.kompas.com/tren/read/2025/08/11/133000865/jejak-karier-tandyo-budi-revita-anak-guru-yang-kini-jadi-wakil-panglima-tni",
+      "tier": "press",
+      "publisher": "Kompas",
+      "date": "2025-08-11"
+    },
+    {
+      "id": "s250",
+      "title": "Profil Tandyo Budi Revita, berganti peran dari Wakil Panglima TNI jadi KSAD",
+      "url": "https://www.idntimes.com/news/indonesia/profil-tandyo-budi-revita-berganti-peran-dari-wakil-panglima-tni-jadi-ksad-00-bbwlv-fw5ljj",
+      "tier": "press",
+      "publisher": "IDN Times",
+      "date": "2026-10"
+    },
+    {
+      "id": "s251",
+      "title": "Main bola bareng wartawan",
+      "url": "https://rmol.id/read/2025/10/10/682732/main-bola-bareng-wartawan",
+      "tier": "press",
+      "publisher": "RMOL",
+      "date": "2025-10-10"
+    },
+    {
+      "id": "s252",
+      "title": "Jalin keharmonisan, Karo Infohan mengikuti olahraga bersama Puspen TNI dan media",
+      "url": "https://www.kemhan.go.id/roinfohan/?p=6884",
+      "tier": "official",
+      "publisher": "Ministry of Defence, Indonesia",
+      "date": "2025-10"
+    },
+    {
+      "id": "s253",
+      "title": "Profil KSAL Laksamana Muhammad Ali",
+      "url": "https://www.kompas.com/tren/read/2022/12/28/115500465/profil-ksal-laksamana-muhammad-ali-punya-harta-kekayaan-rp-7-2-miliar",
+      "tier": "press",
+      "publisher": "Kompas",
+      "date": "2022-12-28"
+    },
+    {
+      "id": "s254",
+      "title": "Profil KSAL Muhammad Ali, prajurit kapal perang mantan ajudan Boediono",
+      "url": "https://www.cnnindonesia.com/nasional/20221228081108-20-892945/profil-ksal-muhammad-ali-prajurit-kapal-perang-mantan-ajudan-boediono",
+      "tier": "press",
+      "publisher": "CNN Indonesia",
+      "date": "2022-12-28"
+    },
+    {
+      "id": "s255",
+      "title": "Admiral Muhammad Ali, Chief of the Indonesian Navy: biography (93rd Ottawa Conference)",
+      "url": "https://cdainstitute.ca/wp-content/uploads/2025/02/ADMIRAL-MUHAMMAD-ALI-BIO-EN.pdf",
+      "tier": "think-tank",
+      "publisher": "CDA Institute",
+      "date": "2025-02"
+    },
+    {
+      "id": "s256",
+      "title": "Muhammad Ali (militer, lahir 1967)",
+      "url": "https://id.wikipedia.org/wiki/Muhammad_Ali_(militer,_lahir_1967)",
+      "tier": "reference",
+      "publisher": "Wikipedia (Indonesian)"
+    },
+    {
+      "id": "s257",
+      "title": "Mantan komandan kapal selam Nanggala ini jabat KASAL",
+      "url": "https://ambon.antaranews.com/berita/149223/mantan-komandan-kapal-selam-nanggala-ini-jabat-kasal",
+      "tier": "press",
+      "publisher": "Antara",
+      "date": "2022-12"
+    },
+    {
+      "id": "s258",
+      "title": "Pesan KSAL ke lulusan Seskoal: jangan termakan ambisi dan jabatan",
+      "url": "https://www.idntimes.com/news/indonesia/pesan-ksal-ke-lulusan-seskoal-jangan-termakan-ambisi-dan-jabatan-00-bbwlv-c9hmy1",
+      "tier": "press",
+      "publisher": "IDN Times",
+      "date": "2026-06-19"
+    },
+    {
+      "id": "s259",
+      "title": "Jejak karier Marsdya Tonny Harjono: jadi ajudan Jokowi hingga KSAU",
+      "url": "https://www.cnnindonesia.com/nasional/20240402080407-20-1081582/jejak-karier-marsdya-tonny-harjono-jadi-ajudan-jokowi-hingga-ksau",
+      "tier": "press",
+      "publisher": "CNN Indonesia",
+      "date": "2024-04-02"
+    },
+    {
+      "id": "s260",
+      "title": "Tonny Harjono KSAU baru, riwayat jabatan hingga alumni AAU 1993",
+      "url": "https://www.tempo.co/politik/tonny-harjono-ksau-baru-riwayat-jabatan-hingga-alumni-aau-1993-70198",
+      "tier": "press",
+      "publisher": "Tempo",
+      "date": "2024-04"
+    },
+    {
+      "id": "s261",
+      "title": "Profil Marsdya M Tonny Harjono, eks ajudan Presiden Jokowi kini jabat Pangkogabwilhan II",
+      "url": "https://nasional.okezone.com/read/2023/11/20/337/2923391/profil-marsdya-m-tonny-harjono-eks-ajudan-presiden-jokowi-kini-jabat-pangkogabwilhan-ii",
+      "tier": "press",
+      "publisher": "Okezone",
+      "date": "2023-11-20"
+    },
+    {
+      "id": "s262",
+      "title": "Babak baru pengabdian Marsekal Tonny Harjono",
+      "url": "https://www.antaranews.com/berita/4046115/babak-baru-pengabdian-marsekal-tonny-harjono",
+      "tier": "press",
+      "publisher": "Antara",
+      "date": "2024-04"
+    },
+    {
+      "id": "s263",
+      "title": "Profil KSAU Marsekal TNI Mohamad Tonny Harjono, kini ditunjuk jadi Komut PT Dirgantara Indonesia",
+      "url": "https://www.tribunnews.com/nasional/2024/12/18/profil-ksau-marsekal-tni-mohamad-tonny-harjono-kini-ditunjuk-jadi-komut-pt-dirgantara-indonesia",
+      "tier": "press",
+      "publisher": "Tribunnews",
+      "date": "2024-12-18"
+    },
+    {
+      "id": "s264",
+      "title": "Profil Maruli Simanjuntak yang kini jabat Wakil Panglima TNI",
+      "url": "https://news.detik.com/berita/d-8708910/profil-maruli-simanjuntak-yang-kini-jabat-wakil-panglima-tni",
+      "tier": "press",
+      "publisher": "detikNews",
+      "date": "2026-10"
+    },
+    {
+      "id": "s265",
+      "title": "Jenderal Maruli Simanjuntak resmi jabat Wakil Panglima TNI, begini rekam jejaknya",
+      "url": "https://wartaekonomi.co.id/read641159/menantu-luhut-jenderal-maruli-simanjuntak-resmi-jabat-wakil-panglima-tni-begini-rekam-jejaknya",
+      "tier": "press",
+      "publisher": "Warta Ekonomi",
+      "date": "2026-10"
+    },
+    {
+      "id": "s266",
+      "title": "Maruli Simanjuntak resmi sandang pangkat Letjen TNI",
+      "url": "https://news.detik.com/berita/d-5955789/maruli-simanjuntak-mantu-luhut-resmi-sandang-pangkat-letjen-tni",
+      "tier": "press",
+      "publisher": "detikNews",
+      "date": "2022"
+    },
+    {
+      "id": "s267",
+      "title": "Maruli Simanjuntak terpilih sebagai Ketum PJSI periode 2021-2025",
+      "url": "https://www.skor.id/post/maruli-simanjuntak-terpilih-sebagai-ketum-pjsi-periode-2021-2025-juara-umum-sea-games-2022-jadi-incaran-01392032",
+      "tier": "press",
+      "publisher": "Skor.id",
+      "date": "2021-11"
+    },
+    {
+      "id": "s268",
+      "title": "Kisah Jenderal Maruli memimpin judo, belajar jatuh untuk selalu bangkit",
+      "url": "https://investortrust.id/lifestyle/116049/kisah-jenderal-maruli-memimpin-judo-belajar-jatuh-untuk-selalu-bangkit",
+      "tier": "press",
+      "publisher": "Investortrust",
+      "date": "2026-09-11"
+    },
+    {
+      "id": "s269",
+      "title": "Karier cemerlang pejudo Maruli Simanjuntak yang selangkah lagi jadi orang nomor 1 di TNI AD",
+      "url": "https://www.merahputih.com/post/read/karier-cemerlang-pejudo-maruli-simanjuntak-yang-selangkah-lagi-jadi-orang-nomor-1-di-tni-ad",
+      "tier": "press",
+      "publisher": "Merah Putih",
+      "date": "2023-11"
+    },
+    {
+      "id": "s270",
+      "title": "Bagaimanakah tata cara pelaporan gratifikasi? (FAQ gratifikasi)",
+      "url": "https://www.kpk.go.id/id/faq/gratifikasi/bagaimanakah-tata-cara-pelaporan-gratifikasi",
+      "tier": "official",
+      "publisher": "Corruption Eradication Commission (KPK)"
+    },
+    {
+      "id": "s271",
+      "title": "Undang-Undang Nomor 20 Tahun 2001 tentang Perubahan atas UU 31/1999 tentang Pemberantasan Tindak Pidana Korupsi",
+      "url": "https://cms.kpk.go.id/storage/3938/uu202001.pdf",
+      "tier": "official",
+      "publisher": "Corruption Eradication Commission (KPK)",
+      "date": "2001"
+    },
+    {
+      "id": "s272",
+      "title": "Peraturan KPK Nomor 1 Tahun 2026 (perubahan Peraturan KPK 2/2019 tentang Pelaporan Gratifikasi)",
+      "url": "https://peraturan.go.id/files/peraturan-kpk-no-1-tahun-2026.pdf",
+      "tier": "official",
+      "publisher": "Ministry of Law, Indonesia (peraturan.go.id)",
+      "date": "2026-01"
+    },
+    {
+      "id": "s273",
+      "title": "KPK terbitkan aturan gratifikasi terbaru, cek perubahannya",
+      "url": "https://marinews.mahkamahagung.go.id/berita/kpk-terbitkan-aturan-gratifikasi-terbaru-cek-perubahannya-0NI",
+      "tier": "official",
+      "publisher": "Supreme Court of Indonesia (Marinews)",
+      "date": "2026-01"
+    },
+    {
+      "id": "s274",
+      "title": "Materi gratifikasi (KPK briefing on gratification, incl. souvenirs in official relations)",
+      "url": "https://www.bapeten.go.id/upload/15/6c7782a5c2-materi-gratifikasi-edt2compressed-1.pdf",
+      "tier": "official",
+      "publisher": "BAPETEN (KPK briefing material)"
+    },
+    {
+      "id": "s275",
+      "title": "Indonesian culture: etiquette",
+      "url": "https://culturalatlas.sbs.com.au/indonesian-culture/indonesian-culture-etiquette",
+      "tier": "reference",
+      "publisher": "Cultural Atlas (SBS)"
+    },
+    {
+      "id": "s276",
+      "title": "Indonesia: language, culture, customs and etiquette",
+      "url": "https://commisceo-global.com/country-guides/indonesia-guide/",
+      "tier": "reference",
+      "publisher": "Commisceo Global"
     }
   ],
   "snapshot": {
@@ -2809,37 +3139,111 @@
       "career": [
         {
           "years": "1974",
-          "role": "Graduated from the Military Academy (Akmil); infantry, Kopassandha/Kopassus"
+          "start": "1974",
+          "role": "Graduated from the Military Academy (Akmil); infantry officer in Kopassandha (now Kopassus)",
+          "kind": "education"
         },
         {
           "years": "1976",
-          "role": "Platoon commander, Group 1 Kopassandha; served in East Timor (Nanggala X)"
+          "start": "1976",
+          "role": "Platoon commander, Group 1 Kopassandha; served in East Timor (Nanggala X)",
+          "kind": "command"
         },
         {
-          "years": "2005-2010",
-          "role": "Secretary-General, Department of Defence"
+          "years": "1985",
+          "start": "1985",
+          "role": "US Army Infantry Officer Advanced Course, Fort Benning, United States",
+          "kind": "education"
         },
         {
-          "years": "2010-2014",
-          "role": "Deputy Minister of Defence"
+          "years": "1989",
+          "start": "1989",
+          "role": "Army Command and Staff College (Seskoad), Bandung",
+          "kind": "education"
         },
         {
-          "years": "2019-2024",
-          "role": "Special Assistant to the Minister of Defence for defence management"
+          "years": "1993–1995",
+          "start": "1993",
+          "end": "1995",
+          "role": "Commander, Group A, Presidential Security Force (Paspampres), guarding President Soeharto",
+          "kind": "command"
         },
         {
-          "years": "2024-",
-          "role": "Minister of Defence; from December 2024 also chair of the daily board of the National Defence Council"
+          "years": "1995",
+          "start": "1995",
+          "role": "Commander, Military Area Command (Korem) 061/Suryakancana, Bogor, West Java",
+          "kind": "command"
+        },
+        {
+          "years": "1996",
+          "start": "1996",
+          "role": "Chief of Staff, Jakarta Military Command (Kasdam Jaya)",
+          "kind": "staff"
+        },
+        {
+          "years": "1997–1998",
+          "start": "1997",
+          "end": "1998",
+          "rank": "Major General",
+          "role": "Commander, Jakarta Military Command (Pangdam Jaya), including during the May 1998 riots",
+          "kind": "command"
+        },
+        {
+          "years": "2001",
+          "start": "2001",
+          "role": "Coordinator of Expert Staff to the TNI Commander",
+          "kind": "staff"
+        },
+        {
+          "years": "2002–2005",
+          "start": "2002",
+          "end": "2005",
+          "role": "Head of the TNI Information Centre (Kapuspen TNI)",
+          "kind": "staff"
+        },
+        {
+          "years": "2005–2010",
+          "start": "2005",
+          "end": "2010",
+          "role": "Secretary-General, Department of Defence",
+          "kind": "staff"
+        },
+        {
+          "years": "2010–2014",
+          "start": "2010-01",
+          "end": "2014-10",
+          "role": "Deputy Minister of Defence (6 Jan 2010 to 20 Oct 2014)",
+          "kind": "political"
+        },
+        {
+          "years": "2019–2024",
+          "start": "2019",
+          "end": "2024",
+          "role": "Special Assistant to the Minister of Defence for defence management",
+          "kind": "staff"
+        },
+        {
+          "years": "2024–present",
+          "start": "2024-10",
+          "role": "Minister of Defence (from 21 Oct 2024); from December 2024 also chair of the daily board of the National Defence Council",
+          "kind": "political"
         },
         {
           "years": "2025",
-          "role": "Acting Coordinating Minister for Political and Security Affairs (from September)"
+          "start": "2025-09",
+          "role": "Acting Coordinating Minister for Political and Security Affairs (from September 2025), alongside the defence portfolio",
+          "kind": "political"
         }
       ],
       "careerSourceIds": [
         "s34",
         "s112",
-        "s23"
+        "s23",
+        "s235",
+        "s236",
+        "s237",
+        "s238",
+        "s239"
       ],
       "education": [
         {
@@ -2947,7 +3351,31 @@
         }
       ],
       "social": [],
-      "interests": [],
+      "interests": [
+        {
+          "text": "Writing: Merdeka.com (October 2024) describes his habit of putting his ideas in writing, with several articles published in Kompas, and says this earned him the nickname 'intellectual general'.",
+          "confidence": "claimed",
+          "sourceIds": [
+            "s240"
+          ]
+        },
+        {
+          "text": "Defence scholarship: he completed a doctorate in defence science at the Indonesia Defence University (Unhan), graduating summa cum laude at 71 (Merdeka.com, October 2024).",
+          "confidence": "claimed",
+          "sourceIds": [
+            "s240"
+          ]
+        },
+        {
+          "text": "Alumni ties with Singapore: he and Singapore's Minister for Defence launched the Indonesia-Singapore Defence Alumni (Persahan) initiative in Jakarta on 14 July 2026 (MINDEF).",
+          "confidence": "claimed",
+          "sourceIds": [
+            "s5",
+            "s131",
+            "s116"
+          ]
+        }
+      ],
       "family": null,
       "hooks": [
         {
@@ -2987,7 +3415,43 @@
         }
       ],
       "note": "Also named acting Coordinating Minister for Political and Security Affairs in September 2025; whether he still holds that role was not confirmed.",
-      "photo": "kdl-idn-sjamsoeddin"
+      "photo": "kdl-idn-sjamsoeddin",
+      "promotions": [
+        {
+          "rank": "General (honorary, four-star)",
+          "date": "2025-08"
+        }
+      ],
+      "gifts": [
+        {
+          "idea": "A recent book from Singapore's S. Rajaratnam School of International Studies (RSIS) on Southeast Asian defence, inscribed by Singapore's Minister for Defence",
+          "text": "Press profiles describe a writer and a defence-science doctor who publishes in Kompas, so a serious book suits him better than a plate. An inscription from Minister Chan, who calls him a friend he 'grew up with', makes it personal without adding value.",
+          "confidence": "assessed",
+          "sourceIds": [
+            "s240",
+            "s116"
+          ]
+        },
+        {
+          "idea": "A framed photograph of the Persahan launch in Jakarta (14 July 2026), presented ministry to ministry",
+          "text": "He co-launched the Persahan defence alumni network with Minister Chan; a photo of that shared moment celebrates the relationship and, given as an institutional memento, sits inside KPK guidance on official souvenirs.",
+          "confidence": "assessed",
+          "sourceIds": [
+            "s5",
+            "s131",
+            "s274"
+          ]
+        },
+        {
+          "idea": "A modest Singapore-made pen and notebook set embossed with the MINDEF and Indonesian Ministry of Defence crests",
+          "text": "Ties to his reported habit of writing down his ideas. Keep it low in value and hand it over openly as an official memento.",
+          "confidence": "assessed",
+          "sourceIds": [
+            "s240",
+            "s274"
+          ]
+        }
+      ]
     },
     {
       "name": "Agus Subiyanto",
@@ -3010,42 +3474,105 @@
       "career": [
         {
           "years": "1991",
-          "role": "Graduated from the Military Academy; Kopassus infantry"
+          "start": "1991",
+          "role": "Graduated from the Military Academy (Akmil); Kopassus infantry",
+          "kind": "education"
         },
         {
-          "years": "1990s-2000s",
-          "role": "Operations posts in East Timor; commander, Battalion 22, Group 2 Kopassus"
+          "years": "2009–2011",
+          "start": "2009",
+          "end": "2011",
+          "role": "District Military Commander (Dandim) 0735/Surakarta, Central Java",
+          "kind": "command"
         },
         {
-          "years": "c. 2009-2011",
-          "role": "District military commander (Dandim 0735/Surakarta)"
+          "years": "2011",
+          "start": "2011",
+          "role": "Deputy Assistant for Operations to the Chief of Staff, 2nd Infantry Division, Kostrad",
+          "kind": "staff"
         },
         {
-          "years": "2010s",
-          "role": "Commander, Rindam II/Sriwijaya; Danrem 132/Tadulako; deputy commander, Army Infantry Centre"
+          "years": "2014–2015",
+          "start": "2014",
+          "end": "2015",
+          "role": "Assistant for Operations to the Chief of Staff, Kodam I/Bukit Barisan (North Sumatra)",
+          "kind": "staff"
         },
         {
-          "years": "2020-2021",
-          "role": "Commander, Presidential Security Force (Paspampres)"
+          "years": "2016–2017",
+          "start": "2016",
+          "end": "2017",
+          "role": "Commander, Regional Training Regiment (Rindam) II/Sriwijaya, South Sumatra",
+          "kind": "command"
         },
         {
-          "years": "2021-2023",
-          "role": "Commander, Kodam III/Siliwangi, then Deputy Chief of Staff of the Army (Wakasad)"
+          "years": "2017–2018",
+          "start": "2017",
+          "end": "2018",
+          "role": "Commander, Korem 132/Tadulako, Palu, Central Sulawesi; led the military response to the 2018 Palu earthquake and liquefaction",
+          "kind": "command"
+        },
+        {
+          "years": "2019–2020",
+          "start": "2019",
+          "end": "2020",
+          "role": "Deputy Commander, Infantry Weapons Centre (Pussenif), Army Doctrine, Education and Training Command",
+          "kind": "staff"
+        },
+        {
+          "years": "2020",
+          "start": "2020",
+          "role": "Commander, Korem 061/Suryakancana, Bogor, West Java (area including Bogor Palace)",
+          "kind": "command"
+        },
+        {
+          "years": "2020–2021",
+          "start": "2020",
+          "end": "2021",
+          "role": "Commander, Presidential Security Force (Paspampres)",
+          "kind": "command"
+        },
+        {
+          "years": "2021–2022",
+          "start": "2021-08",
+          "end": "2022",
+          "rank": "Major General",
+          "role": "Commander, Kodam III/Siliwangi, West Java",
+          "kind": "command"
+        },
+        {
+          "years": "2022–2023",
+          "start": "2022-02",
+          "end": "2023-10",
+          "role": "Deputy Chief of Staff of the Army (Wakasad)",
+          "kind": "staff"
         },
         {
           "years": "2023",
-          "role": "Chief of Staff of the Army (from 25 October)"
+          "start": "2023-10",
+          "end": "2023-11",
+          "rank": "General",
+          "role": "Chief of Staff of the Army (from 25 October 2023)",
+          "kind": "command"
         },
         {
-          "years": "2023-",
-          "role": "Commander of the TNI (from 22 November)"
+          "years": "2023–present",
+          "start": "2023-11",
+          "rank": "General",
+          "role": "Commander of the TNI (Panglima TNI), from 22 November 2023",
+          "kind": "command"
         }
       ],
       "careerSourceIds": [
         "s35",
         "s124",
         "s125",
-        "s26"
+        "s26",
+        "s241",
+        "s242",
+        "s243",
+        "s244",
+        "s245"
       ],
       "education": [
         {
@@ -3128,7 +3655,29 @@
         }
       ],
       "social": [],
-      "interests": [],
+      "interests": [
+        {
+          "text": "Motorcycles and off-roading: detikOto (2023) reports that he often tours on trail bikes, Vespas and big bikes, posts 'morning ride' videos, enjoys off-roading and admires classic jeeps such as the CJ-7 and Willys.",
+          "confidence": "claimed",
+          "sourceIds": [
+            "s246"
+          ]
+        },
+        {
+          "text": "Grassroots soldiering: as TNI commander he has called the village-level Babinsa NCOs the spearhead of the TNI (RMOL, 24 May 2025).",
+          "confidence": "claimed",
+          "sourceIds": [
+            "s247"
+          ]
+        },
+        {
+          "text": "His stated vision for the armed forces is a 'TNI PRIMA' (Cabinet Secretariat, on his installation, 22 November 2023).",
+          "confidence": "claimed",
+          "sourceIds": [
+            "s26"
+          ]
+        }
+      ],
       "family": null,
       "hooks": [
         {
@@ -3165,7 +3714,46 @@
           ]
         }
       ],
-      "photo": "kdl-idn-subiyanto"
+      "photo": "kdl-idn-subiyanto",
+      "promotions": [
+        {
+          "rank": "Major General",
+          "date": "2020-12"
+        },
+        {
+          "rank": "General",
+          "date": "2023-10"
+        }
+      ],
+      "gifts": [
+        {
+          "idea": "A die-cast model of a classic Willys-type jeep on a plinth bearing the SAF and TNI crests",
+          "text": "He has said he admires classic jeeps such as the Willys and CJ-7 and spends free time off-roading; a model jeep is personal, token in value and suits a desk at TNI headquarters.",
+          "confidence": "assessed",
+          "sourceIds": [
+            "s246"
+          ]
+        },
+        {
+          "idea": "A riding neck-gaiter and glove set printed with the Persahan alumni logo",
+          "text": "Combines his well-known motorcycle touring with the Persahan alumni network he co-presides with Singapore's CDF; practical, modest and plainly a relationship gift.",
+          "confidence": "assessed",
+          "sourceIds": [
+            "s246",
+            "s5",
+            "s131"
+          ]
+        },
+        {
+          "idea": "A framed photograph from Exercise Griffin Cakti (2025), the counter-terrorism exercise he co-officiated",
+          "text": "A Kopassus officer who attended Griffin Cakti in person: a shared-exercise photo celebrates SAF-TNI special operations cooperation, a proven common interest.",
+          "confidence": "assessed",
+          "sourceIds": [
+            "s128",
+            "s124"
+          ]
+        }
+      ]
     },
     {
       "name": "Tandyo Budi Revita",
@@ -3188,23 +3776,97 @@
       "career": [
         {
           "years": "1991",
-          "role": "Graduated from the Military Academy"
+          "start": "1991",
+          "role": "Graduated from the Military Academy (Akmil); infantry, Kostrad",
+          "kind": "education"
         },
         {
-          "years": "before 2025",
-          "role": "Commander, Kodam IV/Diponegoro, Central Java"
+          "years": "1995",
+          "start": "1995",
+          "role": "Commander, Combat Intelligence Special Team, Airborne Infantry Battalion 330/Tri Dharma, Kostrad",
+          "kind": "command"
         },
         {
-          "years": "until August 2025",
-          "role": "Deputy Chief of Staff of the Army (Wakasad), appointed by President Prabowo"
+          "years": "2006–2007",
+          "start": "2006",
+          "end": "2007",
+          "role": "Commander, National Defence (Bela Negara) Training Depot, Rindam II/Sriwijaya",
+          "kind": "command"
         },
         {
-          "years": "2025-2026",
-          "role": "Deputy Commander of the TNI (from 10 August 2025)"
+          "years": "2011",
+          "start": "2011",
+          "role": "Commander, Airborne Infantry Battalion 330/Tri Dharma, Kostrad",
+          "kind": "command"
         },
         {
-          "years": "2026-",
-          "role": "Chief of Staff of the Army (from 15 October 2026)"
+          "years": "2011–2012",
+          "start": "2011",
+          "end": "2012",
+          "role": "Commander, 17th Airborne Infantry Brigade/Kujang I, Kostrad",
+          "kind": "command"
+        },
+        {
+          "years": "2014",
+          "start": "2014",
+          "role": "Assistant for Operations to the Chief of Staff, Kodam VII/Wirabuana (Sulawesi)",
+          "kind": "staff"
+        },
+        {
+          "years": "2015",
+          "start": "2015",
+          "role": "Commander, Regional Training Regiment (Rindam) IX/Udayana",
+          "kind": "command"
+        },
+        {
+          "years": "2018–2019",
+          "start": "2018",
+          "end": "2019",
+          "role": "Director of National Defence Awareness (Bela Negara), Directorate General of Defence Potential, Ministry of Defence",
+          "kind": "staff"
+        },
+        {
+          "years": "2019–2021",
+          "start": "2019",
+          "end": "2021",
+          "role": "Director of Defence Component Mobilisation, Directorate General of Defence Strategy, Ministry of Defence",
+          "kind": "staff"
+        },
+        {
+          "years": "2021–2023",
+          "start": "2021",
+          "end": "2023",
+          "role": "Head of the Ministry of Defence Education and Training Agency (Kabadiklat Kemhan)",
+          "kind": "staff"
+        },
+        {
+          "years": "2023–2024",
+          "start": "2023",
+          "end": "2024",
+          "role": "Commander, Kodam IV/Diponegoro, Central Java",
+          "kind": "command"
+        },
+        {
+          "years": "2024–2025",
+          "start": "2024",
+          "end": "2025-08",
+          "role": "Deputy Chief of Staff of the Army (Wakasad)",
+          "kind": "staff"
+        },
+        {
+          "years": "2025–2026",
+          "start": "2025-08",
+          "end": "2026-10",
+          "rank": "General",
+          "role": "Deputy Commander of the TNI (from 10 August 2025): the first holder of the revived post and its first four-star officer",
+          "kind": "command"
+        },
+        {
+          "years": "2026–present",
+          "start": "2026-10",
+          "rank": "General",
+          "role": "Chief of Staff of the Army (from 15 October 2026, Presidential Decree 106/TNI/2026)",
+          "kind": "command"
         }
       ],
       "careerSourceIds": [
@@ -3213,7 +3875,10 @@
         "s138",
         "s139",
         "s137",
-        "s31"
+        "s31",
+        "s248",
+        "s249",
+        "s250"
       ],
       "education": [
         {
@@ -3281,7 +3946,16 @@
         }
       ],
       "social": [],
-      "interests": [],
+      "interests": [
+        {
+          "text": "Football: as deputy TNI commander he played in a friendly football match between the TNI and journalists at TNI headquarters, Cilangkap, on 9 October 2025 (RMOL; Indonesian Ministry of Defence).",
+          "confidence": "claimed",
+          "sourceIds": [
+            "s251",
+            "s252"
+          ]
+        }
+      ],
       "family": null,
       "hooks": [
         {
@@ -3308,7 +3982,43 @@
           ]
         }
       ],
-      "photo": "kdl-idn-revita"
+      "photo": "kdl-idn-revita",
+      "promotions": [
+        {
+          "rank": "General",
+          "date": "2025-08"
+        }
+      ],
+      "gifts": [
+        {
+          "idea": "A framed photo-plaque from the 38th Exercise Safkar Indopura (November 2026)",
+          "text": "Safkar Indopura is the two armies' flagship exercise and the 2024 edition was held at Salatiga in Central Java, the region he commanded; a plaque from the first edition of his tenure as army chief marks the relationship from the start.",
+          "confidence": "assessed",
+          "sourceIds": [
+            "s33",
+            "s32",
+            "s39"
+          ]
+        },
+        {
+          "idea": "A football signed by Singapore Army players, in a display case with both armies' crests",
+          "text": "He joined a TNI-media football match in 2025; a signed ball is a light, friendly gift that also invites an Army-to-Army sports fixture during a visit.",
+          "confidence": "assessed",
+          "sourceIds": [
+            "s251",
+            "s252"
+          ]
+        },
+        {
+          "idea": "A book on Singapore's Total Defence and National Service",
+          "text": "He ran the Defence Ministry's national-defence-awareness (bela negara) directorate and its education and training agency; Singapore's Total Defence is the closest parallel and a natural talking point.",
+          "confidence": "assessed",
+          "sourceIds": [
+            "s248",
+            "s249"
+          ]
+        }
+      ]
     },
     {
       "name": "Muhammad Ali",
@@ -3332,25 +4042,103 @@
       "career": [
         {
           "years": "1989",
-          "role": "Graduated from the Naval Academy (AAL); submarine service"
+          "start": "1989",
+          "role": "Graduated from the Naval Academy (AAL) and commissioned into the Navy",
+          "kind": "education"
         },
         {
-          "years": "before 2022",
-          "role": "Governor of the Naval Academy; Assistant for Planning and Budget to the Navy Chief (Asrena KSAL)"
+          "years": "1991",
+          "start": "1991",
+          "role": "Qualified as a submarine officer",
+          "kind": "education"
         },
         {
-          "years": "until 2022",
-          "role": "Commander, Joint Regional Defence Command I (Pangkogabwilhan I)"
+          "years": "2003",
+          "start": "2003",
+          "role": "Naval Command and Staff College (Seskoal)",
+          "kind": "education"
         },
         {
-          "years": "2022-",
-          "role": "Chief of Staff of the Navy (from 28 December 2022)"
+          "years": "2004–2006",
+          "start": "2004-07",
+          "end": "2006-01",
+          "role": "Commanding Officer, submarine KRI Nanggala-402",
+          "kind": "command"
+        },
+        {
+          "years": "2012–2014",
+          "start": "2012",
+          "end": "2014",
+          "role": "Aide-de-camp to Vice President Boediono",
+          "kind": "staff"
+        },
+        {
+          "years": "2015–2017",
+          "start": "2015",
+          "end": "2017",
+          "role": "Commander, Sea Security Group, Western Fleet Command (Guskamlabar)",
+          "kind": "command"
+        },
+        {
+          "years": "2017",
+          "start": "2017",
+          "role": "National Resilience Institute (Lemhannas) course",
+          "kind": "education"
+        },
+        {
+          "years": "2018–2019",
+          "start": "2018",
+          "end": "2019",
+          "rank": "Rear Admiral",
+          "role": "Governor, Naval Academy (AAL), Surabaya",
+          "kind": "command"
+        },
+        {
+          "years": "2019",
+          "start": "2019-01",
+          "end": "2019-09",
+          "role": "Coordinator of Expert Staff to the Chief of Staff of the Navy (January to September 2019)",
+          "kind": "staff"
+        },
+        {
+          "years": "2019–2020",
+          "start": "2019",
+          "end": "2020",
+          "role": "Commander, Fleet Command I (Koarmada I)",
+          "kind": "command"
+        },
+        {
+          "years": "2020–2021",
+          "start": "2020",
+          "end": "2021",
+          "role": "Assistant for Planning and Budget to the Chief of Staff of the Navy (Asrena KSAL)",
+          "kind": "staff"
+        },
+        {
+          "years": "2021–2022",
+          "start": "2021",
+          "end": "2022-12",
+          "rank": "Vice Admiral",
+          "role": "Commander, Joint Regional Defence Command I (Pangkogabwilhan I)",
+          "kind": "command"
+        },
+        {
+          "years": "2022–present",
+          "start": "2022-12",
+          "rank": "Admiral",
+          "role": "Chief of Staff of the Navy (from 28 December 2022)",
+          "kind": "command"
         }
       ],
       "careerSourceIds": [
         "s145",
         "s40",
-        "s146"
+        "s146",
+        "s253",
+        "s254",
+        "s255",
+        "s256",
+        "s257"
       ],
       "education": [
         {
@@ -3441,7 +4229,23 @@
         }
       ],
       "social": [],
-      "interests": [],
+      "interests": [
+        {
+          "text": "Submarine warfare: his conference biography (CDA Institute, 2025) records talks at the Asia Pacific Submarine Conference (2017) and the Western Pacific Naval Symposium (2023), and he has argued publicly that the navy's submarine numbers are inadequate.",
+          "confidence": "claimed",
+          "sourceIds": [
+            "s255",
+            "s94"
+          ]
+        },
+        {
+          "text": "Integrity in leadership: closing the 65th Seskoal staff course (June 2026) he told graduates not to be tempted by ambition for position, popularity or false luxury (IDN Times, 19 June 2026).",
+          "confidence": "claimed",
+          "sourceIds": [
+            "s258"
+          ]
+        }
+      ],
       "family": null,
       "hooks": [
         {
@@ -3469,7 +4273,45 @@
           ]
         }
       ],
-      "photo": "kdl-idn-ali"
+      "photo": "kdl-idn-ali",
+      "promotions": [
+        {
+          "rank": "Vice Admiral",
+          "date": "2021"
+        },
+        {
+          "rank": "Admiral",
+          "date": "2022-12"
+        }
+      ],
+      "gifts": [
+        {
+          "idea": "A framed print of the RSN submarine support and rescue vessel MV Swift Rescue, signed by the Chief of Navy",
+          "text": "He toured MV Swift Rescue at Changi Naval Base on his February 2023 introductory visit, and as a submariner building a larger submarine force he values rescue cooperation.",
+          "confidence": "assessed",
+          "sourceIds": [
+            "s151",
+            "s94"
+          ]
+        },
+        {
+          "idea": "A pewter paperweight of the RSN submarine badge, engraved with both navies' crests",
+          "text": "Honours his career as a submariner and former submarine captain. Keep any reference to KRI Nanggala-402 off the gift: the boat was lost with all hands in 2021.",
+          "confidence": "assessed",
+          "sourceIds": [
+            "s255",
+            "s257"
+          ]
+        },
+        {
+          "idea": "A book on leadership in the Singapore Armed Forces, inscribed by the Chief of Navy",
+          "text": "Fits the integrity-and-leadership message he gave Seskoal graduates in June 2026, and a book is of token value.",
+          "confidence": "assessed",
+          "sourceIds": [
+            "s258"
+          ]
+        }
+      ]
     },
     {
       "name": "Mohamad Tonny Harjono",
@@ -3492,42 +4334,105 @@
       "career": [
         {
           "years": "1993",
-          "role": "Graduated from the Air Force Academy (AAU); fighter pilot, 3rd Air Squadron, Iswahyudi"
+          "start": "1993",
+          "role": "Graduated from the Air Force Academy (AAU); fighter pilot, 3rd Air Squadron, Iswahyudi",
+          "kind": "education"
         },
         {
           "years": "2012",
-          "role": "Commander, Timika air base"
+          "start": "2012",
+          "rank": "Lieutenant Colonel",
+          "role": "Commander, Timika air base, Papua",
+          "kind": "command"
         },
         {
-          "years": "2014-2016",
-          "role": "Aide-de-camp to President Joko Widodo"
+          "years": "2013–2014",
+          "start": "2013",
+          "end": "2014",
+          "role": "Head of Operations, Hasanuddin air base, then Commander, Wing 5, Sultan Hasanuddin air base, Makassar",
+          "kind": "command"
         },
         {
-          "years": "after 2016",
-          "role": "Commander, Adi Soemarmo air base, then Halim Perdanakusuma air base (from 2018)"
+          "years": "2014–2016",
+          "start": "2014",
+          "end": "2016",
+          "role": "Aide-de-camp to President Joko Widodo",
+          "kind": "staff"
         },
         {
-          "years": "2020s",
-          "role": "Military Secretary to the President; Commander, Air Force Education and Training Command (2022)"
+          "years": "2016–2018",
+          "start": "2016",
+          "end": "2018",
+          "role": "Commander, Adi Soemarmo air base, Surakarta",
+          "kind": "command"
         },
         {
-          "years": "2022-2023",
-          "role": "Commander, National Air Operations Command (Koopsudnas)"
+          "years": "2018–2020",
+          "start": "2018",
+          "end": "2020",
+          "rank": "Air Commodore",
+          "role": "Commander, Halim Perdanakusuma air base, Jakarta",
+          "kind": "command"
         },
         {
-          "years": "2023-2024",
-          "role": "Commander, Joint Regional Defence Command II"
+          "years": "2020",
+          "start": "2020",
+          "role": "Special Staff to the Chief of Staff of the Air Force",
+          "kind": "staff"
         },
         {
-          "years": "2024-",
-          "role": "Chief of Staff of the Air Force (from 5 April 2024)"
+          "years": "2020–2022",
+          "start": "2020",
+          "end": "2022",
+          "role": "Military Secretary to the President",
+          "kind": "staff"
+        },
+        {
+          "years": "2022",
+          "start": "2022",
+          "role": "Commander, Air Force Doctrine, Education and Training Command (Kodiklatau)",
+          "kind": "command"
+        },
+        {
+          "years": "2022–2023",
+          "start": "2022",
+          "end": "2023",
+          "role": "Commander, National Air Operations Command (Koopsudnas)",
+          "kind": "command"
+        },
+        {
+          "years": "2023–2024",
+          "start": "2023-11",
+          "end": "2024-04",
+          "rank": "Air Marshal",
+          "role": "Commander, Joint Regional Defence Command II (Pangkogabwilhan II)",
+          "kind": "command"
+        },
+        {
+          "years": "2024–present",
+          "start": "2024-04",
+          "rank": "Air Chief Marshal",
+          "role": "Chief of Staff of the Air Force (from 5 April 2024, Presidential Decree 20/TNI/2024)",
+          "kind": "command"
+        },
+        {
+          "years": "2024",
+          "start": "2024-12",
+          "role": "Also named President Commissioner of the state aircraft maker PT Dirgantara Indonesia (December 2024)",
+          "kind": "other"
         }
       ],
       "careerSourceIds": [
         "s46",
         "s152",
         "s154",
-        "s45"
+        "s45",
+        "s153",
+        "s259",
+        "s260",
+        "s261",
+        "s262",
+        "s263"
       ],
       "education": [
         {
@@ -3619,7 +4524,15 @@
         }
       ],
       "social": [],
-      "interests": [],
+      "interests": [
+        {
+          "text": "Flying: he still flies fighters as air chief, and flew in the first Patkor Indopura joint fighter patrol alongside the Chief of RSAF on 3-4 November 2026 (MINDEF).",
+          "confidence": "claimed",
+          "sourceIds": [
+            "s158"
+          ]
+        }
+      ],
       "family": null,
       "hooks": [
         {
@@ -3647,7 +4560,36 @@
           ]
         }
       ],
-      "photo": "kdl-idn-harjono"
+      "photo": "kdl-idn-harjono",
+      "promotions": [
+        {
+          "rank": "Air Commodore",
+          "date": "2018"
+        },
+        {
+          "rank": "Air Chief Marshal",
+          "date": "2024-04"
+        }
+      ],
+      "gifts": [
+        {
+          "idea": "A framed photograph of the inaugural Patkor Indopura joint fighter patrol (November 2026), signed by the Chief of RSAF",
+          "text": "He flew the first patrol himself with MG Kelvin Fan; a signed photo of that flight is the most personal reminder of the relationship.",
+          "confidence": "assessed",
+          "sourceIds": [
+            "s158"
+          ]
+        },
+        {
+          "idea": "A desk model of an RSAF F-16 and an Indonesian Air Force F-16 on one stand, marking 45 years of Exercise Elang Indopura",
+          "text": "He began as an F-16 pilot, and Elang Indopura (since 1980) is the two air forces' oldest exercise; a joint model celebrates both.",
+          "confidence": "assessed",
+          "sourceIds": [
+            "s48",
+            "s46"
+          ]
+        }
+      ]
     },
     {
       "name": "Maruli Simanjuntak",
@@ -3671,30 +4613,96 @@
       "career": [
         {
           "years": "1992",
-          "role": "Graduated from the Military Academy; Kopassus infantry"
+          "start": "1992",
+          "role": "Graduated from the Military Academy (Akmil); Kopassus infantry",
+          "kind": "education"
         },
         {
-          "years": "2020-2022",
-          "role": "Commander, Kodam IX/Udayana"
+          "years": "2002",
+          "start": "2002",
+          "role": "Commander, Cakra Combat Detachment, Kopassus",
+          "kind": "command"
         },
         {
-          "years": "2022-2023",
-          "role": "Commander, Army Strategic Reserve Command (Kostrad)"
+          "years": "2008–2009",
+          "start": "2008",
+          "end": "2009",
+          "role": "Commander, Battalion 21, Group 2/Sandhi Yudha, Kopassus",
+          "kind": "command"
         },
         {
-          "years": "2023-2026",
-          "role": "Chief of Staff of the Army (29 November 2023 to 15 October 2026)"
+          "years": "2016",
+          "start": "2016",
+          "role": "Commander, Korem 074/Warastratama, Surakarta, Central Java",
+          "kind": "command"
         },
         {
-          "years": "2026-",
-          "role": "Deputy Commander of the TNI and Head of BNPP (from 15 October 2026)"
+          "years": "2017–2018",
+          "start": "2017",
+          "end": "2018",
+          "role": "Deputy Commander, Presidential Security Force (Paspampres)",
+          "kind": "staff"
+        },
+        {
+          "years": "2018",
+          "start": "2018",
+          "role": "Chief of Staff, Kodam IV/Diponegoro, Central Java",
+          "kind": "staff"
+        },
+        {
+          "years": "2018–2020",
+          "start": "2018-11",
+          "end": "2020-11",
+          "role": "Commander, Presidential Security Force (Paspampres), 29 November 2018 to 23 November 2020",
+          "kind": "command"
+        },
+        {
+          "years": "2020–2022",
+          "start": "2020-11",
+          "end": "2022-01",
+          "role": "Commander, Kodam IX/Udayana (Bali and Nusa Tenggara)",
+          "kind": "command"
+        },
+        {
+          "years": "2021–present",
+          "start": "2021-11",
+          "role": "Chairman, All-Indonesia Judo Association (PB PJSI), elected 2021",
+          "kind": "other"
+        },
+        {
+          "years": "2022–2023",
+          "start": "2022-01",
+          "end": "2023-11",
+          "rank": "Lieutenant General",
+          "role": "Commander, Army Strategic Reserve Command (Kostrad)",
+          "kind": "command"
+        },
+        {
+          "years": "2023–2026",
+          "start": "2023-11",
+          "end": "2026-10",
+          "rank": "General",
+          "role": "Chief of Staff of the Army (29 November 2023 to 15 October 2026)",
+          "kind": "command"
+        },
+        {
+          "years": "2026–present",
+          "start": "2026-10",
+          "rank": "General",
+          "role": "Deputy Commander of the TNI and Head of the National Border Management Agency (BNPP), from 15 October 2026",
+          "kind": "command"
         }
       ],
       "careerSourceIds": [
         "s36",
         "s164",
         "s160",
-        "s161"
+        "s161",
+        "s162",
+        "s264",
+        "s265",
+        "s266",
+        "s267"
       ],
       "education": [
         {
@@ -3777,7 +4785,17 @@
         }
       ],
       "social": [],
-      "interests": [],
+      "interests": [
+        {
+          "text": "Judo: a former judoka who, as a Kopassus platoon commander, won the 71 kg class at the ASEAN military judo championship in the Philippines (Merah Putih; Investortrust, 2026). He has chaired the national judo association PB PJSI since November 2021 and was reported re-elected for 2026-2030 (Skor.id, 2021; Investortrust, September 2026).",
+          "confidence": "claimed",
+          "sourceIds": [
+            "s269",
+            "s268",
+            "s267"
+          ]
+        }
+      ],
       "family": null,
       "hooks": [
         {
@@ -3796,7 +4814,45 @@
           ]
         }
       ],
-      "photo": "kdl-idn-simanjuntak"
+      "photo": "kdl-idn-simanjuntak",
+      "promotions": [
+        {
+          "rank": "Lieutenant General",
+          "date": "2022"
+        },
+        {
+          "rank": "General",
+          "date": "2023-11"
+        }
+      ],
+      "gifts": [
+        {
+          "idea": "A framed pennant of the Singapore Judo Federation, signed by Singapore national judoka and mounted with the SAF crest",
+          "text": "Judo is his sport and his public cause: he won an ASEAN military title and leads Indonesia's judo association. A signed pennant is token in value and opens a sports link between the two armies.",
+          "confidence": "assessed",
+          "sourceIds": [
+            "s269",
+            "s268",
+            "s267"
+          ]
+        },
+        {
+          "idea": "A framed photograph from his April 2025 visit to SAFTI City and the Army Interaction Games",
+          "text": "He toured SAFTI City, joined the Army Interaction Games and received the Meritorious Service Medal (Military) on that visit; a photo recalls a visit he enjoyed.",
+          "confidence": "assessed",
+          "sourceIds": [
+            "s144"
+          ]
+        },
+        {
+          "idea": "A commemorative plaque from Exercise Safkar Indopura 2024, which he co-officiated as army chief",
+          "text": "Marks the flagship bilateral army exercise he co-officiated at Salatiga, a shared reference point now that he is deputy TNI commander.",
+          "confidence": "assessed",
+          "sourceIds": [
+            "s32"
+          ]
+        }
+      ]
     }
   ],
   "outlets": [
@@ -6581,6 +7637,19 @@
           "s109"
         ]
       }
+    ]
+  },
+  "gift_protocol": {
+    "text": "Under Articles 12B and 12C of Indonesia's anti-corruption law (Law 31/1999 as amended by Law 20/2001), any gift to a civil servant or state official linked to their office is treated as a bribe unless the recipient reports it to the KPK within 30 working days; the KPK then decides whether it becomes state property. KPK Regulation 2/2019, amended by KPK Regulation 1/2026 (in force from 20 January 2026), sets the procedure and small value limits, and KPK guidance exempts souvenirs and plaques given to an institution in official or state relations rather than to the individual. So give token-value, institution-to-institution mementos, handed over openly at the call. Indonesia is Muslim-majority: no alcohol, pork or pigskin, food gifts must be halal, avoid knives and scissors, offer with the right hand (or both hands), and expect the gift to be opened later.",
+    "confidence": "claimed",
+    "sourceIds": [
+      "s271",
+      "s270",
+      "s272",
+      "s273",
+      "s274",
+      "s275",
+      "s276"
     ]
   }
 }

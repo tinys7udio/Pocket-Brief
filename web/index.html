@@ -505,6 +505,7 @@ a.ibtn { text-decoration: none; }
 .agr li { display: grid; grid-template-columns: 48px minmax(0, 1fr); gap: 10px; }
 .agr .y { font: 500 12.5px/1.6 var(--font-mono); color: var(--fg-3); }
 .plist { display: flex; flex-wrap: wrap; gap: 6px; }
+.plist .fchip { max-width: 100%; white-space: normal; text-align: left; }  /* a long partner name wraps rather than widening the page */
 
 /* ---------- scholars ---------- */
 .scard { display: flex; flex-direction: column; gap: 8px; padding: 16px; border-radius: var(--radius); background: var(--bg-raised); box-shadow: 0 0 0 1px var(--line); min-width: 0; }
@@ -521,6 +522,8 @@ a.ibtn { text-decoration: none; }
 .row h4 a { text-decoration: none; } .row h4 a:hover { text-decoration: underline; }
 .row p { margin: 2px 0 0; font-size: 13.5px; color: var(--fg-2); grid-column: 1 / -1; }
 .row .r { font-size: 12.5px; color: var(--fg-3); text-align: right; white-space: nowrap; display: inline-flex; gap: 6px; align-items: center; }
+/* On a phone a long publisher name would push the row past the screen edge: stack it under the title instead. */
+@media (max-width: 560px) { .row { grid-template-columns: minmax(0, 1fr); } .row .r { white-space: normal; text-align: left; } }
 
 /* ---------- charts ---------- */
 .chart { display: grid; grid-template-columns: 40px minmax(0, 1fr); grid-template-rows: auto 200px auto; column-gap: 8px; padding: 14px 16px 12px; background: var(--bg-raised); box-shadow: 0 0 0 1px var(--line); border-radius: var(--radius); }
@@ -648,7 +651,26 @@ table.mx { border-collapse: collapse; width: 100%; min-width: 330px; font-size: 
 .career .yr { font: 500 12.5px/1.5 var(--font-mono); color: var(--fg-2); text-align: right; }
 .career .ro { box-shadow: inset 2px 0 0 var(--line-strong); padding-left: 16px; position: relative; line-height: 1.45; }
 .career .ro::before { content: ""; position: absolute; left: -4px; top: 6px; width: 10px; height: 10px; border-radius: 50%; background: var(--bg); box-shadow: inset 0 0 0 2.5px var(--fg-3); }
-.career li:last-child .ro::before { box-shadow: none; background: var(--accent); }
+.career .rt { display: block; }
+.career .cm { display: block; margin-top: 2px; font: 500 11.5px/1.4 var(--font-mono); color: var(--fg-3); }
+.career .k-command .ro::before { box-shadow: none; background: var(--fg-2); }
+.career .k-overseas .ro::before { box-shadow: none; background: var(--c3); }
+.career .k-political .ro::before { box-shadow: none; background: var(--c6); }
+.career .k-education .ro::before { border-radius: 2px; }
+.career li.is-now .ro::before { box-shadow: 0 0 0 4px var(--accent-wash); background: var(--accent); }
+.career li.is-now .cm { color: var(--accent); }
+.cr-meta { margin: 0 0 10px; }
+.ladder { list-style: none; margin: 0 0 12px; padding: 0; display: flex; flex-wrap: wrap; gap: 6px 4px; align-items: center; }
+.ladder li { position: relative; display: inline-flex; align-items: baseline; gap: 6px; padding: 4px 10px; border-radius: 14px; box-shadow: inset 0 0 0 1px var(--line-strong); font-size: 13px; line-height: 1.3; }
+.ladder li span { font: 500 11.5px/1.3 var(--font-mono); color: var(--fg-3); }
+.ladder li + li { margin-left: 14px; }
+.ladder li + li::before { content: "›"; position: absolute; left: -12px; color: var(--fg-3); }
+.ladder li:last-child { background: var(--accent-wash); box-shadow: inset 0 0 0 1px color-mix(in srgb, var(--accent) 45%, transparent); }
+.cr-key { display: flex; flex-wrap: wrap; gap: 4px 14px; margin: 0 0 6px; font-size: 12px; color: var(--fg-3); }
+.cr-key span { display: inline-flex; align-items: center; gap: 6px; }
+.cr-key i { width: 9px; height: 9px; border-radius: 50%; box-shadow: inset 0 0 0 2px var(--fg-3); }
+.cr-key .k-command i { box-shadow: none; background: var(--fg-2); } .cr-key .k-overseas i { box-shadow: none; background: var(--c3); }
+.cr-key .k-political i { box-shadow: none; background: var(--c6); } .cr-key .k-education i { border-radius: 2px; }
 .social { display: flex; flex-wrap: wrap; gap: 8px; }
 .social a { display: inline-flex; align-items: center; gap: 8px; min-height: 38px; padding: 4px 14px; border-radius: 19px; box-shadow: inset 0 0 0 1px var(--line-strong); text-decoration: none; font-size: 14px; }
 .social a:hover { background: var(--bg-hover); }
@@ -1122,6 +1144,7 @@ button.rail-country:hover { background: var(--bg-hover); }
     copy: '<rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/>', timer: '<path d="M10 2h4"/><path d="M12 14l3-3"/><circle cx="12" cy="14" r="8"/>',
     user: '<circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/>',
     at: '<circle cx="12" cy="12" r="4"/><path d="M16 8v5a3 3 0 0 0 6 0v-1a10 10 0 1 0-4 8"/>',
+    gift: '<rect x="3" y="8" width="18" height="4" rx="1"/><path d="M12 8v13"/><path d="M19 12v7a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2v-7"/><path d="M7.5 8a2.5 2.5 0 0 1 0-5C9 3 12 8 12 8s3-5 4.5-5a2.5 2.5 0 0 1 0 5"/>',
   };
   const icon = (n, cls) => `<svg class="ic${cls ? ' ' + cls : ''}" viewBox="0 0 24 24" aria-hidden="true">${ICONS[n] || ''}</svg>`;
   const DIAMOND_FILL = '<svg viewBox="0 0 10 10" aria-hidden="true"><path d="M5 0 10 5 5 10 0 5Z" fill="currentColor"/></svg>';
@@ -1196,7 +1219,9 @@ button.rail-country:hover { background: var(--bg-hover); }
       (L.interests || []).forEach((c, j) => cb(c, 'leaders', `lead.${i}.int.${j}`));
       if (L.family) cb(L.family, 'leaders', `lead.${i}.fam`);
       (L.hooks || []).forEach((c, j) => cb(c, 'leaders', `lead.${i}.hook.${j}`));
+      (L.gifts || []).forEach((c, j) => cb(c, 'leaders', `lead.${i}.gift.${j}`));
     });
+    if (d.gift_protocol) cb(d.gift_protocol, 'leaders', 'giftp');
     (d.partners || []).forEach((p, i) => cb(p.relation, 'ties', `tie.${i}`));
     if (t.direction) [['budget', 'budget'], ['personnel', 'manpower'], ['conops', 'conops'], ['relations', 'relations']].forEach(([k, part]) => { if (t.direction[k]) cb(t.direction[k], part, `dir.${k}`); });
     (t.personnel_targets || []).forEach((c, i) => cb(c, 'manpower', `tgt.${i}`));
@@ -1597,7 +1622,7 @@ button.rail-country:hover { background: var(--bg-hover); }
   };
   R.leaders = d => {
     const now = today(), all = mediaItems(d), types = TYPE_ORDER.filter(t => all.some(m => m.type === t)), items = all.filter(m => S.mediaType === 'all' || m.type === S.mediaType);
-    return `<p class="part-sub">The people who decide on ${esc(d.name)}'s defence. Tap a card for the full profile: career, positions, public interests and where to hear them.</p>
+    return `<p class="part-sub">The people who decide on ${esc(d.name)}'s defence. Tap a card for the full profile: career progression, positions, public interests, gift ideas and where to hear them.</p>
       <div class="blocks"><div class="lcards">${d.leadership.map((L, i) => { const since = L.since ? parseISO(L.since) : null, yrs = since ? Math.floor(daysBetween(since, now) / 365.25) : null;
         return `<button class="lc" data-act="leader" data-v="${i}" data-anchor="lead.${i}">${portrait(L)}<span class="lc-body">${L.role_short ? `<span class="lc-role">${esc(L.role_short)}</span>` : ''}<span class="lc-name">${esc(L.name)}</span><span class="lc-appt">${esc(L.appointment)}</span>${since ? `<span class="lc-since">Since ${esc(fmtDate(L.since))}${yrs >= 1 ? ` · ${plural(yrs, 'yr')}` : ''}</span>` : ''}${L.note ? `<span class="tag">${esc(L.note)}</span>` : ''}</span></button>`; }).join('')}</div>
       ${all.length ? `<div>${blkH('In their own words', items.length, `<span class="seg only-d"><button data-act="rail-step" data-v="-1" aria-label="Scroll left">${icon('chevLeft')}</button><button data-act="rail-step" data-v="1" aria-label="Scroll right">${icon('chevRight')}</button></span>`)}
@@ -1743,6 +1768,38 @@ button.rail-country:hover { background: var(--bg-hover); }
   function findClaim(id) { let f = null; walkClaims(S.d, (c, p, cid) => { if (cid === id) f = c; }); return f; }
 
   /* ===== leader profile drawer ===== */
+  const KIND = { command: 'Command', staff: 'Staff', education: 'Study', overseas: 'Overseas', political: 'Public office', other: '' };
+  // Career progression: the rank ladder, then each post in order with how long it lasted. Year-only dates give an
+  // approximate length ("c."), so the timeline never claims more precision than its sources.
+  function careerHtml(L, now) {
+    const steps = L.career || [], ranks = L.promotions || [];
+    if (!steps.length && !ranks.length) return '';
+    const len = (a, b, cur) => {
+      if (!a || (!cur && !b)) return '';
+      const exact = a.length > 4 && (cur || (b && b.length > 4)), mo = Math.round(daysBetween(parseISO(a), cur ? now : parseISO(b)) / 30.44);
+      if (!exact && !cur && b && b.slice(0, 4) === a.slice(0, 4)) return '';
+      const y = Math.round(mo / 12), t = mo < 12 ? plural(Math.max(mo, 1), 'mo') : plural(y, 'yr');
+      return mo <= 0 && !cur ? '' : (exact ? t : 'c. ' + t);
+    };
+    const last = steps.length - 1, cur = j => j === last && !steps[j].end && /present|–$|-$/.test(steps[j].years || '');
+    const kinds = [...new Set(steps.map(c => c.kind).filter(k => KIND[k]))];
+    const n = k => steps.filter(c => c.kind === k).length, top = ranks[ranks.length - 1];
+    const meta = [n('command') ? plural(n('command'), 'command') : '', n('overseas') ? plural(n('overseas'), 'overseas post') : '', n('education') ? plural(n('education'), 'course', 'courses') + ' or degrees' : '',
+      top ? `Last promoted ${top.rank}, ${fmtDate(top.date)}` : ''].filter(Boolean);
+    const ladder = ranks.length ? `<ol class="ladder" aria-label="Rank ladder">${ranks.map(r => `<li><b>${esc(r.rank)}</b><span>${esc(fmtDate(r.date))}</span></li>`).join('')}</ol>` : '';
+    const legend = kinds.length > 1 ? `<div class="cr-key" aria-hidden="true">${kinds.map(k => `<span class="k-${k}"><i></i>${esc(KIND[k])}</span>`).join('')}</div>` : '';
+    return `${meta.length ? `<div class="pf-meta cr-meta">${meta.map(m => `<span>${esc(m)}</span>`).join('')}</div>` : ''}${ladder}${legend}
+      <ol class="career">${steps.map((c, j) => { const now_ = cur(j), l = len(c.start, c.end, now_), bits = [c.rank, KIND[c.kind] || '', now_ ? (l ? `now · ${l}` : 'now') : l].filter(Boolean);
+        return `<li class="${c.kind ? 'k-' + esc(c.kind) : ''}${now_ ? ' is-now' : ''}"><span class="yr">${esc(c.years)}</span><span class="ro"><span class="rt">${esc(c.role)}</span>${bits.length ? `<span class="cm">${bits.map(esc).join(' · ')}</span>` : ''}</span></li>`; }).join('')}</ol>`;
+  }
+  // Gift ideas are IREO suggestions built on sourced interests and ties; the country's gift rules sit with them.
+  function giftsHtml(L, i) {
+    const g = L.gifts || [], rules = S.d.gift_protocol;
+    if (!g.length && !rules) return '';
+    return `${g.length ? `<p class="privacy">${icon('gift')}Suggestions for an officer to check before use: token value, within the recipient's gift rules and SAF protocol.</p>` : ''}
+      ${g.length ? `<div class="list">${g.map((c, j) => claimEl(c, `lead.${i}.gift.${j}`, { variant: 'row', title: c.idea })).join('')}</div>` : ''}
+      ${rules ? claimEl(rules, 'giftp', { variant: 'row', label: `Gift rules and customs · ${S.d.name}` }) : ''}`;
+  }
   function openLeader(i) {
     const L = S.d.leadership[i]; if (!L) return;
     const now = today(), since = L.since ? parseISO(L.since) : null, yrs = since ? Math.floor(daysBetween(since, now) / 365.25) : null;
@@ -1753,9 +1810,10 @@ button.rail-country:hover { background: var(--bg-hover); }
     $('#overlay').innerHTML = `<div class="scrim" data-act="close"></div><div class="drawer" role="dialog" aria-modal="true" aria-label="${esc(L.name)}"><div class="drawer-bar"><span>Leader profile · open sources · draft</span><button class="ibtn" data-act="close" aria-label="Close profile">${icon('x')}</button></div>
       <div class="pf"><div class="pf-top">${portrait(L, true)}<div><h2>${esc(L.name)}</h2><p>${esc(L.appointment)}</p><div class="pf-meta">${since ? `<span>Since ${esc(fmtDate(L.since))}</span>` : ''}${yrs != null ? `<span>${yrs < 1 ? 'Under a year in post' : plural(yrs, 'yr') + ' in post'}</span>` : ''}${L.born ? `<span>Born ${esc(L.born)}</span>` : ''}</div>${L.note ? `<span class="tag" style="display:inline-block;margin-top:8px">${esc(L.note)}</span>` : ''}</div></div>
         ${L.bio ? claimEl(L.bio, `lead.${i}.bio`, { variant: 'card', label: 'Profile' }) : ''}
-        ${sec('Career', (L.career || []).length ? `<ol class="career">${L.career.map(c => `<li><span class="yr">${esc(c.years)}</span><span class="ro">${esc(c.role)}</span></li>`).join('')}</ol>${careerSrc.length ? `<ul class="srclist">${careerSrc.slice(0, 4).map(s => srcItem(s)).join('')}</ul>` : ''}` : '')}
+        ${sec('Career progression', careerHtml(L, now) ? `${careerHtml(L, now)}${careerSrc.length ? `<ul class="srclist">${careerSrc.slice(0, 6).map(s => srcItem(s)).join('')}</ul>` : ''}` : '')}
         ${sec('Education', list(L.education, 'edu'))}${sec('On strategy and doctrine', list(L.positions, 'pos'))}${sec('Engagement hooks', list(L.hooks, 'hook'), 'IREO judgement')}
         ${sec('Personal', ((L.interests || []).length || L.family) ? `<p class="privacy">${icon('lock')}Public record and self-disclosed only. No family names, details of children, addresses or private accounts.</p>${list(L.interests, 'int')}${L.family ? claimEl(L.family, `lead.${i}.fam`, { variant: 'row', label: 'Family, as officially stated' }) : ''}` : `<p class="privacy">${icon('lock')}No publicly disclosed interests found yet.</p>`)}
+        ${sec((L.gifts || []).length ? 'Gift ideas' : 'Gifts', giftsHtml(L, i), (L.gifts || []).length ? 'IREO suggestion' : '')}
         ${sec('Official accounts', (L.social || []).length ? `<div class="social">${L.social.map(s => ext(s.url, `${icon('at')}${esc(s.platform)} · ${esc(s.handle)}`)).join('')}</div>` : '')}
         ${sec('In their own words', media.length ? `<div class="mrail">${media.map(m => mediaCard(m, now)).join('')}</div>` : '')}</div></div>`;
     setTimeout(() => { const b = $('.drawer .ibtn'); if (b) b.focus(); }, 30);

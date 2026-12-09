@@ -1656,6 +1656,29 @@
       "tier": "think-tank",
       "publisher": "OSW",
       "date": "2025-09-10"
+    },
+    {
+      "id": "s215",
+      "title": "Ustawa z dnia 6 czerwca 1997 r. – Kodeks karny (Criminal Code), Art. 228",
+      "url": "https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU19970880553",
+      "tier": "official",
+      "publisher": "Sejm of the Republic of Poland (ISAP legal database)",
+      "date": "1997"
+    },
+    {
+      "id": "s216",
+      "title": "Ustawa z dnia 21 sierpnia 1997 r. o ograniczeniu prowadzenia działalności gospodarczej przez osoby pełniące funkcje publiczne",
+      "url": "https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU19971060679",
+      "tier": "official",
+      "publisher": "Sejm of the Republic of Poland (ISAP legal database)",
+      "date": "1997"
+    },
+    {
+      "id": "s217",
+      "title": "Polish culture: etiquette",
+      "url": "https://culturalatlas.sbs.com.au/polish-culture/polish-culture-etiquette",
+      "tier": "reference",
+      "publisher": "Cultural Atlas (SBS)"
     }
   ],
   "snapshot": {
@@ -2102,28 +2125,48 @@
       },
       "career": [
         {
-          "years": "before 2011",
-          "role": "Assistant, Department of Internal Medicine and Rural Medicine, Jagiellonian University Collegium Medicum (physician)"
+          "years": "2010",
+          "start": "2010",
+          "role": "Doctor of medical sciences (PhD), Jagiellonian University Collegium Medicum, Kraków",
+          "kind": "education"
         },
         {
           "years": "2011–2015",
-          "role": "Minister of Labour and Social Policy (Tusk and Kopacz governments)"
+          "start": "2011",
+          "end": "2015",
+          "role": "Minister of Labour and Social Policy (Tusk and Kopacz governments)",
+          "kind": "political"
         },
         {
           "years": "2012–2021",
-          "role": "Chair of the Main Council, National Association of Rural Sports Clubs (Krajowe Zrzeszenie LZS)"
+          "start": "2012",
+          "end": "2021",
+          "role": "Chair of the Main Council, National Association of Rural Sports Clubs (Krajowe Zrzeszenie LZS)",
+          "kind": "other"
         },
         {
           "years": "2015–present",
-          "role": "President (leader) of the Polish People's Party (PSL)"
+          "start": "2015",
+          "role": "President (leader) of the Polish People's Party (PSL)",
+          "kind": "political"
         },
         {
           "years": "2015–present",
-          "role": "Member of the Sejm (8th, 9th and 10th terms)"
+          "start": "2015",
+          "role": "Member of the Sejm (8th, 9th and 10th terms)",
+          "kind": "political"
+        },
+        {
+          "years": "2021",
+          "start": "2021",
+          "role": "Volunteered for some weeks as a physician at a Kraków hospital during the COVID-19 pandemic",
+          "kind": "other"
         },
         {
           "years": "2023–present",
-          "role": "Deputy Prime Minister and Minister of National Defence (from 13 Dec 2023)"
+          "start": "2023-12",
+          "role": "Deputy Prime Minister and Minister of National Defence (from 13 Dec 2023)",
+          "kind": "political"
         }
       ],
       "careerSourceIds": [
@@ -2131,7 +2174,8 @@
         "s70",
         "s71",
         "s72",
-        "s79"
+        "s79",
+        "s78"
       ],
       "education": [
         {
@@ -2297,7 +2341,27 @@
         }
       ],
       "role_short": "Minister of National Defence",
-      "photo": "kdl-kosiniak-kamysz"
+      "photo": "kdl-kosiniak-kamysz",
+      "gifts": [
+        {
+          "idea": "An English-language account of Singapore's whole-of-government COVID-19 response, inscribed by Singapore's Minister for Defence",
+          "text": "A doctor who went back to the wards during the pandemic will value Singapore's own crisis-response story, and it opens the military-medicine and crisis-response conversation the brief recommends.",
+          "confidence": "assessed",
+          "sourceIds": [
+            "s78",
+            "s79"
+          ]
+        },
+        {
+          "idea": "A plaque of the SAF Medical Corps crest, offered with a proposal for military-medicine exchanges",
+          "text": "Marks his medical background in a way that serves the relationship rather than the person; token in value and clearly institutional.",
+          "confidence": "assessed",
+          "sourceIds": [
+            "s69",
+            "s79"
+          ]
+        }
+      ]
     },
     {
       "name": "Gen. Wiesław Kukuła",
@@ -2317,31 +2381,59 @@
       "career": [
         {
           "years": "1992–1996",
-          "role": "Officer cadet, Military Academy of the Signal Corps, Zegrze"
+          "start": "1992",
+          "end": "1996",
+          "role": "Officer cadet, Military Academy of the Signal Corps, Zegrze",
+          "kind": "education"
         },
         {
           "years": "1996–2006",
-          "role": "1st Special Commando Regiment, Lubliniec (now Special Forces Group / JWK): platoon leader up to unit chief of staff; deployed to Iraq 2003"
+          "start": "1996",
+          "end": "2006",
+          "role": "1st Special Commando Regiment, Lubliniec (now the Special Forces Group, JWK): platoon leader up to unit chief of staff",
+          "kind": "command"
+        },
+        {
+          "years": "2003",
+          "start": "2003",
+          "role": "Deployed to Iraq with the 1st Special Commando Regiment",
+          "kind": "overseas"
         },
         {
           "years": "2006–2012",
-          "role": "Special Operations Forces Command / General Staff special-operations staff: planning and oversight of special operations"
+          "start": "2006",
+          "end": "2012",
+          "role": "Special Operations Forces Command and General Staff special-operations staff: planning and oversight of special operations",
+          "kind": "staff"
         },
         {
           "years": "2012–2016",
-          "role": "Commander, Special Forces Group (Jednostka Wojskowa Komandosów), Lubliniec"
+          "start": "2012",
+          "end": "2016",
+          "role": "Commander, Special Forces Group (Jednostka Wojskowa Komandosów), Lubliniec",
+          "kind": "command"
         },
         {
           "years": "2016–2023",
-          "role": "Commander, Territorial Defence Forces (first commander; brig. gen. 2016, maj. gen. 2018, lt. gen. 2021)"
+          "start": "2016",
+          "end": "2023-02",
+          "role": "Commander, Territorial Defence Forces (WOT), its first commander",
+          "kind": "command"
         },
         {
-          "years": "Feb–Oct 2023",
-          "role": "General Commander of the Polish Armed Forces"
+          "years": "2023",
+          "start": "2023-02",
+          "end": "2023-10",
+          "rank": "Lieutenant General",
+          "role": "General Commander of the Polish Armed Forces (February to October 2023)",
+          "kind": "command"
         },
         {
           "years": "2023–present",
-          "role": "Chief of the General Staff (from 10 Oct 2023; general from 9 Nov 2023; second term from 10 Oct 2026)"
+          "start": "2023-10",
+          "rank": "General",
+          "role": "Chief of the General Staff (from 10 Oct 2023; second three-year term from 10 Oct 2026)",
+          "kind": "command"
         }
       ],
       "careerSourceIds": [
@@ -2349,7 +2441,9 @@
         "s49",
         "s65",
         "s59",
-        "s46"
+        "s46",
+        "s47",
+        "s66"
       ],
       "education": [
         {
@@ -2544,7 +2638,52 @@
       ],
       "note": "Second term from Oct 2026",
       "role_short": "Chief of the General Staff",
-      "photo": "kdl-kukula"
+      "photo": "kdl-kukula",
+      "promotions": [
+        {
+          "rank": "Brigadier General",
+          "date": "2016"
+        },
+        {
+          "rank": "Major General",
+          "date": "2018"
+        },
+        {
+          "rank": "Lieutenant General",
+          "date": "2021"
+        },
+        {
+          "rank": "General",
+          "date": "2023-11"
+        }
+      ],
+      "gifts": [
+        {
+          "idea": "A copy of F. Spencer Chapman's 'The Jungle Is Neutral', the classic memoir of guerrilla warfare behind Japanese lines in wartime Malaya",
+          "text": "He names the history of unconventional warfare as an interest; a classic from Singapore's own region links his commando background to Southeast Asian history.",
+          "confidence": "assessed",
+          "sourceIds": [
+            "s48"
+          ]
+        },
+        {
+          "idea": "A photography book on Singapore by a Singapore photographer, or a framed print by an SAF photographer",
+          "text": "Photography is one of his stated interests, and a book of images is personal, light and of token value.",
+          "confidence": "assessed",
+          "sourceIds": [
+            "s48"
+          ]
+        },
+        {
+          "idea": "A framed SAF Commando Formation crest",
+          "text": "A career commando who led the JWK and served in Iraq; a commando-to-commando memento suits SOF-to-SOF exchanges.",
+          "confidence": "assessed",
+          "sourceIds": [
+            "s48",
+            "s65"
+          ]
+        }
+      ]
     },
     {
       "name": "Lt Gen Marek Sokołowski",
@@ -2565,16 +2704,19 @@
       },
       "career": [
         {
-          "years": "2023",
-          "role": "Promoted to generał broni (lieutenant general), 14 Aug 2023"
-        },
-        {
           "years": "2023–2024",
-          "role": "Acting General Commander of the Armed Forces (from Oct 2023)"
+          "start": "2023-10",
+          "end": "2024-05",
+          "rank": "Lieutenant General",
+          "role": "Acting General Commander of the Branches of the Armed Forces (designated by the Minister of National Defence)",
+          "kind": "command"
         },
         {
           "years": "2024–present",
-          "role": "General Commander of the Armed Forces (appointed by the President, 3 May 2024)"
+          "start": "2024-05",
+          "rank": "Lieutenant General",
+          "role": "General Commander of the Branches of the Armed Forces (appointed by the President, 3 May 2024)",
+          "kind": "command"
         }
       ],
       "careerSourceIds": [
@@ -2690,7 +2832,33 @@
       ],
       "note": "Verify still in post",
       "role_short": "General Commander",
-      "photo": "kdl-sokolowski"
+      "photo": "kdl-sokolowski",
+      "promotions": [
+        {
+          "rank": "Lieutenant General",
+          "date": "2023-08"
+        }
+      ],
+      "gifts": [
+        {
+          "idea": "A desk model of the Singapore Army's Hunter armoured fighting vehicle",
+          "text": "He has pushed brigade-level digitisation (BMS Legion) and spoken of an 'armoured leap' for the Polish Army; a model of the Singapore Army's own digitised vehicle opens a like-for-like conversation.",
+          "confidence": "assessed",
+          "sourceIds": [
+            "s88",
+            "s94"
+          ]
+        },
+        {
+          "idea": "A Peranakan-tile plaque with the Singapore Army crest, presented to the General Command",
+          "text": "A token institutional memento suits a commander with whom the SAF has no recorded engagement yet; give it to the command, not the person.",
+          "confidence": "assessed",
+          "sourceIds": [
+            "s93",
+            "s100"
+          ]
+        }
+      ]
     },
     {
       "name": "Maj Gen Ireneusz Nowak",
@@ -2711,23 +2879,27 @@
       },
       "career": [
         {
-          "years": "—",
-          "role": "Polish Air Force F-16 fighter pilot (>3,500 h on military jets, >2,500 h on F-16)"
-        },
-        {
           "years": "2025–2026",
-          "role": "Deputy General Commander of the Armed Forces (from 20 Oct 2025)"
+          "start": "2025-10",
+          "end": "2026-06",
+          "role": "Deputy General Commander of the Armed Forces (from 20 Oct 2025); a career F-16 pilot with more than 3,500 hours on military jets, over 2,500 of them on the F-16",
+          "kind": "staff"
         },
         {
           "years": "2026–present",
-          "role": "Operational Commander of the Armed Forces (from 2 Jun 2026)"
+          "start": "2026-06",
+          "rank": "Major General",
+          "role": "Operational Commander of the Branches of the Armed Forces (appointed by the President from 2 Jun 2026), succeeding Gen. Maciej Klisz",
+          "kind": "command"
         }
       ],
       "careerSourceIds": [
         "s101",
         "s106",
         "s105",
-        "s107"
+        "s107",
+        "s102",
+        "s103"
       ],
       "education": [
         {
@@ -2810,7 +2982,27 @@
       ],
       "note": "New in post, Jun 2026",
       "role_short": "Operational Commander",
-      "photo": "kdl-nowak"
+      "photo": "kdl-nowak",
+      "gifts": [
+        {
+          "idea": "A desk model of an RSAF F-16, signed by the Chief of RSAF",
+          "text": "He built his career in the F-16 cockpit (more than 2,500 F-16 hours); an aviator-to-aviator gift suits F-16 training and sustainment exchanges.",
+          "confidence": "assessed",
+          "sourceIds": [
+            "s106",
+            "s105"
+          ]
+        },
+        {
+          "idea": "A framed SAF crest plaque with a congratulatory letter from the CDF on his appointment",
+          "text": "He took up the operational command in June 2026; an early, institutional welcome is a low-cost opener.",
+          "confidence": "assessed",
+          "sourceIds": [
+            "s101",
+            "s102"
+          ]
+        }
+      ]
     },
     {
       "name": "Maj Gen Krzysztof Stańczyk",
@@ -2830,11 +3022,18 @@
       "career": [
         {
           "years": "2023–2024",
-          "role": "Acting Commander, Territorial Defence Forces (as colonel, from Oct 2023)"
+          "start": "2023-10",
+          "end": "2024-05",
+          "rank": "Colonel",
+          "role": "Acting Commander, Territorial Defence Forces (WOT)",
+          "kind": "command"
         },
         {
           "years": "2024–present",
-          "role": "Commander, Territorial Defence Forces (appointed 3 May 2024 as brigadier general; now major general, promotion date not found)"
+          "start": "2024-05",
+          "rank": "Brigadier General",
+          "role": "Commander, Territorial Defence Forces (appointed 3 May 2024 as brigadier general, the formation's third commander; now reported as major general)",
+          "kind": "command"
         }
       ],
       "careerSourceIds": [
@@ -2944,7 +3143,27 @@
         }
       ],
       "role_short": "Territorial Defence Forces",
-      "photo": "kdl-stanczyk"
+      "photo": "kdl-stanczyk",
+      "gifts": [
+        {
+          "idea": "A book on Singapore's National Service and Total Defence",
+          "text": "He leads Poland's part-time citizen-soldier force, the closest Polish parallel to Singapore's NSmen and Total Defence; a book opens a practical exchange on reservist training and community roles.",
+          "confidence": "assessed",
+          "sourceIds": [
+            "s111",
+            "s112"
+          ]
+        },
+        {
+          "idea": "A recent RSIS publication on homeland security or total defence, inscribed by the Chief of Army",
+          "text": "He holds a doctorate in security sciences, so a serious, low-value publication suits him better than a plate.",
+          "confidence": "assessed",
+          "sourceIds": [
+            "s110",
+            "s115"
+          ]
+        }
+      ]
     },
     {
       "name": "Bartosz Grodecki",
@@ -2964,15 +3183,16 @@
       "career": [
         {
           "years": "2020–2023",
-          "role": "Deputy Minister of Interior and Administration (migration and border policy)"
-        },
-        {
-          "years": "before 2026",
-          "role": "Adviser to the management board, RADMOR S.A. (WB Group), Gdynia"
+          "start": "2020",
+          "end": "2023",
+          "role": "Deputy Minister of Interior and Administration (migration and border policy)",
+          "kind": "political"
         },
         {
           "years": "2026–present",
-          "role": "Head of the National Security Bureau (BBN), from 8 May 2026"
+          "start": "2026-05",
+          "role": "Head of the National Security Bureau (BBN), Chancellery of the President (from 8 May 2026), succeeding Sławomir Cenckiewicz",
+          "kind": "political"
         }
       ],
       "careerSourceIds": [
@@ -3055,7 +3275,27 @@
         }
       ],
       "role_short": "National Security Bureau",
-      "photo": "kdl-grodecki"
+      "photo": "kdl-grodecki",
+      "gifts": [
+        {
+          "idea": "A recent RSIS book on hybrid threats and border security in Southeast Asia",
+          "text": "He ran migration and border policy as deputy interior minister and now advises the President on security; Southeast Asian experience of hybrid border pressure is a useful exchange.",
+          "confidence": "assessed",
+          "sourceIds": [
+            "s121",
+            "s118"
+          ]
+        },
+        {
+          "idea": "A Peranakan-tile paperweight presented to the BBN as an office memento",
+          "text": "A courtesy call on the BBN keeps the Presidential Palace engaged; a small institutional gift marks it without any personal favour.",
+          "confidence": "assessed",
+          "sourceIds": [
+            "s102",
+            "s46"
+          ]
+        }
+      ]
     }
   ],
   "outlets": [
@@ -5690,5 +5930,20 @@
   "name_local": "Polska",
   "lang": "pl",
   "region": "Europe",
-  "sub_region": "Central Europe"
+  "sub_region": "Central Europe",
+  "gift_protocol": {
+    "text": "Under Article 228 of Poland's Criminal Code, a person performing a public function who accepts a material or personal benefit in connection with that function commits bribery, so any gift must be plainly an official courtesy of token value. Senior office-holders covered by the 1997 Act restricting business activity by persons performing public functions must also disclose gifts in a register of benefits (rejestr korzyści). Hand gifts over openly, ministry to ministry or command to command, and avoid anything of resale value or that could look like a personal favour. Customs: gifts are usually opened on receipt, and flowers, if given, come in odd numbers (even numbers are for funerals).",
+    "confidence": "claimed",
+    "sourceIds": [
+      "s215",
+      "s216",
+      "s217"
+    ]
+  },
+  "review": [
+    {
+      "part": "leaders",
+      "text": "The gift rules cite the Criminal Code and the 1997 Act on the Sejm legal database and a Cultural Atlas etiquette page that IREO could not open in this pass. Check the links, and whether the gift register covers ministers and generals, before the gift ideas are used."
+    }
+  ]
 }

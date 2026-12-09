@@ -16,6 +16,10 @@ country card. In December 2026 the owner asked for every ASEAN member except Sin
 Indonesia, Laos, Malaysia, Myanmar, the Philippines, Thailand, Timor-Leste, Viet Nam), released in waves. Singapore has
 no brief of its own: it is the SAF's side of every brief. Myanmar's engagement sections are flagged for officer
 review because ASEAN limits the junta to non-political representation.
+Also in December 2026 the owner asked for each leader's **career progression** (dated posts and the rank ladder, which
+the daily refresh watches for promotions and new appointments) and **personalised gift ideas** built on publicly
+reported interests and ties, shown with each country's gift rules. Gift ideas are IREO suggestions for an officer to
+check; Myanmar's leaders get none.
 
 **Home page (October 2026, owner's decision):** the app opens on a whole-world dot map with five region tiles and
 Pulse (each brief's short signal headlines by month). Region → country cards → the full brief. The map shows the

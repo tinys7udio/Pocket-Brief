@@ -12,7 +12,7 @@
       "flag": "img/sym-flag-brn.svg",
       "status": "draft",
       "last_refresh": "2026-12-10",
-      "sources": 173,
+      "sources": 185,
       "coverage": 9,
       "engagement": {
         "level": 6,
@@ -160,7 +160,7 @@
       "flag": "img/sym-flag-idn.svg",
       "status": "draft",
       "last_refresh": "2026-12-10",
-      "sources": 234,
+      "sources": 276,
       "coverage": 9,
       "engagement": {
         "level": 6,
@@ -315,7 +315,7 @@
       "flag": "img/sym-flag-jpn.svg",
       "status": "draft",
       "last_refresh": "2026-12-10",
-      "sources": 480,
+      "sources": 483,
       "coverage": 9,
       "engagement": {
         "level": 6,
@@ -482,7 +482,7 @@
       "flag": "img/sym-flag-khm.svg",
       "status": "draft",
       "last_refresh": "2026-12-10",
-      "sources": 233,
+      "sources": 240,
       "coverage": 9,
       "engagement": {
         "level": 3,
@@ -634,7 +634,7 @@
       "flag": "img/sym-flag-lao.svg",
       "status": "draft",
       "last_refresh": "2026-12-10",
-      "sources": 191,
+      "sources": 192,
       "coverage": 9,
       "engagement": {
         "level": 1,
@@ -774,7 +774,7 @@
       "flag": "img/sym-flag-mmr.svg",
       "status": "draft",
       "last_refresh": "2026-12-10",
-      "sources": 217,
+      "sources": 233,
       "coverage": 9,
       "engagement": {
         "level": 1,
@@ -1225,7 +1225,7 @@
       "flag": "img/sym-flag-pol.svg",
       "status": "draft",
       "last_refresh": "2026-12-10",
-      "sources": 214,
+      "sources": 217,
       "coverage": 9,
       "engagement": {
         "level": 1,
@@ -1385,7 +1385,7 @@
       "flag": "img/sym-flag-tha.svg",
       "status": "draft",
       "last_refresh": "2026-12-10",
-      "sources": 196,
+      "sources": 210,
       "coverage": 9,
       "engagement": {
         "level": 6,
@@ -1676,7 +1676,7 @@
       "flag": "img/sym-flag-vnm.svg",
       "status": "draft",
       "last_refresh": "2026-12-10",
-      "sources": 215,
+      "sources": 244,
       "coverage": 9,
       "engagement": {
         "level": 6,

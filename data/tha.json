@@ -1558,6 +1558,116 @@
       "tier": "think-tank",
       "publisher": "East Asia Forum",
       "date": "2025-12-21"
+    },
+    {
+      "id": "s197",
+      "title": "Royal command appoints 762 military officers",
+      "url": "https://bangkokpost.com/thailand/general/2639189/royal-command-appoints-762-military-officers",
+      "tier": "press",
+      "publisher": "Bangkok Post",
+      "date": "2023-08"
+    },
+    {
+      "id": "s198",
+      "title": "พล.ท.อดุลย์ บุญธรรมเจริญ แม่ทัพภาคที่ 2 (Lt Gen Adul Boonthamcharoen, Second Army Area commander)",
+      "url": "https://www.thaipost.net/hi-light/603294/",
+      "tier": "press",
+      "publisher": "Thai Post",
+      "date": "2024"
+    },
+    {
+      "id": "s199",
+      "title": "King endorses Anutin's cabinet appointments",
+      "url": "https://www.nationthailand.com/news/politics/40055623",
+      "tier": "press",
+      "publisher": "The Nation (Thailand)",
+      "date": "2025-09-19"
+    },
+    {
+      "id": "s200",
+      "title": "Buri Ram connection shapes cabinet's defense portfolio",
+      "url": "https://www.thaipbsworld.com/analysis/buri-ram-connection-shapes-cabinet%E2%80%99s-defense-portfolio",
+      "tier": "press",
+      "publisher": "Thai PBS World",
+      "date": "2026-03"
+    },
+    {
+      "id": "s201",
+      "title": "Thailand Gets New Permanent Secretary For Defence, Navy and Air Force Chiefs",
+      "url": "https://adj.com.my/?p=9537",
+      "tier": "press",
+      "publisher": "Asian Defence Journal",
+      "date": "2022"
+    },
+    {
+      "id": "s202",
+      "title": "ISEAS Perspective 2024/82: Military Appointments as Guardian Tactic against Civilian Control: Comprehending Thailand's 2024 Military Reshuffles (Paul Chambers)",
+      "url": "https://www.iseas.edu.sg/articles-commentaries/iseas-perspective/2024-82-military-appointments-as-guardian-tactic-against-civilian-control-comprehending-thailands-2024-military-reshuffles-by-paul-chambers/",
+      "tier": "think-tank",
+      "publisher": "ISEAS-Yusof Ishak Institute",
+      "date": "2024-10-11"
+    },
+    {
+      "id": "s203",
+      "title": "Change in Thai Military Leadership",
+      "url": "https://adj.com.my/?p=14186",
+      "tier": "press",
+      "publisher": "Asian Defence Journal",
+      "date": "2024-09"
+    },
+    {
+      "id": "s204",
+      "title": "'บิ๊กปู' แม่ทัพภาค 1 คนใหม่ น้อมรับด้วยสำนึกในพระมหากรุณาธิคุณ ลั่นเทิดทูนสถาบันกษัตริย์ไว้ด้วยชีวิต (Lt Gen Pana takes over the First Army Area)",
+      "url": "https://www.thaipost.net/general-news/233241/",
+      "tier": "press",
+      "publisher": "Thai Post",
+      "date": "2022-09-30"
+    },
+    {
+      "id": "s205",
+      "title": "Latest Thai Military Leadership Announced",
+      "url": "https://adj.com.my/?p=16090",
+      "tier": "press",
+      "publisher": "Asian Defence Journal",
+      "date": "2025-09"
+    },
+    {
+      "id": "s206",
+      "title": "Thailand's 2025 military reshuffle: key appointments in the Army, Navy and Air Force from 1 October 2025",
+      "url": "https://aeromorning.com/en/?p=29894",
+      "tier": "press",
+      "publisher": "Aeromorning",
+      "date": "2025"
+    },
+    {
+      "id": "s207",
+      "title": "Thailand Reissues Regulation on Gifts to State Officials",
+      "url": "https://www.tilleke.com/insights/thailand-reissues-regulation-on-gifts-to-state-officials/",
+      "tier": "reference",
+      "publisher": "Tilleke & Gibbins",
+      "date": "2023"
+    },
+    {
+      "id": "s208",
+      "title": "NACC faces further flak over gift limit",
+      "url": "https://www.bangkokpost.com/thailand/general/1391474/nacc-faces-further-flak-over-gift-limit",
+      "tier": "press",
+      "publisher": "Bangkok Post",
+      "date": "2018"
+    },
+    {
+      "id": "s209",
+      "title": "Thai Culture: Etiquette",
+      "url": "https://culturalatlas.sbs.com.au/thai-culture/thai-culture-etiquette",
+      "tier": "reference",
+      "publisher": "Cultural Atlas (SBS)"
+    },
+    {
+      "id": "s210",
+      "title": "The etiquette of gift giving in Thailand",
+      "url": "https://thethaiger.com/news/national/the-etiquette-of-gift-giving-in-thailand",
+      "tier": "press",
+      "publisher": "The Thaiger"
     }
   ],
   "snapshot": {
@@ -2400,29 +2510,41 @@
       },
       "career": [
         {
-          "years": "earlier career",
-          "role": "Armed Forces Academies Preparatory School (Class 26) and Chulachomklao Royal Military Academy (Class 37); army officer"
+          "years": "2018–2019",
+          "start": "2018",
+          "end": "2019",
+          "role": "Student, National Defence College (Class 61), in the same course as Anutin Charnvirakul",
+          "kind": "education"
         },
         {
-          "years": "earlier career",
-          "role": "Career mostly in the lower north-east (Isan) on the Cambodian border, known as the 'Warrior of Lower Isan'"
+          "years": "2023–2024",
+          "start": "2023-10",
+          "end": "2024",
+          "rank": "Lieutenant General",
+          "role": "Commander, Second Army Area (the north-east, including the Cambodian border); promoted from deputy commander of the same army area",
+          "kind": "command"
         },
         {
-          "years": "earlier career",
-          "role": "Commander, Second Army Area"
+          "years": "2025–2026",
+          "start": "2025-09",
+          "end": "2026-03",
+          "role": "Deputy Minister of Defence, first Anutin cabinet (appointed after retiring from the army)",
+          "kind": "political"
         },
         {
-          "years": "before March 2026",
-          "role": "Deputy Minister of Defence, first Anutin cabinet"
-        },
-        {
-          "years": "2026-",
-          "role": "Minister of Defence, second Anutin cabinet (formally took office 24 April 2026)"
+          "years": "2026–present",
+          "start": "2026-03",
+          "role": "Minister of Defence, second Anutin cabinet (royal command of 30–31 March 2026, formally took office 24 April 2026); the first lieutenant general to hold the post",
+          "kind": "political"
         }
       ],
       "careerSourceIds": [
+        "s200",
         "s36",
         "s95",
+        "s197",
+        "s198",
+        "s199",
         "s96"
       ],
       "education": [
@@ -2560,7 +2682,37 @@
         }
       ],
       "note": "MINDEF Singapore spells his name Adul Boonthumjaroen. Lists differ on whether the royal command was dated 30 or 31 March 2026; he formally took office on 24 April 2026.",
-      "photo": "kdl-tha-boonthamcharoen"
+      "photo": "kdl-tha-boonthamcharoen",
+      "gifts": [
+        {
+          "idea": "A framed photograph from his May 2026 introductory visit to Singapore, mounted with the MINDEF crest and signed by the Minister for Defence",
+          "text": "He met Minister Chan in Bangkok in April and in Singapore in May 2026, when both sides spoke of widening defence-industry cooperation; a keepsake of that visit marks the personal rapport rather than any one deal.",
+          "confidence": "assessed",
+          "sourceIds": [
+            "s101",
+            "s102",
+            "s4"
+          ]
+        },
+        {
+          "idea": "A commemorative book on Singapore's National Service, inscribed by Singapore's defence leadership",
+          "text": "As minister he has vowed to punish the abuse of conscripts and the skimming of their pay, and Thailand is moving towards volunteers; Singapore's experience of running National Service fits that stated priority.",
+          "confidence": "assessed",
+          "sourceIds": [
+            "s100",
+            "s15"
+          ]
+        },
+        {
+          "idea": "A Peranakan-tile coaster set (not a clock or blade) in a box with the SAF crest",
+          "text": "A low-value Singapore heritage craft piece suits a minister newly in office and stays within Thailand's THB 3,000 customary-gift limit.",
+          "confidence": "assessed",
+          "sourceIds": [
+            "s207",
+            "s101"
+          ]
+        }
+      ]
     },
     {
       "name": "Ukris Boontanondha",
@@ -2581,24 +2733,43 @@
       },
       "career": [
         {
-          "years": "earlier career",
-          "role": "Armed Forces Academies Preparatory School, Class 24; army officer"
+          "years": "2022–2023",
+          "start": "2022-10",
+          "end": "2023",
+          "rank": "Lieutenant General",
+          "role": "Army Chief of Staff, Royal Thai Army",
+          "kind": "staff"
         },
         {
-          "years": "earlier career",
-          "role": "Director of Army Operations, Royal Thai Army"
+          "years": "2023–2024",
+          "start": "2023-10",
+          "end": "2024",
+          "rank": "General",
+          "role": "Assistant Commander-in-Chief, Royal Thai Army (put forward by the Pheu Thai government for army chief in 2024, without success)",
+          "kind": "staff"
         },
         {
-          "years": "earlier career",
-          "role": "Army Chief of Staff"
+          "years": "2024–2025",
+          "start": "2024-10",
+          "end": "2025",
+          "rank": "General",
+          "role": "Deputy Chief of Defence Forces, Royal Thai Armed Forces Headquarters",
+          "kind": "staff"
         },
         {
-          "years": "2025-",
-          "role": "Chief of Defence Forces (from 1 October 2025)"
+          "years": "2025–present",
+          "start": "2025-10",
+          "rank": "General",
+          "role": "Chief of Defence Forces, Royal Thai Armed Forces (succeeded Gen Songwit Noonpakdee on 1 October 2025)",
+          "kind": "command"
         }
       ],
       "careerSourceIds": [
+        "s201",
+        "s197",
+        "s202",
         "s104",
+        "s203",
         "s38"
       ],
       "education": [
@@ -2728,7 +2899,36 @@
         }
       ],
       "note": "Also spelt Ukrit. Some Thai sources spell his given name อุกฤษฏ์.",
-      "photo": "kdl-tha-boontanondha"
+      "photo": "kdl-tha-boontanondha",
+      "gifts": [
+        {
+          "idea": "A framed photograph of the 29 May 2026 signing that renewed the MOU on SAF participation in Cobra Gold, signed by CDF VADM Aaron Beng",
+          "text": "He renewed the Cobra Gold MOU with the CDF himself; it is the anchor document for SAF training in Thailand and a shared achievement.",
+          "confidence": "assessed",
+          "sourceIds": [
+            "s101",
+            "s26"
+          ]
+        },
+        {
+          "idea": "An RSAF and RSN crest pair (pewter or enamel) recalling his January 2026 visits to Paya Lebar Air Base and Changi Naval Base",
+          "text": "He saw both bases on his introductory visit in January 2026, and as an army officer now commanding all three services he is building a joint command; a tri-service token speaks to that.",
+          "confidence": "assessed",
+          "sourceIds": [
+            "s107",
+            "s4"
+          ]
+        },
+        {
+          "idea": "A signed SAF history volume on how the SAF built its joint staff and C4 structures",
+          "text": "He is standing up the RTARF Joint Capabilities Command and briefed Singapore's defence minister on it in April 2026, so a book on the SAF's own joint journey fits his stated priority.",
+          "confidence": "assessed",
+          "sourceIds": [
+            "s4",
+            "s34"
+          ]
+        }
+      ]
     },
     {
       "name": "Pana Klaeoplodtuk",
@@ -2749,37 +2949,35 @@
       },
       "career": [
         {
-          "years": "earlier career",
-          "role": "Armed Forces Academies Preparatory School (Class 26) and Chulachomklao Royal Military Academy (Class 37)"
+          "years": "2022–2023",
+          "start": "2022-10",
+          "end": "2023",
+          "rank": "Lieutenant General",
+          "role": "Commander, First Army Area (took over from Gen Suksan Nongbualang on 30 September 2022)",
+          "kind": "command"
         },
         {
-          "years": "earlier career",
-          "role": "Instructor, Chulachomklao Royal Military Academy"
+          "years": "2023–2024",
+          "start": "2023-10",
+          "end": "2024",
+          "rank": "General",
+          "role": "Army Chief of Staff, Royal Thai Army",
+          "kind": "staff"
         },
         {
-          "years": "earlier career",
-          "role": "Commander, 1st Battalion, 31st Infantry Regiment, King's Guard"
-        },
-        {
-          "years": "earlier career",
-          "role": "Commander, 11th Infantry Division"
-        },
-        {
-          "years": "earlier career",
-          "role": "Commander, First Army Area"
-        },
-        {
-          "years": "earlier career",
-          "role": "Army Chief of Staff"
-        },
-        {
-          "years": "2024-",
-          "role": "Commander-in-Chief, Royal Thai Army (from 1 October 2024)"
+          "years": "2024–present",
+          "start": "2024-10",
+          "rank": "General",
+          "role": "Commander-in-Chief, Royal Thai Army (the 44th), due to retire on 30 September 2027",
+          "kind": "command"
         }
       ],
       "careerSourceIds": [
+        "s204",
+        "s197",
+        "s40",
         "s108",
-        "s40"
+        "s202"
       ],
       "education": [
         {
@@ -2892,7 +3090,35 @@
         }
       ],
       "note": "MINDEF Singapore spells his name Pana Claewplodtook. Other spellings: Klaewplodtook.",
-      "photo": "kdl-tha-klaeoplodtuk"
+      "photo": "kdl-tha-klaeoplodtuk",
+      "gifts": [
+        {
+          "idea": "A framed photograph from the opening of Exercise Kocha Singa 2026 at Khao Kamphaeng, which he co-officiated with Singapore's Chief of Army",
+          "text": "He co-officiated the exercise with the Chief of Army in November 2026; a photo of that shared moment celebrates the army-to-army tie he leads.",
+          "confidence": "assessed",
+          "sourceIds": [
+            "s28"
+          ]
+        },
+        {
+          "idea": "A SAFTI City commemorative plaque or print with the Singapore Army crest",
+          "text": "On his April 2025 introductory visit he chose to be briefed at SAFTI City on the SAF's urban training and simulation; a keepsake of the site matches that interest.",
+          "confidence": "assessed",
+          "sourceIds": [
+            "s112"
+          ]
+        },
+        {
+          "idea": "A signed copy of a Singapore Army history from the Chief of Army",
+          "text": "He rose through King's Guard battalion, division and army-area command; a book from his counterpart honours that professional path and stays within Thailand's customary-gift limit.",
+          "confidence": "assessed",
+          "sourceIds": [
+            "s108",
+            "s47",
+            "s207"
+          ]
+        }
+      ]
     },
     {
       "name": "Nares Wongtrakul",
@@ -2914,19 +3140,23 @@
       },
       "career": [
         {
-          "years": "earlier career",
-          "role": "Armed Forces Academies Preparatory School (Class 26) and Royal Thai Naval Academy (Class 83)"
+          "years": "2025–2026",
+          "start": "2025-10",
+          "end": "2026",
+          "rank": "Admiral",
+          "role": "Assistant Commander-in-Chief, Royal Thai Navy; head of the S26T submarine project (inspected its construction in China, December 2025)",
+          "kind": "staff"
         },
         {
-          "years": "2025-2026",
-          "role": "Assistant Commander-in-Chief, Royal Thai Navy; head of the submarine project"
-        },
-        {
-          "years": "2026-",
-          "role": "Commander-in-Chief, Royal Thai Navy (from 1 October 2026)"
+          "years": "2026–present",
+          "start": "2026-10",
+          "rank": "Admiral",
+          "role": "Commander-in-Chief, Royal Thai Navy (took over from Adm Pairote Fuangchan on 30 September 2026), due to retire in 2028",
+          "kind": "command"
         }
       ],
       "careerSourceIds": [
+        "s206",
         "s89",
         "s37",
         "s48",
@@ -3036,7 +3266,26 @@
         }
       ],
       "note": "No freely licensed portrait found.",
-      "photo": null
+      "photo": null,
+      "gifts": [
+        {
+          "idea": "A scale model of an RSN Invincible-class submarine in RSN markings",
+          "text": "He headed the navy's S26T submarine project and inspected its construction in China, and he says he will press on with it as navy chief; a submarine model speaks to the programme he owns.",
+          "confidence": "assessed",
+          "sourceIds": [
+            "s89",
+            "s49"
+          ]
+        },
+        {
+          "idea": "A framed RSN-RTN Strategic Interactions Programme photograph with the RSN crest",
+          "text": "The programme began under his predecessor; marking it early signals continuity and invites him to keep it going.",
+          "confidence": "assessed",
+          "sourceIds": [
+            "s118"
+          ]
+        }
+      ]
     },
     {
       "name": "Sakesan Kantha",
@@ -3058,19 +3307,23 @@
       },
       "career": [
         {
-          "years": "earlier career",
-          "role": "Armed Forces Academies Preparatory School, Class 26; RTAF officer"
+          "years": "2024–2025",
+          "start": "2024-10",
+          "end": "2025",
+          "rank": "Air Chief Marshal",
+          "role": "Assistant Commander-in-Chief, Royal Thai Air Force",
+          "kind": "staff"
         },
         {
-          "years": "until September 2025",
-          "role": "Deputy Commander-in-Chief, RTAF"
-        },
-        {
-          "years": "2025-",
-          "role": "Commander-in-Chief, RTAF (from 1 October 2025)"
+          "years": "2025–present",
+          "start": "2025-10",
+          "rank": "Air Chief Marshal",
+          "role": "Commander-in-Chief, Royal Thai Air Force (took over from ACM Punpakdee Pattanakul, effective 1 October 2025)",
+          "kind": "command"
         }
       ],
       "careerSourceIds": [
+        "s203",
         "s53",
         "s119",
         "s120"
@@ -3203,7 +3456,35 @@
         }
       ],
       "note": "Also romanised Seksan Khantha. His earlier career was not found in open sources.",
-      "photo": "kdl-tha-kantha"
+      "photo": "kdl-tha-kantha",
+      "gifts": [
+        {
+          "idea": "A desk model of an RSAF Hermes 900 or Orbiter 4 UAV in RSAF markings",
+          "text": "On his June 2026 introductory visit he chose to see the RSAF's UAV Command, and he has pledged to expand the RTAF's drones.",
+          "confidence": "assessed",
+          "sourceIds": [
+            "s122",
+            "s121"
+          ]
+        },
+        {
+          "idea": "A framed Exercise Cope Tiger 2026 photograph with the RSAF crest",
+          "text": "He co-officiated Cope Tiger 2026 at Korat; the exercise depends on RTAF airspace and bases and is the air forces' shared showcase.",
+          "confidence": "assessed",
+          "sourceIds": [
+            "s27"
+          ]
+        },
+        {
+          "idea": "An RSAF-crested plaque inscribed for the RTAF's 90th anniversary",
+          "text": "He is leading the RTAF's 90th-anniversary events and its restructuring; marking the anniversary shows respect for his service at a milestone.",
+          "confidence": "assessed",
+          "sourceIds": [
+            "s123",
+            "s54"
+          ]
+        }
+      ]
     },
     {
       "name": "Sarun Petcharanon",
@@ -3225,22 +3506,26 @@
       },
       "career": [
         {
-          "years": "earlier career",
-          "role": "Armed Forces Academies Preparatory School, Class 26; army officer"
+          "years": "2025–2026",
+          "start": "2025-10",
+          "end": "2026",
+          "rank": "General",
+          "role": "Deputy Permanent Secretary for Defence",
+          "kind": "staff"
         },
         {
-          "years": "earlier career",
-          "role": "Deputy Permanent Secretary for Defence"
-        },
-        {
-          "years": "2026-",
-          "role": "Permanent Secretary for Defence (from 1 October 2026)"
+          "years": "2026–present",
+          "start": "2026-10",
+          "rank": "General",
+          "role": "Permanent Secretary for Defence (named in the reshuffle gazetted on 11 September 2026, succeeding Gen Tharapong Malakam)",
+          "kind": "staff"
         }
       ],
       "careerSourceIds": [
+        "s205",
         "s37",
-        "s125",
-        "s124"
+        "s124",
+        "s125"
       ],
       "education": [
         {
@@ -3312,7 +3597,27 @@
         }
       ],
       "note": "Open-source detail on his career is thin; officer review should confirm his previous posts.",
-      "photo": null
+      "photo": null,
+      "gifts": [
+        {
+          "idea": "A Singapore defence-technology book (for example a DSTA history) signed by Singapore's Permanent Secretary (Defence)",
+          "text": "Both governments want defence-industry and supply-chain cooperation, and the Permanent Secretary is the natural counterpart for that agenda.",
+          "confidence": "assessed",
+          "sourceIds": [
+            "s101",
+            "s4"
+          ]
+        },
+        {
+          "idea": "A Peranakan-tile paperweight with the MINDEF crest",
+          "text": "A modest Singapore heritage piece to mark his first call as Permanent Secretary from 1 October 2026, well within Thailand's THB 3,000 customary-gift limit.",
+          "confidence": "assessed",
+          "sourceIds": [
+            "s37",
+            "s207"
+          ]
+        }
+      ]
     }
   ],
   "outlets": [
@@ -6128,6 +6433,16 @@
           "s99"
         ]
       }
+    ]
+  },
+  "gift_protocol": {
+    "text": "Thai state officials, military officers included, may accept a gift on a customary occasion only up to THB 3,000 per giver per occasion, under the NACC's rules made under the Organic Act on Anti-Corruption 2018 and the Prime Minister's Office regulation on gifts in force since 13 January 2023. A gift from abroad worth more than that, or not stated to be personal, must be reported to the head of the officer's agency, who decides whether it may be kept. By custom, gifts are given and received with the right hand or both hands, black wrapping is avoided because it signals mourning, and knives or other sharp objects are best avoided.",
+    "confidence": "claimed",
+    "sourceIds": [
+      "s207",
+      "s208",
+      "s209",
+      "s210"
     ]
   }
 }

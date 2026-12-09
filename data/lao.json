@@ -1564,6 +1564,13 @@
       "tier": "think-tank",
       "publisher": "AidData, William & Mary",
       "date": "2026"
+    },
+    {
+      "id": "s192",
+      "title": "Thongloun Sisoulith",
+      "url": "https://en.wikipedia.org/wiki/Thongloun_Sisoulith",
+      "tier": "reference",
+      "publisher": "Wikipedia"
     }
   ],
   "snapshot": {
@@ -2319,23 +2326,35 @@
       "career": [
         {
           "years": "2017",
-          "role": "Deputy Chief of the General Staff, Lao People's Army (major general); signed the 18th ACAMM joint declaration in Singapore"
+          "start": "2017-11",
+          "rank": "Major General",
+          "role": "Deputy Chief of the General Staff, Lao People's Army; signed the 18th ASEAN Chiefs of Army Multilateral Meeting joint declaration in Singapore (21 November 2017)",
+          "kind": "staff"
         },
         {
-          "years": "by 2022-2024",
-          "role": "Chief of the General Staff and Deputy Minister of National Defence"
+          "years": "2022–2024",
+          "start": "2022",
+          "end": "2024-11",
+          "role": "Chief of the General Staff, Lao People's Army, and Deputy Minister of National Defence (in post by June 2022)",
+          "kind": "staff"
         },
         {
-          "years": "2024-present",
-          "role": "Minister of National Defence (from the November 2024 reshuffle)"
+          "years": "2024–present",
+          "start": "2024-11",
+          "role": "Minister of National Defence (from the November 2024 reshuffle, when Gen Chansamone Chanyalath moved to the Prime Minister's Office)",
+          "kind": "political"
         },
         {
-          "years": "2026-present",
-          "role": "Member of the Politburo, 12th Central Committee of the Lao People's Revolutionary Party"
+          "years": "2026–present",
+          "start": "2026-01",
+          "role": "Member of the Politburo, 12th Central Committee of the Lao People's Revolutionary Party (12th of 13 in rank)",
+          "kind": "political"
         },
         {
-          "years": "2026-present",
-          "role": "Deputy Prime Minister, keeping the defence ministry (Lao state media)"
+          "years": "2026–present",
+          "start": "2026-03",
+          "role": "Deputy Prime Minister, keeping the defence ministry (approved by the National Assembly, per Lao state media)",
+          "kind": "political"
         }
       ],
       "careerSourceIds": [
@@ -2345,6 +2364,7 @@
         "s86",
         "s14",
         "s16",
+        "s17",
         "s87",
         "s18"
       ],
@@ -2466,7 +2486,34 @@
           ]
         }
       ],
-      "photo": "kdl-lao-khamlieng"
+      "photo": "kdl-lao-khamlieng",
+      "gifts": [
+        {
+          "idea": "A framed copy of the 2017 ASEAN Chiefs of Army joint declaration page bearing his signature, with a photograph of the signing in Singapore",
+          "text": "As a major general he signed the 18th ASEAN Chiefs of Army Multilateral Meeting declaration in Singapore in November 2017, a direct tie with the Singapore Army.",
+          "confidence": "assessed",
+          "sourceIds": [
+            "s83"
+          ]
+        },
+        {
+          "idea": "A book on Singapore's Total Defence, inscribed by the CDF",
+          "text": "He has made a 'comprehensive all-people national defence posture' his strategic task; Singapore's Total Defence is the closest regional parallel and a neutral, professional gift.",
+          "confidence": "assessed",
+          "sourceIds": [
+            "s56",
+            "s29"
+          ]
+        },
+        {
+          "idea": "A desk memento bearing the logo of Singapore's 2027 ADMM chairmanship",
+          "text": "As defence minister and Deputy Prime Minister he will attend the ADMM meetings that Singapore chairs in 2027.",
+          "confidence": "assessed",
+          "sourceIds": [
+            "s27"
+          ]
+        }
+      ]
     },
     {
       "name": "Saichay Kommasith",
@@ -2490,8 +2537,10 @@
       },
       "career": [
         {
-          "years": "2025-present",
-          "role": "Chief of the General Staff, Lao People's Army, and Deputy Minister of National Defence"
+          "years": "2025–present",
+          "start": "2025",
+          "role": "Chief of the General Staff, Lao People's Army, and Deputy Minister of National Defence (congratulated on the appointment by Viet Nam's chief of the general staff in early 2025; recorded by the Thai embassy as a major general in October 2025)",
+          "kind": "staff"
         }
       ],
       "careerSourceIds": [
@@ -2582,6 +2631,27 @@
             "s19"
           ]
         }
+      ],
+      "gifts": [
+        {
+          "idea": "A photo book of the RSAF C-130 relief flights to Attapeu after the July 2018 dam collapse",
+          "text": "The SAF flew about S$280,000 of relief supplies to Laos in 2018; his own visits to Thailand, Cambodia and Viet Nam stress border-area disaster relief, so a record of shared HADR work fits his priorities.",
+          "confidence": "assessed",
+          "sourceIds": [
+            "s7",
+            "s19",
+            "s34"
+          ]
+        },
+        {
+          "idea": "A pewter plaque with the SAF crest, presented with the CDF's invitation to visit Singapore during its 2027 ADMM chair year",
+          "text": "No contact between him and the SAF was found; Singapore's 2027 chairmanship of ASEAN defence meetings gives a natural reason for a first visit.",
+          "confidence": "assessed",
+          "sourceIds": [
+            "s27",
+            "s19"
+          ]
+        }
       ]
     },
     {
@@ -2605,12 +2675,16 @@
       },
       "career": [
         {
-          "years": "by 2025-present",
-          "role": "Director, General Department of Politics, Lao People's Army, and Deputy Minister of National Defence"
+          "years": "2025–present",
+          "start": "2025",
+          "role": "Director, General Department of Politics, Lao People's Army, and Deputy Minister of National Defence (in post by August 2025, when he made an official visit to Viet Nam)",
+          "kind": "staff"
         },
         {
-          "years": "2026-present",
-          "role": "Member of the 12th Party Central Committee (as reported in August 2026)"
+          "years": "2026–present",
+          "start": "2026",
+          "role": "Member of the 12th Central Committee of the Lao People's Revolutionary Party (as reported in August 2026)",
+          "kind": "political"
         }
       ],
       "careerSourceIds": [
@@ -2672,6 +2746,27 @@
             "s38"
           ]
         }
+      ],
+      "gifts": [
+        {
+          "idea": "A SAFTI Military Institute crest plaque, presented with an offer of places on SAF courses",
+          "text": "As head of the army's political department he shapes officer education and selection, which Viet Nam supports through political-education exchanges; SAFTI course places are a practical alternative.",
+          "confidence": "assessed",
+          "sourceIds": [
+            "s148",
+            "s37",
+            "s100"
+          ]
+        },
+        {
+          "idea": "A history of Singapore's nation-building, inscribed by the CDF",
+          "text": "His department runs political education for Lao officers; a book on how Singapore built its nation and its armed forces is a neutral gift that speaks to that work.",
+          "confidence": "assessed",
+          "sourceIds": [
+            "s37",
+            "s100"
+          ]
+        }
       ]
     },
     {
@@ -2694,17 +2789,15 @@
       },
       "career": [
         {
-          "years": "date not confirmed",
-          "role": "Commander, Air Force High Command (appointed as colonel)"
-        },
-        {
           "years": "2023",
-          "role": "Head of the Lao delegation to the 20th ASEAN Air Chiefs' Conference"
+          "start": "2023-09",
+          "role": "Head of the Lao delegation to the 20th ASEAN Air Chiefs' Conference, hosted by Myanmar",
+          "kind": "other"
         }
       ],
       "careerSourceIds": [
-        "s43",
         "s102",
+        "s43",
         "s103",
         "s40"
       ],
@@ -2749,6 +2842,26 @@
             "s3"
           ]
         }
+      ],
+      "gifts": [
+        {
+          "idea": "An RSAF crest plaque with a history of the RSAF",
+          "text": "He meets the RSAF at the ASEAN Air Chiefs' Conference, where he led Laos's delegation in 2023, and his air force is expanding pilot training at the new Ban Keun centre.",
+          "confidence": "assessed",
+          "sourceIds": [
+            "s102",
+            "s3",
+            "s54"
+          ]
+        },
+        {
+          "idea": "A photo book of the RSAF C-130 relief flights to Attapeu in July 2018",
+          "text": "Airlift is the RSAF's clearest shared history with Laos: two RSAF C-130s flew relief supplies after the 2018 dam collapse.",
+          "confidence": "assessed",
+          "sourceIds": [
+            "s7"
+          ]
+        }
       ]
     },
     {
@@ -2771,18 +2884,25 @@
       },
       "career": [
         {
-          "years": "to 2024",
-          "role": "Defence attaché, Embassy of the Lao PDR in Hanoi (colonel)"
+          "years": "2024",
+          "start": "2024-07",
+          "rank": "Colonel",
+          "role": "Defence attaché, Embassy of the Lao PDR in Hanoi, until July 2024 (start of the tour not found)",
+          "kind": "overseas"
         },
         {
-          "years": "by 2026",
-          "role": "Director-General, Foreign Relations Department, Ministry of National Defence (brigadier general)"
+          "years": "2026–present",
+          "start": "2026-04",
+          "rank": "Brigadier General",
+          "role": "Director-General, Foreign Relations Department, Ministry of National Defence (in post by April 2026, when he led the Lao side at the 17th US-Laos Bilateral Defense Dialogue in Hawaii)",
+          "kind": "staff"
         }
       ],
       "careerSourceIds": [
         "s105",
         "s38",
-        "s39"
+        "s39",
+        "s104"
       ],
       "education": [],
       "positions": [
@@ -2845,6 +2965,25 @@
             "s38"
           ]
         }
+      ],
+      "gifts": [
+        {
+          "idea": "A book on the history of ASEAN defence cooperation and the ADMM, presented at a first Singapore-Laos staff-level meeting",
+          "text": "He runs the ministry's foreign relations and led a structured defence dialogue with the US in April 2026; Singapore chairs the ADMM in 2027, so a book on that shared forum suits the gatekeeper for foreign contacts.",
+          "confidence": "assessed",
+          "sourceIds": [
+            "s38",
+            "s27"
+          ]
+        },
+        {
+          "idea": "A Peranakan-tile desk piece with the MINDEF crest",
+          "text": "A token piece of Singapore heritage craft marks a first staff-level contact without suggesting a personal favour to the official who arranges Laos's foreign defence ties.",
+          "confidence": "assessed",
+          "sourceIds": [
+            "s38"
+          ]
+        }
       ]
     },
     {
@@ -2869,24 +3008,42 @@
       },
       "career": [
         {
-          "years": "2016-2021",
-          "role": "Prime Minister"
+          "years": "2006–2016",
+          "start": "2006",
+          "end": "2016",
+          "role": "Deputy Prime Minister and Minister of Foreign Affairs",
+          "kind": "political"
         },
         {
-          "years": "2021-present",
-          "role": "Secretary-General of the Lao People's Revolutionary Party (re-elected January 2026)"
+          "years": "2016–2021",
+          "start": "2016",
+          "end": "2021",
+          "role": "Prime Minister (made an official visit to Singapore in May 2017)",
+          "kind": "political"
         },
         {
-          "years": "2021-present",
-          "role": "President of the Lao PDR (re-elected March 2026)"
+          "years": "2021–present",
+          "start": "2021",
+          "role": "Secretary-General of the Lao People's Revolutionary Party (re-elected for a second term on 8 January 2026)",
+          "kind": "political"
+        },
+        {
+          "years": "2021–present",
+          "start": "2021-03",
+          "role": "President of the Lao PDR (from 22 March 2021, re-elected March 2026); under the constitution, head of the armed forces",
+          "kind": "political"
         }
       ],
       "careerSourceIds": [
+        "s192",
         "s107",
         "s16",
+        "s17",
+        "s87",
         "s108",
         "s109",
-        "s110"
+        "s110",
+        "s29"
       ],
       "education": [],
       "positions": [
@@ -2965,6 +3122,34 @@
             "s107",
             "s115",
             "s116"
+          ]
+        }
+      ],
+      "gifts": [
+        {
+          "idea": "A framed photograph from his May 2017 official visit to Singapore as Prime Minister",
+          "text": "He visited Singapore officially as Prime Minister in 2017; a photo of that visit recalls his own ties with Singapore at token value.",
+          "confidence": "assessed",
+          "sourceIds": [
+            "s107"
+          ]
+        },
+        {
+          "idea": "A book on Singapore's diplomatic history in ASEAN",
+          "text": "He was Laos's foreign minister for a decade before becoming Prime Minister, and ASEAN is the main stage on which Laos and Singapore meet.",
+          "confidence": "assessed",
+          "sourceIds": [
+            "s192",
+            "s115"
+          ]
+        },
+        {
+          "idea": "A photo book of the SAF's July 2018 relief flights to Attapeu",
+          "text": "The Attapeu dam collapse came during his premiership, and RSAF C-130s flew in about S$280,000 of relief supplies; it is the SAF's clearest shared moment with Laos.",
+          "confidence": "assessed",
+          "sourceIds": [
+            "s7",
+            "s192"
           ]
         }
       ]
@@ -5439,6 +5624,20 @@
     {
       "part": "trade",
       "text": "The aim of reading Chinese and Russian training of the Lao forces must stay within normal, open military contact. Clear the wording before any use with Lao counterparts."
+    },
+    {
+      "part": "leaders",
+      "text": "Laos's rules on gifts to public officials were not found, and the leaders' careers have had only a first pass. Confirm both before the gift ideas are used."
     }
-  ]
+  ],
+  "gift_protocol": {
+    "text": "IREO has not yet found Laos's published rules on gifts to public officials, so confirm them through MINDEF protocol before any exchange. Until then, keep to token institutional items given openly at official calls (a crest plaque, a book, a photograph), ideally ones that mark shared ASEAN or humanitarian work, such as the SAF's 2018 relief flights to Attapeu.",
+    "confidence": "assessed",
+    "sourceIds": [
+      "s146",
+      "s29",
+      "s16",
+      "s27"
+    ]
+  }
 }

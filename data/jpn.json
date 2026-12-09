@@ -3784,6 +3784,29 @@
       "url": "https://newsable.asianetnews.com/world/india-to-host-quad-foreign-ministers-meet-in-new-delhi-next-week-articleshow-ui403zc",
       "tier": "press",
       "publisher": "Asianet Newsable"
+    },
+    {
+      "id": "s481",
+      "title": "国家公務員倫理法 (National Public Service Ethics Act, Act No. 129 of 1999)",
+      "url": "https://laws.e-gov.go.jp/law/411AC0000000129",
+      "tier": "official",
+      "publisher": "e-Gov law database (Government of Japan)",
+      "date": "1999"
+    },
+    {
+      "id": "s482",
+      "title": "自衛隊員倫理法 (Self-Defense Forces Personnel Ethics Act, Act No. 130 of 1999)",
+      "url": "https://laws.e-gov.go.jp/law/411AC0000000130",
+      "tier": "official",
+      "publisher": "e-Gov law database (Government of Japan)",
+      "date": "1999"
+    },
+    {
+      "id": "s483",
+      "title": "Japanese culture: etiquette",
+      "url": "https://culturalatlas.sbs.com.au/japanese-culture/japanese-culture-etiquette",
+      "tier": "reference",
+      "publisher": "Cultural Atlas (SBS)"
     }
   ],
   "snapshot": {
@@ -4806,32 +4829,61 @@
       },
       "career": [
         {
+          "years": "2004",
+          "start": "2004-03",
+          "role": "BA in Economics, Kanto Gakuin University",
+          "kind": "education"
+        },
+        {
+          "years": "2006",
+          "start": "2006-05",
+          "role": "Master's degree in political science, Graduate School of Columbia University, New York",
+          "kind": "education"
+        },
+        {
           "years": "2006–2009",
-          "role": "Researcher, Center for Strategic and International Studies (CSIS), Washington; then secretary to his father, then a member of the House of Representatives (Cabinet biography; exact dates not captured)"
+          "start": "2006",
+          "end": "2009",
+          "role": "Researcher, Center for Strategic and International Studies (CSIS), Washington; then secretary to his father, former Prime Minister Koizumi Jun'ichiro, before succeeding him in the Kanagawa 11th district seat",
+          "kind": "other"
         },
         {
           "years": "2009–present",
-          "role": "Member, House of Representatives, Kanagawa 11th district (re-elected, most recently in the February 2026 general election)"
+          "start": "2009",
+          "role": "Member, House of Representatives, Kanagawa 11th district (re-elected, most recently in the February 2026 general election)",
+          "kind": "political"
         },
         {
           "years": "2019–2021",
-          "role": "Minister of the Environment and Minister of State for Nuclear Emergency Preparedness"
+          "start": "2019",
+          "end": "2021",
+          "role": "Minister of the Environment and Minister of State for Nuclear Emergency Preparedness",
+          "kind": "political"
         },
         {
           "years": "2024",
-          "role": "Chair, House of Representatives Committee on Security; ran for LDP president (placed third)"
+          "start": "2024",
+          "role": "Chair, House of Representatives Committee on Security; ran for LDP president (placed third)",
+          "kind": "political"
         },
         {
-          "years": "May–Oct 2025",
-          "role": "Minister of Agriculture, Forestry and Fisheries (2nd Ishiba Cabinet)"
+          "years": "2025",
+          "start": "2025-05",
+          "end": "2025-10",
+          "role": "Minister of Agriculture, Forestry and Fisheries (2nd Ishiba Cabinet, May to October 2025)",
+          "kind": "political"
         },
         {
-          "years": "Oct 2025",
-          "role": "Ran for LDP president again; lost the run-off to Takaichi Sanae"
+          "years": "2025",
+          "start": "2025-10",
+          "role": "Ran for LDP president again; lost the run-off to Takaichi Sanae",
+          "kind": "political"
         },
         {
           "years": "2025–present",
-          "role": "Minister of Defense (from 21 Oct 2025, 1st Takaichi Cabinet; reappointed Feb 2026; retained in the Sept 2026 reshuffle)"
+          "start": "2025-10",
+          "role": "Minister of Defense (from 21 Oct 2025, 1st Takaichi Cabinet; reappointed February 2026; retained in the September 2026 reshuffle)",
+          "kind": "political"
         }
       ],
       "careerSourceIds": [
@@ -5010,7 +5062,36 @@
         }
       ],
       "note": "Retained in the September 2026 reshuffle",
-      "photo": "kdl-koizumi"
+      "photo": "kdl-koizumi",
+      "gifts": [
+        {
+          "idea": "A framed photograph of his evening with Minister Chan Chun Sing at Gardens by the Bay during the 2026 Shangri-La Dialogue",
+          "text": "Minister Chan hosted him there the night before their 31 May 2026 meeting, where they agreed to meet regularly; a photo of that evening recalls a warm personal start.",
+          "confidence": "assessed",
+          "sourceIds": [
+            "s100",
+            "s99"
+          ]
+        },
+        {
+          "idea": "A kopitiam keepsake: a pair of Singapore kopitiam cups and a tin of Milo",
+          "text": "A light-hearted callback to the Milo Dinosaur Minister Chan treated him to at SLD 2026. Give a pair, not a set of four, and keep it clearly token in value.",
+          "confidence": "assessed",
+          "sourceIds": [
+            "s100"
+          ]
+        },
+        {
+          "idea": "A Peranakan-tile plaque marking 60 years of Singapore-Japan diplomatic relations (1966-2026)",
+          "text": "2026 is the 60th anniversary and the year the two countries raised ties to a Strategic Partnership, which he cites when framing defence cooperation with Singapore.",
+          "confidence": "assessed",
+          "sourceIds": [
+            "s98",
+            "s99",
+            "s100"
+          ]
+        }
+      ]
     },
     {
       "name": "Gen. Uchikura Hiroaki",
@@ -5033,42 +5114,64 @@
       "career": [
         {
           "years": "1987",
-          "role": "Commissioned into the ASDF from the National Defense Academy (31st class); F-15 fighter pilot"
+          "start": "1987-03",
+          "role": "Graduated from the National Defense Academy (31st class) and joined the ASDF; F-15 fighter pilot",
+          "kind": "education"
         },
         {
           "years": "2012",
-          "role": "Commander, 5th Air Wing, Nyutabaru Air Base (from Dec 2012)"
+          "start": "2012-12",
+          "role": "Commander, 5th Air Wing, Nyutabaru Air Base",
+          "kind": "command"
         },
         {
           "years": "2015",
-          "role": "Deputy Director, Defense Plans and Policy, Joint Staff"
+          "start": "2015",
+          "role": "Deputy Director, Defense Plans and Policy, Joint Staff",
+          "kind": "staff"
         },
         {
           "years": "2016",
-          "role": "Director General, Defense Planning and Policy Department, Air Staff Office (from Jul 2016)"
+          "start": "2016-07",
+          "role": "Director General, Defense Planning and Policy Department, Air Staff Office",
+          "kind": "staff"
         },
         {
           "years": "2019–2020",
-          "role": "Vice Chief of Staff, ASDF (from Dec 2019)"
+          "start": "2019-12",
+          "end": "2020-08",
+          "role": "Vice Chief of Staff, ASDF",
+          "kind": "staff"
         },
         {
           "years": "2020–2023",
-          "role": "Commander, Air Defense Command, Yokota Air Base (from Aug 2020)"
+          "start": "2020-08",
+          "end": "2023-03",
+          "role": "Commander, Air Defense Command, Yokota Air Base",
+          "kind": "command"
         },
         {
           "years": "2023–2025",
-          "role": "Chief of Staff, ASDF (37th; 30 Mar 2023 – 31 Jul 2025)"
+          "start": "2023-03",
+          "end": "2025-07",
+          "rank": "General",
+          "role": "Chief of Staff, ASDF (37th; 30 Mar 2023 to 31 Jul 2025)",
+          "kind": "command"
         },
         {
           "years": "2025–present",
-          "role": "Chief of Staff, Joint Staff (8th; from 1 Aug 2025)"
+          "start": "2025-08",
+          "rank": "General",
+          "role": "Chief of Staff, Joint Staff (8th; from 1 Aug 2025), Japan's top uniformed officer",
+          "kind": "command"
         }
       ],
       "careerSourceIds": [
         "s114",
         "s115",
         "s112",
-        "s113"
+        "s113",
+        "s117"
       ],
       "education": [
         {
@@ -5158,6 +5261,14 @@
           "text": "Says he has carried Saigo Takamori's collected teachings (Nanshu-o Ikun) since childhood and rereads them at career milestones; gives 'shisei' (utmost sincerity) as his motto (first press conference as Chief of Staff, 4 Aug 2025, as reported by Asagumo).",
           "confidence": "claimed",
           "sourceIds": [
+            "s121"
+          ]
+        },
+        {
+          "text": "Kagoshima roots: as ASDF chief he paid a courtesy call on his home city of Tarumizu, Kagoshima (Tarumizu City, June 2024), and raised his Kagoshima background at his first press conference as Chief of Staff.",
+          "confidence": "claimed",
+          "sourceIds": [
+            "s116",
             "s121"
           ]
         }
@@ -5277,7 +5388,35 @@
           "note": "Discusses the five 'I's (Japanese transcript)."
         }
       ],
-      "photo": "kdl-uchikura"
+      "photo": "kdl-uchikura",
+      "gifts": [
+        {
+          "idea": "A framed calligraphy of 至誠 ('utmost sincerity'), his stated motto, by a Singapore calligrapher",
+          "text": "He named 'shisei' as his motto and links it to Saigo Takamori's teachings; a piece made in Singapore for him is personal, cultural and of token value.",
+          "confidence": "assessed",
+          "sourceIds": [
+            "s121"
+          ]
+        },
+        {
+          "idea": "A framed photograph of his August 2026 visit to Paya Lebar Air Base, signed by the Chief of RSAF",
+          "text": "On his 10-12 Aug 2026 introductory visit he was briefed on RSAF Smart Airbase work, which matches his stated priority on airbase resilience and air and missile defence.",
+          "confidence": "assessed",
+          "sourceIds": [
+            "s126",
+            "s120"
+          ]
+        },
+        {
+          "idea": "A desk model of an RSAF F-15SG",
+          "text": "He flew the F-15 for much of his career and commanded an F-15 wing at Nyutabaru; a pilot-to-pilot gift that suits a former Air Defense Command commander.",
+          "confidence": "assessed",
+          "sourceIds": [
+            "s114",
+            "s115"
+          ]
+        }
+      ]
     },
     {
       "name": "Adm. Tawara Tateki",
@@ -5301,39 +5440,58 @@
       "career": [
         {
           "years": "1989",
-          "role": "Joined the JMSDF from the National Defense Academy (33rd class); submarine officer"
+          "start": "1989-03",
+          "role": "Graduated from the National Defense Academy (33rd class) and joined the JMSDF; submarine officer",
+          "kind": "education"
         },
         {
           "years": "2006",
-          "role": "Commanding Officer, submarine JS Takashio (from Mar 2006)"
+          "start": "2006-03",
+          "role": "Commanding Officer, submarine JS Takashio",
+          "kind": "command"
         },
         {
           "years": "2011",
-          "role": "Commander, Submarine Division 3 (from Aug 2011)"
-        },
-        {
-          "years": "2011–2019 (dates not captured)",
-          "role": "Director, Training Department, National Defense Academy; Commander, Oceanography and ASW Support Group"
+          "start": "2011-08",
+          "role": "Commander, Submarine Division 3",
+          "kind": "command"
         },
         {
           "years": "2019–2021",
-          "role": "Director General, Command, Communications and Intelligence Department, Maritime Staff Office (from Apr 2019)"
+          "start": "2019-04",
+          "end": "2021-12",
+          "role": "Director General, Command, Communications and Intelligence Department, Maritime Staff Office",
+          "kind": "staff"
         },
         {
           "years": "2021–2023",
-          "role": "Commander, Fleet Submarine Force (vice admiral from Dec 2021)"
+          "start": "2021-12",
+          "end": "2023-08",
+          "rank": "Vice Admiral",
+          "role": "Commander, Fleet Submarine Force",
+          "kind": "command"
         },
         {
           "years": "2023–2025",
-          "role": "Commandant, Sasebo District (Aug 2023 – Mar 2025)"
+          "start": "2023-08",
+          "end": "2025-03",
+          "rank": "Vice Admiral",
+          "role": "Commandant, Sasebo District",
+          "kind": "command"
         },
         {
           "years": "2025–2026",
-          "role": "Deputy Commander, JSDF Joint Operations Command (from its launch, Mar 2025)"
+          "start": "2025-03",
+          "end": "2026-03",
+          "role": "Deputy Commander, JSDF Joint Operations Command (from its launch)",
+          "kind": "staff"
         },
         {
           "years": "2026–present",
-          "role": "Commander, JSDF Joint Operations Command (2nd commander, from 23 Mar 2026)"
+          "start": "2026-03",
+          "rank": "Admiral",
+          "role": "Commander, JSDF Joint Operations Command (2nd commander, from 23 Mar 2026)",
+          "kind": "command"
         }
       ],
       "careerSourceIds": [
@@ -5342,7 +5500,9 @@
         "s141",
         "s144",
         "s140",
-        "s29"
+        "s29",
+        "s136",
+        "s137"
       ],
       "education": [
         {
@@ -5395,7 +5555,16 @@
           "url": "https://www.mod.go.jp/jjoc/about/message-en.html"
         }
       ],
-      "interests": [],
+      "interests": [
+        {
+          "text": "Constant readiness: on taking command of the JJOC he told it to keep its readiness at all times ('常に即応性を', Jiji Press, 23 Mar 2026), and his commander's message stresses peacetime deterrence.",
+          "confidence": "claimed",
+          "sourceIds": [
+            "s137",
+            "s29"
+          ]
+        }
+      ],
       "family": null,
       "hooks": [
         {
@@ -5477,7 +5646,34 @@
         }
       ],
       "note": "Second JJOC commander; succeeded Gen. Nagumo Kenichiro on 23 Mar 2026",
-      "photo": "kdl-tawara"
+      "photo": "kdl-tawara",
+      "promotions": [
+        {
+          "rank": "Vice Admiral",
+          "date": "2021-12"
+        }
+      ],
+      "gifts": [
+        {
+          "idea": "A framed print of an RSN Invincible-class submarine, signed by the Chief of Navy",
+          "text": "A career submariner who commanded JS Takashio and the Fleet Submarine Force: a submarine print speaks to his own service and to the RSN's submarine community.",
+          "confidence": "assessed",
+          "sourceIds": [
+            "s134",
+            "s141"
+          ]
+        },
+        {
+          "idea": "A Peranakan-tile plaque marking 60 years of Singapore-Japan diplomatic relations (1966-2026)",
+          "text": "He has opened 2026 with introductory calls to partner joint commanders; a relationship gift fits a first SAF contact with the new JJOC commander in the anniversary year.",
+          "confidence": "assessed",
+          "sourceIds": [
+            "s30",
+            "s99",
+            "s100"
+          ]
+        }
+      ]
     },
     {
       "name": "Gen. Arai Masayoshi",
@@ -5500,44 +5696,59 @@
       },
       "career": [
         {
-          "years": "c. 1990",
-          "role": "Commissioned into the GSDF from the National Defense Academy (34th class, international relations major)"
+          "years": "1990",
+          "start": "1990",
+          "role": "Graduated from the National Defense Academy (34th class, international relations major) and joined the GSDF",
+          "kind": "education"
         },
         {
           "years": "1996",
-          "role": "1st Tank Group, Kita-Eniwa, Hokkaido (from Mar 1996)"
+          "start": "1996-03",
+          "role": "Posted to the 1st Tank Group, Kita-Eniwa, Hokkaido",
+          "kind": "other"
         },
         {
           "years": "2005",
-          "role": "Commander, 10th Reconnaissance Unit, Kasugai (from Aug 2005)"
+          "start": "2005-08",
+          "role": "Commander, 10th Reconnaissance Unit, Kasugai",
+          "kind": "command"
         },
         {
           "years": "2010",
-          "role": "Chief, Defense and Security Section, 1st Operations Division, Operations Department (J3), Joint Staff, Ichigaya (from Aug 2010)"
-        },
-        {
-          "years": "2010s (dates not captured)",
-          "role": "Commander, 2nd Tank Regiment; Deputy Chief of Staff, Western Army HQ; Chief, Tokyo Provincial Cooperation Office"
-        },
-        {
-          "years": "to Dec 2021",
-          "role": "Director General, Defense Plans and Policy Department, GSDF Staff Office (major general; promoted lieutenant general Dec 2021)"
+          "start": "2010-08",
+          "role": "Chief, Defense and Security Section, 1st Operations Division, Operations Department (J3), Joint Staff, Ichigaya",
+          "kind": "staff"
         },
         {
           "years": "2021–2023",
-          "role": "Commanding General, 3rd Division, Camp Senzo (41st; Dec 2021 – Mar 2023)"
+          "start": "2021-12",
+          "end": "2023-03",
+          "rank": "Lieutenant General",
+          "role": "Commanding General, 3rd Division, Camp Senzo (41st)",
+          "kind": "command"
         },
         {
           "years": "2023–2024",
-          "role": "Vice President, National Defense Academy (30 Mar 2023 – Mar 2024)"
+          "start": "2023-03",
+          "end": "2024-03",
+          "rank": "Lieutenant General",
+          "role": "Vice President, National Defense Academy",
+          "kind": "staff"
         },
         {
           "years": "2024–2025",
-          "role": "Commanding General, Western Army (41st; from 28 Mar 2024). Dates the existing 'to Jul 2025' step in part B."
+          "start": "2024-03",
+          "end": "2025-07",
+          "rank": "Lieutenant General",
+          "role": "Commanding General, Western Army (41st)",
+          "kind": "command"
         },
         {
           "years": "2025–present",
-          "role": "Chief of Staff, GSDF (40th; from 1 Aug 2025)"
+          "start": "2025-08",
+          "rank": "General",
+          "role": "Chief of Staff, GSDF (40th; from 1 Aug 2025)",
+          "kind": "command"
         }
       ],
       "careerSourceIds": [
@@ -5760,7 +5971,42 @@
         }
       ],
       "born": "1967",
-      "photo": "kdl-arai"
+      "photo": "kdl-arai",
+      "promotions": [
+        {
+          "rank": "Lieutenant General",
+          "date": "2021-12"
+        }
+      ],
+      "gifts": [
+        {
+          "idea": "A framed photograph from his September 2025 introductory visit to Singapore",
+          "text": "He met SMS Zaqy Mohamad and senior SAF officers on that visit; a photo recalls an existing relationship and suits a Chief of Army return contact.",
+          "confidence": "assessed",
+          "sourceIds": [
+            "s145",
+            "s146"
+          ]
+        },
+        {
+          "idea": "A SAFTI Military Institute crest plaque, offered with a proposal for cadet or staff-college exchanges",
+          "text": "He was Vice President of the National Defense Academy (2023-24) and cares about officer education; SAFTI MI is the natural counterpart.",
+          "confidence": "assessed",
+          "sourceIds": [
+            "s357",
+            "s358"
+          ]
+        },
+        {
+          "idea": "A desk model of a Singapore Army Leopard 2SG tank",
+          "text": "He is an armour and reconnaissance officer (1st Tank Group, 2nd Tank Regiment). Avoid live-fire or Type 10 imagery: three GSDF soldiers died in a Type 10 firing accident at Hijudai in April 2026.",
+          "confidence": "assessed",
+          "sourceIds": [
+            "s353",
+            "s148"
+          ]
+        }
+      ]
     },
     {
       "name": "Lt. Gen. Endo Makoto",
@@ -5781,24 +6027,33 @@
       },
       "career": [
         {
-          "years": "c. 1991",
-          "role": "Commissioned into the GSDF from the National Defense Academy (35th class)"
-        },
-        {
-          "years": "to Mar 2024 (start date not captured)",
-          "role": "Commanding General, 7th Division (armoured division, Higashi-Chitose, Hokkaido)"
+          "years": "1991",
+          "start": "1991",
+          "role": "Graduated from the National Defense Academy (35th class) and joined the GSDF",
+          "kind": "education"
         },
         {
           "years": "2024–2025",
-          "role": "Vice President, National Defense Academy (from 28 Mar 2024). Dates the existing '2024' step in part B."
+          "start": "2024-03",
+          "end": "2025-03",
+          "rank": "Lieutenant General",
+          "role": "Vice President, National Defense Academy (from 28 Mar 2024)",
+          "kind": "staff"
         },
         {
           "years": "2025–2026",
-          "role": "Commanding General, Middle Army, Camp Itami (from Mar 2025). Hosted the trilateral US–Japan–Australia command post exercise Yama Sakura 89 (26–31 Aug 2025)."
+          "start": "2025-03",
+          "end": "2026-08",
+          "rank": "Lieutenant General",
+          "role": "Commanding General, Middle Army, Camp Itami; hosted the trilateral US-Japan-Australia command post exercise Yama Sakura 89 (26-31 Aug 2025)",
+          "kind": "command"
         },
         {
           "years": "2026–present",
-          "role": "Commanding General, Ground Component Command (9th; from 3 Aug 2026)"
+          "start": "2026-08",
+          "rank": "Lieutenant General",
+          "role": "Commanding General, Ground Component Command (9th; from 3 Aug 2026)",
+          "kind": "command"
         }
       ],
       "careerSourceIds": [
@@ -5923,7 +6178,28 @@
         }
       ],
       "note": "In post since 3 Aug 2026; succeeded Lt. Gen. Kobayashi Hiroki",
-      "photo": "kdl-endo"
+      "photo": "kdl-endo",
+      "gifts": [
+        {
+          "idea": "A SAFTI Military Institute crest plaque, offered with a proposal for academy or staff-college exchanges",
+          "text": "As a recent Vice President of the National Defense Academy he knows officer education; academy links are a low-cost first step.",
+          "confidence": "assessed",
+          "sourceIds": [
+            "s366",
+            "s165"
+          ]
+        },
+        {
+          "idea": "A Peranakan-tile plaque marking 60 years of Singapore-Japan diplomatic relations, with a welcome letter from the Chief of Army",
+          "text": "He took command of the Ground Component Command on 3 Aug 2026; an anniversary-year welcome sets the relationship at the start of his tenure.",
+          "confidence": "assessed",
+          "sourceIds": [
+            "s160",
+            "s99",
+            "s100"
+          ]
+        }
+      ]
     },
     {
       "name": "Ichikawa Keiichi",
@@ -5945,39 +6221,49 @@
       "career": [
         {
           "years": "1989",
-          "role": "Joined the Ministry of Foreign Affairs after graduating from the University of Tokyo, Faculty of Law"
-        },
-        {
-          "years": "Early 2010s (dates not captured)",
-          "role": "Secretary to Chief Cabinet Secretary Edano Yukio (DPJ government); stayed on under Chief Cabinet Secretary Suga Yoshihide after the 2012 change of government"
-        },
-        {
-          "years": "2010s (dates not captured)",
-          "role": "Director, General Affairs Division, Foreign Policy Bureau, MOFA"
+          "start": "1989",
+          "role": "Graduated from the University of Tokyo, Faculty of Law, and joined the Ministry of Foreign Affairs",
+          "kind": "other"
         },
         {
           "years": "2018–2020",
-          "role": "Minister, Embassy of Japan in the United States (from Jul 2018)"
+          "start": "2018-07",
+          "end": "2020-07",
+          "role": "Minister, Embassy of Japan in the United States",
+          "kind": "overseas"
         },
         {
           "years": "2020–2022",
-          "role": "Director-General, North American Affairs Bureau, MOFA (from Jul 2020; then the ministry's youngest director-general)"
+          "start": "2020-07",
+          "end": "2022-08",
+          "role": "Director-General, North American Affairs Bureau, MOFA (then the ministry's youngest director-general)",
+          "kind": "staff"
         },
         {
           "years": "2022–2023",
-          "role": "Director-General, Foreign Policy Bureau, MOFA (from 1 Sep 2022)"
+          "start": "2022-09",
+          "end": "2023",
+          "role": "Director-General, Foreign Policy Bureau, MOFA (from 1 Sep 2022)",
+          "kind": "staff"
         },
         {
           "years": "2023–2025",
-          "role": "Assistant Chief Cabinet Secretary (foreign affairs) and Deputy Secretary General, National Security Secretariat (in post by Sep 2023; stepped down Jul 2025)"
+          "start": "2023",
+          "end": "2025-07",
+          "role": "Assistant Chief Cabinet Secretary (foreign affairs) and Deputy Secretary General, National Security Secretariat (in post by September 2023; stepped down July 2025)",
+          "kind": "staff"
         },
         {
-          "years": "Oct 2025",
-          "role": "Named ambassador to Indonesia by the Cabinet on 16 Oct 2025, but reassigned to head the National Security Secretariat five days later. He never took up the embassy post."
+          "years": "2025",
+          "start": "2025-10",
+          "role": "Named ambassador to Indonesia by the Cabinet on 16 Oct 2025, but reassigned to head the National Security Secretariat five days later; he never took up the embassy post",
+          "kind": "other"
         },
         {
           "years": "2025–present",
-          "role": "Secretary General, National Security Secretariat (from 21 Oct 2025)"
+          "start": "2025-10",
+          "role": "Secretary General, National Security Secretariat (from 21 Oct 2025)",
+          "kind": "staff"
         }
       ],
       "careerSourceIds": [
@@ -6154,7 +6440,28 @@
           "note": "Kyodo report. Relies on unnamed sources; no official readout found."
         }
       ],
-      "photo": "kdl-ichikawa"
+      "photo": "kdl-ichikawa",
+      "gifts": [
+        {
+          "idea": "A recent book from Singapore's RSIS or ISEAS-Yusof Ishak Institute on ASEAN views of the Indo-Pacific",
+          "text": "Press reports credit him with a hand in shaping the Free and Open Indo-Pacific concept and he is a seasoned conference speaker; a Southeast Asian perspective in print suits a policy-maker revising Japan's strategic documents.",
+          "confidence": "assessed",
+          "sourceIds": [
+            "s376",
+            "s374",
+            "s167"
+          ]
+        },
+        {
+          "idea": "A Peranakan-tile plaque marking 60 years of Singapore-Japan relations and the 2026 Strategic Partnership",
+          "text": "The NSS is Japan's node for whole-of-government security dialogue under the Strategic Partnership agreed in March 2026.",
+          "confidence": "assessed",
+          "sourceIds": [
+            "s98",
+            "s99"
+          ]
+        }
+      ]
     }
   ],
   "outlets": [
@@ -9528,5 +9835,20 @@
         ]
       }
     ]
-  }
+  },
+  "gift_protocol": {
+    "text": "Japan's National Public Service Ethics Act (Act No. 129 of 1999) and the parallel Self-Defense Forces Personnel Ethics Act (Act No. 130 of 1999), with their ethics codes, bar officials and SDF members from accepting gifts from parties with an interest in their duties, and require officials at assistant-director level and above to report gifts or hospitality from businesses and other organisations worth more than 5,000 yen. Defence-to-defence gifts should therefore be modest official mementos, exchanged openly at the call, with nothing of resale value. Customs: give and receive with both hands, wrap the gift neatly, avoid sets of four or nine (the numbers sound like 'death' and 'suffering'), and expect the gift to be opened later and a return courtesy to follow.",
+    "confidence": "claimed",
+    "sourceIds": [
+      "s481",
+      "s482",
+      "s483"
+    ]
+  },
+  "review": [
+    {
+      "part": "leaders",
+      "text": "The gift rules cite Japan's ethics statutes on e-Gov and a Cultural Atlas etiquette page that IREO could not open in this pass. Check the links and wording before the gift ideas are used."
+    }
+  ]
 }

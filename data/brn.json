@@ -1361,6 +1361,99 @@
       "tier": "think-tank",
       "publisher": "ISEAS-Yusof Ishak Institute",
       "date": "2026-09-23"
+    },
+    {
+      "id": "s174",
+      "title": "Haji Hassanal Bolkiah Muʿizzaddin Waddaulah",
+      "url": "https://www.britannica.com/biography/Haji-Hassanal-Bolkiah-Muizzaddin-Waddaulah",
+      "tier": "reference",
+      "publisher": "Encyclopaedia Britannica"
+    },
+    {
+      "id": "s175",
+      "title": "Hassanal Bolkiah, Sultan of Brunei",
+      "url": "https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/hassanal-bolkiah-sultan-brunei",
+      "tier": "reference",
+      "publisher": "Encyclopedia.com"
+    },
+    {
+      "id": "s176",
+      "title": "British military called on to strip the Sultan of Brunei of honorary appointments awarded to him by the Queen as backlash against new anti-LGBT laws grows",
+      "url": "https://www.businessinsider.in/british-military-called-on-to-strip-the-sultan-of-brunei-of-honorary-appointments-awarded-to-him-by-the-queen-as-backlash-against-new-anti-lgbt-laws-grows/articleshow/68776900.cms",
+      "tier": "press",
+      "publisher": "Business Insider",
+      "date": "2019-04"
+    },
+    {
+      "id": "s177",
+      "title": "Sultan of Brunei pilots his own Boeing 747 and meets President Obama",
+      "url": "https://www.thestar.com.my/business/business-news/2013/03/13/sultan-of-brunei-pilots-his-own-boeing-747-and-meets-president-obama",
+      "tier": "press",
+      "publisher": "The Star (Malaysia)",
+      "date": "2013-03-13"
+    },
+    {
+      "id": "s178",
+      "title": "Brunei's Sultan Hassanal Bolkiah arrives in Malaysia to attend Sultan Ibrahim's installation ceremony",
+      "url": "https://www.malaymail.com/news/malaysia/2024/07/19/bruneis-sultan-hassanal-bolkiah-arrives-in-malaysia-to-attend-sultan-ibrahims-installation-ceremony/144280",
+      "tier": "press",
+      "publisher": "Malay Mail",
+      "date": "2024-07-19"
+    },
+    {
+      "id": "s179",
+      "title": "Active Sunday: HM joins cycling, watches polo",
+      "url": "https://thescoop.co/2017/10/08/active-sunday-hm-joins-cycling-watches-polo/",
+      "tier": "press",
+      "publisher": "The Scoop",
+      "date": "2017-10-08"
+    },
+    {
+      "id": "s180",
+      "title": "Commander of the Royal Brunei Armed Forces makes farewell visit to Singapore (MINDEF news release)",
+      "url": "https://www.nas.gov.sg/archivesonline/data/pdfdoc/MINDEF_20091110001.pdf",
+      "tier": "official",
+      "publisher": "MINDEF Singapore (National Archives of Singapore)",
+      "date": "2009-11-10"
+    },
+    {
+      "id": "s181",
+      "title": "Brunei Defence Minister II Makes Introductory Visit to Singapore",
+      "url": "https://www.mindef.gov.sg/news-and-events/latest-releases/14aug18_nr/",
+      "tier": "official",
+      "publisher": "MINDEF Singapore",
+      "date": "2018-08-14"
+    },
+    {
+      "id": "s182",
+      "title": "Brunei Gets New Land Force Chief",
+      "url": "https://adj.com.my/?p=4519",
+      "tier": "press",
+      "publisher": "Asian Defence Journal",
+      "date": "2020-08"
+    },
+    {
+      "id": "s183",
+      "title": "His Majesty appoints new RBAF commander",
+      "url": "https://borneobulletin.com.bn/his-majesty-appoints-new-rbaf-commander-2",
+      "tier": "press",
+      "publisher": "Borneo Bulletin",
+      "date": "2022-03"
+    },
+    {
+      "id": "s184",
+      "title": "Brunei's army chief in Singapore for four-day introductory visit",
+      "url": "https://www.asiaone.com/singapore/brunei-land-forces-commander-aldi-hassan-visit-singapore",
+      "tier": "press",
+      "publisher": "AsiaOne",
+      "date": "2026-04"
+    },
+    {
+      "id": "s185",
+      "title": "Brunei - Sultan Haji Hassanal Bolkiah",
+      "url": "https://www.globalsecurity.org/military/world/brunei/sultan-hassanal.htm",
+      "tier": "think-tank",
+      "publisher": "GlobalSecurity.org"
     }
   ],
   "snapshot": {
@@ -2140,21 +2233,43 @@
       },
       "career": [
         {
-          "years": "1967-present",
-          "role": "Sultan and Yang Di-Pertuan of Brunei Darussalam"
+          "years": "1967",
+          "start": "1967",
+          "end": "1967-10",
+          "role": "Officer cadet, Royal Military Academy Sandhurst (United Kingdom); recalled to Brunei when his father abdicated",
+          "kind": "education"
         },
         {
-          "years": "1984-present",
-          "role": "Prime Minister"
+          "years": "1967–present",
+          "start": "1967-10",
+          "role": "Sultan and Yang Di-Pertuan of Brunei Darussalam (acceded 5 October 1967; crowned 1 August 1968)",
+          "kind": "political"
         },
         {
-          "years": "1986-present",
-          "role": "Minister of Defence; Supreme Commander of the RBAF"
+          "years": "1984–present",
+          "start": "1984",
+          "role": "Prime Minister (since independence in 1984)",
+          "kind": "political"
+        },
+        {
+          "years": "1986–present",
+          "start": "1986",
+          "role": "Minister of Defence and Supreme Commander of the Royal Brunei Armed Forces; kept the defence portfolio in the June 2026 reshuffle",
+          "kind": "political"
+        },
+        {
+          "years": "2001",
+          "start": "2001",
+          "role": "Summer course at Britannia Royal Naval College, Dartmouth (UK), after which he was made an honorary Admiral in the Royal Navy",
+          "kind": "education"
         }
       ],
       "careerSourceIds": [
         "s12",
-        "s13"
+        "s13",
+        "s174",
+        "s175",
+        "s176"
       ],
       "education": [
         {
@@ -2250,7 +2365,24 @@
         }
       ],
       "social": [],
-      "interests": [],
+      "interests": [
+        {
+          "text": "Aviation: he flies himself on state travel. The Star reported in March 2013 that he piloted his own Boeing 747 to Washington, and Malay Mail reported in July 2024 that he personally piloted the royal Boeing 787 into RMAF Subang.",
+          "confidence": "claimed",
+          "sourceIds": [
+            "s177",
+            "s178",
+            "s185"
+          ]
+        },
+        {
+          "text": "Cycling and polo: The Scoop reported in October 2017 that he joined the Bandarku Ceria community cycling event, again, and watched polo the same day.",
+          "confidence": "claimed",
+          "sourceIds": [
+            "s179"
+          ]
+        }
+      ],
       "family": null,
       "hooks": [
         {
@@ -2271,7 +2403,43 @@
           ]
         }
       ],
-      "photo": "kdl-brn-hassanal"
+      "photo": "kdl-brn-hassanal",
+      "promotions": [
+        {
+          "rank": "Admiral (honorary, Royal Navy)",
+          "date": "2001"
+        }
+      ],
+      "gifts": [
+        {
+          "idea": "A desk model of an RSAF A330 Multi-Role Tanker Transport in RSAF livery, with the RSAF crest",
+          "text": "He is a pilot who flies his own large jets on state visits, so a Singapore airframe of the same class suits a personal interest he displays in public.",
+          "confidence": "assessed",
+          "sourceIds": [
+            "s177",
+            "s178"
+          ]
+        },
+        {
+          "idea": "A framed photograph of the Singapore–Brunei Golden Jubilee Joint Parade (October 2026)",
+          "text": "He attended the parade with PM Wong; a photo of it marks his personal part in 50 years of defence relations without carrying resale value.",
+          "confidence": "assessed",
+          "sourceIds": [
+            "s14",
+            "s6"
+          ]
+        },
+        {
+          "idea": "A Singapore pewter plaque bearing the SG-BRU 50 Golden Jubilee logo",
+          "text": "The jubilee logo celebrates the relationship he has championed since visiting SAF units in 2014 and attending NDP60 in 2025, and is a fitting institutional token for the Supreme Commander.",
+          "confidence": "assessed",
+          "sourceIds": [
+            "s101",
+            "s88",
+            "s87"
+          ]
+        }
+      ]
     },
     {
       "name": "Halbi Mohd Yussof",
@@ -2293,28 +2461,56 @@
       },
       "career": [
         {
-          "years": "1973-2009",
-          "role": "Royal Brunei Armed Forces; Commander of the Royal Brunei Land Force, later Commander of the RBAF (dates not confirmed here)"
+          "years": "1973",
+          "start": "1973",
+          "role": "Joined the Royal Brunei Armed Forces",
+          "kind": "other"
         },
         {
-          "years": "2015-2018",
-          "role": "Minister of Culture, Youth and Sports"
+          "years": "2001–2003",
+          "start": "2001",
+          "end": "2003",
+          "role": "Commander, Royal Brunei Land Force (fourth commander)",
+          "kind": "command"
         },
         {
-          "years": "2018-present",
-          "role": "Minister of Defence II"
+          "years": "2003–2009",
+          "start": "2003-03",
+          "end": "2009-12",
+          "rank": "Major General",
+          "role": "Commander, Royal Brunei Armed Forces (from 28 March 2003 to 31 December 2009)",
+          "kind": "command"
         },
         {
-          "years": "2022-present",
-          "role": "Minister at the Prime Minister's Office"
+          "years": "2015–2018",
+          "start": "2015",
+          "end": "2018",
+          "role": "Minister of Culture, Youth and Sports",
+          "kind": "political"
         },
         {
-          "years": "2026-present",
-          "role": "Coordinating Minister for National Security"
+          "years": "2018–present",
+          "start": "2018-01",
+          "role": "Minister of Defence II",
+          "kind": "political"
+        },
+        {
+          "years": "2022–present",
+          "start": "2022-06",
+          "role": "Minister at the Prime Minister's Office (from 7 June 2022)",
+          "kind": "political"
+        },
+        {
+          "years": "2026–present",
+          "start": "2026-06",
+          "role": "Coordinating Minister for National Security (June 2026 reshuffle)",
+          "kind": "political"
         }
       ],
       "careerSourceIds": [
         "s89",
+        "s180",
+        "s181",
         "s13",
         "s14"
       ],
@@ -2431,7 +2627,26 @@
           ]
         }
       ],
-      "photo": "kdl-brn-halbi"
+      "photo": "kdl-brn-halbi",
+      "gifts": [
+        {
+          "idea": "A framed photograph from the closing dinner of the 50th-anniversary commemorations (21 November 2026)",
+          "text": "He represented Brunei at the jubilee's close with Minister Chan, capping a standing minister-to-minister channel.",
+          "confidence": "assessed",
+          "sourceIds": [
+            "s90",
+            "s97"
+          ]
+        },
+        {
+          "idea": "A Singapore pewter plaque with the SAF crest recalling RBAF–SAF exercises during his command",
+          "text": "As RBAF commander (2003–2009) he strengthened ties with the SAF through bilateral exercises and received Singapore's highest military award, the DUBC(T), in 2004; a crest plaque honours that service.",
+          "confidence": "assessed",
+          "sourceIds": [
+            "s180"
+          ]
+        }
+      ]
     },
     {
       "name": "Muhammad Haszaimi Bol Hassan",
@@ -2453,31 +2668,74 @@
       "career": [
         {
           "years": "1993",
-          "role": "Joined the RBAF"
+          "start": "1993-06",
+          "role": "Enlisted in the RBAF (June 1993) for Initial Officer Training, after which he was commissioned second lieutenant",
+          "kind": "education"
+        },
+        {
+          "years": "1994",
+          "start": "1994",
+          "role": "Officer Cadet School, Waiouru, New Zealand",
+          "kind": "education"
+        },
+        {
+          "years": "1999",
+          "start": "1999",
+          "role": "Intermediate Staff Course, Land Warfare Centre, Canungra, Australia",
+          "kind": "education"
+        },
+        {
+          "years": "2007",
+          "start": "2007",
+          "role": "Australian Command and Staff Course, Australian Defence College, Canberra",
+          "kind": "education"
+        },
+        {
+          "years": "2012–2013",
+          "start": "2012",
+          "end": "2013",
+          "role": "Royal College of Defence Studies, London",
+          "kind": "education"
         },
         {
           "years": "2013",
-          "role": "Chief of Staff, Royal Brunei Land Force"
+          "start": "2013",
+          "role": "Chief of Staff, Royal Brunei Land Force",
+          "kind": "staff"
         },
         {
-          "years": "2014-2017",
-          "role": "Deputy Commander, Royal Brunei Land Force"
+          "years": "2014–2017",
+          "start": "2014",
+          "end": "2017",
+          "role": "Deputy Commander, Royal Brunei Land Force",
+          "kind": "command"
         },
         {
-          "years": "to 2020",
-          "role": "Commandant, Training Institute RBAF"
+          "years": "2018–2020",
+          "start": "2018",
+          "end": "2020",
+          "role": "Commandant, Training Institute RBAF (a 2022 profile calls the post Commandant, Defence Academy RBAF, 2019–2020)",
+          "kind": "command"
         },
         {
-          "years": "2020-2022",
-          "role": "Commander, Royal Brunei Land Force"
+          "years": "2020–2022",
+          "start": "2020-07",
+          "end": "2022-02",
+          "role": "Commander, Royal Brunei Land Force (11th; change of command 30 July 2020)",
+          "kind": "command"
         },
         {
-          "years": "2022-present",
-          "role": "Commander of the Royal Brunei Armed Forces"
+          "years": "2022–present",
+          "start": "2022-03",
+          "rank": "Major General",
+          "role": "Commander of the Royal Brunei Armed Forces (12th, from 1 March 2022)",
+          "kind": "command"
         }
       ],
       "careerSourceIds": [
         "s99",
+        "s182",
+        "s183",
         "s15",
         "s100"
       ],
@@ -2582,6 +2840,33 @@
             "s99"
           ]
         }
+      ],
+      "promotions": [
+        {
+          "rank": "Major General",
+          "date": "2022-03"
+        }
+      ],
+      "gifts": [
+        {
+          "idea": "A framed print of the SG-BRU 50 Golden Jubilee logo he co-launched in January 2026, signed by CDF VADM Aaron Beng",
+          "text": "He launched the jubilee logo with the CDF himself, and he holds Singapore's DUBC(T); a print of their shared launch is a personal but token keepsake.",
+          "confidence": "assessed",
+          "sourceIds": [
+            "s101",
+            "s104"
+          ]
+        },
+        {
+          "idea": "A commemorative photo album of five decades of SAF training in Brunei",
+          "text": "A career infantry officer and former training institute commandant, he oversees the hosting of SAF jungle training that began in the 1970s, the core of the 50-year relationship.",
+          "confidence": "assessed",
+          "sourceIds": [
+            "s6",
+            "s111",
+            "s99"
+          ]
+        }
       ]
     },
     {
@@ -2602,13 +2887,18 @@
       },
       "career": [
         {
-          "years": "2025-present",
-          "role": "Commander, Royal Brunei Land Force"
+          "years": "2025–present",
+          "start": "2025-08",
+          "rank": "Colonel, Brigadier General by January 2026",
+          "role": "Commander, Royal Brunei Land Force (15th, from 1 August 2025), moving up from Acting Joint Force Commander, RBAF",
+          "kind": "command"
         }
       ],
       "careerSourceIds": [
         "s29",
-        "s31"
+        "s31",
+        "s30",
+        "s184"
       ],
       "education": [],
       "positions": [
@@ -2674,6 +2964,25 @@
             "s31",
             "s30",
             "s7"
+          ]
+        }
+      ],
+      "gifts": [
+        {
+          "idea": "A framed photograph from the closing of the 28th Exercise Maju Bersama (January 2026) with Chief of Army MG Cai Dexian",
+          "text": "He co-officiated the closing months into his command; the photo marks his first army-to-army milestone with Singapore.",
+          "confidence": "assessed",
+          "sourceIds": [
+            "s31"
+          ]
+        },
+        {
+          "idea": "A Singapore Army crest plaque in Singapore pewter marking his April 2026 introductory visit",
+          "text": "On that visit he toured Singapore Army logistics and engineering units; a crest plaque is a modest, institutional memento of it.",
+          "confidence": "assessed",
+          "sourceIds": [
+            "s30",
+            "s184"
           ]
         }
       ]
@@ -2779,6 +3088,26 @@
             "s35"
           ]
         }
+      ],
+      "gifts": [
+        {
+          "idea": "A desk model of a Fearless-class patrol vessel in Royal Brunei Navy colours, with the RSN and RBN crests",
+          "text": "His navy operates the ex-RSN Fearless-class vessels, and in January 2026 the two navies signed a user charter for them while he hosted Singapore's Chief of Navy.",
+          "confidence": "assessed",
+          "sourceIds": [
+            "s106",
+            "s71"
+          ]
+        },
+        {
+          "idea": "A framed photograph of the first Underwater Demolition Range demonstration (October 2026), with the Naval Diving Unit crest",
+          "text": "He saw the RSN's Naval Diving Unit on his April 2026 visit and joined RADM Sean Wat at the first demolition range demonstration after Exercise Pelican.",
+          "confidence": "assessed",
+          "sourceIds": [
+            "s35",
+            "s107"
+          ]
+        }
       ]
     },
     {
@@ -2801,13 +3130,16 @@
       },
       "career": [
         {
-          "years": "2025-present",
-          "role": "Commander, Royal Brunei Air Force"
+          "years": "2025–present",
+          "start": "2025-01",
+          "role": "Commander, Royal Brunei Air Force (16th, from 10 January 2025, succeeding BG (U) Mohammad Sharif Ibrahim)",
+          "kind": "command"
         }
       ],
       "careerSourceIds": [
         "s39",
-        "s108"
+        "s108",
+        "s109"
       ],
       "education": [],
       "positions": [
@@ -2873,6 +3205,26 @@
           "sourceIds": [
             "s38",
             "s68"
+          ]
+        }
+      ],
+      "gifts": [
+        {
+          "idea": "A framed photograph of the launch of Exercise Vanguard (1 October 2026) with RSAF Chief of Air Force MG Kelvin Fan",
+          "text": "He co-launched the exercise, which added helicopter and drone strands to air-defence training in the jubilee year.",
+          "confidence": "assessed",
+          "sourceIds": [
+            "s38"
+          ]
+        },
+        {
+          "idea": "A desk model of an RSAF helicopter in RSAF livery, with the RSAF crest",
+          "text": "Helicopter cooperation is new in Exercise Vanguard as his air force brings in the H145M, and he already holds RSAF Honorary Wings (January 2026).",
+          "confidence": "assessed",
+          "sourceIds": [
+            "s38",
+            "s68",
+            "s109"
           ]
         }
       ]
@@ -5426,5 +5778,21 @@
         "why": "The RBAF is a fraction of the SAF's size and is proud of its professionalism."
       }
     ]
-  }
+  },
+  "gift_protocol": {
+    "text": "Brunei is a Malay Islamic Monarchy that has applied a Syariah Penal Code since 2019, so protocol gifts must respect Islamic custom: no alcohol and no pork-derived items, and nothing of real resale value that could look like a personal favour. Institutional honours and mementos are the established currency between the two forces: Singapore has conferred its highest military award on RBAF commanders (Maj Gen Halbi in 2004, Maj Gen Haszaimi in 2024), and token items celebrating the 50-year defence relationship fit that pattern.",
+    "confidence": "assessed",
+    "sourceIds": [
+      "s12",
+      "s176",
+      "s180",
+      "s104"
+    ]
+  },
+  "review": [
+    {
+      "part": "leaders",
+      "text": "The gift rules cover Islamic custom but not yet Brunei's own rules for public officers (Anti-Corruption Bureau, Prevention of Corruption Act). Add them before the gift ideas are used."
+    }
+  ]
 }

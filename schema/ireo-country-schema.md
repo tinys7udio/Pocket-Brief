@@ -176,7 +176,13 @@ force.budget.trend[]: { year, pct_gdp?, usd_bn?, estimate: bool, basis?: "NATO"|
 Claim.photo?: "<photo key>"                                  // e.g. capability cards
 leadership[] += { role_short?, short_name?, name_local?, born?,   // short_name: the one name a reader would use, e.g. "Khaled" for Mohamed Khaled Nordin;
                                                                  //   needed where the last word is not it (Malay, Thai, Lao, Myanmar names)
-                                   // role_short: "Chief of the General Staff" career: [{years, role}], careerSourceIds, education: Claim[],
+                                   // role_short: "Chief of the General Staff"
+                  career: [ { years, role, start?, end?, rank?, kind? } ], careerSourceIds,   // career progression, in time order
+                                   //   years: display label ("2016–2019", "2025–present"); start/end: "YYYY" or "YYYY-MM" (no end = current post);
+                                   //   rank: rank held in that post; kind: command|staff|education|overseas|political|other
+                  promotions?: [ { rank, date: "YYYY" | "YYYY-MM" } ],   // the rank ladder, earliest first; only dated promotions
+                  gifts?: [ Claim + { idea } ],    // personalised gift ideas: assessed; sources are the interest or tie the idea rests on
+                  education: Claim[],
                   positions: Claim[], social: [{platform, handle, url}],   // official accounts only
                   interests: Claim[], family: Claim|null,                  // see privacy rule below
                   hooks: Claim[],                                          // engagement hooks, assessed
@@ -208,6 +214,8 @@ engagement += {
               saf_units: unitId[], counterparts[], we_offer[], horizon } ],   // judgement
   "precedents": Event[] (+ partner)                          // how the SAF engages comparable militaries
 }
+"gift_protocol"?: Claim                                      // the country's public-official gift rules and customs; for Myanmar, why gifts
+                                                             //   are not appropriate. Shown with every leader's gift ideas
 "gaps": [ { part, text } ]                                   // known research gaps, shown in the app
 "review"?: [ { part, text } ]                              // officer-review flags: shown as "For officer review" at the top
                                                              // of that section (part = a section id the app renders, e.g. engage,

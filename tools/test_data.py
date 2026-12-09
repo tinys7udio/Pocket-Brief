@@ -77,6 +77,26 @@ class CheckData(Repo):
         self.assertEqual(len(found), 1)
         self.assertIn("pol.review[1]", found[0])
 
+    def test_career_steps_are_dated_and_in_order(self):
+        d = self.load("pol"); L = d["leadership"][1]
+        L["career"] = [{"years": "2012–2016", "start": "2012", "end": "2016", "role": "A", "kind": "command"},
+                       {"years": "2010", "start": "2010", "role": "B", "kind": "staff"},
+                       {"years": "2016–2019", "start": "2016-13", "end": "2019", "role": "C", "kind": "battle"}]
+        L["promotions"] = [{"rank": "Colonel", "date": "2012"}, {"rank": "Major", "date": "2008"}]
+        self.save("pol", d)
+        found = " ".join(p for p in self.problems() if L["name"] in p)
+        for bit in ("career[1]: out of time order", "career[2]: start '2016-13'", "unknown kind 'battle'", "promotions[1]: out of time order"):
+            self.assertIn(bit, found)
+
+    def test_gift_ideas_are_judgement_and_career_cites_known_sources(self):
+        d = self.load("pol"); L = d["leadership"][1]
+        L["careerSourceIds"] = ["nope"]
+        L["gifts"] = [{"idea": "A book", "text": "He reads.", "confidence": "claimed", "sourceIds": [d["sources"][0]["id"]]}]
+        self.save("pol", d)
+        found = " ".join(p for p in self.problems() if L["name"] in p)
+        self.assertIn("careerSourceIds: unknown source nope", found)
+        self.assertIn("gifts[0]: a gift idea needs an idea and is our judgement", found)
+
     def test_review_sections_match_the_app(self):
         with open(os.path.join(REPO, "web", "index.html"), encoding="utf-8") as f:
             stages = f.read().split("const STAGES = [", 1)[1].split("];", 1)[0]

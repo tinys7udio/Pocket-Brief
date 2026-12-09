@@ -1848,6 +1848,58 @@
       "publisher": "Agence Kampuchea Presse (AKP)",
       "date": "2026-02",
       "flagged": true
+    },
+    {
+      "id": "s234",
+      "title": "King orders promotion of Tea Seiha as Siem Reap governor",
+      "url": "https://m.phnompenhpost.com/national/king-orders-promotion-tea-seiha-siem-reap-governor",
+      "tier": "press",
+      "publisher": "The Phnom Penh Post"
+    },
+    {
+      "id": "s235",
+      "title": "Military Police put on alert",
+      "url": "https://www.phnompenhpost.com/national/military-police-put-alert",
+      "tier": "press",
+      "publisher": "The Phnom Penh Post",
+      "date": "2017-09-08"
+    },
+    {
+      "id": "s236",
+      "title": "King promotes RCA chief Mao Sophan to four-star-general",
+      "url": "https://reaksmeyinaction-reaksmeykongkea.blogspot.com/2023/10/king-promotes-rca-chief-mao-sophan-to.html",
+      "tier": "press",
+      "publisher": "Buth Reaksmey Kongkea (reporter's repost of his Khmer Times report)",
+      "date": "2023-10"
+    },
+    {
+      "id": "s237",
+      "title": "Crunch time in corruption fight",
+      "url": "https://www.phnompenhpost.com/national/crunch-time-corruption-fight",
+      "tier": "press",
+      "publisher": "The Phnom Penh Post"
+    },
+    {
+      "id": "s238",
+      "title": "Lex Mundi Anti-Corruption Guide: Cambodia",
+      "url": "https://www.tilleke.com/wp-content/uploads/2018/12/Lex-Mundi-Anticorruption-Guide-Cambodia.pdf",
+      "tier": "reference",
+      "publisher": "Tilleke & Gibbins for Lex Mundi",
+      "date": "2018-12"
+    },
+    {
+      "id": "s239",
+      "title": "Cambodia Country Commercial Guide: Business Travel",
+      "url": "https://www.trade.gov/country-commercial-guides/cambodia-business-travel",
+      "tier": "official",
+      "publisher": "International Trade Administration, US Department of Commerce"
+    },
+    {
+      "id": "s240",
+      "title": "Business culture and etiquette in Cambodia",
+      "url": "https://expatarrivals.com/node/12590",
+      "tier": "reference",
+      "publisher": "Expat Arrivals"
     }
   ],
   "snapshot": {
@@ -2673,21 +2725,33 @@
       },
       "career": [
         {
-          "years": "to 2018",
-          "role": "Major general in the RCAF; deputy governor of Siem Reap; provincial youth federation leader and CPP Central Committee member"
+          "years": "2017–2018",
+          "start": "2017",
+          "end": "2018-12",
+          "rank": "Major General",
+          "role": "Deputy Governor, Siem Reap province (appointed by sub-decree), after heading the provincial branch of the Union of Youth Federations of Cambodia",
+          "kind": "political"
         },
         {
-          "years": "2018-2023",
-          "role": "Governor of Siem Reap province (12 December 2018 to 21 August 2023)"
+          "years": "2018–2023",
+          "start": "2018-12",
+          "end": "2023-08",
+          "role": "Governor, Siem Reap province (12 December 2018 to 21 August 2023)",
+          "kind": "political"
         },
         {
-          "years": "2023-present",
-          "role": "Deputy Prime Minister and Minister of National Defence (from 22 August 2023); member of parliament for Siem Reap"
+          "years": "2023–present",
+          "start": "2023-08",
+          "rank": "General",
+          "role": "Deputy Prime Minister and Minister of National Defence (from 22 August 2023); member of the National Assembly for Siem Reap",
+          "kind": "political"
         }
       ],
       "careerSourceIds": [
         "s15",
-        "s102"
+        "s102",
+        "s234",
+        "s78"
       ],
       "education": [
         {
@@ -2817,7 +2881,34 @@
           "note": "First official visit by a Cambodian defence minister to Australia."
         }
       ],
-      "note": "Succeeded his father, Gen Tea Banh, in August 2023"
+      "note": "Succeeded his father, Gen Tea Banh, in August 2023",
+      "gifts": [
+        {
+          "idea": "A framed photograph of his June 2024 Shangri-La Dialogue meeting with Singapore's Minister for Defence, in a Singapore-made pewter frame",
+          "text": "He met Dr Ng Eng Hen at the 21st Shangri-La Dialogue in June 2024; a photo of that meeting celebrates his own tie with MINDEF at token value.",
+          "confidence": "assessed",
+          "sourceIds": [
+            "s109"
+          ]
+        },
+        {
+          "idea": "A book on how Singapore conserves its heritage districts, inscribed by the CDF",
+          "text": "He governed Siem Reap, the province of Angkor, for nearly five years before becoming defence minister; a heritage book speaks to that record without touching defence business.",
+          "confidence": "assessed",
+          "sourceIds": [
+            "s15",
+            "s234"
+          ]
+        },
+        {
+          "idea": "A desk memento bearing the logo of Singapore's 2027 ADMM chairmanship",
+          "text": "He sits on the ASEAN Defence Ministers' Meeting that Singapore chairs in 2027; a chair's memento ties the gift to that shared work rather than to him personally.",
+          "confidence": "assessed",
+          "sourceIds": [
+            "s110"
+          ]
+        }
+      ]
     },
     {
       "name": "Gen Vong Pisen",
@@ -2839,17 +2930,24 @@
       },
       "career": [
         {
-          "years": "to 2018",
-          "role": "Senior RCAF posts (details not found in open sources)"
+          "years": "2017–2018",
+          "start": "2017",
+          "end": "2018-09",
+          "role": "Deputy Commander, National Military Police (in post by September 2017)",
+          "kind": "command"
         },
         {
-          "years": "2018-present",
-          "role": "Commander-in-Chief of the Royal Cambodian Armed Forces (from 6 September 2018)"
+          "years": "2018–present",
+          "start": "2018-09",
+          "rank": "General",
+          "role": "Commander-in-Chief of the Royal Cambodian Armed Forces (from 6 September 2018), succeeding Gen Pol Saroeun",
+          "kind": "command"
         }
       ],
       "careerSourceIds": [
         "s41",
-        "s16"
+        "s16",
+        "s235"
       ],
       "education": [],
       "positions": [
@@ -2961,7 +3059,36 @@
           "note": "Meeting with Viet Nam's air defence-air force commander."
         }
       ],
-      "photo": "kdl-khm-pisen"
+      "photo": "kdl-khm-pisen",
+      "gifts": [
+        {
+          "idea": "A book on the SAF's overseas peace-support and humanitarian operations, inscribed by the CDF",
+          "text": "Cambodia marked 20 years of UN peacekeeping in October 2026, with more than 10,000 personnel deployed since 2006; a book on the SAF's own missions honours that shared record.",
+          "confidence": "assessed",
+          "sourceIds": [
+            "s27",
+            "s144"
+          ]
+        },
+        {
+          "idea": "A pewter plaque with the SAF crest, presented with an invitation from the CDF to make an introductory visit to Singapore",
+          "text": "He has led the RCAF since 2018, and his army commander made an introductory visit in 2025, but no visit by him was found; a token crest paired with an invitation marks that gap.",
+          "confidence": "assessed",
+          "sourceIds": [
+            "s41",
+            "s8"
+          ]
+        },
+        {
+          "idea": "A desk memento bearing the logo of Singapore's 2027 ADMM chairmanship",
+          "text": "He represents Cambodia at ASEAN Chiefs of Defence Forces meetings (joining the 2026 meeting by video), and Singapore takes the chair of ASEAN defence meetings in 2027.",
+          "confidence": "assessed",
+          "sourceIds": [
+            "s43",
+            "s110"
+          ]
+        }
+      ]
     },
     {
       "name": "Gen Mao Sophan",
@@ -2981,18 +3108,25 @@
       },
       "career": [
         {
-          "years": "to 2023",
-          "role": "Commander, Brigade 70; deputy commander of the Royal Cambodian Army"
+          "years": "2023",
+          "start": "2023",
+          "end": "2023-08",
+          "role": "Deputy Commander of the Royal Cambodian Army and Commander, Brigade 70, the elite brigade under the RCAF High Command (in post in 2023)",
+          "kind": "command"
         },
         {
-          "years": "2023-present",
-          "role": "Deputy Commander-in-Chief of the RCAF and Commander of the Royal Cambodian Army (appointed 24 August 2023)"
+          "years": "2023–present",
+          "start": "2023-08",
+          "rank": "General",
+          "role": "Deputy Commander-in-Chief of the RCAF and Commander of the Royal Cambodian Army (appointed by the King on 24 August 2023, installed 28 August), succeeding Hun Manet",
+          "kind": "command"
         }
       ],
       "careerSourceIds": [
         "s17",
+        "s118",
         "s8",
-        "s118"
+        "s236"
       ],
       "education": [],
       "positions": [
@@ -3091,7 +3225,39 @@
           "note": "Visit by the US Army Pacific commander."
         }
       ],
-      "photo": "kdl-khm-sophan"
+      "photo": "kdl-khm-sophan",
+      "promotions": [
+        {
+          "rank": "General",
+          "date": "2023-10"
+        }
+      ],
+      "gifts": [
+        {
+          "idea": "A framed photograph from his October 2025 visit to the 9th Battalion, Singapore Infantry Regiment",
+          "text": "On his introductory visit in October 2025 he watched 9 SIR's security-incident response display and saw its unmanned aerial vehicles; a photo of that day recalls his own time with the Singapore Army.",
+          "confidence": "assessed",
+          "sourceIds": [
+            "s8"
+          ]
+        },
+        {
+          "idea": "A crest plaque of the 2nd Singapore Infantry Brigade",
+          "text": "As deputy army commander in 2023 he received the commander of Singapore's 2nd Infantry Brigade, a link with the Singapore Army that predates his command.",
+          "confidence": "assessed",
+          "sourceIds": [
+            "s118"
+          ]
+        },
+        {
+          "idea": "A history of the Singapore Army inscribed by the Chief of Army",
+          "text": "He called on the Chief of Army in October 2025 and runs Cambodia's army-to-army ties; an army history from his counterpart keeps the gift between the two services.",
+          "confidence": "assessed",
+          "sourceIds": [
+            "s8"
+          ]
+        }
+      ]
     },
     {
       "name": "Vice Adm Tea Sokha",
@@ -3113,12 +3279,11 @@
       },
       "career": [
         {
-          "years": "to 2025",
-          "role": "Royal Cambodian Navy officer (earlier posts not found in open sources)"
-        },
-        {
-          "years": "2025-present",
-          "role": "Commander of the Royal Cambodian Navy (from February 2025)"
+          "years": "2025–present",
+          "start": "2025-02",
+          "rank": "Vice Admiral",
+          "role": "Commander of the Royal Cambodian Navy (from February 2025), appointed at Prime Minister Hun Manet's request",
+          "kind": "command"
         }
       ],
       "careerSourceIds": [
@@ -3191,7 +3356,29 @@
         }
       ],
       "note": "Appointed February 2025; succeeded his father, Adm Tea Vinh",
-      "photo": "kdl-khm-sokha"
+      "photo": "kdl-khm-sokha",
+      "gifts": [
+        {
+          "idea": "An RSN crest plaque presented with an invitation to an RSN-hosted multinational exercise, such as its search-and-rescue exercise",
+          "text": "Since he took command his navy has hosted US, Japanese and British warships at Ream; an RSN memento with an invitation to a multilateral RSN event is a low-key first contact.",
+          "confidence": "assessed",
+          "sourceIds": [
+            "s25",
+            "s132",
+            "s129",
+            "s186"
+          ]
+        },
+        {
+          "idea": "A book on Singapore's maritime and port history",
+          "text": "His navy took delivery of its first Type 056 corvette in April 2026 and is building a seagoing force; a maritime history book suits a navy chief at token value.",
+          "confidence": "assessed",
+          "sourceIds": [
+            "s23",
+            "s88"
+          ]
+        }
+      ]
     },
     {
       "name": "Gen Soeung Samnang",
@@ -3212,12 +3399,16 @@
       },
       "career": [
         {
-          "years": "1999-present",
-          "role": "Commander of the Royal Cambodian Air Force (start date per Wikipedia, not confirmed)"
+          "years": "1999–present",
+          "start": "1999-01",
+          "role": "Commander of the Royal Cambodian Air Force (start date per Wikipedia, not confirmed elsewhere)",
+          "kind": "command"
         },
         {
-          "years": "2018-present",
-          "role": "Deputy Commander-in-Chief of the RCAF (from March 2018)"
+          "years": "2018–present",
+          "start": "2018-03",
+          "role": "Deputy Commander-in-Chief of the RCAF (from March 2018)",
+          "kind": "command"
         }
       ],
       "careerSourceIds": [
@@ -3276,7 +3467,27 @@
           "note": "Reference profile; start date in post marked for updating."
         }
       ],
-      "note": "No freely licensed portrait found"
+      "note": "No freely licensed portrait found",
+      "gifts": [
+        {
+          "idea": "A photo book on RSAF helicopter and airlift humanitarian missions, with the RSAF crest",
+          "text": "His air force has no combat jets and works mainly with helicopters, airlift and air defence; RSAF humanitarian airlift is the closest shared ground.",
+          "confidence": "assessed",
+          "sourceIds": [
+            "s57",
+            "s2"
+          ]
+        },
+        {
+          "idea": "A Singapore Airshow memento presented with an invitation to the next Singapore Airshow",
+          "text": "Cambodia's defence minister met Singapore's at the 2018 Singapore Airshow; an invitation for the long-serving air force commander builds on that link.",
+          "confidence": "assessed",
+          "sourceIds": [
+            "s157",
+            "s133"
+          ]
+        }
+      ]
     },
     {
       "name": "Hun Manet",
@@ -3300,25 +3511,42 @@
       "career": [
         {
           "years": "1999",
-          "role": "Graduated from West Point and joined the RCAF"
+          "start": "1999",
+          "role": "Graduated from the US Military Academy, West Point (the first Cambodian to do so) and joined the RCAF",
+          "kind": "education"
         },
         {
-          "years": "2000s-2018",
-          "role": "Rose through the RCAF, including head of the Ministry of National Defence's counter-terrorism department and deputy army commander"
+          "years": "2002",
+          "start": "2002",
+          "role": "MA in economics, New York University",
+          "kind": "education"
         },
         {
-          "years": "2018-2023",
-          "role": "Commander of the Royal Cambodian Army (from 6 September 2018) and Deputy Commander-in-Chief of the RCAF"
+          "years": "2008",
+          "start": "2008",
+          "role": "PhD in economics, University of Bristol (some sources give 2007 or 2009)",
+          "kind": "education"
         },
         {
-          "years": "2023-present",
-          "role": "Prime Minister of Cambodia (from 22 August 2023)"
+          "years": "2018–2023",
+          "start": "2018-09",
+          "end": "2023-08",
+          "role": "Commander of the Royal Cambodian Army and Deputy Commander-in-Chief of the RCAF (from 6 September 2018, replacing Gen Meas Sophea); a lieutenant general on his June 2019 introductory visit to Singapore",
+          "kind": "command"
+        },
+        {
+          "years": "2023–present",
+          "start": "2023-08",
+          "role": "Prime Minister of Cambodia (from 22 August 2023)",
+          "kind": "political"
         }
       ],
       "careerSourceIds": [
         "s18",
         "s134",
-        "s135"
+        "s135",
+        "s136",
+        "s159"
       ],
       "education": [
         {
@@ -3451,7 +3679,35 @@
           "note": "Speech marking 20 years of UN deployments."
         }
       ],
-      "note": "Succeeded his father, Hun Sen, as Prime Minister in August 2023"
+      "note": "Succeeded his father, Hun Sen, as Prime Minister in August 2023",
+      "gifts": [
+        {
+          "idea": "A framed photograph from his June 2019 visit to Headquarters Commandos at Hendon Camp",
+          "text": "On his introductory visit as army commander in June 2019 he visited HQ Commandos and was hosted to lunch by Dr Ng Eng Hen; a photo recalls his own time with the SAF.",
+          "confidence": "assessed",
+          "sourceIds": [
+            "s136"
+          ]
+        },
+        {
+          "idea": "A signed book on Singapore's economic development",
+          "text": "He holds an MA in economics from New York University and a PhD in economics from Bristol; a book on Singapore's economic story fits the economist as well as the soldier.",
+          "confidence": "assessed",
+          "sourceIds": [
+            "s18",
+            "s134"
+          ]
+        },
+        {
+          "idea": "A history of Singapore's National Service",
+          "text": "He announced Cambodia's move to compulsory military service in July 2025, and the first conscripts began training in November 2026; Singapore's long experience of National Service is the most relevant regional example.",
+          "confidence": "assessed",
+          "sourceIds": [
+            "s140",
+            "s13"
+          ]
+        }
+      ]
     }
   ],
   "outlets": [
@@ -6187,6 +6443,16 @@
           "s49"
         ]
       }
+    ]
+  },
+  "gift_protocol": {
+    "text": "Cambodia's 2010 Anti-Corruption Law bars giving public officials gifts in return for favours but exempts gifts given 'in accordance with custom and tradition'; law-firm guides read Cambodian law as banning any benefit meant to sway an official's duties, and the Anti-Corruption Unit enforces it. Small official gifts bearing an institution's logo are appreciated but not expected, and gifts are offered with both hands. Keep to token institutional items exchanged openly during official calls.",
+    "confidence": "claimed",
+    "sourceIds": [
+      "s237",
+      "s238",
+      "s239",
+      "s240"
     ]
   }
 }

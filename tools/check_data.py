@@ -12,6 +12,8 @@ import build_manifest  # noqa: E402
 TIERS = {"official", "reference", "press", "state-media", "think-tank", "academic"}
 DATE = re.compile(r"^\d{4}-\d{2}-\d{2}$")
 MONTH = re.compile(r"^\d{4}-\d{2}(-\d{2})?$")
+WHEN = re.compile(r"^\d{4}(-(0[1-9]|1[0-2]))?$")  # career and promotion dates: a year, or a year and month
+KINDS = {"command", "staff", "education", "overseas", "political", "other"}
 SHORT_MAX = 48
 # The section ids the app renders (web/index.html STAGES); a review flag on any other id would never be seen.
 PARTS = {"bluf", "now", "talk", "frame", "facts", "signals", "force", "doctrine", "capabilities", "leaders", "ties", "scholars",
@@ -45,6 +47,43 @@ def walk_claims(node, path, out):
         for i, v in enumerate(node):
             walk_claims(v, f"{path}[{i}]", out)
     return out
+
+
+def career_problems(iso, L, src, flagged):
+    """Career steps and promotions are dated (YYYY or YYYY-MM), in time order, and rest on known, not only state, sources."""
+    p, at = [], f"{iso}: {L.get('name')}"
+    prev = ""
+    for i, c in enumerate(L.get("career", [])):
+        for k in ("start", "end"):
+            if k in c and not WHEN.match(str(c[k])):
+                p.append(f"{at} career[{i}]: {k} {c[k]!r} is not YYYY or YYYY-MM")
+        if c.get("kind") and c["kind"] not in KINDS:
+            p.append(f"{at} career[{i}]: unknown kind {c['kind']!r}")
+        s = str(c.get("start", ""))
+        if WHEN.match(s):
+            if s < prev[:len(s)]:
+                p.append(f"{at} career[{i}]: out of time order")
+            if WHEN.match(str(c.get("end", ""))) and c["end"][:4] < s[:4]:
+                p.append(f"{at} career[{i}]: ends before it starts")
+            prev = s
+    prev = ""
+    for i, r in enumerate(L.get("promotions", [])):
+        if not r.get("rank") or not WHEN.match(str(r.get("date", ""))):
+            p.append(f"{at} promotions[{i}]: needs a rank and a YYYY or YYYY-MM date")
+        elif r["date"] < prev[:len(r["date"])]:
+            p.append(f"{at} promotions[{i}]: out of time order")
+        else:
+            prev = r["date"]
+    ids = L.get("careerSourceIds") or []
+    unknown = [x for x in ids if x not in src]
+    if unknown:
+        p.append(f"{at} careerSourceIds: unknown source {', '.join(unknown)}")
+    elif ids and all(flagged(src[x]) for x in ids):
+        p.append(f"{at} career rests on state media alone")
+    for i, g in enumerate(L.get("gifts", [])):
+        if not g.get("idea") or g.get("confidence") != "assessed":
+            p.append(f"{at} gifts[{i}]: a gift idea needs an idea and is our judgement (assessed)")
+    return p
 
 
 def check_country(repo, f, today):
@@ -131,6 +170,7 @@ def check_country(repo, f, today):
     for L in d.get("leadership", []):
         if L.get("photo") and L["photo"] not in keys:
             p.append(f"{name}: {L.get('name')}'s photo {L['photo']!r} is not in photos")
+        p += career_problems(iso, L, src, flagged)
     if d.get("geo") and not os.path.exists(os.path.join(repo, "data", d["geo"])):
         p.append(f"{name}: map file {d['geo']} is missing")
     for i, r in enumerate(d.get("review", [])):

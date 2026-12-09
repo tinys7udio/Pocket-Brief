@@ -15,7 +15,10 @@ Run it at about 06:00 Singapore time so commanders open a fresh app in the morni
 2. For each country, search the open web for what happened since `last_refresh`, plus anything scheduled in the next
    30 days. Read the country file's `leadership` (names and posts), `outlets` and existing `signals` first, so you
    search with the right names and do not repeat a signal. What counts, most important first:
-   - senior defence and military leadership changes (check each of the six key leaders is still in post);
+   - senior defence and military leadership changes: check each of the six key leaders is still in post, and watch for
+     their **promotions and new appointments** (a new rank, a new post, a retirement date announced). Each one is a
+     signal and goes under **For officer review** with the leader's name, so an officer can update `career` and
+     `promotions` (the sweep never edits them);
    - defence budget and spending; strategy, doctrine and law;
    - major exercises, deployments and incidents;
    - capability deliveries, contracts and fielding; defence industry and exports;
@@ -55,7 +58,7 @@ Run it at about 06:00 Singapore time so commanders open a fresh app in the morni
 - **Report, do not invent.** Only what the source says, in plain words. If a fact cannot be confirmed, leave it out.
   `sowhat` is our judgement and reads as one.
 - **People: public role information only.** No family, home or private details.
-- **Do not edit the rest of the brief.** If a key leader has changed, a budget or personnel figure is out of date, or
+- **Do not edit the rest of the brief.** If a key leader has changed or been promoted, a budget or personnel figure is out of date, or
   a signal contradicts a claim, add the signal and list it under **For officer review** in the pull request. Do not
   change `leadership`, claims, `status`, `reviewed_by` or `last_reviewed`.
 - **No new countries.** The owner adds countries; the sweep covers only the files in `data/`.
