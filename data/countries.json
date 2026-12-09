@@ -763,6 +763,152 @@
       ]
     },
     {
+      "iso3": "tha",
+      "name": "Thailand",
+      "name_local": "ประเทศไทย",
+      "lang": "th",
+      "region": "Indo-Pacific",
+      "sub_region": "Southeast Asia",
+      "file": "tha.json",
+      "flag": "img/sym-flag-tha.svg",
+      "status": "draft",
+      "last_refresh": "2026-12-09",
+      "sources": 196,
+      "coverage": 9,
+      "engagement": {
+        "level": 6,
+        "label": "Exercise participant",
+        "target": 6
+      },
+      "bluf": "Thailand's armed forces fought two short border wars with Cambodia in 2025 and are now re-arming around drones, air defence and a more joint command, while keeping a strong hand in Thai politics. For the SAF, Thailand is the most important overseas training host, a US treaty ally that also buys heavily from China, and a partner whose ceasefire Singapore will help monitor in 2027.",
+      "spend": {
+        "pct_gdp": 1.04,
+        "year": 2025,
+        "basis": "SIPRI",
+        "estimate": false
+      },
+      "personnel": {
+        "value": 360850,
+        "year": 2025
+      },
+      "hero": {
+        "src": "img/hero-tha-cobragold.jpg",
+        "alt": "Gen Ukris Boontanondha and Lt Gen Matthew McFarlane (US Army) salute at the opening of Cobra Gold 2026, Camp Red Horse, Rayong, 24 February 2026; the flags include Singapore's",
+        "credit": "U.S. Air Force photo by Tech. Sgt. Giovanni Sims · Public domain"
+      },
+      "leaders": [
+        {
+          "name": "Adul Boonthamcharoen",
+          "short": "Adul",
+          "role": "Minister of Defence",
+          "photo": "img/kdl-tha-boonthamcharoen.jpg"
+        },
+        {
+          "name": "Ukris Boontanondha",
+          "short": "Ukris",
+          "role": "Chief of Defence Forces",
+          "photo": "img/kdl-tha-boontanondha.jpg"
+        },
+        {
+          "name": "Pana Klaeoplodtuk",
+          "short": "Pana",
+          "role": "Army Commander-in-Chief",
+          "photo": "img/kdl-tha-klaeoplodtuk.jpg"
+        },
+        {
+          "name": "Nares Wongtrakul",
+          "short": "Nares",
+          "role": "Navy Commander-in-Chief",
+          "photo": null
+        },
+        {
+          "name": "Sakesan Kantha",
+          "short": "Sakesan",
+          "role": "Air Force Commander-in-Chief",
+          "photo": "img/kdl-tha-kantha.jpg"
+        },
+        {
+          "name": "Sarun Petcharanon",
+          "short": "Sarun",
+          "role": "Permanent Secretary for Defence",
+          "photo": null
+        }
+      ],
+      "signals": [
+        {
+          "date": "2026-12",
+          "short": "Army reviews border as farmers return",
+          "event_date": "2026-12-07"
+        },
+        {
+          "date": "2026-11",
+          "short": "Thai-Cambodian military talks",
+          "event_date": "2026-11-27"
+        },
+        {
+          "date": "2026-11",
+          "short": "Frigate award cancelled, retender",
+          "event_date": "2026-11-26"
+        },
+        {
+          "date": "2026-11",
+          "short": "RTAF seeks eight more Gripens",
+          "event_date": "2026-11-25"
+        },
+        {
+          "date": "2026-11",
+          "short": "Singapore to lead observers in 2027",
+          "event_date": "2026-11-24"
+        },
+        {
+          "date": "2026-11",
+          "short": "New navy chief backs sub, frigate",
+          "event_date": "2026-11-20"
+        },
+        {
+          "date": "2026-11",
+          "short": "26th Kocha Singa in Kanchanaburi",
+          "event_date": "2026-11-10",
+          "event_end": "2026-11-18"
+        },
+        {
+          "date": "2026-10",
+          "short": "Reshuffle: new navy chief",
+          "event_date": "2026-10-01"
+        },
+        {
+          "date": "2026-09",
+          "short": "THB 3.5bn to replace war losses",
+          "event_date": "2026-09-22"
+        },
+        {
+          "date": "2026-09",
+          "short": "Leaders' Retreat sets defence pillar",
+          "event_date": "2026-09-02"
+        },
+        {
+          "date": "2026-08",
+          "short": "Falcon Strike with China"
+        },
+        {
+          "date": "2026-07",
+          "short": "China's defence minister in Bangkok",
+          "event_date": "2026-07-24"
+        },
+        {
+          "date": "2026-05",
+          "short": "US-Thai joint vision due",
+          "event_date": "2026-05-29"
+        },
+        {
+          "date": "2026-05",
+          "short": "Adul in Singapore; Cobra Gold MOU",
+          "event_date": "2026-05-28",
+          "event_end": "2026-05-31"
+        }
+      ]
+    },
+    {
       "iso3": "vnm",
       "name": "Viet Nam",
       "name_local": "Việt Nam",
