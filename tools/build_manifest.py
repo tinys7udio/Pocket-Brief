@@ -40,7 +40,7 @@ def build(repo, default=None):
         people = max(pers, key=lambda p: p["year"]) if pers else None
         hero = photos.get(d.get("hero_photo") or "")
         emblem = next((s for s in reversed(d.get("symbols", [])) if s.get("role") == "forces" and s["key"] in photos), None)
-        leaders = [{"name": L["name"], "role": L.get("role_short") or L.get("appointment"), "photo": photos[L["photo"]]["src"] if L.get("photo") in photos else None}
+        leaders = [{k: v for k, v in {"name": L["name"], "short": L.get("short_name"), "role": L.get("role_short") or L.get("appointment"), "photo": photos[L["photo"]]["src"] if L.get("photo") in photos else None}.items() if k != "short" or v}
                    for L in d.get("leadership", [])[:6]]
         signals = [{k: s[k] for k in ("date", "short", "event_date", "event_end") if s.get(k)} for s in d.get("signals", []) if s.get("short")]
         entry = {"iso3": d["iso3"], "name": d["name"], "name_local": d.get("name_local"), "lang": d.get("lang"), "region": d.get("region"), "sub_region": d.get("sub_region"),

@@ -13,7 +13,7 @@ It is generated from the country files by `tools/build_manifest.py`, so it never
 - `spend` is the latest `force.budget.trend` point with a `pct_gdp` (`{ pct_gdp, year, basis, estimate }`);
   `personnel` the latest `trends.personnel` point (`{ value, year }`).
 - `hero` is the `hero_photo` (`{ src, alt: caption, credit: "author · licence" }`); `emblem` the last `forces` symbol.
-- `leaders` is the first six `leadership` entries (`{ name, role: role_short or appointment, photo }`).
+- `leaders` is the first six `leadership` entries (`{ name, short?: short_name, role: role_short or appointment, photo }`).
 - `signals` is every signal with a `short` headline (`{ date, short, event_date?, event_end? }`), for Pulse.
 
 The app opens on the world overview: a dot map of the whole world lit only where a brief exists, five region tiles
@@ -174,7 +174,9 @@ force.orbat[].hq_geo: [lat, lon]                             // city centre, WGS
 force.orbat[].parent?: string                                // parent formation when the list is flat, e.g. "Northern Army"
 force.budget.trend[]: { year, pct_gdp?, usd_bn?, estimate: bool, basis?: "NATO"|"SIPRI", note?, sourceIds }
 Claim.photo?: "<photo key>"                                  // e.g. capability cards
-leadership[] += { role_short?, name_local?, born?,                 // role_short: "Chief of the General Staff" career: [{years, role}], careerSourceIds, education: Claim[],
+leadership[] += { role_short?, short_name?, name_local?, born?,   // short_name: the one name a reader would use, e.g. "Khaled" for Mohamed Khaled Nordin;
+                                                                 //   needed where the last word is not it (Malay, Thai, Lao, Myanmar names)
+                                   // role_short: "Chief of the General Staff" career: [{years, role}], careerSourceIds, education: Claim[],
                   positions: Claim[], social: [{platform, handle, url}],   // official accounts only
                   interests: Claim[], family: Claim|null,                  // see privacy rule below
                   hooks: Claim[],                                          // engagement hooks, assessed

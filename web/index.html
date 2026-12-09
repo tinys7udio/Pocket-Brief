@@ -938,6 +938,17 @@ button.rail-country:hover { background: var(--bg-hover); }
 .hm-pin.big { height: 40px; padding: 0 14px 0 9px; gap: 8px; font-size: 17px; letter-spacing: .01em; }
 .hm-pin.big .flag { width: 27px; }
 .hm-halo.big { width: 52px; height: 52px; margin: -26px 0 0 -26px; }
+.hm-halo.sm { width: 20px; height: 20px; margin: -10px 0 0 -10px; box-shadow: 0 0 0 1px color-mix(in srgb, var(--accent) 55%, transparent); }
+/* Crowded maps: a pin that would overlap shrinks to its flag (.c); a sub-region with three or more briefs shows one cluster pin on the world map. */
+.hm-pin.c { transform: translate(-50%, -50%); width: 30px; padding: 0; gap: 0; justify-content: center; border-radius: 50%; }
+.hm-pin.big.c { width: 34px; height: 34px; }
+.hm-pin.c .nm, .hm-pin.c .lv { display: none; }
+.hm-pin.c .flag, .hm-pin.c .iso { width: 20px; } .hm-pin.c .iso { font-size: 9px; overflow: hidden; }
+@media (max-width: 639px) { .hm-halo.big { width: 34px; height: 34px; margin: -17px 0 0 -17px; } .hm-pin.c, .hm-pin.big.c { width: 24px; height: 24px; } .hm-pin.c .flag, .hm-pin.c .iso { width: 15px; } }
+.hm-rt .fl .more { font: 600 12px/1 var(--font-mono); color: var(--fg-3); align-self: center; }
+.hm-pin .fls { display: inline-flex; }
+.hm-pin .fls .flag { box-shadow: 0 0 0 2px var(--bg); border-radius: 2px; }
+.hm-pin .fls .flag + .flag { margin-left: -7px; }
 .hm-sgp { position: absolute; width: 11px; height: 11px; margin: -5.5px 0 0 -5.5px; transform: rotate(45deg); background: var(--home); box-shadow: 0 0 0 4px color-mix(in srgb, var(--home) 22%, transparent); pointer-events: none; }
 .hm-sgp-l { position: absolute; transform: translate(-50%, 12px); font: 600 11px/1 var(--font-mono); letter-spacing: .06em; color: var(--home); pointer-events: none; }
 .hm-edge { position: absolute; display: inline-flex; align-items: center; gap: 6px; padding: 5px 9px; border-radius: 8px; background: color-mix(in srgb, var(--bg) 92%, transparent); box-shadow: inset 0 0 0 1px color-mix(in srgb, var(--home) 50%, transparent); font: 600 12px/1 var(--font-mono); color: var(--home); white-space: nowrap; pointer-events: none; }
@@ -957,7 +968,7 @@ button.rail-country:hover { background: var(--bg-hover); }
 .hm-rt .n b { font: 700 34px/1 var(--font-display); }
 .hm-rt.empty .n b { color: var(--fg-3); }
 .hm-rt .n small { padding-bottom: 3px; font-size: 12.5px; color: var(--fg-3); }
-.hm-rt .fl { display: flex; gap: 6px; min-height: 16px; } .hm-rt .flag { width: 24px; }
+.hm-rt .fl { display: flex; flex-wrap: wrap; gap: 6px; min-height: 16px; } .hm-rt .flag { width: 24px; }
 .hm-pulse { padding: 14px 16px 16px; border-radius: 20px; background: var(--bg-raised); box-shadow: inset 0 0 0 1px var(--line); display: flex; flex-direction: column; gap: 12px; min-width: 0; }
 .hm-pg-w { position: relative; overflow-x: auto; overscroll-behavior-x: contain; }
 .hm-pg { --rh: 112px; display: grid; grid-template-columns: var(--rh) repeat(var(--cols), minmax(150px, 1fr)); gap: 6px; min-width: calc(var(--rh) + var(--cols) * 156px); }
@@ -1784,6 +1795,7 @@ button.rail-country:hover { background: var(--bg-hover); }
   const LS = { get(k, d) { try { const v = localStorage.getItem(k); return v == null ? d : JSON.parse(v); } catch (e) { return d; } }, set(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch (e) { /* storage blocked */ } } };
   const keepPlace = () => LS.get('pb-keep', true) !== false;
   const recentList = () => (LS.get('pb-recent', []) || []).filter(id => MANIFEST.countries.some(c => c.iso3 === id));
+  const locName = c => (c.name_local && String(c.name_local).toLowerCase() !== String(c.name).toLowerCase() ? c.name_local : '');
   const cFlag = (c, cls) => (c.flag ? `<img class="flag${cls ? ' ' + cls : ''}" src="data/${esc(c.flag)}" alt="">` : `<span class="iso${cls ? ' ' + cls : ''}" aria-hidden="true">${esc(c.iso3.toUpperCase())}</span>`);
   const cMatch = (c, q) => !q || [c.name, c.name_local, c.iso3, c.region, c.sub_region].some(x => String(x || '').toLowerCase().includes(q));
   const cStatus = c => (c.status === 'validated' ? `<span class="chip sm st-valid">Validated</span>` : `<span class="chip sm st-draft">Draft</span>`);
@@ -1819,7 +1831,7 @@ button.rail-country:hover { background: var(--bg-hover); }
     const regs = regionsOf(all), inReg = c => S.cswRegion === 'all' || (c.region || 'Other') === S.cswRegion;
     $('#cswReg').innerHTML = [['all', 'All'], ...regs.map(r => [r, r])].map(([id, label]) => `<button class="fchip" data-act="csw-region" data-v="${esc(id)}" aria-pressed="${S.cswRegion === id}">${esc(label)} <span class="c">${all.filter(c => cMatch(c, q) && (id === 'all' || (c.region || 'Other') === id)).length}</span></button>`).join('');
     const shown = all.filter(c => cMatch(c, q) && inReg(c));
-    const row = c => `<button class="csw-row" data-act="country" data-v="${esc(c.iso3)}" aria-current="${c.iso3 === cur}">${cFlag(c)}<span class="csw-t"><span class="csw-n"><b>${esc(c.name)}</b>${c.name_local ? `<span lang="${esc(c.lang || '')}">${esc(c.name_local)}</span>` : ''}</span><span class="csw-m">${cStatus(c)}${cCurrency(c)}<span class="csw-sub">${esc(c.sub_region || c.region || '')}</span></span></span>${c.coverage != null ? `<span class="csw-cov" title="Research areas covered">${meter(c.coverage, 9)}<small>${c.coverage}/9 areas</small></span>` : ''}${c.iso3 === cur ? '<span class="csw-cur">Open</span>' : `<span class="csw-go">${icon('chevRight')}</span>`}</button>`;
+    const row = c => `<button class="csw-row" data-act="country" data-v="${esc(c.iso3)}" aria-current="${c.iso3 === cur}">${cFlag(c)}<span class="csw-t"><span class="csw-n"><b>${esc(c.name)}</b>${locName(c) ? `<span lang="${esc(c.lang || '')}">${esc(locName(c))}</span>` : ''}</span><span class="csw-m">${cStatus(c)}${cCurrency(c)}<span class="csw-sub">${esc(c.sub_region || c.region || '')}</span></span></span>${c.coverage != null ? `<span class="csw-cov" title="Research areas covered">${meter(c.coverage, 9)}<small>${c.coverage}/9 areas</small></span>` : ''}${c.iso3 === cur ? '<span class="csw-cur">Open</span>' : `<span class="csw-go">${icon('chevRight')}</span>`}</button>`;
     const rec = !q && S.cswRegion === 'all' ? recentList().map(id => all.find(c => c.iso3 === id)).filter(Boolean) : [];
     const groups = regionsOf(shown).map(r => ({ r, items: shown.filter(c => (c.region || 'Other') === r) }));
     $('#cswList').innerHTML = (rec.length > 1 ? `<div class="csw-g"><span>Recent</span></div><div class="csw-rec">${rec.map(c => `<button class="csw-chip" data-act="country" data-v="${esc(c.iso3)}" aria-current="${c.iso3 === cur}">${cFlag(c)}${esc(c.name)}</button>`).join('')}</div>` : '')
@@ -1853,7 +1865,7 @@ button.rail-country:hover { background: var(--bg-hover); }
     const order = { swept: (a, b) => String(b.last_refresh || '').localeCompare(String(a.last_refresh || '')) || a.name.localeCompare(b.name), az: (a, b) => a.name.localeCompare(b.name), engage: (a, b) => ((b.engagement || {}).level ?? -1) - ((a.engagement || {}).level ?? -1) || a.name.localeCompare(b.name) };
     const list = all.filter(c => cMatch(c, q) && (S.libRegion === 'all' || (c.region || 'Other') === S.libRegion) && (S.libStatus === 'all' || (S.libStatus === 'validated') === (c.status === 'validated'))).sort(order[S.libSort]);
     $('#libGrid').innerHTML = list.length ? list.map(c => { const e = c.engagement || null; return `<article class="lib-card${c.iso3 === cur ? ' cur' : ''}">
-        <div class="lib-h">${cFlag(c)}<div><h2>${esc(c.name)}${c.name_local ? ` <span lang="${esc(c.lang || '')}">${esc(c.name_local)}</span>` : ''}</h2><span>${esc([c.region, c.sub_region].filter(Boolean).join(' · '))}</span></div></div>
+        <div class="lib-h">${cFlag(c)}<div><h2>${esc(c.name)}${locName(c) ? ` <span lang="${esc(c.lang || '')}">${esc(locName(c))}</span>` : ''}</h2><span>${esc([c.region, c.sub_region].filter(Boolean).join(' · '))}</span></div></div>
         <div class="lib-chips">${c.status === 'validated' ? '<span class="chip sm st-valid">Validated</span>' : '<span class="chip sm st-draft">Draft · not signed off</span>'}${cCurrency(c, true)}</div>
         ${c.bluf ? `<p>${esc(c.bluf)}</p>` : ''}
         <div class="lib-m"><div><span>Research areas</span>${meter(c.coverage || 0, 9)}<b>${c.coverage != null ? `${c.coverage} of 9 covered` : 'Not assessed'}</b></div><div><span>SAF engagement now</span>${meter(e ? e.level + 1 : 0, 7, 'eng')}<b>${e ? `Level ${e.level} · ${esc(e.label)}` : 'Not assessed yet'}</b></div></div>
@@ -2066,17 +2078,47 @@ button.rail-country:hover { background: var(--bg-hover); }
     const pan = $('#hmPan');
     if (pan && pan.scrollWidth > pan.clientWidth) { const m = WORLD.maps.world, xs = briefs().map(c => m.points[c.ISO]).concat([m.points[WORLD.home.iso3]]).filter(Boolean).map(p => p[0] / m.w); if (xs.length) pan.scrollLeft = (Math.min(...xs) + Math.max(...xs)) / 2 * pan.scrollWidth - pan.clientWidth / 2; }
     const pg = $('.hm-pg-w'); if (pg) pg.scrollLeft = pg.scrollWidth;
+    $$('#home .hm-canvas').forEach(declutter);
   }
+  // Map labels are HTML, so their size is fixed while the map scales. Place them one by one, least crowded first:
+  // each tries its own side, then the other, then shrinks to its flag. Singapore's marker and label are never covered.
+  function declutter(cv) {
+    const pins = [...cv.querySelectorAll('.hm-pin')]; if (!pins.length) return;
+    const box = cv.getBoundingClientRect(), over = (a, b) => a.left < b.right && a.right > b.left && a.top < b.bottom && a.bottom > b.top;
+    const taken = [...cv.querySelectorAll('.hm-sgp, .hm-sgp-l, .hm-edge')].map(e => e.getBoundingClientRect());
+    pins.forEach(p => { if (p.dataset.l0 === undefined) p.dataset.l0 = p.classList.contains('l') ? '1' : ''; p.classList.remove('c'); p.classList.toggle('l', !!p.dataset.l0); });
+    // A full label must not cover another brief's point; one that cannot fit becomes a flag badge on its own point.
+    const at = p => [p.offsetLeft, p.offsetTop], near = p => { const [x, y] = at(p); return pins.filter(o => o !== p && Math.hypot(at(o)[0] - x, at(o)[1] - y) < 90).length; };
+    const anchor = p => { const [x, y] = at(p), cr = cv.getBoundingClientRect(); return { p, left: cr.left + x - 9, right: cr.left + x + 9, top: cr.top + y - 9, bottom: cr.top + y + 9 }; };
+    const anchors = pins.map(anchor);
+    pins.map(p => [p, near(p)]).sort((a, b) => a[1] - b[1]).forEach(([p]) => {
+      const l0 = !!p.dataset.l0; let r = null;
+      for (const l of [l0, !l0]) {
+        p.classList.toggle('l', l); const q = p.getBoundingClientRect();
+        if (q.left >= box.left && q.right <= box.right && q.top >= box.top && q.bottom <= box.bottom && !taken.some(t => over(q, t)) && !anchors.some(t => t.p !== p && over(q, t))) { r = q; break; }
+      }
+      if (!r) { p.classList.toggle('c', !p.classList.contains('clu')); p.classList.toggle('l', l0); r = p.getBoundingClientRect(); }
+      taken.push(r);
+    });
+  }
+  let declutterT = 0;
+  window.addEventListener('resize', () => { if (VIEW !== 'home') return; clearTimeout(declutterT); declutterT = setTimeout(() => $$('#home .hm-canvas').forEach(declutter), 120); });
   function worldHtml() {
     const m = WORLD.maps.world, P = mapPaths('world'), B = briefs(), sgp = m.points[WORLD.home.iso3], sw = (m.step * 0.42).toFixed(2);
     const has = new Set(B.map(c => c.rid)), shown = B.filter(c => m.points[c.ISO]);
     const svg = `<svg viewBox="0 0 ${m.w} ${m.h}" role="img" aria-label="World map. Briefs live: ${esc(B.map(c => c.name).join(', '))}. Singapore is marked.">
       <path class="dots none" d="${P.none || ''}" stroke-width="${sw}"/>${WORLD.regions.map(r => `<path class="dots${has.has(r.id) ? ' has' : ''}" data-r="${r.id}" d="${P[r.id] || ''}" stroke-width="${sw}"/>`).join('')}
       <path class="dots live" d="${P.live || ''}" stroke-width="${(m.step * 0.5).toFixed(2)}"/>${sgp ? shown.map(c => arcEl(sgp, m.points[c.ISO], (c.engagement || {}).level || 0)).join('') : ''}</svg>`;
-    const pins = shown.map(c => { const p = m.points[c.ISO]; return `<span class="hm-halo" style="${pos(m, p)}"></span><button class="hm-pin${p[0] / m.w > 0.7 ? ' l' : ''}" style="${pos(m, p)}" data-act="home" data-v="${esc(c.rid || '')}" aria-label="${esc(c.name)}: open ${esc(c.region || 'the region')}">${cFlag(c)}${esc(c.ISO)}${c.engagement ? `<span class="lv">L${c.engagement.level}</span>` : ''}</button>`; }).join('');
+    // Briefs that share a sub-region (three or more) become one pin at world scale; the region view shows each of them.
+    const groups = new Map(); shown.forEach(c => { const k = c.sub_region || c.ISO; if (!groups.has(k)) groups.set(k, []); groups.get(k).push(c); });
+    const pins = [...groups].map(([sub, cs]) => {
+      if (cs.length < 3) return cs.map(c => { const p = m.points[c.ISO]; return `<span class="hm-halo" style="${pos(m, p)}"></span><button class="hm-pin${p[0] / m.w > 0.7 ? ' l' : ''}" style="${pos(m, p)}" data-act="home" data-v="${esc(c.rid || '')}" aria-label="${esc(c.name)}: open ${esc(c.region || 'the region')}" title="${esc(c.name)}">${cFlag(c)}<span class="nm">${esc(c.ISO)}</span>${c.engagement ? `<span class="lv">L${c.engagement.level}</span>` : ''}</button>`; }).join('');
+      const pts = cs.map(c => m.points[c.ISO]), p = [pts.reduce((s, q) => s + q[0], 0) / pts.length, pts.reduce((s, q) => s + q[1], 0) / pts.length], names = cs.map(c => c.name).join(', ');
+      return pts.map(q => `<span class="hm-halo sm" style="${pos(m, q)}"></span>`).join('') + `<button class="hm-pin clu${p[0] / m.w > 0.7 ? ' l' : ''}" style="${pos(m, p)}" data-act="home" data-v="${esc(cs[0].rid || '')}" aria-label="${esc(sub)}: ${cs.length} briefs (${esc(names)}). Open ${esc(cs[0].region || 'the region')}" title="${esc(names)}"><span class="fls">${cs.slice(0, 3).map(c => cFlag(c)).join('')}</span><span class="nm">${esc(sub)}</span><span class="lv">${cs.length}</span></button>`;
+    }).join('');
     const home = sgp ? `<span class="hm-sgp" style="${pos(m, sgp)}"></span><span class="hm-sgp-l" style="${pos(m, sgp)}">SGP</span>` : '';
     const tiles = WORLD.regions.map(r => { const bs = B.filter(c => c.rid === r.id); return `<button class="hm-rt${bs.length ? '' : ' empty'}" data-act="home" data-v="${r.id}" data-hover="${r.id}" aria-label="${esc(r.name)}: ${bs.length ? plural(bs.length, 'brief') + ' live' : 'no brief yet'}">
-        <span class="t"><i class="sw"></i><span>${esc(r.name)}</span>${icon('arrowRight')}</span><span class="n"><b>${bs.length}</b><small>${bs.length ? (bs.length === 1 ? 'brief live' : 'briefs live') : 'not started'}</small></span><span class="fl">${bs.map(c => cFlag(c)).join('')}</span></button>`; }).join('');
+        <span class="t"><i class="sw"></i><span>${esc(r.name)}</span>${icon('arrowRight')}</span><span class="n"><b>${bs.length}</b><small>${bs.length ? (bs.length === 1 ? 'brief live' : 'briefs live') : 'not started'}</small></span><span class="fl">${bs.slice(0, bs.length > 7 ? 6 : 7).map(c => cFlag(c)).join('')}${bs.length > 7 ? `<span class="more">+${bs.length - 6}</span>` : ''}</span></button>`; }).join('');
     return `<section class="hm-map" aria-labelledby="hmWorldH"><div class="hm-top"><h1 class="hm-k" id="hmWorldH">Global coverage</h1>${MAP_LEGEND}</div>
       <div class="hm-pan" id="hmPan"><div class="hm-canvas" id="hmCanvas">${svg}${pins}${home}</div></div><p class="hm-note">${esc(WORLD.note)}</p></section>
       <div class="hm-regions" role="group" aria-label="Regions">${tiles}</div>${pulseHtml(B)}`;
@@ -2098,7 +2140,7 @@ button.rail-country:hover { background: var(--bg-hover); }
     const svg = `<svg viewBox="0 0 ${m.w} ${m.h}" role="img" aria-label="Map of ${esc(reg.name)}. ${B.length ? `Briefs live: ${esc(B.map(c => c.name).join(', '))}.` : 'No brief here yet.'}">
       <path class="dots none" d="${P.out || ''}" stroke-width="${sw}"/><path class="dots has" d="${P.in || ''}" stroke-width="${sw}"/><path class="dots live" d="${P.live || ''}" stroke-width="${(m.step * 0.46).toFixed(2)}"/>
       ${shown.map(c => arcEl(sgp, m.points[c.ISO], (c.engagement || {}).level || 0)).join('')}</svg>`;
-    const pins = shown.map(c => { const p = m.points[c.ISO]; return `<span class="hm-halo big" style="${pos(m, p)}"></span><button class="hm-pin big${p[0] / m.w > 0.62 ? ' l' : ''}" style="${pos(m, p)}" data-act="open-brief" data-v="${esc(c.iso3)}" aria-label="${esc(c.name)}: open the brief">${cFlag(c)}${esc(c.name)}${c.engagement ? `<span class="lv">L${c.engagement.level}</span>` : ''}</button>`; }).join('');
+    const pins = shown.map(c => { const p = m.points[c.ISO]; return `<span class="hm-halo big" style="${pos(m, p)}"></span><button class="hm-pin big${p[0] / m.w > 0.62 ? ' l' : ''}" style="${pos(m, p)}" data-act="open-brief" data-v="${esc(c.iso3)}" aria-label="${esc(c.name)}: open the brief" title="${esc(c.name)}">${cFlag(c)}<span class="nm">${esc(c.name)}</span>${c.engagement ? `<span class="lv">L${c.engagement.level}</span>` : ''}</button>`; }).join('');
     let home = '';
     if (sgpIn) home = `<span class="hm-sgp" style="${pos(m, sgp)}"></span><span class="hm-sgp-l" style="${pos(m, sgp)}">Singapore</span>`;
     else {
@@ -2119,10 +2161,10 @@ button.rail-country:hover { background: var(--bg-hover); }
       pe ? `<div class="hm-stat">${icon('user')}<b>${esc(fmtK(pe.value))}</b><small>personnel · ${esc(pe.year)}</small></div>` : '',
       e ? `<div class="hm-stat"><span class="hm-bars" aria-hidden="true">${[1, 2, 3, 4, 5, 6].map(i => `<i class="${i <= e.level ? 'on' : ''}${e.target > e.level && i === e.target ? ' tg' : ''}" style="height:${(6 + i * 4.6).toFixed(1)}px"></i>`).join('')}</span><b>L${e.level}${e.target > e.level ? ` <span>→ L${e.target}</span>` : ''}</b><small>SAF · ${esc(e.label)}</small></div>` : '',
     ].join('');
-    const faces = (c.leaders || []).map(L => `<button class="hm-face" data-act="open-brief" data-v="${esc(c.iso3)}" data-part="leaders" aria-label="${esc(L.name)}, ${esc(L.role || '')}" title="${esc(L.name)} · ${esc(L.role || '')}">${L.photo ? `<img src="data/${esc(L.photo)}" alt="" loading="lazy">` : `<span class="hm-mono" aria-hidden="true">${esc(initials(L.name))}</span>`}<span aria-hidden="true">${esc(shortName(L.name, c.lang))}</span></button>`).join('');
+    const faces = (c.leaders || []).map(L => `<button class="hm-face" data-act="open-brief" data-v="${esc(c.iso3)}" data-part="leaders" aria-label="${esc(L.name)}, ${esc(L.role || '')}" title="${esc(L.name)} · ${esc(L.role || '')}">${L.photo ? `<img src="data/${esc(L.photo)}" alt="" loading="lazy">` : `<span class="hm-mono" aria-hidden="true">${esc(initials(L.name))}</span>`}<span aria-hidden="true">${esc(L.short || shortName(L.name, c.lang))}</span></button>`).join('');
     const sigs = (c.signals || []).slice().sort((a, b) => sk(b).localeCompare(sk(a))).slice(0, 3).map(s => sigChip(c, s, !!s.event_date && s.event_date > iso)).join('');
     return `<article class="hm-card">${c.hero ? `<div class="hm-ph"><img src="data/${esc(c.hero.src)}" alt="${esc(c.hero.alt)}" loading="lazy"><span class="hm-badges">${cFlag(c)}${c.emblem ? `<img class="emb" src="data/${esc(c.emblem.src)}" alt="${esc(c.emblem.alt)}">` : ''}</span><span class="hm-credit">Photo: ${esc(c.hero.credit)}</span></div>` : ''}
-      <div class="hm-cb"><div class="hm-ch"><h2>${c.hero ? '' : cFlag(c)}${esc(c.name)}${c.name_local ? ` <span lang="${esc(c.lang || '')}">${esc(c.name_local)}</span>` : ''}<small>${esc(c.sub_region || c.region || '')}</small></h2>${cCurrency(c, true)}${cStatus(c)}</div>
+      <div class="hm-cb"><div class="hm-ch"><h2>${c.hero ? '' : cFlag(c)}${esc(c.name)}${locName(c) ? ` <span lang="${esc(c.lang || '')}">${esc(locName(c))}</span>` : ''}<small>${esc(c.sub_region || c.region || '')}</small></h2>${cCurrency(c, true)}${cStatus(c)}</div>
         ${stats ? `<div class="hm-stats">${stats}</div>` : ''}${faces ? `<div class="hm-faces">${faces}</div>` : ''}${sigs ? `<div class="hm-sigs">${sigs}</div>` : ''}
         <button class="hm-open" data-act="open-brief" data-v="${esc(c.iso3)}">Open the brief ${icon('arrowRight')}</button></div></article>`;
   }

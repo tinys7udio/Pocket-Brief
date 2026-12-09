@@ -63,6 +63,13 @@ class CheckData(Repo):
         d = self.load("pol"); d["name"] = "Poland (changed)"; self.save("pol", d)
         self.assertTrue(any("countries.json is out of date" in p for p in self.problems()))
 
+    def test_leader_short_name_reaches_the_manifest_only_when_given(self):
+        d = self.load("pol"); d["leadership"][0]["short_name"] = "Short"; self.save("pol", d)
+        m, _ = check_data.build_manifest.build(self.dir)
+        leaders = next(c for c in m["countries"] if c["iso3"] == "pol")["leaders"]
+        self.assertEqual(leaders[0].get("short"), "Short")
+        self.assertTrue(all("short" not in L for L in leaders[1:]))
+
 
 SIGNAL = {"date": "2026-12", "event_date": "2026-12-03", "headline": "Test headline for the sweep.", "short": "Test signal",
           "sowhat": "Why it matters.", "url": "https://example.org/test-signal", "publisher": "Example", "tier": "press"}
