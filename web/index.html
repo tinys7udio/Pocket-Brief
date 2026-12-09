@@ -2103,10 +2103,17 @@ button.rail-country:hover { background: var(--bg-hover); }
       if (!r) {
         p.classList.toggle('c', !p.classList.contains('clu')); p.classList.toggle('l', l0); r = p.getBoundingClientRect();
         // Two badges can land on one spot (Brunei sits inside Malaysia's Borneo): step the later one beside its point.
+        // In a tight cluster (a phone-sized map) look two steps out, and failing a free spot take the least-crowded one.
         if (taken.some(t => over(r, t))) {
-          const s = r.width + 2, step = [[1, 0], [-1, 0], [0, -1], [0, 1], [1, -1], [-1, -1], [1, 1], [-1, 1]].find(([dx, dy]) => { p.style.translate = `${dx * s}px ${dy * s}px`; return fits(p.getBoundingClientRect(), p); });
-          if (!step) p.style.translate = '';
-          r = p.getBoundingClientRect();
+          const s = r.width + 2, ov = (a, b) => Math.max(0, Math.min(a.right, b.right) - Math.max(a.left, b.left)) * Math.max(0, Math.min(a.bottom, b.bottom) - Math.max(a.top, b.top));
+          const cost = q => taken.reduce((n, t) => n + ov(q, t), 0) + anchors.filter(t => t.p !== p && over(q, t)).length;
+          let best = { at: '', cost: cost(r) };
+          for (const k of [1, 2]) for (const [dx, dy] of [[1, 0], [-1, 0], [0, -1], [0, 1], [1, -1], [-1, -1], [1, 1], [-1, 1]]) {
+            if (!best.cost) break;
+            p.style.translate = `${dx * s * k}px ${dy * s * k}px`; const q = p.getBoundingClientRect();
+            if (q.left >= box.left && q.right <= box.right && q.top >= box.top && q.bottom <= box.bottom && cost(q) < best.cost) best = { at: p.style.translate, cost: cost(q) };
+          }
+          p.style.translate = best.at; r = p.getBoundingClientRect();
         }
       }
       taken.push(r);
