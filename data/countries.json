@@ -463,6 +463,154 @@
       ]
     },
     {
+      "iso3": "khm",
+      "name": "Cambodia",
+      "name_local": "កម្ពុជា",
+      "lang": "km",
+      "region": "Indo-Pacific",
+      "sub_region": "Southeast Asia",
+      "file": "khm.json",
+      "flag": "img/sym-flag-khm.svg",
+      "status": "draft",
+      "last_refresh": "2026-12-09",
+      "sources": 233,
+      "coverage": 9,
+      "engagement": {
+        "level": 3,
+        "label": "Staff talks",
+        "target": 4
+      },
+      "bluf": "Cambodia's Royal Cambodian Armed Forces (RCAF) are a land-heavy force of about 124,000 active troops, built for border defence and regime security, with no combat aircraft and a small coastal navy. Two rounds of fighting with Thailand in July and December 2025 changed its priorities: conscription is back, drones and air defence matter more, and an ASEAN Observer Team watches the ceasefire. China remains the closest military partner (the rebuilt Ream Naval Base, a gifted corvette, the Golden Dragon exercises), but Phnom Penh is widening its circle to the US, Japan, Australia and India. Ties with the SAF are warm but thin, and in 2027 Singapore leads the observer team on a border where it is friends with both sides.",
+      "spend": {
+        "pct_gdp": 1.45,
+        "year": 2025,
+        "basis": "SIPRI",
+        "estimate": false
+      },
+      "personnel": {
+        "value": 124300,
+        "year": 2025
+      },
+      "hero": {
+        "src": "img/hero-khm-khaanquest.jpg",
+        "alt": "A Royal Cambodian Armed Forces peacekeeper at a simulated UN checkpoint during the multinational peacekeeping exercise Khaan Quest 2016, Mongolia, 31 May 2016",
+        "credit": "Cpl. Janessa Pon, U.S. Marine Corps · Public domain"
+      },
+      "leaders": [
+        {
+          "name": "Gen Tea Seiha",
+          "short": "Seiha",
+          "role": "Minister of National Defence",
+          "photo": null
+        },
+        {
+          "name": "Gen Vong Pisen",
+          "short": "Pisen",
+          "role": "Commander-in-Chief, RCAF",
+          "photo": "img/kdl-khm-pisen.jpg"
+        },
+        {
+          "name": "Gen Mao Sophan",
+          "short": "Sophan",
+          "role": "Army Commander",
+          "photo": "img/kdl-khm-sophan.jpg"
+        },
+        {
+          "name": "Vice Adm Tea Sokha",
+          "short": "Sokha",
+          "role": "Navy Commander",
+          "photo": "img/kdl-khm-sokha.jpg"
+        },
+        {
+          "name": "Gen Soeung Samnang",
+          "short": "Samnang",
+          "role": "Air Force Commander",
+          "photo": null
+        },
+        {
+          "name": "Hun Manet",
+          "short": "Manet",
+          "role": "Prime Minister",
+          "photo": null
+        }
+      ],
+      "signals": [
+        {
+          "date": "2026-11",
+          "short": "Largest Golden Dragon drill with China",
+          "event_date": "2026-11-25",
+          "event_end": "2026-12-09"
+        },
+        {
+          "date": "2026-11",
+          "short": "Cambodian and Thai commanders talk",
+          "event_date": "2026-11-27"
+        },
+        {
+          "date": "2026-11",
+          "short": "Singapore to lead border observers",
+          "event_date": "2026-11-24"
+        },
+        {
+          "date": "2026-11",
+          "short": "First 5,000 conscripts start training",
+          "event_date": "2026-11-09"
+        },
+        {
+          "date": "2026-11",
+          "short": "Observers report Thai post moved",
+          "event_date": "2026-11-05"
+        },
+        {
+          "date": "2026-10",
+          "short": "20 years of UN peacekeeping",
+          "event_date": "2026-10-24"
+        },
+        {
+          "date": "2026-09",
+          "short": "Defence minister visits Australia",
+          "event_date": "2026-09-06",
+          "event_end": "2026-09-10"
+        },
+        {
+          "date": "2026-09",
+          "short": "US army drills to resume in 2027",
+          "event_date": "2026-09-05"
+        },
+        {
+          "date": "2026-08",
+          "short": "US Pacific Fleet chief in Phnom Penh",
+          "event_date": "2026-08-06",
+          "event_end": "2026-08-07"
+        },
+        {
+          "date": "2026-07",
+          "short": "Japan gives patrol boats and radios",
+          "event_date": "2026-07-19"
+        },
+        {
+          "date": "2026-05",
+          "short": "Conscription law takes effect",
+          "event_date": "2026-05-25"
+        },
+        {
+          "date": "2026-04",
+          "short": "First China-Cambodia '2+2'",
+          "event_date": "2026-04-22"
+        },
+        {
+          "date": "2026-04",
+          "short": "Navy gets Chinese Type 056 corvette",
+          "event_date": "2026-04-08"
+        },
+        {
+          "date": "2026-01",
+          "short": "First US warship berths at Ream",
+          "event_date": "2026-01-24"
+        }
+      ]
+    },
+    {
       "iso3": "lao",
       "name": "Laos",
       "name_local": "ລາວ",
