@@ -2,6 +2,156 @@
   "default": "pol",
   "countries": [
     {
+      "iso3": "idn",
+      "name": "Indonesia",
+      "name_local": "Indonesia",
+      "lang": "id",
+      "region": "Indo-Pacific",
+      "sub_region": "Southeast Asia",
+      "file": "idn.json",
+      "flag": "img/sym-flag-idn.svg",
+      "status": "draft",
+      "last_refresh": "2026-12-09",
+      "sources": 234,
+      "coverage": 9,
+      "engagement": {
+        "level": 6,
+        "label": "Exercise participant",
+        "target": 6
+      },
+      "bluf": "Indonesia is growing a much larger, territorially spread army and buying French, Italian and Turkish jets and ships, while giving the military more civilian roles. For the SAF it is the oldest and most practised partner in the region, but the tie rests on personal trust and Indonesian sensitivity about sovereignty.",
+      "spend": {
+        "pct_gdp": 1.04,
+        "year": 2025,
+        "basis": "SIPRI",
+        "estimate": false
+      },
+      "personnel": {
+        "value": 433700,
+        "year": 2026
+      },
+      "hero": {
+        "src": "img/hero-idn-garudashield.jpg",
+        "alt": "Indonesian Army (TNI AD) soldier of the 330th Infantry Battalion, 17th Infantry Brigade, Kostrad, after an airborne operation at Super Garuda Shield 2024",
+        "credit": "U.S. Army photo by Spc. Joseph Honce · Public domain"
+      },
+      "emblem": {
+        "src": "img/sym-idn-tni.svg",
+        "alt": "Armed forces insignia"
+      },
+      "leaders": [
+        {
+          "name": "Sjafrie Sjamsoeddin",
+          "short": "Sjafrie",
+          "role": "Minister of Defence",
+          "photo": "img/kdl-idn-sjamsoeddin.jpg"
+        },
+        {
+          "name": "Agus Subiyanto",
+          "short": "Agus",
+          "role": "Commander of the TNI",
+          "photo": "img/kdl-idn-subiyanto.jpg"
+        },
+        {
+          "name": "Tandyo Budi Revita",
+          "short": "Tandyo",
+          "role": "Army Chief of Staff",
+          "photo": "img/kdl-idn-revita.jpg"
+        },
+        {
+          "name": "Muhammad Ali",
+          "short": "Ali",
+          "role": "Navy Chief of Staff",
+          "photo": "img/kdl-idn-ali.jpg"
+        },
+        {
+          "name": "Mohamad Tonny Harjono",
+          "short": "Tonny",
+          "role": "Air Force Chief of Staff",
+          "photo": "img/kdl-idn-harjono.jpg"
+        },
+        {
+          "name": "Maruli Simanjuntak",
+          "short": "Maruli",
+          "role": "Deputy Commander of the TNI",
+          "photo": "img/kdl-idn-simanjuntak.jpg"
+        }
+      ],
+      "signals": [
+        {
+          "date": "2026-12",
+          "short": "Trilateral with Australia and PNG"
+        },
+        {
+          "date": "2026-12",
+          "short": "More A400Ms discussed with Germany"
+        },
+        {
+          "date": "2026-11",
+          "short": "38th Safkar Indopura in West Java",
+          "event_date": "2026-11-20",
+          "event_end": "2026-11-26"
+        },
+        {
+          "date": "2026-11",
+          "short": "Minister denies Panglima change",
+          "event_date": "2026-11-19"
+        },
+        {
+          "date": "2026-11",
+          "short": "First joint RSAF-TNI AU air patrol",
+          "event_date": "2026-11-03",
+          "event_end": "2026-11-04"
+        },
+        {
+          "date": "2026-10",
+          "short": "New army chief; Maruli to deputy",
+          "event_date": "2026-10-15"
+        },
+        {
+          "date": "2026-10",
+          "short": "204 new units, 27 Kodam",
+          "event_date": "2026-10-05"
+        },
+        {
+          "date": "2026-09",
+          "short": "Carrier KRI Sriwijaya commissioned",
+          "event_date": "2026-09-24"
+        },
+        {
+          "date": "2026-09",
+          "short": "Indonesia hosts Trident Resolve",
+          "event_date": "2026-09-20",
+          "event_end": "2026-09-26"
+        },
+        {
+          "date": "2026-08",
+          "short": "China 2+2: arms production plan",
+          "event_date": "2026-08-21"
+        },
+        {
+          "date": "2026-08",
+          "short": "Scorpène steel cut in Surabaya"
+        },
+        {
+          "date": "2026-07",
+          "short": "3rd Defence Cooperation Committee",
+          "event_date": "2026-07-21",
+          "event_end": "2026-07-23"
+        },
+        {
+          "date": "2026-07",
+          "short": "Persahan alumni network launched",
+          "event_date": "2026-07-14"
+        },
+        {
+          "date": "2026-04",
+          "short": "US defence partnership announced",
+          "event_date": "2026-04-13"
+        }
+      ]
+    },
+    {
       "iso3": "jpn",
       "name": "Japan",
       "name_local": "日本",
@@ -165,6 +315,294 @@
         {
           "date": "2026-08",
           "short": "Record ¥8.89T budget request"
+        }
+      ]
+    },
+    {
+      "iso3": "mys",
+      "name": "Malaysia",
+      "name_local": "Malaysia",
+      "lang": "ms",
+      "region": "Indo-Pacific",
+      "sub_region": "Southeast Asia",
+      "file": "mys.json",
+      "flag": "img/sym-flag-mys.svg",
+      "status": "draft",
+      "last_refresh": "2026-12-09",
+      "sources": 219,
+      "coverage": 9,
+      "engagement": {
+        "level": 6,
+        "label": "Exercise participant",
+        "target": 6
+      },
+      "bluf": "Malaysia runs a small, ageing, maritime-first force on about 1% of GDP and is rebuilding it slowly and under strain: a procurement graft probe changed its top commanders in early 2026 and Norway's missile ban stalled its late frigates, while new drones, light fighters and corvettes arrive through 2027. It hedges carefully, putting diplomacy first in the South China Sea and spreading its partners across the FPDA, the US, China, Türkiye, Korea and France.",
+      "spend": {
+        "pct_gdp": 1.04,
+        "year": 2025,
+        "basis": "SIPRI",
+        "estimate": false
+      },
+      "personnel": {
+        "value": 113000,
+        "year": 2026
+      },
+      "hero": {
+        "src": "img/hero-mys-kerisstrike.jpg",
+        "alt": "Malaysian Army 105mm pack howitzer live fire with US forces during Exercise Keris Strike 26 near Kota Belud, Sabah, July 2026",
+        "credit": "U.S. Army photo by Sgt. Nicholas Bushey, 204th Public Affairs Detachment · Public domain"
+      },
+      "leaders": [
+        {
+          "name": "Mohamed Khaled Nordin",
+          "short": "Khaled",
+          "role": "Defence Minister",
+          "photo": "img/kdl-mys-khaled.jpg"
+        },
+        {
+          "name": "Malek Razak Sulaiman",
+          "short": "Malek",
+          "role": "CDF",
+          "photo": null
+        },
+        {
+          "name": "Azhan Md Othman",
+          "short": "Azhan",
+          "role": "Army Chief",
+          "photo": null
+        },
+        {
+          "name": "Zulhelmy Ithnain",
+          "short": "Zulhelmy",
+          "role": "Navy Chief",
+          "photo": null
+        },
+        {
+          "name": "Muhamad Norazlan Aris",
+          "short": "Norazlan",
+          "role": "Air Force Chief",
+          "photo": null
+        },
+        {
+          "name": "Tengku Muhammad Fauzi Tengku Ibrahim",
+          "short": "Tengku Fauzi",
+          "role": "Joint Forces Commander",
+          "photo": null
+        }
+      ],
+      "signals": [
+        {
+          "date": "2026-12",
+          "short": "MAF chief orders integrity overhaul",
+          "event_date": "2026-12-03"
+        },
+        {
+          "date": "2026-12",
+          "short": "30th Semangat Bersatu ends in Johor",
+          "event_date": "2026-12-02"
+        },
+        {
+          "date": "2026-12",
+          "short": "Navy picks Desan for command platform",
+          "event_date": "2026-12-02"
+        },
+        {
+          "date": "2026-12",
+          "short": "RMAF starts near-24h Anka-S patrols",
+          "event_date": "2026-12-01"
+        },
+        {
+          "date": "2026-11",
+          "short": "Military to recruit gamers",
+          "event_date": "2026-11-20"
+        },
+        {
+          "date": "2026-11",
+          "short": "ATMACA chosen to arm the LCS"
+        },
+        {
+          "date": "2026-10",
+          "short": "First FA-50M handed to RMAF",
+          "event_date": "2026-10-30"
+        },
+        {
+          "date": "2026-10",
+          "short": "34th Malapura held in Singapore",
+          "event_date": "2026-10-30"
+        },
+        {
+          "date": "2026-10",
+          "short": "FPDA flies land drones at Bersama Lima",
+          "event_date": "2026-10-23"
+        },
+        {
+          "date": "2026-10",
+          "short": "Budget 2027 gives defence RM22.11bn",
+          "event_date": "2026-10-09"
+        },
+        {
+          "date": "2026-10",
+          "short": "First LCS slips to April 2027",
+          "event_date": "2026-10-07"
+        },
+        {
+          "date": "2026-09",
+          "short": "Australia and Malaysia add planning body",
+          "event_date": "2026-09-18"
+        },
+        {
+          "date": "2026-09",
+          "short": "Cyber Force to be fourth service by 2030",
+          "event_date": "2026-09-16"
+        },
+        {
+          "date": "2026-05",
+          "short": "Norway revokes missile export licence",
+          "event_date": "2026-05-14"
+        }
+      ]
+    },
+    {
+      "iso3": "phl",
+      "name": "Philippines",
+      "name_local": "Pilipinas",
+      "lang": "fil",
+      "region": "Indo-Pacific",
+      "sub_region": "Southeast Asia",
+      "file": "phl.json",
+      "flag": "img/sym-flag-phl.svg",
+      "status": "draft",
+      "last_refresh": "2026-12-09",
+      "sources": 293,
+      "coverage": 9,
+      "engagement": {
+        "level": 6,
+        "label": "Exercise participant",
+        "target": 6
+      },
+      "bluf": "The Armed Forces of the Philippines are moving, with real friction, from a counter-insurgency army to a maritime, missile-armed archipelagic defence force, under daily Chinese pressure at sea and with the densest web of allied access deals in Southeast Asia. Ambition outruns money: modernisation funding is small, pensions are large and the 2027 capital budget was cut hard.",
+      "spend": {
+        "pct_gdp": 1.3,
+        "year": 2025,
+        "basis": "SIPRI",
+        "estimate": false
+      },
+      "personnel": {
+        "value": 162000,
+        "year": 2025
+      },
+      "hero": {
+        "src": "img/hero-phl-balikatan.jpg",
+        "alt": "Philippine and US Marines simulate airfield seizure on Calayan, Cagayan, during Balikatan 2026 (29 April 2026)",
+        "credit": "U.S. Marine Corps photo by Cpl. Ernesto Lagunes · Public domain"
+      },
+      "emblem": {
+        "src": "img/sym-phl-afp-emblem.png",
+        "alt": "Armed forces emblem"
+      },
+      "leaders": [
+        {
+          "name": "Gilberto C. Teodoro Jr.",
+          "role": "Defence Secretary",
+          "photo": "img/kdl-phl-teodoro.jpg"
+        },
+        {
+          "name": "Gen. Antonio G. Nafarrete",
+          "role": "AFP Chief of Staff",
+          "photo": "img/kdl-phl-nafarrete.jpg"
+        },
+        {
+          "name": "Lt. Gen. Donald Gumiran",
+          "role": "Army chief",
+          "photo": null
+        },
+        {
+          "name": "Vice Adm. Alan Javier",
+          "role": "Navy chief",
+          "photo": null
+        },
+        {
+          "name": "Lt. Gen. Arthur M. Cordura",
+          "role": "Air Force chief",
+          "photo": "img/kdl-phl-cordura.jpg"
+        },
+        {
+          "name": "Ignacio B. Madriaga",
+          "role": "DND Undersecretary (strategy)",
+          "photo": "img/kdl-phl-madriaga.jpg"
+        }
+      ],
+      "signals": [
+        {
+          "date": "2026-11",
+          "short": "AFP puts missiles first",
+          "event_date": "2026-11-21"
+        },
+        {
+          "date": "2026-11",
+          "short": "DAGIT-PA joint drill, Luzon and Palawan",
+          "event_date": "2026-11-17",
+          "event_end": "2026-11-27"
+        },
+        {
+          "date": "2026-11",
+          "short": "US and PH plan $2bn+ military loan",
+          "event_date": "2026-11-17"
+        },
+        {
+          "date": "2026-11",
+          "short": "Australia–PH defence pact signed",
+          "event_date": "2026-11-15"
+        },
+        {
+          "date": "2026-11",
+          "short": "Code of Conduct misses 2026 target",
+          "event_date": "2026-11-15"
+        },
+        {
+          "date": "2026-11",
+          "short": "Javier takes Philippine Navy",
+          "event_date": "2026-11-13"
+        },
+        {
+          "date": "2026-11",
+          "short": "US gives Marines unmanned boats",
+          "event_date": "2026-11-12"
+        },
+        {
+          "date": "2026-10",
+          "short": "ADMM in Cebu; chair to Singapore",
+          "event_date": "2026-10-28"
+        },
+        {
+          "date": "2026-10",
+          "short": "Hegseth boosts AFP funding"
+        },
+        {
+          "date": "2026-10",
+          "short": "RSS Justice exercises off Subic",
+          "event_date": "2026-09-28",
+          "event_end": "2026-10-02"
+        },
+        {
+          "date": "2026-09",
+          "short": "Second Thomas resupply blocked",
+          "event_date": "2026-09-24"
+        },
+        {
+          "date": "2026-08",
+          "short": "Gumiran becomes Army chief",
+          "event_date": "2026-08-11"
+        },
+        {
+          "date": "2026-07",
+          "short": "Nafarrete takes AFP command",
+          "event_date": "2026-07-21"
+        },
+        {
+          "date": "2026-07",
+          "short": "Five Japanese escorts for PH Navy",
+          "event_date": "2026-07-08"
         }
       ]
     },
