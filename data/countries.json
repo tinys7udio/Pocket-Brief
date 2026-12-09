@@ -761,6 +761,153 @@
           "event_date": "2026-06-02"
         }
       ]
+    },
+    {
+      "iso3": "vnm",
+      "name": "Viet Nam",
+      "name_local": "Việt Nam",
+      "lang": "vi",
+      "region": "Indo-Pacific",
+      "sub_region": "Southeast Asia",
+      "file": "vnm.json",
+      "flag": "img/sym-flag-vnm.svg",
+      "status": "draft",
+      "last_refresh": "2026-12-09",
+      "sources": 215,
+      "coverage": 9,
+      "engagement": {
+        "level": 6,
+        "label": "Exercise participant",
+        "target": 6
+      },
+      "bluf": "Viet Nam runs one of Asia's largest armies under tight Communist Party control. It is modernising slowly away from Russian equipment, building up a domestic arms industry and expanding its Spratly outposts fast. For the SAF it is a friendly, steady but cautious partner: ties are warm and growing under the 2025 Comprehensive Strategic Partnership, but Hanoi's 'four nos' keep them to dialogue, training, HADR and maritime information, and to multinational HADR drills rather than bilateral combat exercises.",
+      "spend": {
+        "pct_gdp": 2.15,
+        "year": 2025,
+        "basis": "SIPRI",
+        "estimate": false
+      },
+      "personnel": {
+        "value": 450000,
+        "year": 2026
+      },
+      "hero": {
+        "src": "img/hero-vnm-pacificfriendship.jpg",
+        "alt": "Vietnam People's Army members and US soldiers come ashore from a rescue boat during the disaster relief exercise of Pacific Friendship 2026, Quang Tri, 26 June 2026",
+        "credit": "Spc. Brooke Saleem, U.S. Army · Public domain"
+      },
+      "leaders": [
+        {
+          "name": "Phan Van Giang",
+          "short": "Giang",
+          "role": "Minister of National Defence",
+          "photo": "img/kdl-vnm-giang.jpg"
+        },
+        {
+          "name": "Nguyen Tan Cuong",
+          "short": "Cuong",
+          "role": "Chief of the General Staff",
+          "photo": null
+        },
+        {
+          "name": "Nguyen Trong Nghia",
+          "short": "Nghia",
+          "role": "Head of the General Department of Politics",
+          "photo": null
+        },
+        {
+          "name": "Tran Thanh Nghiem",
+          "short": "Nghiem",
+          "role": "Navy Commander",
+          "photo": "img/kdl-vnm-nghiem.jpg"
+        },
+        {
+          "name": "Vu Hong Son",
+          "short": "Son",
+          "role": "Air Defence-Air Force Commander",
+          "photo": null
+        },
+        {
+          "name": "Nguyen Truong Thang",
+          "short": "Thang",
+          "role": "Deputy Minister of National Defence",
+          "photo": null
+        }
+      ],
+      "signals": [
+        {
+          "date": "2026-12",
+          "short": "Hanoi defence expo shows home-built sub",
+          "event_date": "2026-12-10",
+          "event_end": "2026-12-13"
+        },
+        {
+          "date": "2026-11",
+          "short": "VPA chief visits Singapore",
+          "event_date": "2026-11-04",
+          "event_end": "2026-11-05"
+        },
+        {
+          "date": "2026-11",
+          "short": "Japan and Viet Nam deepen defence ties",
+          "event_date": "2026-11-09"
+        },
+        {
+          "date": "2026-10",
+          "short": "Hegseth meets Giang at ADMM-Plus",
+          "event_date": "2026-10-28"
+        },
+        {
+          "date": "2026-09",
+          "short": "200 peacekeepers deploy to UN missions",
+          "event_date": "2026-09-22"
+        },
+        {
+          "date": "2026-09",
+          "short": "17th Defence Policy Dialogue",
+          "event_date": "2026-09-16",
+          "event_end": "2026-09-18"
+        },
+        {
+          "date": "2026-08",
+          "short": "Australia-Viet Nam defence vision",
+          "event_date": "2026-08-12"
+        },
+        {
+          "date": "2026-07",
+          "short": "Japan landing craft co-development",
+          "event_date": "2026-07-13"
+        },
+        {
+          "date": "2026-05",
+          "short": "To Lam keynotes Shangri-La",
+          "event_date": "2026-05-29"
+        },
+        {
+          "date": "2026-05",
+          "short": "BrahMos deal with India confirmed"
+        },
+        {
+          "date": "2026-05",
+          "short": "534 acres added in Spratlys",
+          "event_date": "2026-05-09"
+        },
+        {
+          "date": "2026-04",
+          "short": "Giang becomes Deputy PM",
+          "event_date": "2026-04-08"
+        },
+        {
+          "date": "2026-03",
+          "short": "Protest over China's Antelope Reef work",
+          "event_date": "2026-03-23"
+        },
+        {
+          "date": "2026-01",
+          "short": "To Lam re-elected party chief",
+          "event_date": "2026-01-23"
+        }
+      ]
     }
   ]
 }
