@@ -1,0 +1,5042 @@
+{
+  "iso3": "tls",
+  "name": "Timor-Leste",
+  "demonym": "Timorese",
+  "name_local": "Timor Lorosa'e",
+  "lang": "pt",
+  "region": "Indo-Pacific",
+  "sub_region": "Southeast Asia",
+  "status": "draft",
+  "reviewed_by": null,
+  "last_reviewed": null,
+  "last_refresh": "2026-12-09",
+  "sources": [
+    {
+      "id": "s1",
+      "title": "Asia Power Index: military and paramilitary forces (IISS data)",
+      "url": "https://power.lowyinstitute.org/data/military-capability/armed-forces/military-and-paramilitary-forces/",
+      "tier": "think-tank",
+      "publisher": "Lowy Institute"
+    },
+    {
+      "id": "s2",
+      "title": "SIPRI Military Expenditure Database, 1949-2025 (v1.2)",
+      "url": "https://www.sipri.org/sites/default/files/SIPRI-Milex-data-1949-2025_v1.2.xlsx",
+      "tier": "think-tank",
+      "publisher": "SIPRI",
+      "date": "2026-04-27"
+    },
+    {
+      "id": "s3",
+      "title": "Timor-Leste Defence Force",
+      "url": "https://en.wikipedia.org/wiki/Timor-Leste_Defence_Force",
+      "tier": "reference",
+      "publisher": "Wikipedia"
+    },
+    {
+      "id": "s4",
+      "title": "Timor-Leste's opportunity to turn its wealth into economic development",
+      "url": "https://www.imf.org/en/news/articles/2025/06/10/cf-timor-lestes-opportunity-to-turn-its-wealth-into-economic-development",
+      "tier": "official",
+      "publisher": "International Monetary Fund",
+      "date": "2025-06-10"
+    },
+    {
+      "id": "s5",
+      "title": "Fact sheet: Kuala Lumpur Joint Declaration of the 19th ADMM",
+      "url": "https://www.mindef.gov.sg/news-and-events/latest-releases/31oct25-fs/",
+      "tier": "official",
+      "publisher": "MINDEF Singapore",
+      "date": "2025-10-31"
+    },
+    {
+      "id": "s6",
+      "title": "Timor-Leste gets 2029 Asean chair as bloc sticks to alphabetical rotation",
+      "url": "https://www.malaymail.com/news/world/2026/11/14/timor-leste-gets-2029-asean-chair-as-bloc-sticks-to-alphabetical-rotation/243289",
+      "tier": "press",
+      "publisher": "Malay Mail",
+      "date": "2026-11-14"
+    },
+    {
+      "id": "s7",
+      "title": "Australia and Timor-Leste strengthen Defence partnerships with new Defence Cooperation Framework",
+      "url": "https://www.minister.defence.gov.au/media-releases/2026-10-22/australia-timor-leste-strengthen-defence-partnerships-new-defence-cooperation-framework",
+      "tier": "official",
+      "publisher": "Australian Minister for Defence",
+      "date": "2026-10-22"
+    },
+    {
+      "id": "s8",
+      "title": "Fact Sheet: Singapore Armed Forces' Overseas Operations",
+      "url": "https://www.mindef.gov.sg/news-and-events/latest-releases/2014sep19-news-releases-02246",
+      "tier": "official",
+      "publisher": "MINDEF Singapore",
+      "date": "2014-09-19"
+    },
+    {
+      "id": "s9",
+      "title": "2026 General State Budget (OGE 2026) tracking page",
+      "url": "https://www.laohamutuk.org/econ/OGE26/25OGE26.htm",
+      "tier": "think-tank",
+      "publisher": "La'o Hamutuk"
+    },
+    {
+      "id": "s10",
+      "title": "Minister of Defense (Timor-Leste)",
+      "url": "https://en.wikipedia.org/wiki/Minister_of_Defense_(Timor-Leste)",
+      "tier": "reference",
+      "publisher": "Wikipedia"
+    },
+    {
+      "id": "s11",
+      "title": "Curriculum vitae: Lieutenant General Falur Rate Laek, CEMGFA of Timor-Leste",
+      "url": "https://www.defesa.gov.pt:443/pt/pdefesa/cplp/orgaos/cemgfa/Documents/CV_Falur_Rate_Laek_CEMGFA_Timor-Leste.pdf",
+      "tier": "official",
+      "publisher": "Ministry of National Defence, Portugal (CPLP chiefs of defence)"
+    },
+    {
+      "id": "s12",
+      "title": "National Guard Bureau Chief Sees Promising Partnership in Timor-Leste",
+      "url": "https://www.army.mil/article/284433/national_guard_bureau_chief_sees_promising_partnership_in_timor_leste",
+      "tier": "official",
+      "publisher": "US Army",
+      "date": "2025-04-07"
+    },
+    {
+      "id": "s13",
+      "title": "USARPAC Deputy Commanding General-Homeland Affairs meets F-FDTL Chief of Staff (photo caption)",
+      "url": "https://www.pacom.mil/Media/Photos/Image-Gallery/igphoto/2003977812/",
+      "tier": "official",
+      "publisher": "US Indo-Pacific Command",
+      "date": "2026-08-07"
+    },
+    {
+      "id": "s14",
+      "title": "Press Conference, Timor-Leste",
+      "url": "https://www.minister.defence.gov.au/transcripts/2026-10-22/press-conference-timor-leste",
+      "tier": "official",
+      "publisher": "Australian Minister for Defence",
+      "date": "2026-10-22"
+    },
+    {
+      "id": "s15",
+      "title": "Know your region: Timor-Leste military",
+      "url": "https://cove.army.gov.au/article/kyr-timor-leste-military",
+      "tier": "official",
+      "publisher": "The Cove (Australian Army)"
+    },
+    {
+      "id": "s16",
+      "title": "Armed Forces of Timor-Leste (F-FDTL)",
+      "url": "https://www.globalsecurity.org/military/world/timor/f-fdtl.htm",
+      "tier": "reference",
+      "publisher": "GlobalSecurity.org"
+    },
+    {
+      "id": "s17",
+      "title": "Speech by the Prime Minister at the handover ceremony of the patrol boats",
+      "url": "https://timor-leste.gov.tl/wp-content/uploads/2010/06/Speech-by-PM-at-the-handover-ceremony-of-the-patrol-boats-11.6.10.pdf",
+      "tier": "official",
+      "publisher": "Government of Timor-Leste",
+      "date": "2010-06-11"
+    },
+    {
+      "id": "s18",
+      "title": "Military equipment of Timor-Leste",
+      "url": "https://en.wikipedia.org/wiki/Military_equipment_of_Timor-Leste",
+      "tier": "reference",
+      "publisher": "Wikipedia"
+    },
+    {
+      "id": "s19",
+      "title": "Guardian-class patrol boat update",
+      "url": "https://www.australiandefence.com.au/news/news/guardian-class-patrol-boat-update",
+      "tier": "press",
+      "publisher": "Australian Defence Magazine"
+    },
+    {
+      "id": "s20",
+      "title": "Illegal fishing thrives due to lack of patrol vessels: minister",
+      "url": "https://en.tatoli.tl/2026/04/17/illegal-fishing-thrives-due-to-lack-of-patrol-vessels-minister/19/",
+      "tier": "state-media",
+      "publisher": "Tatoli (state news agency)",
+      "date": "2026-04-17",
+      "flagged": true
+    },
+    {
+      "id": "s21",
+      "title": "LUSA 04/24/2026: illegal fishing in Timor-Leste waters",
+      "url": "https://aman-alliance.org/Home/ContentDetail/102460",
+      "tier": "press",
+      "publisher": "Lusa (via AMAN Alliance)",
+      "date": "2026-04-24"
+    },
+    {
+      "id": "s22",
+      "title": "Law No. 3/2010 on National Defence",
+      "url": "https://mj.gov.tl/jornal/lawsTL/RDTL-Law/RDTL-Laws/Law%203-2010.pdf",
+      "tier": "official",
+      "publisher": "Jornal da República, Timor-Leste",
+      "date": "2010"
+    },
+    {
+      "id": "s23",
+      "title": "Timor-Leste's fledgling air force receives a boost",
+      "url": "https://www.shephardmedia.com/news/air-warfare/timor-lestes-fledgling-air-force-receives-a-boost",
+      "tier": "press",
+      "publisher": "Shephard Media",
+      "date": "2023-06"
+    },
+    {
+      "id": "s24",
+      "title": "José Ramos-Horta",
+      "url": "https://en.wikipedia.org/wiki/Jos%C3%A9_Ramos-Horta",
+      "tier": "reference",
+      "publisher": "Wikipedia"
+    },
+    {
+      "id": "s25",
+      "title": "Ministry of Defence news (English)",
+      "url": "https://www.defesa.gov.tl/news/en/",
+      "tier": "official",
+      "publisher": "Ministry of Defence, Timor-Leste"
+    },
+    {
+      "id": "s26",
+      "title": "Swearing-in of the Director of the National Defence Institute",
+      "url": "https://timor-leste.gov.tl/wp-content/uploads/2012/05/Swearing-in-of-the-Director-of-the-NDI-3.5.12.pdf",
+      "tier": "official",
+      "publisher": "Government of Timor-Leste",
+      "date": "2012-05-03"
+    },
+    {
+      "id": "s27",
+      "title": "Chief of Defence Force (Timor-Leste)",
+      "url": "https://en.wikipedia.org/wiki/Chief_of_Defence_Force_(Timor-Leste)",
+      "tier": "reference",
+      "publisher": "Wikipedia"
+    },
+    {
+      "id": "s28",
+      "title": "Timor-Leste Defence Force visits USINDOPACOM for bilateral defense discussions",
+      "url": "https://www.pacom.mil/Media/News/News-Articles/Article/4252534/timor-leste-defence-force-visits-usindopacom-for-bilateral-defense-discussions/",
+      "tier": "official",
+      "publisher": "US Indo-Pacific Command",
+      "date": "2025-07-25"
+    },
+    {
+      "id": "s29",
+      "title": "Timor-Leste vai ter hospital militar construído pela China, anunciou PM timorense",
+      "url": "https://www.rtp.pt/noticias/mundo/timor-leste-vai-ter-hospital-militar-construido-pela-china-anunciou-pm-timorense_n1750793",
+      "tier": "press",
+      "publisher": "RTP (Lusa)"
+    },
+    {
+      "id": "s30",
+      "title": "China and Timor-Leste officially sign agreement for construction of military hospital",
+      "url": "https://en.tatoli.tl/2025/08/21/china-and-timor-leste-officially-sign-agreement-for-construction-of-military-hospital/16/",
+      "tier": "state-media",
+      "publisher": "Tatoli (state news agency)",
+      "date": "2025-08-21",
+      "flagged": true
+    },
+    {
+      "id": "s31",
+      "title": "U.S. Army, Timor-Leste military kick off first bilateral exercise",
+      "url": "https://www.army.mil/article/249056/u_s_army_timor_leste_military_kick_off_first_bilateral_exercise",
+      "tier": "official",
+      "publisher": "US Army",
+      "date": "2021"
+    },
+    {
+      "id": "s32",
+      "title": "Capacity building assistance to Timor-Leste (civil engineering)",
+      "url": "https://www.mod.go.jp/en/article/2025/08/72202e49f622771fb084c67050772462e89863ad.html",
+      "tier": "official",
+      "publisher": "Ministry of Defense, Japan",
+      "date": "2025-08"
+    },
+    {
+      "id": "s33",
+      "title": "Strengthening partnership through patrol boats",
+      "url": "https://www.defence.gov.au/news-events/news/2024-03-18/strengthening-partnership-through-patrol-boats",
+      "tier": "official",
+      "publisher": "Australian Department of Defence",
+      "date": "2024-03-18"
+    },
+    {
+      "id": "s34",
+      "title": "36th Tactical Advisory Squadron conduct training with Timor-Leste air component",
+      "url": "https://www.andersen.af.mil/News/Article-Display/Article/3459368/36th-tactical-advisory-squadron-conduct-training-with-timor-leste-air-component/",
+      "tier": "official",
+      "publisher": "Andersen Air Force Base (US Air Force)",
+      "date": "2023-07"
+    },
+    {
+      "id": "s35",
+      "title": "US Embassy and the Government of Timor-Leste agree on joint rehabilitation of Baucau airfield",
+      "url": "https://www.pacom.mil/Media/News/Article/2674146/us-embassy-and-the-government-of-timor-leste-agree-on-joint-rehabilitation-of-b/",
+      "tier": "official",
+      "publisher": "US Indo-Pacific Command"
+    },
+    {
+      "id": "s36",
+      "title": "Orçamento Geral do Estado de Timor-Leste para 2026 aprovado em votação final global",
+      "url": "https://www.rtp.pt/noticias/mundo/orcamento-geral-do-estado-de-timor-leste-para-2026-aprovado-em-votacao-final-global_n1699717",
+      "tier": "press",
+      "publisher": "RTP (Lusa)"
+    },
+    {
+      "id": "s37",
+      "title": "Budget Strategy Statement for FY 2026",
+      "url": "https://www.laohamutuk.org/econ/OGE26/250714Budget_Strategy_Statment_for_FY_2026en.pdf",
+      "tier": "official",
+      "publisher": "Government of Timor-Leste (copy hosted by La'o Hamutuk)",
+      "date": "2025-07-14"
+    },
+    {
+      "id": "s38",
+      "title": "Timor-Leste's financial cliff draws closer in 2025",
+      "url": "https://eastasiaforum.org/2025/01/27/timor-lestes-financial-cliff-draws-closer-in-2025/",
+      "tier": "think-tank",
+      "publisher": "East Asia Forum",
+      "date": "2025-01-27"
+    },
+    {
+      "id": "s39",
+      "title": "Maintenance nearly complete: Jaco-class patrol vessel to soon resume operation",
+      "url": "https://en.tatoli.tl/2023/10/26/maintenance-nearly-complete-jaco-class-patrol-vessel-to-soon-resume-operation/11/",
+      "tier": "state-media",
+      "publisher": "Tatoli (state news agency)",
+      "date": "2023-10-26",
+      "flagged": true
+    },
+    {
+      "id": "s40",
+      "title": "Timor-Leste: Security Sector Reform (Asia Report No. 143)",
+      "url": "https://www.crisisgroup.org/node/1474",
+      "tier": "think-tank",
+      "publisher": "International Crisis Group",
+      "date": "2008-01-17"
+    },
+    {
+      "id": "s41",
+      "title": "2006 crisis in Timor-Leste",
+      "url": "https://en.wikipedia.org/wiki/2006_crisis_in_Timor-Leste",
+      "tier": "reference",
+      "publisher": "Wikipedia"
+    },
+    {
+      "id": "s42",
+      "title": "Timor-Leste and ASEAN: Rising above a difficult history",
+      "url": "https://asialink.unimelb.edu.au/diplomacy/timor-leste-and-asean-rising-above-difficult-history/",
+      "tier": "think-tank",
+      "publisher": "Asialink, University of Melbourne",
+      "date": "2025-10"
+    },
+    {
+      "id": "s43",
+      "title": "Council of Ministers meeting on November 22nd 2016",
+      "url": "https://timor-leste.gov.tl/wp-content/uploads/2016/11/Council-of-Ministers-meeting-on-November-22nd-2016.pdf",
+      "tier": "official",
+      "publisher": "Government of Timor-Leste",
+      "date": "2016-11-22"
+    },
+    {
+      "id": "s44",
+      "title": "Lecture on Defence and Security",
+      "url": "https://timor-leste.gov.tl/wp-content/uploads/2010/11/Lecture-on-Defence-and-Security-9.11.pdf",
+      "tier": "official",
+      "publisher": "Government of Timor-Leste",
+      "date": "2010-11-09"
+    },
+    {
+      "id": "s45",
+      "title": "Fundasaun Mahein submission on the Strategic Concept for National Security and Defence",
+      "url": "https://www.fundasaunmahein.org/?p=9016",
+      "tier": "think-tank",
+      "publisher": "Fundasaun Mahein",
+      "date": "2016-03"
+    },
+    {
+      "id": "s46",
+      "title": "Time for a New Defense Policy in Timor-Leste",
+      "url": "https://www.fundasaunmahein.org/?p=8695",
+      "tier": "think-tank",
+      "publisher": "Fundasaun Mahein"
+    },
+    {
+      "id": "s47",
+      "title": "F-FDTL Transformation: Leadership Must Respect the Rule of Law and Make Way For the Next Generation",
+      "url": "https://www.fundasaunmahein.org/?p=11112",
+      "tier": "think-tank",
+      "publisher": "Fundasaun Mahein"
+    },
+    {
+      "id": "s48",
+      "title": "Top trainer paves way for Timor-Leste",
+      "url": "https://www.defence.gov.au/news-events/news/2022-11-29/top-trainer-paves-way-timor-leste",
+      "tier": "official",
+      "publisher": "Australian Department of Defence",
+      "date": "2022-11-29"
+    },
+    {
+      "id": "s49",
+      "title": "Timor-Leste to receive two new patrol boats from Australia",
+      "url": "https://www.shephardmedia.com/news/naval-warfare/timor-leste-receive-two-new-patrol-boats-australia/",
+      "tier": "press",
+      "publisher": "Shephard Media"
+    },
+    {
+      "id": "s50",
+      "title": "New patrol boat for Fiji",
+      "url": "https://www.australiandefence.com.au/news/news/new-patrol-boat-for-fiji",
+      "tier": "press",
+      "publisher": "Australian Defence Magazine"
+    },
+    {
+      "id": "s51",
+      "title": "US and Timorese military engineers start joint rehabilitation of Baucau airfield",
+      "url": "https://www.pacom.mil/Media/News/Article/2897846/us-and-timorese-military-engineers-start-joint-rehabilitation-of-baucau-airfield/",
+      "tier": "official",
+      "publisher": "US Indo-Pacific Command"
+    },
+    {
+      "id": "s52",
+      "title": "Path to peacekeeping",
+      "url": "https://www.defence.gov.au/news-events/news/2024-06-17/path-peacekeeping",
+      "tier": "official",
+      "publisher": "Australian Department of Defence",
+      "date": "2024-06-17"
+    },
+    {
+      "id": "s53",
+      "title": "U.S. government handed over a Cessna 206 surveillance aircraft to the Government of Timor-Leste",
+      "url": "https://en.tatoli.tl/2023/06/24/u-s-government-handed-over-a-cessna-206-surveillance-aircraft-to-the-government-of-timor-leste/01/",
+      "tier": "state-media",
+      "publisher": "Tatoli (state news agency)",
+      "date": "2023-06-24",
+      "flagged": true
+    },
+    {
+      "id": "s54",
+      "title": "Building bonds in Timor-Leste",
+      "url": "https://www.defence.gov.au/news-events/news/2025-10-07/building-bonds-timor-leste",
+      "tier": "official",
+      "publisher": "Australian Department of Defence",
+      "date": "2025-10-07"
+    },
+    {
+      "id": "s55",
+      "title": "Indonesian fishing vessel seized in Timor-Leste's EEZ, nets 9 tons of illegal catch",
+      "url": "https://en.tatoli.tl/2026/04/18/indonesian-fishing-vessel-seized-in-timor-lestes-eez-nets-9-tons-of-illegal-catch/11/",
+      "tier": "state-media",
+      "publisher": "Tatoli (state news agency)",
+      "date": "2026-04-18",
+      "flagged": true
+    },
+    {
+      "id": "s56",
+      "title": "Over 50 illegal foreign fishing vessels detected in Timor-Leste waters",
+      "url": "https://en.tatoli.tl/2026/05/28/over-50-illegal-foreign-fishing-vessels-detected-in-timor-leste-waters/16/",
+      "tier": "state-media",
+      "publisher": "Tatoli (state news agency)",
+      "date": "2026-05-28",
+      "flagged": true
+    },
+    {
+      "id": "s57",
+      "title": "Australia to provide maritime patrol vessels, strengthen cyber security under new Timor-Leste agreement",
+      "url": "https://www.defenceconnect.com.au/geopolitics-and-policy/19028-australia-to-provide-maritime-patrol-vessels-strength-cyber-security-under-new-timor-leste-agreement",
+      "tier": "press",
+      "publisher": "Defence Connect",
+      "date": "2026-10"
+    },
+    {
+      "id": "s58",
+      "title": "Australia commits US$44 million to boost East Timor's cyber, maritime security",
+      "url": "https://www.scmp.com/news/asia/australasia/article/3371751/australia-commits-us44-million-boost-east-timors-cyber-maritime-security",
+      "tier": "press",
+      "publisher": "South China Morning Post",
+      "date": "2026-10"
+    },
+    {
+      "id": "s59",
+      "title": "Japan-Timor-Leste Summit Meeting",
+      "url": "https://japan.kantei.go.jp/103/diplomatic/202508/26timor-Leste.html",
+      "tier": "official",
+      "publisher": "Prime Minister's Office of Japan",
+      "date": "2025-08-26"
+    },
+    {
+      "id": "s60",
+      "title": "Timor-Leste and China sign implementation agreement for construction of Timor-Leste-China Friendship Hospital",
+      "url": "https://en.tatoli.tl/2026/07/02/timor-leste-and-china-sign-implementation-agreement-for-construction-of-timor-leste-china-friendship-hospital/17/",
+      "tier": "state-media",
+      "publisher": "Tatoli (state news agency)",
+      "date": "2026-07-02",
+      "flagged": true
+    },
+    {
+      "id": "s61",
+      "title": "China's navy is making friends in Dili",
+      "url": "https://www.aspistrategist.org.au/chinas-navy-is-making-friends-in-dili/",
+      "tier": "think-tank",
+      "publisher": "ASPI The Strategist",
+      "date": "2019-10-23"
+    },
+    {
+      "id": "s62",
+      "title": "José Ramos-Horta: facts",
+      "url": "https://www.nobelprize.org/prizes/peace/1996/ramos-horta/facts/",
+      "tier": "reference",
+      "publisher": "The Nobel Prize"
+    },
+    {
+      "id": "s63",
+      "title": "Maliki Osman attends inauguration of Timor-Leste president",
+      "url": "https://mothership.sg/2022/05/maliki-osman-timor-leste-2022",
+      "tier": "press",
+      "publisher": "Mothership",
+      "date": "2022-05"
+    },
+    {
+      "id": "s64",
+      "title": "23rd IISS Shangri-La Dialogue to be held from 29 to 31 May 2026",
+      "url": "https://www.mindef.gov.sg/news-and-events/latest-releases/28may26-nr/",
+      "tier": "official",
+      "publisher": "MINDEF Singapore",
+      "date": "2026-05-28"
+    },
+    {
+      "id": "s65",
+      "title": "Sustained security can't come from the barrel of a gun: East Timor's José Ramos-Horta",
+      "url": "https://www.scmp.com/week-asia/politics/article/3355429/sustained-security-cant-come-barrel-gun-east-timors-jose-ramos-horta",
+      "tier": "press",
+      "publisher": "South China Morning Post",
+      "date": "2026-05"
+    },
+    {
+      "id": "s66",
+      "title": "President Ramos-Horta calls for a zone of peace and practical diplomacy at Shangri-La Dialogue",
+      "url": "https://en.tatoli.tl/2026/05/30/president-ramos-horta-calls-for-a-zone-of-peace-and-practical-diplomacy-at-shangri-la-dialogue/22/",
+      "tier": "state-media",
+      "publisher": "Tatoli (state news agency)",
+      "date": "2026-05-30",
+      "flagged": true
+    },
+    {
+      "id": "s67",
+      "title": "Timor president Jose Ramos-Horta says China military cooperation had 'never been discussed'",
+      "url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2023/09/29/timor-president-jose-ramos-horta-says-china-military-cooperation-had-039never-been-discussed039",
+      "tier": "press",
+      "publisher": "The Star (Malaysia), from Reuters",
+      "date": "2023-09-29"
+    },
+    {
+      "id": "s68",
+      "title": "China declined to build security outpost in East Timor out of respect for Australian 'sensitivities': Ramos-Horta",
+      "url": "https://www.scmp.com/week-asia/politics/article/3237435/china-declined-build-security-outpost-east-timor-out-respect-australian-sensitivities-ramos-horta",
+      "tier": "press",
+      "publisher": "South China Morning Post",
+      "date": "2023-10"
+    },
+    {
+      "id": "s69",
+      "title": "Shangri-La Dialogue: East Timor slams 'selfish' rivalries, calls for US-China partnership for peace",
+      "url": "https://www.scmp.com/week-asia/politics/article/3223060/shangri-la-dialogue-east-timor-slams-selfish-rivalries-calls-us-china-partnership-peace",
+      "tier": "press",
+      "publisher": "South China Morning Post",
+      "date": "2023-06"
+    },
+    {
+      "id": "s70",
+      "title": "Chinese defence minister commends Timor-Leste for upholding strategic autonomy",
+      "url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/08/20/chinese-defence-minister-commends-timor-leste-for-upholding-strategic-autonomy",
+      "tier": "press",
+      "publisher": "The Star (Malaysia)",
+      "date": "2026-08-20"
+    },
+    {
+      "id": "s71",
+      "title": "President Ramos-Horta welcomes Chinese defense minister Dong Jun to deepen bilateral defense cooperation and strategic partnership",
+      "url": "https://en.tatoli.tl/2026/08/19/president-ramos-horta-welcomes-chinese-defense-minister-dong-jun-to-deepen-bilateral-defense-cooperation-and-strategic-partnership/11/",
+      "tier": "state-media",
+      "publisher": "Tatoli (state news agency)",
+      "date": "2026-08-19",
+      "flagged": true
+    },
+    {
+      "id": "s72",
+      "title": "Minister for Defence Dr Ng Eng Hen calls on President of Timor-Leste at the Shangri-La Dialogue",
+      "url": "https://www.mindef.gov.sg/news-and-events/latest-releases/31may24_nr5/",
+      "tier": "official",
+      "publisher": "MINDEF Singapore",
+      "date": "2024-05-31"
+    },
+    {
+      "id": "s73",
+      "title": "Minister for Defence Chan Chun Sing calls on President of Timor-Leste at the Shangri-La Dialogue",
+      "url": "https://www.mindef.gov.sg/news-and-events/latest-releases/30may25_nr6/",
+      "tier": "official",
+      "publisher": "MINDEF Singapore",
+      "date": "2025-05-30"
+    },
+    {
+      "id": "s74",
+      "title": "PM Lawrence Wong at the conferment of the Order of Timor-Leste",
+      "url": "https://www.pmo.gov.sg/newsroom/pm-lawrence-wong-at-the-conferment-of-the-order-of-timor-leste-jul-2026/",
+      "tier": "official",
+      "publisher": "Prime Minister's Office, Singapore",
+      "date": "2026-07"
+    },
+    {
+      "id": "s75",
+      "title": "PM Lawrence Wong at the joint press conference with Prime Minister of Timor-Leste Xanana Gusmão",
+      "url": "https://www.pmo.gov.sg/newsroom/pm-lawrence-wong-at-the-joint-press-conference-with-prime-minister-of-timor-leste-xanana-gusmao-july-2026/",
+      "tier": "official",
+      "publisher": "Prime Minister's Office, Singapore",
+      "date": "2026-07-03"
+    },
+    {
+      "id": "s76",
+      "title": "Xanana Gusmão (biography)",
+      "url": "https://www.cidob.org/biografias_lideres_politicos/asia/timor_leste/xanana_gusmao",
+      "tier": "think-tank",
+      "publisher": "CIDOB"
+    },
+    {
+      "id": "s77",
+      "title": "Xanana Gusmão",
+      "url": "https://en.wikipedia.org/wiki/Xanana_Gusm%C3%A3o",
+      "tier": "reference",
+      "publisher": "Wikipedia"
+    },
+    {
+      "id": "s78",
+      "title": "Official visit of Timor-Leste Prime Minister Xanana Gusmão, 13 to 16 July 2025",
+      "url": "https://www.mfa.gov.sg/newsroom/press-statements-transcripts-and-photos/official-visit-of-timor-leste-pm-xanana-gusmao-14-jul-14-jul-2025/",
+      "tier": "official",
+      "publisher": "Ministry of Foreign Affairs, Singapore",
+      "date": "2025-07-14"
+    },
+    {
+      "id": "s79",
+      "title": "Lecture by Prime Minister Kay Rala Xanana Gusmão at the S. Rajaratnam School of International Studies",
+      "url": "https://timor-leste.gov.tl/wp-content/uploads/2025/07/EN-Final-RSIS-Singapore2.pdf",
+      "tier": "official",
+      "publisher": "Government of Timor-Leste",
+      "date": "2025-07-15"
+    },
+    {
+      "id": "s80",
+      "title": "Singapore boosts support for Timor-Leste as it prepares to join Asean",
+      "url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2025/07/14/singapore-boosts-support-for-timor-leste-as-it-prepares-to-join-asean",
+      "tier": "press",
+      "publisher": "The Star (Malaysia)",
+      "date": "2025-07-14"
+    },
+    {
+      "id": "s81",
+      "title": "Joint Declaration establishing Parseria Foun ba Era Foun (New Partnership for a New Era)",
+      "url": "https://www.pm.gov.au/media/joint-declaration-establishing-parseria-foun-ba-era-foun-new-partnership-new-era",
+      "tier": "official",
+      "publisher": "Prime Minister of Australia",
+      "date": "2026-01"
+    },
+    {
+      "id": "s82",
+      "title": "Media statement on the official visit of the Prime Minister of Australia",
+      "url": "https://timor-leste.gov.tl/wp-content/uploads/2026/02/TT-FINAL-Media-Statement-with-Aus-PM.pdf",
+      "tier": "official",
+      "publisher": "Government of Timor-Leste",
+      "date": "2026-01-29"
+    },
+    {
+      "id": "s83",
+      "title": "Media statement on the official visit of the Prime Minister of Singapore",
+      "url": "https://timor-leste.gov.tl/wp-content/uploads/2026/07/Media-Statement-with-Singapore-PM-0307261.pdf",
+      "tier": "official",
+      "publisher": "Government of Timor-Leste",
+      "date": "2026-07-03"
+    },
+    {
+      "id": "s84",
+      "title": "Presentation of the National Banners to the F-FDTL: speech by the Prime Minister",
+      "url": "https://timor-leste.gov.tl/wp-content/uploads/2010/03/20091006_pm_presentation_National_Banners_to_FFDTL_eng.pdf",
+      "tier": "official",
+      "publisher": "Government of Timor-Leste",
+      "date": "2009-10-06"
+    },
+    {
+      "id": "s85",
+      "title": "Novo comando das forças de Defesa timorenses representa 'transição geracional'",
+      "url": "https://www.rtp.pt/noticias/mundo/novo-comando-das-forcas-de-defesa-timorenses-representa-transicao-geracional_n911556",
+      "tier": "press",
+      "publisher": "RTP (Lusa)",
+      "date": "2022-02"
+    },
+    {
+      "id": "s86",
+      "title": "Timor-Leste joins Asean with a mission: build regional security together",
+      "url": "https://www.nst.com.my/amp/news/nation/2025/11/1307199/timor-leste-joins-asean-mission-%E2%80%94-build-regional-security-together",
+      "tier": "press",
+      "publisher": "New Straits Times",
+      "date": "2025-11"
+    },
+    {
+      "id": "s87",
+      "title": "Pact to strengthen military ties",
+      "url": "https://www.thestar.com.my/news/nation/2025/10/31/pact-to-strengthen-military-ties",
+      "tier": "press",
+      "publisher": "The Star (Malaysia)",
+      "date": "2025-10-31"
+    },
+    {
+      "id": "s88",
+      "title": "New Zealand signs defence arrangement with Timor-Leste",
+      "url": "https://www.national.org.nz/news/260611-new-zealand-signs-defence-arrangement-wi",
+      "tier": "official",
+      "publisher": "Hon Chris Penk, NZ Minister of Defence (New Zealand National Party site)",
+      "date": "2026-06-11"
+    },
+    {
+      "id": "s89",
+      "title": "Menhan RI terima kunjungan kehormatan Menhan Timor Leste dan Brunei",
+      "url": "https://www.kemhan.go.id/?p=36421",
+      "tier": "official",
+      "publisher": "Ministry of Defence, Indonesia",
+      "date": "2025-06"
+    },
+    {
+      "id": "s90",
+      "title": "Timor-Leste: China defence minister on two-day visit to boost relations",
+      "url": "https://macaubusiness.com/timor-leste-china-defence-minister-on-two-day-visit-to-boost-relations/",
+      "tier": "press",
+      "publisher": "Macau Business (Lusa)",
+      "date": "2026-08"
+    },
+    {
+      "id": "s91",
+      "title": "Falur Rate Laek",
+      "url": "https://en.wikipedia.org/wiki/Falur_Rate_Laek",
+      "tier": "reference",
+      "publisher": "Wikipedia"
+    },
+    {
+      "id": "s92",
+      "title": "Pacific Partnership 2026 begins mission stop in Dili, Timor-Leste (photo 9868871, caption)",
+      "url": "https://commons.wikimedia.org/wiki/File:Pacific_Partnership_2026_begins_mission_stop_in_Dili,_Timor-Leste_(9868871).jpg",
+      "tier": "reference",
+      "publisher": "US Navy photo via Wikimedia Commons",
+      "date": "2026-08-12"
+    },
+    {
+      "id": "s93",
+      "title": "U.S. Navy, Timor-Leste Defense Forces Commence 14th CARAT",
+      "url": "https://www.navy.mil/Press-Office/News-Stories/display-news/Article/4312370/us-navy-timor-leste-defense-forces-commence-14th-carat/",
+      "tier": "official",
+      "publisher": "US Navy",
+      "date": "2025-09-22"
+    },
+    {
+      "id": "s94",
+      "title": "Pacific Partnership 2026 arrives in Dili, Timor-Leste",
+      "url": "https://www.cpf.navy.mil/Newsroom/News/Article/4575387/pacific-partnership-2026-arrives-in-dili-timor-leste/",
+      "tier": "official",
+      "publisher": "US Pacific Fleet",
+      "date": "2026-08"
+    },
+    {
+      "id": "s95",
+      "title": "Falur Rate Laek awarded Portugal's Grand Cross of the Order of Military Merit",
+      "url": "https://en.tatoli.tl/2026/02/10/falur-rate-laek-awarded-portugals-grand-cross-of-the-order-of-military-merit/15/",
+      "tier": "state-media",
+      "publisher": "Tatoli (state news agency)",
+      "date": "2026-02-10",
+      "flagged": true
+    },
+    {
+      "id": "s96",
+      "title": "Intervenção do Ministro da Defesa Nacional: Programa-Quadro de cooperação no domínio da Defesa com Timor-Leste",
+      "url": "https://www.defesa.gov.pt/pt/comunicacao/intervencoes/Lists/PDEFINTER_IntervencoesList/20260727_MDN_Intervencao_ProgramaQuadro_TimorLeste.pdf",
+      "tier": "official",
+      "publisher": "Ministry of National Defence, Portugal",
+      "date": "2026-07-27"
+    },
+    {
+      "id": "s97",
+      "title": "Coliati (mirror of Indonesian Wikipedia)",
+      "url": "https://p2k.stekom.ac.id/ensiklopedia/Coliati",
+      "tier": "reference",
+      "publisher": "p2k.stekom.ac.id"
+    },
+    {
+      "id": "s98",
+      "title": "Controversy Surrounding the 'Dismissal' of F-FDTL's Chief of Staff",
+      "url": "https://www.fundasaunmahein.org/2021/12/13/controversy-surrounding-the-dismissal-of-f-fdtls-chief-of-staff/",
+      "tier": "think-tank",
+      "publisher": "Fundasaun Mahein",
+      "date": "2021-12-13"
+    },
+    {
+      "id": "s99",
+      "title": "Fundasaun Mahein questions 'dismissal' of F-FDTL's Chief of Staff",
+      "url": "https://www.independente.tl/en/national/fundasaun-mahein-questions-dismissal-of-f-fdtl-s-chief-of-staff",
+      "tier": "press",
+      "publisher": "Independente",
+      "date": "2021-12"
+    },
+    {
+      "id": "s100",
+      "title": "Timor-Leste and Indonesia hold talks to strengthen ties on defense and security",
+      "url": "https://en.tatoli.tl/2025/06/16/timor-leste-and-indonesia-hold-talks-to-strengthen-ties-on-defense-and-security/09/",
+      "tier": "state-media",
+      "publisher": "Tatoli (state news agency)",
+      "date": "2025-06-16",
+      "flagged": true
+    },
+    {
+      "id": "s101",
+      "title": "Trix (mirror of Indonesian Wikipedia)",
+      "url": "https://p2k.stekom.ac.id/ensiklopedia/Trix",
+      "tier": "reference",
+      "publisher": "p2k.stekom.ac.id"
+    },
+    {
+      "id": "s102",
+      "title": "Timor-Leste Defence Force visits USINDOPACOM for bilateral defense discussions (photo)",
+      "url": "https://www.dvidshub.net/image/9196762/timor-leste-defence-force-visits-usindopacom-bilateral-defense-discussions",
+      "tier": "official",
+      "publisher": "DVIDS (US Indo-Pacific Command)",
+      "date": "2025-07-22"
+    },
+    {
+      "id": "s103",
+      "title": "Strategic engagement in Timor-Leste: USARPAC strengthens regional partnerships",
+      "url": "https://www.pacom.mil/Media/News/News-Articles/Article/4569466/strategic-engagement-in-timor-leste-usarpac-strengthens-regional-partnerships/",
+      "tier": "official",
+      "publisher": "US Indo-Pacific Command",
+      "date": "2026-08"
+    },
+    {
+      "id": "s104",
+      "title": "Defence cooperation (Australian Embassy Timor-Leste)",
+      "url": "https://timorleste.embassy.gov.au/dili/Defence.html",
+      "tier": "official",
+      "publisher": "Australian Embassy, Dili"
+    },
+    {
+      "id": "s105",
+      "title": "Timor-Leste to send over 100 people to help Philippines clean up after Tino",
+      "url": "https://www.philstar.com/headlines/2025/11/07/2485517/timor-leste-send-over-100-people-help-philippines-clean-after-tino",
+      "tier": "press",
+      "publisher": "The Philippine Star",
+      "date": "2025-11-07"
+    },
+    {
+      "id": "s106",
+      "title": "Timor-Leste holds back deployment of disaster response team following the Philippines' decision",
+      "url": "https://en.tatoli.tl/2025/11/13/timor-leste-holds-back-deployment-of-disaster-response-team-following-the-philippines-decision/17/",
+      "tier": "state-media",
+      "publisher": "Tatoli (state news agency)",
+      "date": "2025-11-13",
+      "flagged": true
+    },
+    {
+      "id": "s107",
+      "title": "Singaporean general named Force Commander of UN mission in East Timor",
+      "url": "https://news.un.org/en/node/41472",
+      "tier": "official",
+      "publisher": "UN News",
+      "date": "2002"
+    },
+    {
+      "id": "s108",
+      "title": "Singapore offers to train Timor-Leste officials for Asean membership",
+      "url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2022/12/08/singapore-offers-to-train-timor-leste-officials-for-asean-membership",
+      "tier": "press",
+      "publisher": "The Star (Malaysia)",
+      "date": "2022-12-08"
+    },
+    {
+      "id": "s109",
+      "title": "Singapore to open embassy in Timor-Leste",
+      "url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2023/07/24/singapore-to-open-embassy-in-timor-leste",
+      "tier": "press",
+      "publisher": "The Star (Malaysia)",
+      "date": "2023-07-24"
+    },
+    {
+      "id": "s110",
+      "title": "MINDEF press release on SAF support for the international effort in East Timor",
+      "url": "https://www.nas.gov.sg/archivesonline/data/pdfdoc/1999091709.htm",
+      "tier": "official",
+      "publisher": "MINDEF Singapore (National Archives of Singapore)",
+      "date": "1999-09-17"
+    },
+    {
+      "id": "s111",
+      "title": "Foreign relations of East Timor",
+      "url": "https://en.wikipedia.org/wiki/Foreign_relations_of_East_Timor",
+      "tier": "reference",
+      "publisher": "Wikipedia"
+    },
+    {
+      "id": "s112",
+      "title": "UNMISET facts and figures",
+      "url": "https://peacekeeping.un.org/mission/past/unmiset/facts.html",
+      "tier": "official",
+      "publisher": "United Nations Peacekeeping"
+    },
+    {
+      "id": "s113",
+      "title": "238 SAF personnel leave for UN mission in Timor-Leste",
+      "url": "https://defencepioneer.sg/pioneer-articles/238-SAF-PERSONNEL-LEAVE-FOR-UN-MISSION-IN-TIMOR-LESTE",
+      "tier": "official",
+      "publisher": "Pioneer (MINDEF)",
+      "date": "2002"
+    },
+    {
+      "id": "s114",
+      "title": "Official visit of Minister George Yeo to Timor-Leste, 17 to 19 Aug 2010",
+      "url": "https://www.mfa.gov.sg/newsroom/press-statements-transcripts-and-photos/mfa-press-statement-official-visit-of-minister-george-yeo-to-timor-leste-from-17-to-19-aug-2010-18-aug-2010/",
+      "tier": "official",
+      "publisher": "Ministry of Foreign Affairs, Singapore",
+      "date": "2010-08-18"
+    },
+    {
+      "id": "s115",
+      "title": "Overseas Operations",
+      "url": "https://www.mindef.gov.sg/defence-matters/exercises-operations/overseas-operations/",
+      "tier": "official",
+      "publisher": "MINDEF Singapore"
+    },
+    {
+      "id": "s116",
+      "title": "Toast speech by President Halimah Yacob at the state banquet for the President of Timor-Leste",
+      "url": "https://www.istana.gov.sg/newsroom/toast-speech-by-president-halimah-yacob-at-the-state-banquet-for-the-president-of-timor-leste/",
+      "tier": "official",
+      "publisher": "Istana Singapore",
+      "date": "2022-12"
+    },
+    {
+      "id": "s117",
+      "title": "Embassy of the Republic of Singapore in Dili",
+      "url": "https://www.mfa.gov.sg/i-need-help-overseas/find-an-overseas-mission/dili/",
+      "tier": "official",
+      "publisher": "Ministry of Foreign Affairs, Singapore"
+    },
+    {
+      "id": "s118",
+      "title": "Singapore, Timor-Leste to strengthen economic ties, bilateral exchanges: PM Wong",
+      "url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/07/03/singapore-timor-leste-to-strengthen-economic-ties-bilateral-exchanges-pm-wong",
+      "tier": "press",
+      "publisher": "The Star (Malaysia)",
+      "date": "2026-07-03"
+    },
+    {
+      "id": "s119",
+      "title": "Minister for Defence Chan Chun Sing attends 20th ADMM in the Philippines",
+      "url": "https://www.mindef.gov.sg/news-and-events/latest-releases/28oct26-nr/",
+      "tier": "official",
+      "publisher": "MINDEF Singapore",
+      "date": "2026-10-28"
+    },
+    {
+      "id": "s120",
+      "title": "Fact sheet: Manila Joint Declaration of the 20th ADMM",
+      "url": "https://www.mindef.gov.sg/news-and-events/latest-releases/28oct26-fs2/",
+      "tier": "official",
+      "publisher": "MINDEF Singapore",
+      "date": "2026-10-28"
+    },
+    {
+      "id": "s121",
+      "title": "Asean will facilitate Timor-Leste's military in regional joint exercises, says Khaled",
+      "url": "https://www.thestar.com.my/news/nation/2025/10/31/asean-will-facilitate-timor-leste039s-military-in-regional-joint-exercises-says-khaled",
+      "tier": "press",
+      "publisher": "The Star (Malaysia)",
+      "date": "2025-10-31"
+    },
+    {
+      "id": "s122",
+      "title": "289 Leaders Graduate from the Goh Keng Swee Command and Staff College",
+      "url": "https://www.mindef.gov.sg/news-and-events/latest-releases/23oct25-nr/",
+      "tier": "official",
+      "publisher": "MINDEF Singapore",
+      "date": "2025-10-23"
+    },
+    {
+      "id": "s123",
+      "title": "Singapore, Vietnam and US Co-Organise Multinational Exercise to Strengthen Cooperation in Humanitarian Assistance and Disaster Relief",
+      "url": "https://www.mindef.gov.sg/news-and-events/latest-releases/30oct25-nr/",
+      "tier": "official",
+      "publisher": "MINDEF Singapore",
+      "date": "2025-10-30"
+    },
+    {
+      "id": "s124",
+      "title": "RSN Participates in Largest Edition of Multinational Naval Exercise RIMPAC 2026",
+      "url": "https://www.mindef.gov.sg/news-and-events/latest-releases/30jul26-nr2/",
+      "tier": "official",
+      "publisher": "MINDEF Singapore",
+      "date": "2026-07-30"
+    },
+    {
+      "id": "s125",
+      "title": "CARAT Timor-Leste 2025 Concludes",
+      "url": "https://www.navy.mil/Press-Office/News-Stories/display-news/Article/4316874/carat-timor-leste-2025-concludes/",
+      "tier": "official",
+      "publisher": "US Navy",
+      "date": "2025-09-26"
+    },
+    {
+      "id": "s126",
+      "title": "Pacific Partnership 2026 concludes third mission stop in Dili, Timor-Leste",
+      "url": "https://www.cpf.navy.mil/Newsroom/News/Article/4585884/pacific-partnership-2026-concludes-third-mission-stop-in-dili-timor-leste/",
+      "tier": "official",
+      "publisher": "US Pacific Fleet",
+      "date": "2026-08"
+    },
+    {
+      "id": "s127",
+      "title": "Exercise Dalan ba Dame 24 comes to end",
+      "url": "https://www.army.mil/article/278000/exercise_dalan_ba_dame_24_comes_to_end",
+      "tier": "official",
+      "publisher": "US Army",
+      "date": "2024"
+    },
+    {
+      "id": "s128",
+      "title": "Defence Policy Group",
+      "url": "https://mindef.gov.sg/about-us/organisation/defence-policy-group",
+      "tier": "official",
+      "publisher": "MINDEF Singapore"
+    },
+    {
+      "id": "s129",
+      "title": "Defence Policy and Diplomacy",
+      "url": "https://www.mindef.gov.sg/defence-matters/defence-topics/defence-policy-and-diplomacy/",
+      "tier": "official",
+      "publisher": "MINDEF Singapore"
+    },
+    {
+      "id": "s130",
+      "title": "Defence Policy Office (SGDI directory)",
+      "url": "https://www.sgdi.gov.sg/ministries/mindef/departments/dpg/departments/dpo",
+      "tier": "official",
+      "publisher": "Singapore Government Directory"
+    },
+    {
+      "id": "s131",
+      "title": "SAFTI Military Institute – About us",
+      "url": "https://mindef.gov.sg/safti/about-us",
+      "tier": "official",
+      "publisher": "MINDEF Singapore / SAFTI MI"
+    },
+    {
+      "id": "s132",
+      "title": "Chief of Defence of the Republic of Lithuania Makes Working Visit to Singapore",
+      "url": "https://www.mindef.gov.sg/news-and-events/latest-releases/2feb26-nr/",
+      "tier": "official",
+      "publisher": "MINDEF Singapore",
+      "date": "2026-02-02"
+    },
+    {
+      "id": "s133",
+      "title": "Singapore Navy Participates in 2026 ASEAN Maritime Exercises",
+      "url": "https://www.mindef.gov.sg/news-and-events/latest-releases/2oct26-nr3/",
+      "tier": "official",
+      "publisher": "MINDEF Singapore",
+      "date": "2026-10-02"
+    },
+    {
+      "id": "s134",
+      "title": "CSSCOM Breaking New Ground with Integrated HQ",
+      "url": "https://www.defencepioneer.sg/pioneer-articles/CSSCOM-BREAKING-NEW-GROUND-WITH-INTEGRATED-HQ",
+      "tier": "official",
+      "publisher": "Pioneer (MINDEF)"
+    },
+    {
+      "id": "s135",
+      "title": "Singapore Army – Organisation structure",
+      "url": "https://www.army.gov.sg/about-the-army/organisation-structure",
+      "tier": "official",
+      "publisher": "Singapore Army"
+    },
+    {
+      "id": "s136",
+      "title": "Anything But Regular: Sergeant Major of TRADOC – CWO Maheswaran Franklin Miranda",
+      "url": "https://www.army.gov.sg/army-news-and-resources/army-news/anything-but-regular--sergeant-major-of-tradoc---cwo-maheswaran-franklin-miranda/",
+      "tier": "official",
+      "publisher": "Singapore Army"
+    },
+    {
+      "id": "s137",
+      "title": "Singapore Armed Forces, U.S. Army Combined Arms Center Share Training, Doctrine Strategies",
+      "url": "https://www.army.mil/article/164497",
+      "tier": "official",
+      "publisher": "U.S. Army",
+      "date": "2016"
+    },
+    {
+      "id": "s138",
+      "title": "Singapore wants to help Timor-Leste contribute to Asean, not just benefit from it: PM Wong",
+      "url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/07/04/singapore-wants-to-help-timor-leste-contribute-to-asean-not-just-benefit-from-it-pm-wong",
+      "tier": "press",
+      "publisher": "The Star (Malaysia)",
+      "date": "2026-07-04"
+    },
+    {
+      "id": "s139",
+      "title": "Timor-Leste ratifies defence cooperation agreement with Malaysia",
+      "url": "https://en.tatoli.tl/2025/11/04/timor-leste-ratifies-defence-cooperation-agreement-with-malaysia/20/",
+      "tier": "state-media",
+      "publisher": "Tatoli (state news agency)",
+      "date": "2025-11-04",
+      "flagged": true
+    },
+    {
+      "id": "s140",
+      "title": "NZ Army instructors look forward to passing on knowledge and building connections in Timor-Leste",
+      "url": "https://www.nzdf.mil.nz/army/army-news/nz-army-instructors-look-forward-to-passing-on-knowledge-and-building-connections-in-timor-leste/",
+      "tier": "official",
+      "publisher": "New Zealand Defence Force"
+    },
+    {
+      "id": "s141",
+      "title": "Govt approves four-year defence partnership program with Portugal",
+      "url": "https://en.tatoli.tl/2026/07/29/govt-approves-four-year-defence-partnership-program-with-portugal/18/",
+      "tier": "state-media",
+      "publisher": "Tatoli (state news agency)",
+      "date": "2026-07-29",
+      "flagged": true
+    },
+    {
+      "id": "s142",
+      "title": "Falintil",
+      "url": "https://en.wikipedia.org/wiki/Falintil",
+      "tier": "reference",
+      "publisher": "Wikipedia"
+    },
+    {
+      "id": "s143",
+      "title": "Timor-Leste vai enviar forças de defesa para as Filipinas para apoio humanitário",
+      "url": "https://www.rtp.pt/noticias/mundo/timor-leste-vai-enviar-forcas-de-defesa-para-as-filipinas-para-apoio-humanitario_n1696374",
+      "tier": "press",
+      "publisher": "RTP (Lusa)",
+      "date": "2025-11"
+    },
+    {
+      "id": "s144",
+      "title": "Chinese navy hospital ship visits Timor-Leste, highlighting growing ties",
+      "url": "https://thediplomat.com/2017/12/chinese-navy-hospital-ship-visits-timor-leste-highlighting-growing-ties",
+      "tier": "press",
+      "publisher": "The Diplomat",
+      "date": "2017-12"
+    },
+    {
+      "id": "s145",
+      "title": "New Zealand and Timor-Leste renew defence partnership",
+      "url": "https://www.devdiscourse.com/article/law-order/3933482-new-zealand-and-timor-leste-renew-defence-partnership",
+      "tier": "press",
+      "publisher": "Devdiscourse",
+      "date": "2026-06"
+    },
+    {
+      "id": "s146",
+      "title": "Govt approves MoU with Portugal to strengthen F-FDTL capabilities",
+      "url": "https://en.tatoli.tl/2026/07/29/govt-approves-mou-with-portugal-to-strengthen-f-fdtl-capabilities/20/",
+      "tier": "state-media",
+      "publisher": "Tatoli (state news agency)",
+      "date": "2026-07-29",
+      "flagged": true
+    },
+    {
+      "id": "s147",
+      "title": "F-FDTL to host FELINO exercise in 2027",
+      "url": "https://en.tatoli.tl/2026/08/24/f-fdtl-to-host-felino-exercise-in-2027/10/",
+      "tier": "state-media",
+      "publisher": "Tatoli (state news agency)",
+      "date": "2026-08-24",
+      "flagged": true
+    },
+    {
+      "id": "s148",
+      "title": "Indonesia fully supports Timor-Leste's ASEAN membership (Kemhan news)",
+      "url": "https://www.kemhan.go.id/?p=35283",
+      "tier": "official",
+      "publisher": "Ministry of Defence, Indonesia"
+    },
+    {
+      "id": "s149",
+      "title": "Timor-Leste, Indonesia push to resolve land border issues",
+      "url": "https://en.tatoli.tl/2026/09/01/timor-leste-indonesia-push-to-resolve-land-border-issues/11/",
+      "tier": "state-media",
+      "publisher": "Tatoli (state news agency)",
+      "date": "2026-09-01",
+      "flagged": true
+    },
+    {
+      "id": "s150",
+      "title": "Timor-Leste to assume Asean chairmanship in 2029, says Anwar",
+      "url": "https://www.thestar.com.my/news/nation/2026/11/17/timor-leste-to-assume-asean-chairmanship-in-2029-says-anwar",
+      "tier": "press",
+      "publisher": "The Star (Malaysia)",
+      "date": "2026-11-17"
+    },
+    {
+      "id": "s151",
+      "title": "Singapore's New Ground for Overseas Military Training: The Case for Timor-Leste (RSIS Commentary CO10022)",
+      "url": "https://rsis.edu.sg/rsis-publication/rsis/1312-singapores-new-ground-for-o/",
+      "tier": "think-tank",
+      "publisher": "RSIS",
+      "date": "2010-02-22"
+    }
+  ],
+  "snapshot": {
+    "bluf": {
+      "text": "Timor-Leste's F-FDTL is a light force of about 2,000-2,300 people (IISS gives 2,250) on a budget SIPRI puts at US$48 million in 2025, 2.25% of GDP: two infantry battalions, a few patrol boats and two light aircraft, paid for from a Petroleum Fund the IMF says could run out by the end of the 2030s. A full member of ASEAN and the ADMM since October 2025 and ASEAN chair in 2029, it relies on Australia, the US, Portugal and others for training and equipment while also taking Chinese aid; for the SAF it is a former peacekeeping theatre where defence ties must be built almost from zero.",
+      "confidence": "assessed",
+      "sourceIds": [
+        "s1",
+        "s2",
+        "s3",
+        "s4",
+        "s5",
+        "s6",
+        "s7",
+        "s8"
+      ]
+    },
+    "key_facts": [
+      {
+        "text": "SIPRI records military spending of about US$48 million in 2025 (2.25% of GDP), on the basis of the adopted budget, up 41% in real terms since 2016. No Ministry of Defence or F-FDTL line for 2026 was found in the budget documents captured.",
+        "confidence": "claimed",
+        "sourceIds": [
+          "s2",
+          "s9"
+        ]
+      },
+      {
+        "text": "President José Ramos-Horta is Supreme Commander. Rear Admiral Donaciano Gomes ('Pedro Klamar Fuik') has been Minister of Defence since July 2023; Lt Gen Falur Rate Laek has been Chief of Defence Force since January 2022, with Maj Gen Calisto dos Santos ('Coliati') as Vice Chief and Brig Gen José da Costa Soares ('Trix') as Chief of Staff. Prime Minister Xanana Gusmão signed the October 2026 Australian framework as acting defence minister.",
+        "confidence": "claimed",
+        "sourceIds": [
+          "s3",
+          "s10",
+          "s11",
+          "s12",
+          "s13",
+          "s14"
+        ]
+      },
+      {
+        "text": "Strength is about 2,250 (IISS figures via the Lowy Institute, 2026) or about 2,000 (Australian Army's The Cove). The 2007 'Force 2020' plan aimed at 3,000 regulars plus conscripts.",
+        "confidence": "claimed",
+        "sourceIds": [
+          "s1",
+          "s15",
+          "s16"
+        ]
+      },
+      {
+        "text": "Timor-Leste joined ASEAN as its 11th member in October 2025 and became a full member of the ADMM and ADMM-Plus; ASEAN confirmed in November 2026 that it will chair the bloc in 2029.",
+        "confidence": "claimed",
+        "sourceIds": [
+          "s5",
+          "s6"
+        ]
+      },
+      {
+        "text": "The navy is small and ageing: two Jaco-class (Type 062) boats from China (2010) and three ex-South Korean Chamsuri-class boats (2011); two Guardian-class boats offered by Australia have not entered service. The defence minister says illegal fishing thrives because Timor-Leste lacks patrol vessels.",
+        "confidence": "claimed",
+        "sourceIds": [
+          "s17",
+          "s18",
+          "s19",
+          "s20",
+          "s21"
+        ]
+      }
+    ],
+    "so_what_saf": "Timor-Leste is not a training host or a capability partner; it is a new ASEAN member that must learn the ADMM fast and will chair ASEAN in 2029, two years after Singapore hosts the 21st ADMM. The SAF's realistic contribution is policy know-how, PME places, HADR coordination through Changi RHCC and maritime awareness through the IFC, offered in step with Australia and Portugal and built on the goodwill from the SAF's 1999-2012 peacekeeping service."
+  },
+  "force": {
+    "summary": {
+      "text": "The F-FDTL (Falintil-Forças de Defesa de Timor-Leste) was formed on 1 February 2001 from the Falintil resistance army. Law 3/2010 makes it the only military component of national defence, alongside the police in an integrated national security system. The President is Supreme Commander, the Ministry of Defence sets policy and the Chief of Defence Force commands. It has a Land Component of two light infantry battalions, a Naval Component of patrol boats at Hera and an Air Component of two light aircraft at Baucau, with training at Metinaro.",
+      "confidence": "claimed",
+      "sourceIds": [
+        "s3",
+        "s22",
+        "s16",
+        "s15",
+        "s23"
+      ]
+    },
+    "active_personnel": {
+      "text": "No official figure is published. IISS figures used by the Lowy Institute give about 2,250 (2026); IISS gave 2,280 in 2020; the Australian Army's The Cove gives about 2,000. The 2007 Force 2020 plan aimed at 3,000 regulars plus conscripts.",
+      "confidence": "claimed",
+      "sourceIds": [
+        "s1",
+        "s3",
+        "s15",
+        "s16"
+      ]
+    },
+    "orbat": [
+      {
+        "name": "President of the Republic (Supreme Commander)",
+        "type": "other",
+        "hq": "Presidential Palace, Dili",
+        "hq_geo": [
+          -8.556,
+          125.58
+        ],
+        "parent": null,
+        "note": {
+          "text": "The President is Supreme Commander of the defence force. José Ramos-Horta has held the office since 20 May 2022.",
+          "confidence": "claimed",
+          "sourceIds": [
+            "s3",
+            "s24"
+          ]
+        }
+      },
+      {
+        "name": "Ministry of Defence",
+        "type": "other",
+        "hq": "Dili",
+        "hq_geo": [
+          -8.558,
+          125.572
+        ],
+        "parent": null,
+        "note": {
+          "text": "Sets defence policy and budget. Rear Adm Donaciano Gomes ('Pedro Klamar Fuik') has been minister since 1 July 2023. Law 3/2010 makes the F-FDTL the sole military component of national defence.",
+          "confidence": "claimed",
+          "sourceIds": [
+            "s10",
+            "s22",
+            "s25"
+          ]
+        }
+      },
+      {
+        "name": "National Defence Institute (IDN)",
+        "type": "other",
+        "hq": "Dili",
+        "hq_geo": [
+          -8.56,
+          125.565
+        ],
+        "parent": "Ministry of Defence",
+        "note": {
+          "text": "The ministry's defence studies institute; Klamar Fuik was sworn in as its director in 2012.",
+          "confidence": "claimed",
+          "sourceIds": [
+            "s26"
+          ]
+        }
+      },
+      {
+        "name": "F-FDTL Headquarters (CEMGFA)",
+        "type": "command",
+        "hq": "Fatuhada, Dili",
+        "hq_geo": [
+          -8.557,
+          125.555
+        ],
+        "parent": "Ministry of Defence",
+        "note": {
+          "text": "Commands the force. Lt Gen Falur Rate Laek has been Chief of Defence Force (CEMGFA) since January 2022, with a Vice Chief (Maj Gen Coliati) and a Chief of Staff (Brig Gen Soares). China is funding a military hospital to be built behind the headquarters.",
+          "confidence": "claimed",
+          "sourceIds": [
+            "s11",
+            "s27",
+            "s12",
+            "s28",
+            "s29",
+            "s30"
+          ]
+        }
+      },
+      {
+        "name": "Land Component",
+        "type": "command",
+        "hq": "Baucau",
+        "hq_geo": [
+          -8.48,
+          126.455
+        ],
+        "parent": "F-FDTL Headquarters (CEMGFA)",
+        "note": {
+          "text": "Two light infantry battalions with support units. The US Army's first bilateral exercise with the F-FDTL (2021) used the Land Component base in Baucau. Its current commander is not named in open sources.",
+          "confidence": "claimed",
+          "sourceIds": [
+            "s3",
+            "s31",
+            "s15"
+          ]
+        }
+      },
+      {
+        "name": "1st Infantry Battalion",
+        "type": "other",
+        "hq": "Baucau",
+        "hq_geo": [
+          -8.485,
+          126.465
+        ],
+        "parent": "Land Component",
+        "note": {
+          "text": "Light infantry; Falur Rate Laek commanded it in 2007-08. Sources disagree on whether it or the 2nd Battalion is now at Baucau.",
+          "confidence": "assessed",
+          "sourceIds": [
+            "s11",
+            "s3"
+          ]
+        }
+      },
+      {
+        "name": "2nd Infantry Battalion",
+        "type": "other",
+        "hq": "Metinaro",
+        "hq_geo": [
+          -8.533,
+          125.783
+        ],
+        "parent": "Land Component",
+        "note": {
+          "text": "Light infantry, usually placed at Metinaro east of Dili; location to be confirmed.",
+          "confidence": "assessed",
+          "sourceIds": [
+            "s3",
+            "s16"
+          ]
+        }
+      },
+      {
+        "name": "Nicolau Lobato Training Centre",
+        "type": "other",
+        "hq": "Metinaro",
+        "hq_geo": [
+          -8.528,
+          125.775
+        ],
+        "parent": "F-FDTL Headquarters (CEMGFA)",
+        "note": {
+          "text": "The F-FDTL's main training centre (Falur Rate Laek served there). Japan's Ground Self-Defense Force trained ten F-FDTL logistics personnel at Metinaro in 2025.",
+          "confidence": "claimed",
+          "sourceIds": [
+            "s11",
+            "s32"
+          ]
+        }
+      },
+      {
+        "name": "Naval Component",
+        "type": "command",
+        "hq": "Hera, east of Dili",
+        "hq_geo": [
+          -8.532,
+          125.662
+        ],
+        "parent": "F-FDTL Headquarters (CEMGFA)",
+        "note": {
+          "text": "Formed in December 2001 with two Portuguese Albatroz-class boats. It now operates two Chinese-built Jaco-class boats (2010) and three ex-South Korean Chamsuri-class boats (2011). Commodore Higino das Neves was named as its chief in March 2024. The Hera port was reported not ready for new Australian boats.",
+          "confidence": "claimed",
+          "sourceIds": [
+            "s3",
+            "s18",
+            "s17",
+            "s33",
+            "s19"
+          ]
+        }
+      },
+      {
+        "name": "Air Component",
+        "type": "command",
+        "hq": "Baucau airfield",
+        "hq_geo": [
+          -8.486,
+          126.399
+        ],
+        "parent": "F-FDTL Headquarters (CEMGFA)",
+        "note": {
+          "text": "Formed around 2021. It flies a Cessna 206 surveillance aircraft handed over by the US in June 2023 and a Cessna 172P. The US helped rehabilitate Baucau airfield and opened a disaster relief warehouse and hangar there in April 2025. Lt Col Hélder Costa commanded it in 2023.",
+          "confidence": "claimed",
+          "sourceIds": [
+            "s23",
+            "s34",
+            "s35",
+            "s12"
+          ]
+        }
+      }
+    ],
+    "budget": {
+      "year": 2025,
+      "local": {
+        "text": "Timor-Leste uses the US dollar. SIPRI records military spending of about US$48 million in 2025, based on the adopted budget. The whole 2026 state budget is about US$2.29 billion: proposed on 30 September 2025, approved in November 2025, and amended by about US$101 million in June 2026. The defence line within it was not found.",
+        "confidence": "claimed",
+        "sourceIds": [
+          "s2",
+          "s9",
+          "s36"
+        ]
+      },
+      "usd": {
+        "text": "US$0.048 billion in 2025 (SIPRI, current US dollars), up from US$0.043 billion in 2024; the peak was US$0.055 billion in 2023.",
+        "confidence": "claimed",
+        "sourceIds": [
+          "s2"
+        ]
+      },
+      "pct_gdp": {
+        "text": "2.25% of GDP in 2025 (SIPRI). The share is high for a force this small because GDP is small; it has swung between 1.08% (2021) and 2.65% (2023).",
+        "confidence": "assessed",
+        "sourceIds": [
+          "s2"
+        ]
+      },
+      "trend": [
+        {
+          "year": 2014,
+          "pct_gdp": 2.05,
+          "usd_bn": 0.03,
+          "estimate": false,
+          "basis": "SIPRI",
+          "sourceIds": [
+            "s2"
+          ]
+        },
+        {
+          "year": 2015,
+          "pct_gdp": 2.32,
+          "usd_bn": 0.037,
+          "estimate": false,
+          "basis": "SIPRI",
+          "sourceIds": [
+            "s2"
+          ]
+        },
+        {
+          "year": 2016,
+          "pct_gdp": 1.6,
+          "usd_bn": 0.026,
+          "estimate": false,
+          "basis": "SIPRI",
+          "sourceIds": [
+            "s2"
+          ]
+        },
+        {
+          "year": 2017,
+          "pct_gdp": 1.61,
+          "usd_bn": 0.025,
+          "estimate": false,
+          "basis": "SIPRI",
+          "sourceIds": [
+            "s2"
+          ]
+        },
+        {
+          "year": 2018,
+          "pct_gdp": 1.32,
+          "usd_bn": 0.021,
+          "estimate": false,
+          "basis": "SIPRI",
+          "sourceIds": [
+            "s2"
+          ]
+        },
+        {
+          "year": 2019,
+          "pct_gdp": 1.69,
+          "usd_bn": 0.034,
+          "estimate": false,
+          "basis": "SIPRI",
+          "sourceIds": [
+            "s2"
+          ]
+        },
+        {
+          "year": 2020,
+          "pct_gdp": 1.78,
+          "usd_bn": 0.038,
+          "estimate": false,
+          "basis": "SIPRI",
+          "sourceIds": [
+            "s2"
+          ]
+        },
+        {
+          "year": 2021,
+          "pct_gdp": 1.08,
+          "usd_bn": 0.039,
+          "estimate": false,
+          "basis": "SIPRI",
+          "sourceIds": [
+            "s2"
+          ]
+        },
+        {
+          "year": 2022,
+          "pct_gdp": 1.38,
+          "usd_bn": 0.044,
+          "estimate": false,
+          "basis": "SIPRI",
+          "sourceIds": [
+            "s2"
+          ]
+        },
+        {
+          "year": 2023,
+          "pct_gdp": 2.65,
+          "usd_bn": 0.055,
+          "estimate": false,
+          "basis": "SIPRI",
+          "sourceIds": [
+            "s2"
+          ]
+        },
+        {
+          "year": 2024,
+          "pct_gdp": 2.15,
+          "usd_bn": 0.043,
+          "estimate": false,
+          "basis": "SIPRI",
+          "sourceIds": [
+            "s2"
+          ]
+        },
+        {
+          "year": 2025,
+          "pct_gdp": 2.25,
+          "usd_bn": 0.048,
+          "estimate": false,
+          "basis": "SIPRI",
+          "sourceIds": [
+            "s2"
+          ]
+        }
+      ],
+      "notes": [
+        {
+          "text": "SIPRI puts real growth at 41.4% over 2016-2025 and 9.4% from 2024 to 2025.",
+          "confidence": "claimed",
+          "sourceIds": [
+            "s2"
+          ]
+        },
+        {
+          "text": "About three-quarters of 2025 state spending was financed by withdrawals from the Petroleum Fund, and the IMF has warned the fund could be exhausted by the end of the 2030s. Defence competes with every other ministry for a shrinking pot.",
+          "confidence": "assessed",
+          "sourceIds": [
+            "s37",
+            "s4",
+            "s38"
+          ]
+        },
+        {
+          "text": "Repairs to the patrol boat Jaco were reported to cost about US$2 million (2023), a sign of how much upkeep weighs on a small fleet.",
+          "confidence": "claimed",
+          "sourceIds": [
+            "s39",
+            "s18"
+          ]
+        }
+      ]
+    }
+  },
+  "conops": {
+    "posture": {
+      "text": "Timor-Leste names no state enemy. It relies on good relations with Indonesia and Australia, membership of ASEAN and the Portuguese-speaking CPLP, and a small force whose real tasks are border and sea control, disaster relief, peacekeeping abroad and national ceremony. The F-FDTL still draws its identity from Falintil's resistance; the 2006 crisis, when the force split and almost 600 petitioners were dismissed, left discipline and civil-military relations as standing concerns.",
+      "confidence": "assessed",
+      "sourceIds": [
+        "s22",
+        "s40",
+        "s41",
+        "s42",
+        "s43"
+      ]
+    },
+    "doctrine": [
+      {
+        "text": "Law 3/2010 on National Defence gives the F-FDTL alone the military component of national defence and places it in an integrated national security system with the police.",
+        "confidence": "claimed",
+        "sourceIds": [
+          "s22",
+          "s44"
+        ]
+      },
+      {
+        "text": "The Council of Ministers approved Timor-Leste's first Strategic Concept for Defence and Security on 22 November 2016, after consulting the F-FDTL Chief of Staff and civil society. Its text is not public.",
+        "confidence": "claimed",
+        "sourceIds": [
+          "s43",
+          "s45"
+        ]
+      },
+      {
+        "text": "The 'Force 2020' plan, made public in 2007, set a long-term goal of 3,000 regular troops plus conscripts, with naval and air components. The naval and air components exist, but strength in 2026 is still about 2,250.",
+        "confidence": "assessed",
+        "sourceIds": [
+          "s16",
+          "s1"
+        ]
+      },
+      {
+        "text": "Civil society says the policy base is out of date: Fundasaun Mahein has called for a new defence policy and for the leadership to make way for a new generation.",
+        "confidence": "assessed",
+        "sourceIds": [
+          "s46",
+          "s47"
+        ]
+      }
+    ],
+    "programmes": [
+      {
+        "text": "Patrol boats: Australia offered two Guardian-class patrol boats under its Pacific Maritime Security Program and trained Timorese crews, but Australian Defence Magazine reports that Timor-Leste said it was not ready to receive the first boat, that the Hera port was not ready, and that one boat moved toward Fiji instead.",
+        "confidence": "claimed",
+        "sourceIds": [
+          "s48",
+          "s49",
+          "s19",
+          "s50"
+        ]
+      },
+      {
+        "text": "Air component and Baucau: the US agreed a joint rehabilitation of Baucau airfield with US and Timorese military engineers, handed over a Cessna 206 in June 2023, and opened a disaster relief warehouse and aircraft hangar there in April 2025.",
+        "confidence": "claimed",
+        "sourceIds": [
+          "s35",
+          "s51",
+          "s34",
+          "s12"
+        ]
+      },
+      {
+        "text": "Peacekeeping: the F-FDTL has served with UN forces in Lebanon and in Kosovo and has sent military observers to South Sudan since 2011; Australia is helping it prepare for UN accreditation.",
+        "confidence": "claimed",
+        "sourceIds": [
+          "s52"
+        ]
+      }
+    ]
+  },
+  "capabilities": {
+    "current": [
+      {
+        "text": "Land: a light infantry force of two battalions with small arms; open sources list no armour or artillery.",
+        "confidence": "assessed",
+        "sourceIds": [
+          "s3",
+          "s18",
+          "s15"
+        ]
+      },
+      {
+        "text": "Navy: two Jaco-class (Chinese Type 062) patrol boats commissioned on 11 June 2010 and three ex-South Korean Chamsuri-class boats in service since September 2011. The two Albatroz-class boats from Portugal (2001) are of unclear status.",
+        "confidence": "claimed",
+        "sourceIds": [
+          "s17",
+          "s18"
+        ]
+      },
+      {
+        "text": "Air: a Cessna 206 surveillance aircraft from the US (June 2023), the force's first military aircraft, and a Cessna 172P; US Air Force advisers trained the air component in Baucau and Dili in June 2023.",
+        "confidence": "claimed",
+        "sourceIds": [
+          "s23",
+          "s34",
+          "s53"
+        ]
+      },
+      {
+        "text": "Engineering and HADR: the F-FDTL trains every year with Australia, New Zealand, Japan and the US in Exercise Hari'i Hamutuk (the 14th edition ran in 2025), and Japan's Ground Self-Defense Force taught it logistics at Metinaro in 2025.",
+        "confidence": "claimed",
+        "sourceIds": [
+          "s54",
+          "s32"
+        ]
+      },
+      {
+        "text": "Peacekeeping: deployments with UN forces in Lebanon and Kosovo, and military observers in South Sudan since 2011.",
+        "confidence": "claimed",
+        "sourceIds": [
+          "s52"
+        ]
+      },
+      {
+        "text": "Maritime policing: the police maritime unit, not the navy, made the April 2026 seizure of an Indonesian fishing boat, and the government reports more than 50 illegal foreign vessels in five months and losses of over US$48 million since 2024.",
+        "confidence": "claimed",
+        "sourceIds": [
+          "s55",
+          "s56",
+          "s21"
+        ]
+      }
+    ],
+    "emerging": [
+      {
+        "text": "Australia's 2026 framework funds new maritime patrol vessels for the national police, cyber security support and defence infrastructure.",
+        "confidence": "claimed",
+        "sourceIds": [
+          "s7",
+          "s57",
+          "s58"
+        ]
+      },
+      {
+        "text": "The two Australian Guardian-class boats remain unresolved; the F-FDTL needs a working port at Hera before it can take them.",
+        "confidence": "assessed",
+        "sourceIds": [
+          "s19",
+          "s50",
+          "s33"
+        ]
+      },
+      {
+        "text": "Japan agreed Timor-Leste's first Official Security Assistance (OSA) at the 26 August 2025 summit in Tokyo.",
+        "confidence": "claimed",
+        "sourceIds": [
+          "s59"
+        ]
+      },
+      {
+        "text": "China is funding a military hospital behind the F-FDTL headquarters in Dili for soldiers, veterans and police (agreement August 2025, implementation agreement July 2026), and had earlier offered to upgrade the Hera naval base.",
+        "confidence": "claimed",
+        "sourceIds": [
+          "s29",
+          "s30",
+          "s60",
+          "s61"
+        ]
+      }
+    ]
+  },
+  "leadership": [
+    {
+      "name": "José Ramos-Horta",
+      "short_name": "Ramos-Horta",
+      "name_local": "José Manuel Ramos-Horta",
+      "appointment": "President of the Republic and Supreme Commander of the Defence Force",
+      "role_short": "President, Supreme Commander",
+      "since": "2022-05-20",
+      "born": "1949",
+      "bio": {
+        "text": "Shared the 1996 Nobel Peace Prize with Bishop Carlos Belo for two decades as the resistance's diplomat abroad, after leaving Timor in 1975 as foreign minister of the Fretilin government. He later served as foreign minister, briefly as defence minister in 2006, prime minister and president (2007-12), and was inaugurated again as president on 20 May 2022. As president he is Supreme Commander, and he is Timor-Leste's voice at the Shangri-La Dialogue.",
+        "confidence": "claimed",
+        "sourceIds": [
+          "s62",
+          "s24",
+          "s63",
+          "s64"
+        ]
+      },
+      "career": [
+        {
+          "years": "1975",
+          "role": "Foreign minister in the Fretilin government"
+        },
+        {
+          "years": "1975-1999",
+          "role": "Resistance diplomat abroad, mainly at the United Nations"
+        },
+        {
+          "years": "1996",
+          "role": "Nobel Peace Prize (with Bishop Carlos Belo)"
+        },
+        {
+          "years": "2002-2006",
+          "role": "Minister for Foreign Affairs (also Minister of Defence in 2006)"
+        },
+        {
+          "years": "2006-2007",
+          "role": "Prime Minister"
+        },
+        {
+          "years": "2007-2012",
+          "role": "President"
+        },
+        {
+          "years": "2022-present",
+          "role": "President and Supreme Commander"
+        }
+      ],
+      "careerSourceIds": [
+        "s62",
+        "s24"
+      ],
+      "education": [],
+      "positions": [
+        {
+          "text": "Shangri-La Dialogue 2026 (special address, 30 May): argued that lasting security cannot come from the barrel of a gun and called for a zone of peace and practical diplomacy.",
+          "confidence": "claimed",
+          "sourceIds": [
+            "s64",
+            "s65",
+            "s66"
+          ]
+        },
+        {
+          "text": "2023: told Reuters that military cooperation had 'never been discussed' in the upgrade of ties with China, and later said China declined to build a security outpost out of respect for Australian 'sensitivities'.",
+          "confidence": "claimed",
+          "sourceIds": [
+            "s67",
+            "s68"
+          ]
+        },
+        {
+          "text": "Shangri-La Dialogue 2023: criticised 'selfish' great-power rivalries and called for a US-China partnership for peace.",
+          "confidence": "claimed",
+          "sourceIds": [
+            "s69"
+          ]
+        },
+        {
+          "text": "August 2026: welcomed China's defence minister and hoped the two militaries would deepen practical cooperation.",
+          "confidence": "claimed",
+          "sourceIds": [
+            "s70",
+            "s71"
+          ]
+        }
+      ],
+      "media": [
+        {
+          "type": "speech",
+          "title": "Special address, 23rd IISS Shangri-La Dialogue",
+          "url": "https://www.mindef.gov.sg/news-and-events/latest-releases/28may26-nr/",
+          "date": "2026-05-30",
+          "venue": "Shangri-La Dialogue, Singapore",
+          "sourceTier": "official",
+          "note": "MINDEF programme listing his special address."
+        },
+        {
+          "type": "news",
+          "title": "Sustained security can't come from the barrel of a gun: East Timor's José Ramos-Horta",
+          "url": "https://www.scmp.com/week-asia/politics/article/3355429/sustained-security-cant-come-barrel-gun-east-timors-jose-ramos-horta",
+          "date": "2026-05",
+          "venue": "Shangri-La Dialogue, Singapore",
+          "sourceTier": "press",
+          "note": "His security message at SLD 2026."
+        },
+        {
+          "type": "interview",
+          "title": "Timor president says China military cooperation had 'never been discussed'",
+          "url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2023/09/29/timor-president-jose-ramos-horta-says-china-military-cooperation-had-039never-been-discussed039",
+          "date": "2023-09-29",
+          "venue": "Reuters interview",
+          "sourceTier": "press",
+          "note": "On China and Australia."
+        },
+        {
+          "type": "news",
+          "title": "Shangri-La Dialogue: East Timor slams 'selfish' rivalries, calls for US-China partnership for peace",
+          "url": "https://www.scmp.com/week-asia/politics/article/3223060/shangri-la-dialogue-east-timor-slams-selfish-rivalries-calls-us-china-partnership-peace",
+          "date": "2023-06",
+          "venue": "Shangri-La Dialogue, Singapore",
+          "sourceTier": "press",
+          "note": "His 2023 SLD remarks."
+        },
+        {
+          "type": "news",
+          "title": "Minister for Defence Dr Ng Eng Hen calls on President of Timor-Leste",
+          "url": "https://www.mindef.gov.sg/news-and-events/latest-releases/31may24_nr5/",
+          "date": "2024-05-31",
+          "venue": "Shangri-La Dialogue, Singapore",
+          "sourceTier": "official",
+          "note": "Singapore's defence minister called on him; he also spoke in a plenary."
+        }
+      ],
+      "social": [],
+      "interests": [],
+      "family": null,
+      "hooks": [
+        {
+          "text": "He comes to the Shangri-La Dialogue every year and Singapore's defence ministers call on him there (2024, 2025); SLD is the natural place for a senior SAF call.",
+          "confidence": "assessed",
+          "sourceIds": [
+            "s72",
+            "s73",
+            "s64"
+          ]
+        },
+        {
+          "text": "He conferred the Order of Timor-Leste on PM Wong in July 2026, a sign of the goodwill a defence approach can draw on.",
+          "confidence": "assessed",
+          "sourceIds": [
+            "s74",
+            "s75"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Xanana Gusmão",
+      "short_name": "Xanana",
+      "name_local": "Kay Rala Xanana Gusmão",
+      "appointment": "Prime Minister (IX Constitutional Government); acting Minister of Defence at the October 2026 signing with Australia",
+      "role_short": "Prime Minister",
+      "since": "2023-07-01",
+      "born": "1946",
+      "bio": {
+        "text": "Led Falintil as commander-in-chief in the 1980s until his capture in Dili in November 1992, and kept leading the resistance from an Indonesian prison. He was the first president of independent Timor-Leste (2002-07), prime minister from 2007 to 2015, and again from July 2023. He signed Australia's Defence Cooperation Framework on 22 October 2026 as acting defence minister.",
+        "confidence": "claimed",
+        "sourceIds": [
+          "s76",
+          "s77",
+          "s14"
+        ]
+      },
+      "career": [
+        {
+          "years": "1975",
+          "role": "Joined Fretilin"
+        },
+        {
+          "years": "1980s-1992",
+          "role": "Falintil commander-in-chief"
+        },
+        {
+          "years": "1992-1999",
+          "role": "Imprisoned in Indonesia after capture in Dili"
+        },
+        {
+          "years": "2002-2007",
+          "role": "President"
+        },
+        {
+          "years": "2007-2015",
+          "role": "Prime Minister"
+        },
+        {
+          "years": "2023-present",
+          "role": "Prime Minister"
+        }
+      ],
+      "careerSourceIds": [
+        "s76",
+        "s77"
+      ],
+      "education": [],
+      "positions": [
+        {
+          "text": "July 2025: made an official visit to Singapore and gave a lecture at RSIS during the visit, as Singapore enhanced its training package for Timor-Leste's ASEAN entry.",
+          "confidence": "claimed",
+          "sourceIds": [
+            "s78",
+            "s79",
+            "s80"
+          ]
+        },
+        {
+          "text": "January 2026: declared a 'new partnership for a new era' with Australian PM Albanese in Dili.",
+          "confidence": "claimed",
+          "sourceIds": [
+            "s81",
+            "s82"
+          ]
+        },
+        {
+          "text": "October 2026: as acting defence minister, signed the Defence Cooperation Framework with Australia's Richard Marles.",
+          "confidence": "claimed",
+          "sourceIds": [
+            "s14",
+            "s7"
+          ]
+        },
+        {
+          "text": "July 2026: hosted PM Lawrence Wong, the first official visit by a Singapore prime minister.",
+          "confidence": "claimed",
+          "sourceIds": [
+            "s75",
+            "s83"
+          ]
+        }
+      ],
+      "media": [
+        {
+          "type": "speech",
+          "title": "Lecture at the S. Rajaratnam School of International Studies",
+          "url": "https://timor-leste.gov.tl/wp-content/uploads/2025/07/EN-Final-RSIS-Singapore2.pdf",
+          "date": "2025-07-15",
+          "venue": "RSIS, Singapore",
+          "sourceTier": "official",
+          "note": "Text of his lecture during the official visit."
+        },
+        {
+          "type": "doc",
+          "title": "Press Conference, Timor-Leste (with Richard Marles)",
+          "url": "https://www.minister.defence.gov.au/transcripts/2026-10-22/press-conference-timor-leste",
+          "date": "2026-10-22",
+          "venue": "Dili",
+          "sourceTier": "official",
+          "note": "Transcript of the framework signing."
+        },
+        {
+          "type": "doc",
+          "title": "Press conference, Dili, Timor-Leste (with Anthony Albanese)",
+          "url": "https://www.pm.gov.au/media/press-conference-dili-timor-leste",
+          "date": "2026-01",
+          "venue": "Dili",
+          "sourceTier": "official",
+          "note": "Launch of the new partnership with Australia."
+        },
+        {
+          "type": "news",
+          "title": "Singapore boosts support for Timor-Leste as it prepares to join Asean",
+          "url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2025/07/14/singapore-boosts-support-for-timor-leste-as-it-prepares-to-join-asean",
+          "date": "2025-07-14",
+          "venue": "Singapore",
+          "sourceTier": "press",
+          "note": "His 2025 official visit."
+        },
+        {
+          "type": "doc",
+          "title": "Media statement on the official visit of the Prime Minister of Singapore",
+          "url": "https://timor-leste.gov.tl/wp-content/uploads/2026/07/Media-Statement-with-Singapore-PM-0307261.pdf",
+          "date": "2026-07-03",
+          "venue": "Dili",
+          "sourceTier": "official",
+          "note": "Joint outcomes of PM Wong's visit."
+        }
+      ],
+      "social": [],
+      "interests": [],
+      "family": null,
+      "hooks": [
+        {
+          "text": "He knows Singapore's leaders well: an official visit and RSIS lecture in 2025, then PM Wong's visit in 2026.",
+          "confidence": "assessed",
+          "sourceIds": [
+            "s78",
+            "s79",
+            "s75"
+          ]
+        },
+        {
+          "text": "As Falintil's former commander-in-chief he carries great authority with the F-FDTL's senior officers; an introduction from his office opens doors.",
+          "confidence": "assessed",
+          "sourceIds": [
+            "s76",
+            "s11"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Donaciano do Rosário da Costa Gomes",
+      "short_name": "Klamar Fuik",
+      "name_local": "Contra-Almirante Donaciano do Rosário da Costa Gomes ('Pedro Klamar Fuik')",
+      "appointment": "Minister of Defence",
+      "role_short": "Minister of Defence",
+      "since": "2023-07-01",
+      "born": null,
+      "bio": {
+        "text": "A naval officer: he commanded the Naval Component as a commander (2009), was sworn in as director of the National Defence Institute in 2012 and became F-FDTL Chief of Staff in February 2022. He has been Minister of Defence in the IX Constitutional Government since 1 July 2023 and holds the rank of rear admiral.",
+        "confidence": "claimed",
+        "sourceIds": [
+          "s84",
+          "s26",
+          "s85",
+          "s10",
+          "s12"
+        ]
+      },
+      "career": [
+        {
+          "years": "2009",
+          "role": "Commander, Naval Component (capitão-de-fragata)"
+        },
+        {
+          "years": "2012",
+          "role": "Director, National Defence Institute"
+        },
+        {
+          "years": "2022-2023",
+          "role": "Chief of Staff, F-FDTL"
+        },
+        {
+          "years": "2023-present",
+          "role": "Minister of Defence"
+        }
+      ],
+      "careerSourceIds": [
+        "s84",
+        "s26",
+        "s85",
+        "s10"
+      ],
+      "education": [],
+      "positions": [
+        {
+          "text": "Calls maritime security a central priority as Timor-Leste joins ASEAN's defence cooperation (November 2025).",
+          "confidence": "claimed",
+          "sourceIds": [
+            "s86"
+          ]
+        },
+        {
+          "text": "April 2026: blamed persistent illegal fishing on the lack of patrol vessels.",
+          "confidence": "claimed",
+          "sourceIds": [
+            "s20",
+            "s21"
+          ]
+        },
+        {
+          "text": "Has widened the partner base: defence MoU with Malaysia (October 2025), arrangement with New Zealand (June 2026), and talks with Indonesia's defence minister on exercises, border security and scholarships (June 2025).",
+          "confidence": "claimed",
+          "sourceIds": [
+            "s87",
+            "s88",
+            "s89"
+          ]
+        },
+        {
+          "text": "Signed the 2025 agreement for a China-funded military hospital and briefed the cabinet on it in July 2026.",
+          "confidence": "claimed",
+          "sourceIds": [
+            "s29",
+            "s30"
+          ]
+        }
+      ],
+      "media": [
+        {
+          "type": "news",
+          "title": "Timor-Leste joins Asean with a mission: build regional security together",
+          "url": "https://www.nst.com.my/amp/news/nation/2025/11/1307199/timor-leste-joins-asean-mission-%E2%80%94-build-regional-security-together",
+          "date": "2025-11",
+          "venue": "Kuala Lumpur",
+          "sourceTier": "press",
+          "note": "Sets out maritime security as a priority in ASEAN."
+        },
+        {
+          "type": "doc",
+          "title": "New Zealand signs defence arrangement with Timor-Leste",
+          "url": "https://www.national.org.nz/news/260611-new-zealand-signs-defence-arrangement-wi",
+          "date": "2026-06-11",
+          "venue": "Virtual signing",
+          "sourceTier": "official",
+          "note": "NZ minister's release naming him as signatory."
+        },
+        {
+          "type": "news",
+          "title": "New Zealand and Timor-Leste renew defence partnership",
+          "url": "https://www.devdiscourse.com/article/law-order/3933482-new-zealand-and-timor-leste-renew-defence-partnership",
+          "date": "2026-06",
+          "venue": "Dili / Wellington",
+          "sourceTier": "press",
+          "note": "The NZ arrangement."
+        },
+        {
+          "type": "news",
+          "title": "Minister of Defence Donaciano Gomes and China's delegation discuss strengthening bilateral cooperation",
+          "url": "https://defesa.gov.tl/news/detail/en/2024/08/642e92efb79421734881b53e1e1b18b6/minister-of-defence-donaciano-gomes-and-china-s-delegation-discuss-strengthening-bilateral-cooperation/",
+          "date": "2024-08",
+          "venue": "Ministry of Defence, Dili",
+          "sourceTier": "official",
+          "note": "His ministry's own account of talks with China."
+        },
+        {
+          "type": "news",
+          "title": "Pact to strengthen military ties",
+          "url": "https://www.thestar.com.my/news/nation/2025/10/31/pact-to-strengthen-military-ties",
+          "date": "2025-10-31",
+          "venue": "Kuala Lumpur",
+          "sourceTier": "press",
+          "note": "Signing of the Malaysia MoU."
+        },
+        {
+          "type": "news",
+          "title": "Illegal fishing thrives due to lack of patrol vessels: minister",
+          "url": "https://en.tatoli.tl/2026/04/17/illegal-fishing-thrives-due-to-lack-of-patrol-vessels-minister/19/",
+          "date": "2026-04-17",
+          "venue": "Dili",
+          "sourceTier": "state-media",
+          "note": "State news agency; his view of the patrol gap."
+        }
+      ],
+      "social": [],
+      "interests": [],
+      "family": null,
+      "hooks": [
+        {
+          "text": "A naval officer who names maritime security as his priority: the IFC and maritime information-sharing are a natural opening.",
+          "confidence": "assessed",
+          "sourceIds": [
+            "s86",
+            "s84"
+          ]
+        },
+        {
+          "text": "Others stood in for him as defence minister in August 2026 (the Interior Minister, per Lusa) and October 2026 (the Prime Minister); confirm he is still in post before any approach.",
+          "confidence": "assessed",
+          "sourceIds": [
+            "s90",
+            "s14"
+          ]
+        }
+      ],
+      "photo": "kdl-tls-klamarfuik"
+    },
+    {
+      "name": "Domingos Raul",
+      "short_name": "Falur Rate Laek",
+      "name_local": "Tenente-General Domingos Raul ('Falur Rate Laek')",
+      "appointment": "Chief of Defence Force (Chefe do Estado-Maior-General das Forças Armadas, CEMGFA), F-FDTL",
+      "role_short": "Chief of Defence Force",
+      "since": "2022-01-28",
+      "born": "1955",
+      "bio": {
+        "text": "Joined Falintil in 1975, was captured in April 1979 and later commanded its Region 3 (1997-99); in November 1999 he was Falintil's liaison officer with INTERFET. In the F-FDTL he commanded the 1st Battalion (2007-08), became Chief of Staff in 2011 and Vice Chief in 2018, and succeeded Lere Anan Timur as Chief of Defence Force, as a lieutenant general, in early 2022. He was still in post in August 2026.",
+        "confidence": "claimed",
+        "sourceIds": [
+          "s11",
+          "s91",
+          "s27",
+          "s92"
+        ]
+      },
+      "career": [
+        {
+          "years": "1975",
+          "role": "Joined Falintil"
+        },
+        {
+          "years": "1997-1999",
+          "role": "Commander, Falintil Region 3"
+        },
+        {
+          "years": "1999",
+          "role": "Falintil liaison officer to INTERFET"
+        },
+        {
+          "years": "2007-2008",
+          "role": "Commander, 1st Battalion, F-FDTL"
+        },
+        {
+          "years": "2010-2011",
+          "role": "Acting Chief of Staff, then Chief of Staff (October 2011)"
+        },
+        {
+          "years": "2018-2022",
+          "role": "Vice Chief of Defence Force (brigadier general from June 2018)"
+        },
+        {
+          "years": "2022-present",
+          "role": "Chief of Defence Force (lieutenant general)"
+        }
+      ],
+      "careerSourceIds": [
+        "s11",
+        "s91"
+      ],
+      "education": [],
+      "positions": [
+        {
+          "text": "Spoke at the opening of CARAT Timor-Leste 2025 with the US Navy (September 2025).",
+          "confidence": "claimed",
+          "sourceIds": [
+            "s93"
+          ]
+        },
+        {
+          "text": "Represented the F-FDTL at the opening of Pacific Partnership 2026 in Dili (12 August 2026).",
+          "confidence": "claimed",
+          "sourceIds": [
+            "s92",
+            "s94"
+          ]
+        },
+        {
+          "text": "Received Portugal's Grand Cross of the Order of Military Merit in February 2026.",
+          "confidence": "claimed",
+          "sourceIds": [
+            "s95",
+            "s96"
+          ]
+        }
+      ],
+      "media": [
+        {
+          "type": "news",
+          "title": "U.S. Navy, Timor-Leste Defense Forces Commence 14th CARAT",
+          "url": "https://www.navy.mil/Press-Office/News-Stories/display-news/Article/4312370/us-navy-timor-leste-defense-forces-commence-14th-carat/",
+          "date": "2025-09-22",
+          "venue": "Dili",
+          "sourceTier": "official",
+          "note": "Quotes him at the opening."
+        },
+        {
+          "type": "doc",
+          "title": "Curriculum vitae: Lt Gen Falur Rate Laek",
+          "url": "https://www.defesa.gov.pt:443/pt/pdefesa/cplp/orgaos/cemgfa/Documents/CV_Falur_Rate_Laek_CEMGFA_Timor-Leste.pdf",
+          "date": null,
+          "venue": "CPLP chiefs of defence",
+          "sourceTier": "official",
+          "note": "Official CV (Portuguese)."
+        },
+        {
+          "type": "news",
+          "title": "Falur Rate Laek awarded Portugal's Grand Cross of the Order of Military Merit",
+          "url": "https://en.tatoli.tl/2026/02/10/falur-rate-laek-awarded-portugals-grand-cross-of-the-order-of-military-merit/15/",
+          "date": "2026-02-10",
+          "venue": "Dili",
+          "sourceTier": "state-media",
+          "note": "State news agency."
+        },
+        {
+          "type": "news",
+          "title": "PR timorense considera forças armadas pilar vital",
+          "url": "https://www.plataformamedia.com/2022/02/02/pr-timorense-considera-forcas-armadas-pilar-vital/",
+          "date": "2022-02-02",
+          "venue": "F-FDTL anniversary, Dili",
+          "sourceTier": "press",
+          "note": "His promotion and the new command (Portuguese)."
+        },
+        {
+          "type": "news",
+          "title": "Novo comando das forças de Defesa timorenses representa 'transição geracional'",
+          "url": "https://www.rtp.pt/noticias/mundo/novo-comando-das-forcas-de-defesa-timorenses-representa-transicao-geracional_n911556",
+          "date": "2022-02",
+          "venue": "Dili",
+          "sourceTier": "press",
+          "note": "The 2022 change of command (Portuguese)."
+        }
+      ],
+      "social": [],
+      "interests": [],
+      "family": null,
+      "hooks": [
+        {
+          "text": "One of the last Falintil veterans at the top; respect for that history, and for the SAF's service alongside the UN in 1999-2003, is the way in.",
+          "confidence": "assessed",
+          "sourceIds": [
+            "s11",
+            "s8"
+          ]
+        },
+        {
+          "text": "Works closely with Portugal and the CPLP, and with the US Navy through CARAT; he is used to multinational engagement.",
+          "confidence": "assessed",
+          "sourceIds": [
+            "s95",
+            "s93"
+          ]
+        }
+      ],
+      "photo": "kdl-tls-falur"
+    },
+    {
+      "name": "Calisto dos Santos",
+      "short_name": "Coliati",
+      "name_local": "Major-General Calisto dos Santos ('Coliati')",
+      "appointment": "Vice Chief of Defence Force (Vice-CEMGFA), F-FDTL",
+      "role_short": "Vice Chief of Defence Force",
+      "since": "2022-02-15",
+      "born": "1959",
+      "bio": {
+        "text": "Born in Liquiçá in 1959, he served as military attaché in Australia (2014-18) and became F-FDTL Chief of Staff in October 2018. The government's move to replace him as Chief of Staff in late 2021 drew public questions from Fundasaun Mahein; in February 2022 he became Vice Chief of Defence Force. He met the US National Guard Bureau chief in April 2025 and joined the defence minister for talks with Indonesia in June 2025.",
+        "confidence": "claimed",
+        "sourceIds": [
+          "s97",
+          "s98",
+          "s99",
+          "s12",
+          "s100"
+        ]
+      },
+      "career": [
+        {
+          "years": "2002",
+          "role": "Head of operations, 1st Battalion (Lospalos)"
+        },
+        {
+          "years": "2014-2018",
+          "role": "Military attaché, Australia"
+        },
+        {
+          "years": "2018-2021",
+          "role": "Chief of Staff, F-FDTL"
+        },
+        {
+          "years": "2022-present",
+          "role": "Vice Chief of Defence Force"
+        }
+      ],
+      "careerSourceIds": [
+        "s97",
+        "s98"
+      ],
+      "education": [],
+      "positions": [
+        {
+          "text": "June 2025: with the defence minister, agreed with Indonesia to expand joint exercises, border security cooperation, training and defence scholarships.",
+          "confidence": "claimed",
+          "sourceIds": [
+            "s89",
+            "s100"
+          ]
+        },
+        {
+          "text": "April 2025: met the US National Guard Bureau chief, who urged a restart of the bilateral defence dialogue with INDOPACOM, paused since 2021.",
+          "confidence": "claimed",
+          "sourceIds": [
+            "s12"
+          ]
+        }
+      ],
+      "media": [
+        {
+          "type": "news",
+          "title": "National Guard Bureau Chief Sees Promising Partnership in Timor-Leste",
+          "url": "https://www.army.mil/article/284433/national_guard_bureau_chief_sees_promising_partnership_in_timor_leste",
+          "date": "2025-04-07",
+          "venue": "Dili and Baucau",
+          "sourceTier": "official",
+          "note": "Names him as vice chief of defence."
+        },
+        {
+          "type": "news",
+          "title": "Timor-Leste and Indonesia hold talks to strengthen ties on defense and security",
+          "url": "https://en.tatoli.tl/2025/06/16/timor-leste-and-indonesia-hold-talks-to-strengthen-ties-on-defense-and-security/09/",
+          "date": "2025-06-16",
+          "venue": "Indonesia",
+          "sourceTier": "state-media",
+          "note": "State news agency."
+        },
+        {
+          "type": "news",
+          "title": "Fundasaun Mahein questions 'dismissal' of F-FDTL's Chief of Staff",
+          "url": "https://www.independente.tl/en/national/fundasaun-mahein-questions-dismissal-of-f-fdtl-s-chief-of-staff",
+          "date": "2021-12",
+          "venue": "Dili",
+          "sourceTier": "press",
+          "note": "On the 2021 attempt to replace him."
+        },
+        {
+          "type": "doc",
+          "title": "Controversy Surrounding the 'Dismissal' of F-FDTL's Chief of Staff",
+          "url": "https://www.fundasaunmahein.org/2021/12/13/controversy-surrounding-the-dismissal-of-f-fdtls-chief-of-staff/",
+          "date": "2021-12-13",
+          "venue": "Fundasaun Mahein",
+          "sourceTier": "think-tank",
+          "note": "Civil society analysis."
+        }
+      ],
+      "social": [],
+      "interests": [],
+      "family": null,
+      "hooks": [
+        {
+          "text": "Four years as attaché in Canberra means he knows how partner militaries work; a good counterpart for staff talks.",
+          "confidence": "assessed",
+          "sourceIds": [
+            "s97"
+          ]
+        }
+      ],
+      "photo": "kdl-tls-coliati"
+    },
+    {
+      "name": "José da Costa Soares",
+      "short_name": "Trix",
+      "name_local": "Brigadeiro-General José da Costa Soares ('Trix')",
+      "appointment": "Chief of Staff (Chefe do Estado-Maior), F-FDTL",
+      "role_short": "Chief of Staff",
+      "since": "2023-10-30",
+      "born": null,
+      "bio": {
+        "text": "Head of the President's military staff from 2012 as a colonel, he commanded the Land Component from 2022 and became F-FDTL Chief of Staff, promoted brigadier general, on 30 October 2023. He led the F-FDTL delegation to bilateral defence talks at INDOPACOM in Honolulu in July 2025 and hosted US Army Pacific's deputy commander in Dili in July 2026.",
+        "confidence": "claimed",
+        "sourceIds": [
+          "s101",
+          "s28",
+          "s13"
+        ]
+      },
+      "career": [
+        {
+          "years": "2012",
+          "role": "Head of the military staff, Office of the President (colonel)"
+        },
+        {
+          "years": "2022-2023",
+          "role": "Commander, Land Component"
+        },
+        {
+          "years": "2023-present",
+          "role": "Chief of Staff, F-FDTL (brigadier general)"
+        }
+      ],
+      "careerSourceIds": [
+        "s101"
+      ],
+      "education": [],
+      "positions": [
+        {
+          "text": "July 2025, Honolulu: led the F-FDTL at bilateral defence discussions with INDOPACOM, focused on joint exercises and training.",
+          "confidence": "claimed",
+          "sourceIds": [
+            "s28",
+            "s102"
+          ]
+        },
+        {
+          "text": "July 2026: met US Army Pacific's Deputy Commanding General for Homeland Affairs in Dili.",
+          "confidence": "claimed",
+          "sourceIds": [
+            "s13",
+            "s103"
+          ]
+        }
+      ],
+      "media": [
+        {
+          "type": "news",
+          "title": "Timor-Leste Defence Force visits USINDOPACOM for bilateral defense discussions",
+          "url": "https://www.pacom.mil/Media/News/News-Articles/Article/4252534/timor-leste-defence-force-visits-usindopacom-for-bilateral-defense-discussions/",
+          "date": "2025-07-25",
+          "venue": "Camp H. M. Smith, Hawaii",
+          "sourceTier": "official",
+          "note": "Names him as head of delegation."
+        },
+        {
+          "type": "news",
+          "title": "Timor-Leste Defence Force visits USINDOPACOM (photo)",
+          "url": "https://www.dvidshub.net/image/9196762/timor-leste-defence-force-visits-usindopacom-bilateral-defense-discussions",
+          "date": "2025-07-22",
+          "venue": "Camp H. M. Smith, Hawaii",
+          "sourceTier": "official",
+          "note": "Photo of the talks."
+        },
+        {
+          "type": "news",
+          "title": "USARPAC deputy commander meets F-FDTL Chief of Staff (photo)",
+          "url": "https://www.pacom.mil/Media/Photos/Image-Gallery/igphoto/2003977812/",
+          "date": "2026-08-07",
+          "venue": "Dili",
+          "sourceTier": "official",
+          "note": "Confirms him as Chief of Staff in July 2026."
+        },
+        {
+          "type": "news",
+          "title": "Strategic engagement in Timor-Leste: USARPAC strengthens regional partnerships",
+          "url": "https://www.pacom.mil/Media/News/News-Articles/Article/4569466/strategic-engagement-in-timor-leste-usarpac-strengthens-regional-partnerships/",
+          "date": "2026-08",
+          "venue": "Dili",
+          "sourceTier": "official",
+          "note": "The July 2026 USARPAC visit."
+        }
+      ],
+      "social": [],
+      "interests": [],
+      "family": null,
+      "hooks": [
+        {
+          "text": "He runs the staff relationship with the US (Honolulu 2025, USARPAC 2026); a proposal for SAF staff talks would land on his desk.",
+          "confidence": "assessed",
+          "sourceIds": [
+            "s28",
+            "s13"
+          ]
+        }
+      ]
+    }
+  ],
+  "outlets": [
+    {
+      "name": "Ministry of Defence (Ministério da Defesa)",
+      "url": "https://www.defesa.gov.tl/news/en/",
+      "kind": "official",
+      "lang": "en/pt/tet",
+      "note": "Ministry news in English and Portuguese: visits, agreements and ceremonies."
+    },
+    {
+      "name": "Government of Timor-Leste",
+      "url": "https://timor-leste.gov.tl/",
+      "kind": "official",
+      "lang": "en/pt/tet",
+      "note": "Council of Ministers communiqués, prime minister's speeches and media statements, often with English PDFs."
+    },
+    {
+      "name": "Jornal da República",
+      "url": "https://www.mj.gov.tl/jornal/",
+      "kind": "official",
+      "lang": "pt",
+      "note": "Official gazette: laws, appointments and promotions of officers."
+    },
+    {
+      "name": "Tatoli (state news agency)",
+      "url": "https://en.tatoli.tl/",
+      "kind": "official",
+      "lang": "en/pt/tet",
+      "note": "State news agency with the most frequent defence coverage; flagged as state media and never used alone."
+    },
+    {
+      "name": "Timor Post",
+      "url": "https://en.timorpost.com/",
+      "kind": "unofficial",
+      "lang": "en/tet",
+      "note": "Daily newspaper; covers ship visits and defence events."
+    },
+    {
+      "name": "Independente",
+      "url": "https://www.independente.tl/en",
+      "kind": "unofficial",
+      "lang": "en/tet",
+      "note": "Independent daily; reports civil society views on the F-FDTL."
+    },
+    {
+      "name": "RTP Notícias (Lusa)",
+      "url": "https://www.rtp.pt/noticias/mundo",
+      "kind": "unofficial",
+      "lang": "pt",
+      "note": "Portuguese broadcaster carrying Lusa's Dili reporting on budgets, the F-FDTL and foreign deployments."
+    },
+    {
+      "name": "Macau Business (Lusa in English)",
+      "url": "https://macaubusiness.com/",
+      "kind": "unofficial",
+      "lang": "en",
+      "note": "Carries Lusa wire stories on Timor-Leste in English."
+    },
+    {
+      "name": "Fundasaun Mahein",
+      "url": "https://www.fundasaunmahein.org/",
+      "kind": "unofficial",
+      "lang": "en/tet",
+      "note": "Security-sector NGO; the main independent commentary on F-FDTL policy and leadership."
+    },
+    {
+      "name": "La'o Hamutuk",
+      "url": "https://www.laohamutuk.org/",
+      "kind": "unofficial",
+      "lang": "en/tet",
+      "note": "NGO that tracks the state budget and the Petroleum Fund; hosts budget documents."
+    },
+    {
+      "name": "Australian Embassy Timor-Leste: defence",
+      "url": "https://timorleste.embassy.gov.au/dili/Defence.html",
+      "kind": "official",
+      "lang": "en",
+      "note": "Australia's Defence Cooperation Program priorities and news (foreign government source)."
+    },
+    {
+      "name": "US Pacific Fleet: Timor-Leste",
+      "url": "https://www.cpf.navy.mil/Newsroom/News/Tag/212176/timor-leste/",
+      "kind": "mil-site",
+      "lang": "en",
+      "note": "US Navy news on CARAT and Pacific Partnership in Timor-Leste."
+    },
+    {
+      "name": "New Zealand Defence Force news",
+      "url": "https://www.nzdf.mil.nz/media-centre/news/",
+      "kind": "mil-site",
+      "lang": "en",
+      "note": "NZDF training teams and exercises with the F-FDTL."
+    },
+    {
+      "name": "Australian Department of Defence news",
+      "url": "https://www.defence.gov.au/news-events/news",
+      "kind": "mil-site",
+      "lang": "en",
+      "note": "Hari'i Hamutuk, patrol boat training and peacekeeping preparation."
+    }
+  ],
+  "scholarship": [
+    {
+      "title": "Timor-Leste: Security Sector Reform (Asia Report No. 143)",
+      "org": "International Crisis Group",
+      "url": "https://www.crisisgroup.org/node/1474",
+      "date": "2008-01-17",
+      "takeaway": "After the 2006 crisis the F-FDTL and police needed clear roles, civilian oversight and a fix for the regional and generational splits that broke the force.",
+      "tier": "think-tank"
+    },
+    {
+      "title": "The Post-Colonial Security Dilemma: Timor-Leste and the International Community",
+      "author": "Rebecca Strating",
+      "url": "https://bookshop.iseas.edu.sg/publication/2351",
+      "date": "2019",
+      "takeaway": "Timor-Leste's security agenda is shaped by sovereignty and survival as a small state between Indonesia and Australia; foreign help is welcomed but also feared as interference.",
+      "tier": "academic"
+    },
+    {
+      "title": "The Origins and Onset of the 2006 Crisis in Timor-Leste",
+      "author": "Ruth Nuttall (PhD thesis, ANU)",
+      "url": "https://openresearch-repository.anu.edu.au/handle/1885/117527",
+      "date": "2017",
+      "takeaway": "Traces the 2006 split in the security forces to political continuities going back to the resistance.",
+      "tier": "academic"
+    },
+    {
+      "title": "Smoke and mirrors: the development of the East Timorese police 1999-2009",
+      "author": "Bu V. E. Wilson (PhD thesis, ANU)",
+      "url": "https://openresearch-repository.anu.edu.au/items/f10f3d51-fa91-420e-af7c-3d64186ce02e",
+      "date": "2010",
+      "takeaway": "Shows how international help built a fragile police force, the F-FDTL's partner and rival in internal security.",
+      "tier": "academic"
+    },
+    {
+      "title": "Singapore's New Ground for Overseas Military Training: The Case for Timor-Leste (CO10022)",
+      "author": "Ong Wei Chong and Loro Horta",
+      "url": "https://rsis.edu.sg/rsis-publication/rsis/1312-singapores-new-ground-for-o/",
+      "date": "2010-02-22",
+      "takeaway": "Argues Timor-Leste's terrain and coast could suit SAF special operations, reconnaissance and naval training, though it lacks infrastructure for large exercises. Never taken up officially.",
+      "tier": "think-tank"
+    },
+    {
+      "title": "Timor-Leste's Agency at the 25th ASEAN-EU Ministerial Meeting and the 48th ASEAN Summit (CO26114)",
+      "author": "Lili Chen",
+      "url": "https://rsis.edu.sg/rsis-publication/rsis/timor-lestes-agency-at-the-25th-asean-eu-ministerial-meeting-and-the-48th-asean-summit/",
+      "date": "2026-05-26",
+      "takeaway": "Timor-Leste is using its first ASEAN meetings to hedge, to lead on norms and to prepare for its 2029 chair.",
+      "tier": "think-tank"
+    },
+    {
+      "title": "Timor-Leste and ASEAN: Rising above a difficult history",
+      "author": "Michael Leach",
+      "url": "https://asialink.unimelb.edu.au/diplomacy/timor-leste-and-asean-rising-above-difficult-history/",
+      "date": "2025-10",
+      "takeaway": "Dili's strategic thinking rests on the security implicit in non-interference with its former occupier; Indonesia championed its ASEAN entry.",
+      "tier": "think-tank"
+    },
+    {
+      "title": "China's navy is making friends in Dili",
+      "author": "Mark Dodd",
+      "url": "https://www.aspistrategist.org.au/chinas-navy-is-making-friends-in-dili/",
+      "date": "2019-10-23",
+      "takeaway": "PLA Navy visits and offers (training, a Hera port upgrade) show China courting the F-FDTL's navy while Australian boats were delayed.",
+      "tier": "think-tank"
+    },
+    {
+      "title": "Timor-Leste and its partners need to step up as Chinese interest in Timorese waters increases",
+      "author": "Christine Cabasset",
+      "url": "https://www.aspistrategist.org.au/timor-leste-and-its-partners-need-to-step-up-as-chinese-interest-in-timorese-waters-increases/",
+      "date": null,
+      "takeaway": "Timorese waters next to Australia's zone could become an alternative sea lane for China if chokepoints closed; partners should help Dili watch them.",
+      "tier": "think-tank"
+    },
+    {
+      "title": "Soundings: A maritime strategy for Timor-Leste",
+      "org": "Sea Power Centre - Australia",
+      "url": "https://seapower.navy.gov.au/sites/default/files/documents/maritime_strategy_for_timor-leste.pdf",
+      "date": null,
+      "takeaway": "An Australian naval view of what maritime capability a small state like Timor-Leste can realistically build and sustain.",
+      "tier": "official"
+    },
+    {
+      "title": "Time for a New Defense Policy in Timor-Leste",
+      "org": "Fundasaun Mahein",
+      "url": "https://www.fundasaunmahein.org/?p=8695",
+      "date": null,
+      "takeaway": "A Timorese civil society case that the defence policy base is outdated and needs a public rewrite.",
+      "tier": "think-tank"
+    },
+    {
+      "title": "Timor-Leste's first year in ASEAN and the road ahead",
+      "org": "Lowy Institute, The Interpreter",
+      "url": "https://www.lowyinstitute.org/the-interpreter/timor-leste-s-first-year-in-asean-and-the-road-ahead",
+      "date": "2026",
+      "takeaway": "Dili joined ASEAN bodies quickly but its first year also showed friction, notably with Myanmar, ahead of its 2029 chair.",
+      "tier": "think-tank"
+    },
+    {
+      "title": "Is ASEAN ready for Timor-Leste? (Counterpoint Southeast Asia #17)",
+      "org": "Centre on Asia and Globalisation, NUS",
+      "url": "https://lkyspp.nus.edu.sg/cag/publications/center-publications/publication-article/detail/is-asean-ready-for-timor-leste",
+      "date": null,
+      "takeaway": "Weighs Timor-Leste's capacity gaps against ASEAN's ability to absorb a new member.",
+      "tier": "academic"
+    },
+    {
+      "title": "Timor-Leste's financial cliff draws closer in 2025",
+      "org": "East Asia Forum",
+      "url": "https://eastasiaforum.org/2025/01/27/timor-lestes-financial-cliff-draws-closer-in-2025/",
+      "date": "2025-01-27",
+      "takeaway": "Oil revenue is ending and the Petroleum Fund is being drawn down fast, which caps what any ministry, defence included, can plan.",
+      "tier": "think-tank"
+    }
+  ],
+  "learn_from": [
+    {
+      "domain": "Turning a guerrilla army into a regular force",
+      "why": {
+        "text": "The F-FDTL was built in 2001 from the Falintil resistance. It split in 2006, when almost 600 petitioners were dismissed, and handed command to a new generation only in 2022. Few militaries have had to rebuild cohesion and civilian control so recently and so publicly.",
+        "confidence": "assessed",
+        "sourceIds": [
+          "s3",
+          "s40",
+          "s41",
+          "s85"
+        ]
+      },
+      "what": "How the F-FDTL rebuilt unity after 2006: recruitment across regions, treatment of veterans, discipline and the generational handover, as a case study in cohesion for SAF leadership courses.",
+      "confidence": "assessed"
+    },
+    {
+      "domain": "Running many partners with a small staff",
+      "why": {
+        "text": "A ministry and force of a few thousand people manage defence programmes with Australia, the US, Portugal, New Zealand, Japan, Indonesia, Malaysia and China at the same time, each with its own agreement and training teams.",
+        "confidence": "assessed",
+        "sourceIds": [
+          "s104",
+          "s12",
+          "s96",
+          "s88",
+          "s59",
+          "s29"
+        ]
+      },
+      "what": "How Dili sets priorities between partners, avoids duplication and keeps non-alignment; and what the partners themselves find works. Useful for SAF planners designing capacity-building for small partners.",
+      "confidence": "assessed"
+    },
+    {
+      "domain": "Peacekeeping as a small-state contribution",
+      "why": {
+        "text": "With very few troops, the F-FDTL has served with UN forces in Lebanon and Kosovo and has kept military observers in South Sudan since 2011, and is preparing for UN accreditation with Australian help.",
+        "confidence": "claimed",
+        "sourceIds": [
+          "s52"
+        ]
+      },
+      "what": "How a very small force picks niche UN roles, prepares individuals for them and uses them to build standing, which bears on how the SAF frames its own modest contributions.",
+      "confidence": "assessed"
+    },
+    {
+      "domain": "Disaster response with few assets",
+      "why": {
+        "text": "The F-FDTL relies on engineers, partner-built facilities (the Baucau relief warehouse and hangar, 2025) and annual Hari'i Hamutuk construction work. In November 2025 it offered about 120 engineers and firefighters to the Philippines, but the deployment was held back over transport and approvals.",
+        "confidence": "claimed",
+        "sourceIds": [
+          "s12",
+          "s54",
+          "s105",
+          "s106"
+        ]
+      },
+      "what": "What stopped the Philippines deployment (airspace clearance, airlift, host approval) and how Timor-Leste prepares for disasters at home, as lessons for Changi RHCC on helping small contributors deploy.",
+      "confidence": "assessed"
+    }
+  ],
+  "engagement": {
+    "relationship": {
+      "text": "Warm but thin. The SAF served in Timor-Leste with the international force and UN missions in 1999-2003 and 2008-2012, and an SAF general commanded the UN force in 2002-03. Since then ties have been mainly civilian: training for ASEAN membership (STARS from 2022, enhanced in 2025 and 2026), an embassy in Dili and calls by Singapore's defence ministers on President Ramos-Horta at the Shangri-La Dialogue. No defence agreement, bilateral exercise, staff talks or course exchange was found.",
+      "confidence": "assessed",
+      "sourceIds": [
+        "s8",
+        "s107",
+        "s108",
+        "s80",
+        "s109",
+        "s72",
+        "s73"
+      ]
+    },
+    "angle": "Start where Timor-Leste needs help and Singapore is credible: becoming an effective ADMM member before it chairs ASEAN in 2029. Lead with policy contact and PME places, then HADR coordination through Changi RHCC and maritime awareness through the IFC. Keep the offer modest, coordinate with Australia and Portugal rather than compete, avoid any great-power framing, and use the Shangri-La Dialogue and the ADMM for senior contact.",
+    "we_want": [
+      "A regular defence policy channel with the Ministry of Defence before Singapore hosts the ADMM in 2027 and Timor-Leste chairs ASEAN in 2029.",
+      "Links with the F-FDTL's next generation of officers as the Falintil generation retires.",
+      "F-FDTL participation in ADMM-Plus working groups, Changi RHCC and IFC networks, so it can add to regional HADR and maritime awareness.",
+      "Dili's own view of what Australia, the US, Portugal, China and others are doing in Timor-Leste."
+    ],
+    "we_offer": [
+      "Places at the Goh Keng Swee Command and Staff College and short SAFTI MI courses.",
+      "ADMM know-how from the Defence Policy Office, alongside the civilian eSTARS programme.",
+      "Changi RHCC familiarisation and observer places at Exercise COORES.",
+      "IFC visits and training on maritime information-sharing, aimed at illegal fishing.",
+      "Small exchanges on training management and logistics for a light force."
+    ],
+    "sg_ties": [
+      {
+        "text": "Singapore announced it would send about 250 SAF personnel, including a medical detachment, military observers, logistics staff and two landing ships, to support the international effort in East Timor.",
+        "confidence": "claimed",
+        "sourceIds": [
+          "s110"
+        ],
+        "date": "1999-09-17",
+        "headline": "SAF joins the East Timor effort"
+      },
+      {
+        "text": "Singapore and Timor-Leste established diplomatic relations on Timor-Leste's independence day.",
+        "confidence": "claimed",
+        "sourceIds": [
+          "s111"
+        ],
+        "date": "2002-05-20",
+        "headline": "Diplomatic relations"
+      },
+      {
+        "text": "Maj Gen Tan Huck Gim of the SAF became Force Commander of the UN Mission of Support in East Timor (UNMISET), serving until August 2003.",
+        "confidence": "claimed",
+        "sourceIds": [
+          "s107",
+          "s112"
+        ],
+        "date": "2002-08-31",
+        "headline": "Singaporean commands the UN force"
+      },
+      {
+        "text": "238 SAF personnel left for the UN mission, with four RSAF UH-1H helicopters deployed for up to a year from October 2002.",
+        "confidence": "claimed",
+        "sourceIds": [
+          "s113"
+        ],
+        "date": "2002-09",
+        "headline": "238 SAF personnel deploy"
+      },
+      {
+        "text": "Foreign Minister George Yeo made an official visit to Timor-Leste (17-19 August 2010); Timor-Leste thanked Singapore for 21 police officers and two military liaison officers serving with the UN mission (UNMIT).",
+        "confidence": "claimed",
+        "sourceIds": [
+          "s114"
+        ],
+        "date": "2010-08-18",
+        "headline": "Foreign minister visits Dili"
+      },
+      {
+        "text": "Over 1999-2003 and 2008-2012 the SAF sent more than 1,000 personnel, landing ships and UH-1H helicopters to UN peacekeeping operations in Timor-Leste.",
+        "confidence": "claimed",
+        "sourceIds": [
+          "s8",
+          "s115"
+        ],
+        "date": "2012",
+        "headline": "SAF peacekeeping ends"
+      },
+      {
+        "text": "Singapore's Minister Maliki Osman attended President Ramos-Horta's inauguration in Dili.",
+        "confidence": "claimed",
+        "sourceIds": [
+          "s63"
+        ],
+        "date": "2022-05-20",
+        "headline": "Minister at the presidential inauguration"
+      },
+      {
+        "text": "On Ramos-Horta's state visit Singapore offered a training package (STARS) to prepare Timorese officials for ASEAN membership.",
+        "confidence": "claimed",
+        "sourceIds": [
+          "s108",
+          "s116"
+        ],
+        "date": "2022-12",
+        "headline": "State visit and training package"
+      },
+      {
+        "text": "Singapore announced it would open an embassy in Dili.",
+        "confidence": "claimed",
+        "sourceIds": [
+          "s109",
+          "s117"
+        ],
+        "date": "2023-07-24",
+        "headline": "Embassy announced"
+      },
+      {
+        "text": "At the 21st Shangri-La Dialogue Dr Ng Eng Hen called on President Ramos-Horta; both reaffirmed friendly bilateral defence relations.",
+        "confidence": "claimed",
+        "sourceIds": [
+          "s72"
+        ],
+        "date": "2024-05-31",
+        "headline": "Defence minister calls on the President"
+      },
+      {
+        "text": "At the 22nd Shangri-La Dialogue Minister Chan Chun Sing called on President Ramos-Horta and noted the warm and friendly defence relationship.",
+        "confidence": "claimed",
+        "sourceIds": [
+          "s73"
+        ],
+        "date": "2025-05-30",
+        "headline": "Chan Chun Sing calls on the President"
+      },
+      {
+        "text": "Prime Minister Xanana Gusmão made an official visit (13-16 July 2025) and lectured at RSIS; Singapore enhanced its training package (eSTARS) to run to 2028.",
+        "confidence": "claimed",
+        "sourceIds": [
+          "s78",
+          "s80",
+          "s79"
+        ],
+        "date": "2025-07-14",
+        "headline": "Xanana's official visit"
+      },
+      {
+        "text": "The 19th ADMM in Kuala Lumpur welcomed Timor-Leste as ASEAN's 11th member and a full participant in the ADMM and ADMM-Plus.",
+        "confidence": "claimed",
+        "sourceIds": [
+          "s5"
+        ],
+        "date": "2025-10-31",
+        "headline": "Full member of the ADMM"
+      },
+      {
+        "text": "President Ramos-Horta gave a special address at the 23rd Shangri-La Dialogue in Singapore.",
+        "confidence": "claimed",
+        "sourceIds": [
+          "s64"
+        ],
+        "date": "2026-05-30",
+        "headline": "Special address at the Shangri-La Dialogue"
+      },
+      {
+        "text": "PM Lawrence Wong made the first official visit by a Singapore prime minister (2-3 July 2026); eSTARS was expanded with ASEAN programmes and chairmanship workshops in Dili.",
+        "confidence": "claimed",
+        "sourceIds": [
+          "s75",
+          "s118",
+          "s83"
+        ],
+        "date": "2026-07-02",
+        "headline": "First visit by a Singapore PM"
+      },
+      {
+        "text": "Minister Chan Chun Sing met representatives of Timor-Leste at the 20th ADMM in Cebu, where ministers backed Timor-Leste's integration into the ADMM process.",
+        "confidence": "claimed",
+        "sourceIds": [
+          "s119",
+          "s120"
+        ],
+        "date": "2026-10-28",
+        "headline": "Bilateral meeting at the 20th ADMM"
+      }
+    ],
+    "venues": [
+      {
+        "name": "IISS Shangri-La Dialogue",
+        "kind": "conference",
+        "url": "https://www.mindef.gov.sg/news-and-events/latest-releases/28may26-nr/",
+        "note": "President Ramos-Horta attends every year (special address in 2026) and Singapore's defence minister calls on him there.",
+        "partner_access": "stated",
+        "sourceIds": [
+          "s64",
+          "s72",
+          "s73"
+        ]
+      },
+      {
+        "name": "ADMM and ADMM-Plus",
+        "kind": "conference",
+        "url": "https://www.mindef.gov.sg/news-and-events/latest-releases/31oct25-fs/",
+        "note": "Full member since October 2025; Singapore hosts the 21st ADMM and 14th ADMM-Plus in 2027.",
+        "partner_access": "stated",
+        "sourceIds": [
+          "s5",
+          "s120"
+        ]
+      },
+      {
+        "name": "ADMM-Plus Experts' Working Groups and exercises",
+        "kind": "exercise",
+        "url": "https://www.thestar.com.my/news/nation/2025/10/31/asean-will-facilitate-timor-leste039s-military-in-regional-joint-exercises-says-khaled",
+        "note": "Malaysia said ASEAN will help the F-FDTL take part in regional joint exercises; the EWGs (HADR, maritime security, peacekeeping) are the natural entry points.",
+        "partner_access": "stated",
+        "sourceIds": [
+          "s121"
+        ]
+      },
+      {
+        "name": "Goh Keng Swee Command and Staff College",
+        "kind": "pme",
+        "url": "https://www.mindef.gov.sg/news-and-events/latest-releases/23oct25-nr/",
+        "note": "Singapore's senior staff course takes international officers every year; no F-FDTL graduate was found.",
+        "partner_access": "stated",
+        "sourceIds": [
+          "s122"
+        ]
+      },
+      {
+        "name": "Exercise COORES (Changi RHCC)",
+        "kind": "exercise",
+        "url": "https://www.mindef.gov.sg/news-and-events/latest-releases/30oct25-nr/",
+        "note": "Changi RHCC's multinational HADR coordination exercise with civil-military discussions; a first step for F-FDTL HADR planners.",
+        "partner_access": "stated",
+        "sourceIds": [
+          "s123",
+          "s124"
+        ]
+      },
+      {
+        "name": "CARAT Timor-Leste",
+        "kind": "exercise",
+        "url": "https://www.navy.mil/Press-Office/News-Stories/display-news/Article/4312370/us-navy-timor-leste-defense-forces-commence-14th-carat/",
+        "note": "US Navy-F-FDTL exercise; the 14th edition ran in Dili on 22-26 September 2025. Bilateral, so third-country access is unclear.",
+        "partner_access": "unclear",
+        "sourceIds": [
+          "s93",
+          "s125"
+        ]
+      },
+      {
+        "name": "Exercise Hari'i Hamutuk",
+        "kind": "exercise",
+        "url": "https://www.defence.gov.au/news-events/news/2025-10-07/building-bonds-timor-leste",
+        "note": "Annual engineering and HADR exercise with Australia, New Zealand, Japan and the US; the 14th ran for six weeks in 2025.",
+        "partner_access": "unclear",
+        "sourceIds": [
+          "s54",
+          "s32"
+        ]
+      },
+      {
+        "name": "Pacific Partnership",
+        "kind": "exercise",
+        "url": "https://www.cpf.navy.mil/Newsroom/News/Article/4585884/pacific-partnership-2026-concludes-third-mission-stop-in-dili-timor-leste/",
+        "note": "US Navy-led humanitarian mission; Dili was a mission stop from 13 to 26 August 2026.",
+        "partner_access": "unclear",
+        "sourceIds": [
+          "s94",
+          "s126"
+        ]
+      },
+      {
+        "name": "Exercise Dalan ba Dame",
+        "kind": "exercise",
+        "url": "https://www.army.mil/article/278000/exercise_dalan_ba_dame_24_comes_to_end",
+        "note": "US Army Pacific-F-FDTL army exercise since 2021, with the Rhode Island National Guard.",
+        "partner_access": "unclear",
+        "sourceIds": [
+          "s31",
+          "s127",
+          "s103"
+        ]
+      }
+    ],
+    "saf_units": [
+      {
+        "id": "defence-policy-group-dpg",
+        "name": "Defence Policy Group (DPG)",
+        "short": "DPG",
+        "service": "MINDEF",
+        "role": "Handles MINDEF's relations with its foreign counterparts, strategic communications, National Education, Total Defence, strategic planning and futures analysis, and inter-ministry coordination on emerging security threats.",
+        "url": "https://mindef.gov.sg/about-us/organisation/defence-policy-group",
+        "sourceIds": [
+          "s128",
+          "s129"
+        ]
+      },
+      {
+        "id": "defence-policy-office-dpo",
+        "name": "Defence Policy Office (DPO)",
+        "short": "DPO",
+        "service": "MINDEF",
+        "role": "Develops strategy and directs efforts to strengthen bilateral defence relations with partner countries, build an open and inclusive regional security architecture, and contribute to international security.",
+        "url": "https://www.sgdi.gov.sg/ministries/mindef/departments/dpg/departments/dpo",
+        "sourceIds": [
+          "s130",
+          "s128"
+        ]
+      },
+      {
+        "id": "safti-military-institute-safti-mi",
+        "name": "SAFTI Military Institute (SAFTI MI)",
+        "short": "SAFTI MI",
+        "service": "SAF",
+        "role": "Tri-service, tri-level institute of the SAF and home of the SAF Officer Corps. It includes the Goh Keng Swee Command and Staff College, SAF Advanced Schools, Officer Cadet School and Specialist and Warrant Officer Institute.",
+        "url": "https://mindef.gov.sg/safti/about-us",
+        "sourceIds": [
+          "s131"
+        ]
+      },
+      {
+        "id": "goh-keng-swee-command-and-staff-college-",
+        "name": "Goh Keng Swee Command and Staff College (GKS CSC)",
+        "short": "GKS CSC",
+        "service": "SAF",
+        "role": "Prepares officers for senior command and staff appointments. It is the highest level of formal military education in Singapore for Regular, NS and International Officers, and graduated 23 international officers from 12 countries in 2025. It hosts a Distinguished Leaders Dialogue, which Lithuania's CHOD addressed in 2026.",
+        "url": "https://www.mindef.gov.sg/news-and-events/latest-releases/23oct25-nr/",
+        "sourceIds": [
+          "s122",
+          "s132"
+        ]
+      },
+      {
+        "id": "saf-joint-staff",
+        "name": "SAF Joint Staff",
+        "short": "Joint Staff",
+        "service": "SAF",
+        "role": "The SAF's joint staff, led by the Chief of Staff–Joint Staff, who joined the civil-military coordination discussions at Exercise COORES 2025. The sources found here do not describe its functions in detail.",
+        "url": "https://www.mindef.gov.sg/news-and-events/latest-releases/30oct25-nr/",
+        "sourceIds": [
+          "s123"
+        ]
+      },
+      {
+        "id": "changi-regional-hadr-coordination-centre",
+        "name": "Changi Regional HADR Coordination Centre (Changi RHCC)",
+        "short": "Changi RHCC",
+        "service": "SAF",
+        "role": "SAF centre that helps militaries coordinate multinational disaster response. It runs OPERA CIS 2.0, a web platform for military-military and civil-military coordination through Multinational Coordination Centre processes, and co-organises Exercise COORES.",
+        "url": "https://www.mindef.gov.sg/news-and-events/latest-releases/30jul26-nr2/",
+        "sourceIds": [
+          "s124",
+          "s123"
+        ]
+      },
+      {
+        "id": "information-fusion-centre-ifc",
+        "name": "Information Fusion Centre (IFC)",
+        "short": "IFC",
+        "service": "RSN",
+        "role": "Maritime information-sharing centre with International Liaison Officers attached. Its IRIS 2.0 web system was used at sea for the first time at the 2nd ASEAN–India Maritime Exercise (2026).",
+        "url": "https://www.mindef.gov.sg/news-and-events/latest-releases/2oct26-nr3/",
+        "sourceIds": [
+          "s133"
+        ]
+      },
+      {
+        "id": "combat-service-support-command-csscom-si",
+        "name": "Combat Service Support Command (CSSCOM), Singapore Army",
+        "short": "CSSCOM",
+        "service": "Army",
+        "role": "Formed in 2006 to bring together all functional combat service support expertise to support Army units across the full range of operations.",
+        "url": "https://www.defencepioneer.sg/pioneer-articles/CSSCOM-BREAKING-NEW-GROUND-WITH-INTEGRATED-HQ",
+        "sourceIds": [
+          "s134",
+          "s135"
+        ]
+      },
+      {
+        "id": "hq-training-and-doctrine-command-tradoc-",
+        "name": "HQ Training and Doctrine Command (TRADOC), Singapore Army",
+        "short": "TRADOC",
+        "service": "Army",
+        "role": "Army formation overseeing training integrity and Army-wide standardisation of tactics, techniques and procedures. It has signed a training and doctrine MoA with the US Army Combined Arms Center.",
+        "url": "https://www.army.gov.sg/army-news-and-resources/army-news/anything-but-regular--sergeant-major-of-tradoc---cwo-maheswaran-franklin-miranda/",
+        "sourceIds": [
+          "s136",
+          "s135",
+          "s137"
+        ]
+      }
+    ],
+    "ladder": [
+      {
+        "level": 0,
+        "label": "No contact",
+        "short": "None"
+      },
+      {
+        "level": 1,
+        "label": "Knowledge exchange",
+        "short": "Info"
+      },
+      {
+        "level": 2,
+        "label": "Seminars and SME exchange",
+        "short": "SME"
+      },
+      {
+        "level": 3,
+        "label": "Staff talks",
+        "short": "Talks"
+      },
+      {
+        "level": 4,
+        "label": "Course exchange",
+        "short": "Courses"
+      },
+      {
+        "level": 5,
+        "label": "Exercise observer",
+        "short": "Observe"
+      },
+      {
+        "level": 6,
+        "label": "Exercise participant",
+        "short": "Take part"
+      }
+    ],
+    "lines": [
+      {
+        "name": "Defence policy and ASEAN integration",
+        "objective": "Help the Ministry of Defence work the ADMM and ADMM-Plus system and prepare for its 2029 ASEAN chair, and set up a regular policy contact.",
+        "basis": {
+          "text": "Singapore hosts the 21st ADMM in 2027 and Timor-Leste chairs ASEAN in 2029; ministers already meet at the Shangri-La Dialogue and the ADMM, and Singapore's civilian eSTARS package now includes ASEAN chairmanship workshops in Dili.",
+          "confidence": "assessed",
+          "sourceIds": [
+            "s120",
+            "s6",
+            "s119",
+            "s138"
+          ]
+        },
+        "activities": [
+          {
+            "kind": "dialogue",
+            "text": "Hold a ministerial or Permanent Secretary call on the Minister of Defence at the 2027 Shangri-La Dialogue or ADMM."
+          },
+          {
+            "kind": "staff-talks",
+            "text": "Propose first policy-level staff talks between DPO and the Ministry of Defence's policy staff."
+          },
+          {
+            "kind": "exchange",
+            "text": "Add an ADMM module (concept papers, EWG chairing) to the eSTARS chairmanship workshops, run by DPO."
+          },
+          {
+            "kind": "visit",
+            "text": "Send a DPO team to Dili to map what the ministry needs before 2029."
+          }
+        ],
+        "level_now": 1,
+        "level_target": 3,
+        "saf_units": [
+          "defence-policy-group-dpg",
+          "defence-policy-office-dpo"
+        ],
+        "counterparts": [
+          "Minister of Defence Rear Adm Donaciano Gomes",
+          "Ministry of Defence policy staff",
+          "National Defence Institute"
+        ],
+        "we_offer": [
+          "ADMM know-how before Singapore's 2027 chair",
+          "Attachments to the ADMM 2027 secretariat"
+        ],
+        "horizon": "2027-2029"
+      },
+      {
+        "name": "Professional military education",
+        "objective": "Build ties with the next generation of F-FDTL officers through SAF course places.",
+        "basis": {
+          "text": "The F-FDTL is renewing its leadership as the Falintil generation retires, and partners such as Indonesia already offer defence scholarships; the GKS Command and Staff College trains international officers every year. No F-FDTL attendance at SAF courses was found.",
+          "confidence": "assessed",
+          "sourceIds": [
+            "s47",
+            "s89",
+            "s122"
+          ]
+        },
+        "activities": [
+          {
+            "kind": "training",
+            "text": "Offer one place a year on the Goh Keng Swee Command and Staff College from 2028."
+          },
+          {
+            "kind": "training",
+            "text": "Offer short SAFTI MI courses for junior officers in English."
+          },
+          {
+            "kind": "research",
+            "text": "Link the National Defence Institute with RSIS on ASEAN security studies."
+          }
+        ],
+        "level_now": 0,
+        "level_target": 4,
+        "saf_units": [
+          "safti-military-institute-safti-mi",
+          "goh-keng-swee-command-and-staff-college-"
+        ],
+        "counterparts": [
+          "F-FDTL Headquarters personnel staff",
+          "Nicolau Lobato Training Centre",
+          "National Defence Institute"
+        ],
+        "we_offer": [
+          "GKS CSC places",
+          "Short SAFTI MI courses"
+        ],
+        "horizon": "2027-2030"
+      },
+      {
+        "name": "HADR coordination",
+        "objective": "Help the F-FDTL plug into regional disaster response through Changi RHCC and ADMM-Plus HADR work.",
+        "basis": {
+          "text": "Timor-Leste wants to contribute to regional relief (its Philippines pledge in November 2025) but the deployment stalled; its forces practise HADR every year in Hari'i Hamutuk and gained a relief warehouse and hangar at Baucau in 2025.",
+          "confidence": "assessed",
+          "sourceIds": [
+            "s105",
+            "s106",
+            "s54",
+            "s12"
+          ]
+        },
+        "activities": [
+          {
+            "kind": "training",
+            "text": "Run an OPERA CIS and Multinational Coordination Centre familiarisation for F-FDTL operations staff."
+          },
+          {
+            "kind": "exercise",
+            "text": "Invite F-FDTL observers to Exercise COORES."
+          },
+          {
+            "kind": "exchange",
+            "text": "Share lessons on deploying small HADR contingents (airlift, clearances) drawn from the 2025 Philippines case."
+          }
+        ],
+        "level_now": 0,
+        "level_target": 5,
+        "saf_units": [
+          "changi-regional-hadr-coordination-centre",
+          "saf-joint-staff"
+        ],
+        "counterparts": [
+          "F-FDTL Headquarters operations staff",
+          "Air Component (Baucau)",
+          "Land Component engineers"
+        ],
+        "we_offer": [
+          "Changi RHCC familiarisation",
+          "COORES observer places"
+        ],
+        "horizon": "2027-2028"
+      },
+      {
+        "name": "Maritime awareness",
+        "objective": "Give Timor-Leste better information on what moves in its waters, starting with illegal fishing.",
+        "basis": {
+          "text": "The navy has a handful of old patrol boats and illegal fishing is a public issue; the defence minister calls maritime security a central priority in ASEAN.",
+          "confidence": "assessed",
+          "sourceIds": [
+            "s18",
+            "s21",
+            "s56",
+            "s86"
+          ]
+        },
+        "activities": [
+          {
+            "kind": "visit",
+            "text": "Host Naval Component and National Maritime Authority staff at the Information Fusion Centre."
+          },
+          {
+            "kind": "training",
+            "text": "Offer training on IFC information-sharing tools."
+          },
+          {
+            "kind": "dialogue",
+            "text": "Work together in the ADMM-Plus Experts' Working Group on Maritime Security."
+          }
+        ],
+        "level_now": 0,
+        "level_target": 3,
+        "saf_units": [
+          "information-fusion-centre-ifc"
+        ],
+        "counterparts": [
+          "Naval Component (Hera)",
+          "National Maritime Authority",
+          "Ministry of Defence"
+        ],
+        "we_offer": [
+          "IFC visits and training",
+          "Maritime information-sharing"
+        ],
+        "horizon": "2027-2028"
+      },
+      {
+        "name": "Army training and logistics",
+        "objective": "Share know-how on training management and logistics for a small light infantry force, without duplicating Australia, Japan or the US.",
+        "basis": {
+          "text": "The F-FDTL is two light battalions with a training centre at Metinaro; Japan already teaches it logistics and the US Army runs Dalan ba Dame, so a Singapore role would be small and specialised.",
+          "confidence": "assessed",
+          "sourceIds": [
+            "s3",
+            "s32",
+            "s127",
+            "s135"
+          ]
+        },
+        "activities": [
+          {
+            "kind": "exchange",
+            "text": "Hold a subject-matter exchange on training standards and course design with TRADOC."
+          },
+          {
+            "kind": "exchange",
+            "text": "Share CSSCOM practice on maintenance and supply for a small fleet."
+          }
+        ],
+        "level_now": 0,
+        "level_target": 2,
+        "saf_units": [
+          "hq-training-and-doctrine-command-tradoc-",
+          "combat-service-support-command-csscom-si"
+        ],
+        "counterparts": [
+          "Land Component",
+          "Nicolau Lobato Training Centre"
+        ],
+        "we_offer": [
+          "Training-management exchange",
+          "Logistics exchange"
+        ],
+        "horizon": "2028-2030"
+      }
+    ],
+    "precedents": [
+      {
+        "text": "Australia has run a Defence Cooperation Program with the F-FDTL and Ministry of Defence since 2002, covering infrastructure, logistics, communications, maritime security and peace operations: steady, small-scale help over many years.",
+        "confidence": "claimed",
+        "sourceIds": [
+          "s104"
+        ],
+        "date": "2002",
+        "headline": "Australia's Defence Cooperation Program",
+        "partner": "Australia"
+      },
+      {
+        "text": "The Rhode Island National Guard partnership, set up in 2020, ran 32 events in two years with the F-FDTL.",
+        "confidence": "claimed",
+        "sourceIds": [
+          "s12"
+        ],
+        "date": "2020",
+        "headline": "US State Partnership Program",
+        "partner": "United States"
+      },
+      {
+        "text": "Indonesia and Timor-Leste's defence ministers agreed to expand joint exercises, border security cooperation, training and Indonesian defence scholarships.",
+        "confidence": "claimed",
+        "sourceIds": [
+          "s89",
+          "s100"
+        ],
+        "date": "2025-06",
+        "headline": "Indonesian scholarships and exercises",
+        "partner": "Indonesia"
+      },
+      {
+        "text": "Ground Self-Defense Force instructors trained ten F-FDTL logistics personnel at Metinaro (25 August-24 September 2025), a narrow, skill-based model.",
+        "confidence": "claimed",
+        "sourceIds": [
+          "s32"
+        ],
+        "date": "2025-08-25",
+        "headline": "Japanese logistics instructors at Metinaro",
+        "partner": "Japan"
+      },
+      {
+        "text": "Malaysia signed a defence cooperation MoU as Timor-Leste joined ASEAN, and Timor-Leste ratified it within days.",
+        "confidence": "claimed",
+        "sourceIds": [
+          "s87",
+          "s139"
+        ],
+        "date": "2025-10-31",
+        "headline": "Malaysia's defence MoU",
+        "partner": "Malaysia"
+      },
+      {
+        "text": "New Zealand signed a defence cooperation arrangement; its Army instructors already train F-FDTL personnel in Timor-Leste.",
+        "confidence": "claimed",
+        "sourceIds": [
+          "s88",
+          "s140"
+        ],
+        "date": "2026-06-11",
+        "headline": "New Zealand arrangement and instructors",
+        "partner": "New Zealand"
+      },
+      {
+        "text": "Portugal launched a new four-year defence cooperation programme, continuing its training of F-FDTL officers.",
+        "confidence": "claimed",
+        "sourceIds": [
+          "s96",
+          "s141"
+        ],
+        "date": "2026-07-27",
+        "headline": "Portugal's four-year programme",
+        "partner": "Portugal"
+      }
+    ]
+  },
+  "signals": [
+    {
+      "date": "2026-11",
+      "headline": "ASEAN kept its alphabetical rotation, so Timor-Leste will chair the bloc in 2029, four years after joining.",
+      "short": "Timor-Leste to chair ASEAN in 2029",
+      "event_date": "2026-11-14",
+      "sowhat": "Dili will need help to run ASEAN and ADMM meetings; Singapore hosts the ADMM in 2027 and can share what it learns.",
+      "url": "https://www.malaymail.com/news/world/2026/11/14/timor-leste-gets-2029-asean-chair-as-bloc-sticks-to-alphabetical-rotation/243289",
+      "publisher": "Malay Mail",
+      "tier": "press",
+      "auto": false
+    },
+    {
+      "date": "2026-10",
+      "headline": "Minister Chan Chun Sing met representatives of Timor-Leste at the 20th ADMM in Cebu, where ministers backed its integration into the ADMM process.",
+      "short": "Chan meets Timor-Leste at 20th ADMM",
+      "event_date": "2026-10-28",
+      "sowhat": "The first recorded bilateral defence meeting since Timor-Leste joined; a base for policy talks.",
+      "url": "https://www.mindef.gov.sg/news-and-events/latest-releases/28oct26-nr/",
+      "publisher": "MINDEF Singapore",
+      "tier": "official",
+      "auto": false
+    },
+    {
+      "date": "2026-10",
+      "headline": "Australia and Timor-Leste signed a five-year Defence Cooperation Framework in Dili worth about A$62 million, covering cyber, maritime security, infrastructure, HADR and training.",
+      "short": "Australia signs defence framework",
+      "event_date": "2026-10-22",
+      "sowhat": "Australia remains the lead partner; a Singapore offer should fit around this framework.",
+      "url": "https://www.minister.defence.gov.au/media-releases/2026-10-22/australia-timor-leste-strengthen-defence-partnerships-new-defence-cooperation-framework",
+      "publisher": "Australian Minister for Defence",
+      "tier": "official",
+      "auto": false
+    },
+    {
+      "date": "2026-08",
+      "headline": "China's defence minister Dong Jun visited Dili, praised Timor-Leste's 'strategic autonomy' and offered closer military ties; no new agreement was published.",
+      "short": "China's defence minister visits Dili",
+      "sowhat": "Dili is courted from all sides; engagement framed as countering China would be unwelcome.",
+      "url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/08/20/chinese-defence-minister-commends-timor-leste-for-upholding-strategic-autonomy",
+      "publisher": "The Star (Malaysia)",
+      "tier": "press",
+      "auto": false
+    },
+    {
+      "date": "2026-08",
+      "headline": "The US Navy-led Pacific Partnership 2026 worked in Dili for two weeks, with medical, engineering and disaster-preparedness projects.",
+      "short": "Pacific Partnership returns to Dili",
+      "event_date": "2026-08-13",
+      "event_end": "2026-08-26",
+      "sowhat": "The US keeps a steady HADR presence; another reason to focus Singapore's offer on coordination.",
+      "url": "https://www.cpf.navy.mil/Newsroom/News/Article/4575387/pacific-partnership-2026-arrives-in-dili-timor-leste/",
+      "publisher": "US Pacific Fleet",
+      "tier": "official",
+      "auto": false
+    },
+    {
+      "date": "2026-07",
+      "headline": "US Army Pacific's deputy commanding general visited Dili to align future activities such as Exercise Dalan ba Dame with Timor-Leste's priorities.",
+      "short": "US Army Pacific deputy visits Dili",
+      "event_date": "2026-07-28",
+      "event_end": "2026-07-30",
+      "sowhat": "US army-to-army work continues; avoid duplicating it in any SAF army line.",
+      "url": "https://www.pacom.mil/Media/News/News-Articles/Article/4569466/strategic-engagement-in-timor-leste-usarpac-strengthens-regional-partnerships/",
+      "publisher": "US Indo-Pacific Command",
+      "tier": "official",
+      "auto": false
+    },
+    {
+      "date": "2026-07",
+      "headline": "Portugal's defence minister marked a new four-year defence cooperation programme with Timor-Leste.",
+      "short": "Portugal renews defence programme",
+      "event_date": "2026-07-27",
+      "sowhat": "Portugal keeps its role in officer training; English-language PME from Singapore would complement it.",
+      "url": "https://www.defesa.gov.pt/pt/comunicacao/intervencoes/Lists/PDEFINTER_IntervencoesList/20260727_MDN_Intervencao_ProgramaQuadro_TimorLeste.pdf",
+      "publisher": "Ministry of National Defence, Portugal",
+      "tier": "official",
+      "auto": false
+    },
+    {
+      "date": "2026-07",
+      "headline": "PM Lawrence Wong made the first official visit to Dili by a Singapore prime minister, expanding training support for ASEAN membership.",
+      "short": "PM Wong makes first visit to Dili",
+      "event_date": "2026-07-02",
+      "event_end": "2026-07-03",
+      "sowhat": "Gives political cover for a defence offer within the whole-of-government package.",
+      "url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/07/03/singapore-timor-leste-to-strengthen-economic-ties-bilateral-exchanges-pm-wong",
+      "publisher": "The Star (Malaysia)",
+      "tier": "press",
+      "auto": false
+    },
+    {
+      "date": "2026-06",
+      "headline": "New Zealand and Timor-Leste signed a defence cooperation arrangement, renewing training and exercise ties.",
+      "short": "New Zealand defence arrangement signed",
+      "event_date": "2026-06-11",
+      "sowhat": "Another partner formalises ties; Dili is building a network of agreements.",
+      "url": "https://www.devdiscourse.com/article/law-order/3933482-new-zealand-and-timor-leste-renew-defence-partnership",
+      "publisher": "Devdiscourse",
+      "tier": "press",
+      "auto": false
+    },
+    {
+      "date": "2026-05",
+      "headline": "President Ramos-Horta gave a special address at the 23rd Shangri-La Dialogue in Singapore.",
+      "short": "Ramos-Horta gives SLD special address",
+      "event_date": "2026-05-30",
+      "sowhat": "SLD remains the main senior contact point with Timor-Leste's leadership.",
+      "url": "https://www.mindef.gov.sg/news-and-events/latest-releases/28may26-nr/",
+      "publisher": "MINDEF Singapore",
+      "tier": "official",
+      "auto": false
+    },
+    {
+      "date": "2026-05",
+      "headline": "Australia's Defence Minister Richard Marles travelled to Timor-Leste to advance defence cooperation.",
+      "short": "Marles visits Dili",
+      "sowhat": "Groundwork for the October framework; Australia's lead is deepening.",
+      "url": "https://www.minister.defence.gov.au/media-releases/2026-05-20/travel-timor-leste",
+      "publisher": "Australian Minister for Defence",
+      "tier": "official",
+      "auto": false
+    },
+    {
+      "date": "2026-04",
+      "headline": "Illegal foreign fishing in Timorese waters made news, with the defence minister blaming the lack of patrol vessels.",
+      "short": "Illegal fishing exposes patrol gap",
+      "sowhat": "A clear, practical need that IFC information-sharing could help with.",
+      "url": "https://aman-alliance.org/Home/ContentDetail/102460",
+      "publisher": "Lusa (via AMAN Alliance)",
+      "tier": "press",
+      "auto": false
+    },
+    {
+      "date": "2026-01",
+      "headline": "Australia and Timor-Leste declared a 'new partnership for a new era' during PM Albanese's visit to Dili.",
+      "short": "Australia, Timor-Leste 'new era' pact",
+      "event_date": "2026-01-29",
+      "sowhat": "Sets the frame for Australia's 2026 defence commitments.",
+      "url": "https://www.pm.gov.au/media/joint-declaration-establishing-parseria-foun-ba-era-foun-new-partnership-new-era",
+      "publisher": "Prime Minister of Australia",
+      "tier": "official",
+      "auto": false
+    }
+  ],
+  "schema": "ireo-country/2",
+  "geo": "geo/tls.geo.json",
+  "places": [
+    {
+      "name": "Dili",
+      "lat": -8.5569,
+      "lon": 125.5603,
+      "kind": "capital"
+    },
+    {
+      "name": "F-FDTL Headquarters, Fatuhada (Dili)",
+      "lat": -8.557,
+      "lon": 125.555,
+      "kind": "hq"
+    },
+    {
+      "name": "Naval Component, Hera",
+      "lat": -8.532,
+      "lon": 125.662,
+      "kind": "hq"
+    },
+    {
+      "name": "Metinaro (training centre and battalion)",
+      "lat": -8.531,
+      "lon": 125.78,
+      "kind": "hq"
+    },
+    {
+      "name": "Baucau (Land Component)",
+      "lat": -8.48,
+      "lon": 126.455,
+      "kind": "hq"
+    },
+    {
+      "name": "Baucau airfield (Air Component)",
+      "lat": -8.486,
+      "lon": 126.399,
+      "kind": "hq"
+    },
+    {
+      "name": "Atauro Island",
+      "lat": -8.25,
+      "lon": 125.6,
+      "kind": "island"
+    }
+  ],
+  "frame": {
+    "question": "What can the SAF learn from how Timor-Leste is turning a guerrilla army into a small defence force with many partners, and how can Singapore move from peacekeeping memory and civil-service training to a working defence relationship as Timor-Leste joins ASEAN's defence track?",
+    "want": [
+      "How the F-FDTL plans to take part in ADMM and ADMM-Plus work, and what it needs before chairing ASEAN in 2029.",
+      "Who the next generation of F-FDTL officers are as the Falintil generation retires, where they train and how they see Singapore.",
+      "How the F-FDTL and the National Maritime Authority plan to watch and police their sea (boats, the Hera port, aircraft) and where information-sharing would help.",
+      "How Australia, Portugal, the US, New Zealand, Japan, Indonesia and China divide their help, so that a Singapore offer fills a real gap.",
+      "Whether the force can be sustained as Petroleum Fund money runs down."
+    ],
+    "dont_want": [
+      "An equipment list for its own sake: the inventory is very small.",
+      "A retelling of 1975-1999 or the 2006 crisis beyond what shapes the force today.",
+      "Domestic political rivalries.",
+      "Speculation about Chinese basing.",
+      "Police (PNTL) matters except where they overlap with defence at sea or on the border."
+    ]
+  },
+  "trends": {
+    "personnel": [
+      {
+        "year": 2020,
+        "value": 2280,
+        "counts": "Active personnel, IISS figure as cited by Wikipedia; not an official figure",
+        "estimate": true,
+        "sourceIds": [
+          "s3"
+        ]
+      },
+      {
+        "year": 2026,
+        "value": 2250,
+        "counts": "Active personnel, IISS data in the Lowy Institute Asia Power Index; not an official figure",
+        "estimate": true,
+        "sourceIds": [
+          "s1"
+        ]
+      }
+    ],
+    "personnel_targets": [
+      {
+        "text": "The Force 2020 plan, made public in 2007, aimed at 3,000 regular troops plus conscripts. No newer target is published and strength has stayed at about 2,000-2,300.",
+        "confidence": "claimed",
+        "sourceIds": [
+          "s16",
+          "s1",
+          "s15"
+        ]
+      }
+    ],
+    "conops": [
+      {
+        "text": "Falintil, the armed wing of the independence movement, was formed; it fought Indonesian occupation until 1999.",
+        "confidence": "claimed",
+        "sourceIds": [
+          "s142"
+        ],
+        "date": "1975-08-20",
+        "headline": "Falintil founded"
+      },
+      {
+        "text": "Falintil appointed liaison officers to the Australian-led international force (INTERFET) after the 1999 vote; Falur Rate Laek was one.",
+        "confidence": "claimed",
+        "sourceIds": [
+          "s11"
+        ],
+        "date": "1999-11",
+        "headline": "Falintil works with INTERFET"
+      },
+      {
+        "text": "The Falintil-Forças de Defesa de Timor-Leste were formed from Falintil.",
+        "confidence": "claimed",
+        "sourceIds": [
+          "s3"
+        ],
+        "date": "2001-02-01",
+        "headline": "F-FDTL formed"
+      },
+      {
+        "text": "The Naval Component was created with two Albatroz-class boats from Portugal.",
+        "confidence": "claimed",
+        "sourceIds": [
+          "s3",
+          "s18"
+        ],
+        "date": "2001-12",
+        "headline": "Naval Component formed"
+      },
+      {
+        "text": "Almost 600 soldiers who had petitioned over discrimination were dismissed; the force split along regional lines and violence followed, bringing back international troops.",
+        "confidence": "claimed",
+        "sourceIds": [
+          "s40",
+          "s41"
+        ],
+        "date": "2006-03",
+        "headline": "The 2006 crisis"
+      },
+      {
+        "text": "The Force 2020 plan was made public, setting a goal of 3,000 regulars plus conscripts with naval and air components.",
+        "confidence": "claimed",
+        "sourceIds": [
+          "s16"
+        ],
+        "date": "2007",
+        "headline": "Force 2020 plan"
+      },
+      {
+        "text": "Law 3/2010 made the F-FDTL the sole military component of national defence within an integrated national security system.",
+        "confidence": "claimed",
+        "sourceIds": [
+          "s22"
+        ],
+        "date": "2010",
+        "headline": "National Defence Law"
+      },
+      {
+        "text": "The F-FDTL began sending military observers to South Sudan, after serving with UN forces in Lebanon and Kosovo.",
+        "confidence": "claimed",
+        "sourceIds": [
+          "s52"
+        ],
+        "date": "2011",
+        "headline": "First UN observers abroad"
+      },
+      {
+        "text": "The Council of Ministers approved the first Strategic Concept for Defence and Security.",
+        "confidence": "claimed",
+        "sourceIds": [
+          "s43"
+        ],
+        "date": "2016-11-22",
+        "headline": "Strategic Concept approved"
+      },
+      {
+        "text": "Falur Rate Laek succeeded Lere Anan Timur as Chief of Defence Force, a change Lusa described as a generational transition.",
+        "confidence": "claimed",
+        "sourceIds": [
+          "s11",
+          "s85"
+        ],
+        "date": "2022-01-28",
+        "headline": "Generational change of command"
+      },
+      {
+        "text": "The US handed the Air Component a Cessna 206 surveillance aircraft, its first military aircraft.",
+        "confidence": "claimed",
+        "sourceIds": [
+          "s23",
+          "s34"
+        ],
+        "date": "2023-06",
+        "headline": "First military aircraft"
+      },
+      {
+        "text": "Australia marked training of F-FDTL crews for Guardian-class patrol boats, which have still not entered Timorese service.",
+        "confidence": "claimed",
+        "sourceIds": [
+          "s33",
+          "s19"
+        ],
+        "date": "2024-03-18",
+        "headline": "Patrol boat crews trained"
+      },
+      {
+        "text": "A disaster relief warehouse and aircraft hangar built with US support opened at Baucau.",
+        "confidence": "claimed",
+        "sourceIds": [
+          "s12"
+        ],
+        "date": "2025-04",
+        "headline": "Baucau relief hangar opened"
+      },
+      {
+        "text": "Timor-Leste became a full member of the ADMM and ADMM-Plus on joining ASEAN.",
+        "confidence": "claimed",
+        "sourceIds": [
+          "s5"
+        ],
+        "date": "2025-10-31",
+        "headline": "Into the ADMM"
+      },
+      {
+        "text": "Timor-Leste pledged about 120 engineers and firefighters to the Philippines after a typhoon; the deployment was later held back.",
+        "confidence": "claimed",
+        "sourceIds": [
+          "s105",
+          "s143",
+          "s106"
+        ],
+        "date": "2025-11-07",
+        "headline": "First offer of regional HADR"
+      }
+    ],
+    "relations": [
+      {
+        "text": "Australia began its Defence Cooperation Program with the F-FDTL.",
+        "confidence": "claimed",
+        "sourceIds": [
+          "s104"
+        ],
+        "date": "2002",
+        "headline": "Australia's defence cooperation begins"
+      },
+      {
+        "text": "Two Jaco-class patrol boats bought from China were commissioned.",
+        "confidence": "claimed",
+        "sourceIds": [
+          "s17"
+        ],
+        "date": "2010-06-11",
+        "headline": "Chinese patrol boats"
+      },
+      {
+        "text": "Three ex-South Korean Chamsuri-class patrol boats entered service.",
+        "confidence": "claimed",
+        "sourceIds": [
+          "s18"
+        ],
+        "date": "2011-09",
+        "headline": "South Korean boats"
+      },
+      {
+        "text": "The PLA Navy hospital ship Peace Ark visited Dili.",
+        "confidence": "claimed",
+        "sourceIds": [
+          "s144"
+        ],
+        "date": "2017-12",
+        "headline": "Chinese hospital ship visits"
+      },
+      {
+        "text": "The Rhode Island National Guard began a State Partnership Program with Timor-Leste.",
+        "confidence": "claimed",
+        "sourceIds": [
+          "s12"
+        ],
+        "date": "2020",
+        "headline": "US State Partnership Program"
+      },
+      {
+        "text": "The US Army and the F-FDTL held their first bilateral exercise, Dalan ba Dame.",
+        "confidence": "claimed",
+        "sourceIds": [
+          "s31"
+        ],
+        "date": "2021",
+        "headline": "First US Army exercise"
+      },
+      {
+        "text": "President Ramos-Horta said military cooperation with China had 'never been discussed' in upgrading ties.",
+        "confidence": "claimed",
+        "sourceIds": [
+          "s67"
+        ],
+        "date": "2023-09-29",
+        "headline": "Ramos-Horta on China"
+      },
+      {
+        "text": "The defence ministers agreed to expand exercises, border security cooperation, training and scholarships.",
+        "confidence": "claimed",
+        "sourceIds": [
+          "s89",
+          "s100"
+        ],
+        "date": "2025-06",
+        "headline": "Indonesia talks"
+      },
+      {
+        "text": "China and Timor-Leste signed an agreement to build a military hospital in Dili.",
+        "confidence": "claimed",
+        "sourceIds": [
+          "s30",
+          "s29"
+        ],
+        "date": "2025-08-21",
+        "headline": "China funds a military hospital"
+      },
+      {
+        "text": "Japan and Timor-Leste agreed the first Official Security Assistance project at a summit in Tokyo.",
+        "confidence": "claimed",
+        "sourceIds": [
+          "s59"
+        ],
+        "date": "2025-08-26",
+        "headline": "Japan's first security assistance"
+      },
+      {
+        "text": "Malaysia and Timor-Leste signed a defence cooperation MoU.",
+        "confidence": "claimed",
+        "sourceIds": [
+          "s87"
+        ],
+        "date": "2025-10-31",
+        "headline": "Malaysia MoU"
+      },
+      {
+        "text": "Australia and Timor-Leste declared a new partnership for a new era.",
+        "confidence": "claimed",
+        "sourceIds": [
+          "s81",
+          "s82"
+        ],
+        "date": "2026-01-29",
+        "headline": "Australia's 'new era' declaration"
+      },
+      {
+        "text": "New Zealand and Timor-Leste signed a defence cooperation arrangement.",
+        "confidence": "claimed",
+        "sourceIds": [
+          "s88",
+          "s145"
+        ],
+        "date": "2026-06-11",
+        "headline": "New Zealand arrangement"
+      },
+      {
+        "text": "Portugal and Timor-Leste launched a new four-year defence cooperation programme.",
+        "confidence": "claimed",
+        "sourceIds": [
+          "s96"
+        ],
+        "date": "2026-07-27",
+        "headline": "Portugal programme"
+      },
+      {
+        "text": "Dong Jun visited Dili and offered closer military ties; Lusa called it the first such visit.",
+        "confidence": "claimed",
+        "sourceIds": [
+          "s70",
+          "s90"
+        ],
+        "date": "2026-08",
+        "headline": "China's defence minister visits"
+      },
+      {
+        "text": "Australia and Timor-Leste signed a five-year Defence Cooperation Framework worth about A$62 million.",
+        "confidence": "claimed",
+        "sourceIds": [
+          "s7",
+          "s58"
+        ],
+        "date": "2026-10-22",
+        "headline": "Australian Defence Cooperation Framework"
+      }
+    ],
+    "supplier_mix": null,
+    "direction": {
+      "budget": {
+        "text": "Flat to slowly rising in dollars (US$40-55 million a year since 2019), but the Petroleum Fund is being drawn down fast, so national money will stay tight; partner funding such as Australia's A$62 million framework matters almost as much as the national budget.",
+        "confidence": "assessed",
+        "sourceIds": [
+          "s2",
+          "s4",
+          "s37",
+          "s7"
+        ]
+      },
+      "personnel": {
+        "text": "Stuck at about 2,000-2,300 for years, well short of Force 2020's 3,000; no sign of growth.",
+        "confidence": "assessed",
+        "sourceIds": [
+          "s1",
+          "s3",
+          "s16"
+        ]
+      },
+      "conops": {
+        "text": "Shifting from internal security after 2006 towards outward roles: disaster relief, maritime security, UN peacekeeping and ASEAN defence work.",
+        "confidence": "assessed",
+        "sourceIds": [
+          "s52",
+          "s105",
+          "s86",
+          "s5"
+        ]
+      },
+      "relations": {
+        "text": "Widening: Australia stays the main partner, while New Zealand, Portugal, the US, Japan, Indonesia and Malaysia formalise ties and China offers more. Dili takes help from all and resists choosing.",
+        "confidence": "assessed",
+        "sourceIds": [
+          "s7",
+          "s88",
+          "s96",
+          "s59",
+          "s70",
+          "s67"
+        ]
+      }
+    }
+  },
+  "partners": [
+    {
+      "country": "Australia",
+      "iso3": "AUS",
+      "types": [
+        "strategic-partner",
+        "security-assistance",
+        "exercise-partner"
+      ],
+      "depth": 3,
+      "relation": {
+        "text": "Timor-Leste's biggest defence partner. Its Defence Cooperation Program with the F-FDTL and Ministry of Defence has run since 2002, covering infrastructure, logistics, communications, maritime security and peace operations. In 2026 the two leaders declared a 'new partnership for a new era' (January) and signed a five-year Defence Cooperation Framework worth about A$62 million (October).",
+        "confidence": "claimed",
+        "sourceIds": [
+          "s104",
+          "s81",
+          "s7",
+          "s58"
+        ]
+      },
+      "agreements": [
+        {
+          "name": "Defence Cooperation Program",
+          "year": 2002
+        },
+        {
+          "name": "Parseria Foun ba Era Foun joint declaration",
+          "year": 2026
+        },
+        {
+          "name": "Defence Cooperation Framework",
+          "year": 2026
+        }
+      ]
+    },
+    {
+      "country": "United States",
+      "iso3": "USA",
+      "types": [
+        "exercise-partner",
+        "security-assistance"
+      ],
+      "depth": 2,
+      "relation": {
+        "text": "Runs CARAT naval training (14th edition, 2025), the Army's Dalan ba Dame exercise (since 2021) and a State Partnership Program with the Rhode Island National Guard (since 2020). It gave the air component its Cessna 206 and built a disaster relief hangar at Baucau. The bilateral defence dialogue, paused since 2021, met again at INDOPACOM in July 2025.",
+        "confidence": "claimed",
+        "sourceIds": [
+          "s93",
+          "s31",
+          "s12",
+          "s23",
+          "s28"
+        ]
+      },
+      "agreements": [
+        {
+          "name": "State Partnership Program (Rhode Island National Guard)",
+          "year": 2020
+        }
+      ]
+    },
+    {
+      "country": "Portugal",
+      "iso3": "PRT",
+      "types": [
+        "defence-mou",
+        "training-partner"
+      ],
+      "depth": 2,
+      "relation": {
+        "text": "Former colonial power and CPLP partner that trains F-FDTL officers. In July 2026 Portugal's defence minister marked a new four-year defence cooperation programme, and Timor-Leste approved it with an MoU on F-FDTL capabilities; Portugal gave the CDF its Grand Cross of Military Merit in February 2026. Through the CPLP the F-FDTL is due to host the FELINO exercise in 2027.",
+        "confidence": "claimed",
+        "sourceIds": [
+          "s96",
+          "s141",
+          "s146",
+          "s95",
+          "s147"
+        ]
+      },
+      "agreements": [
+        {
+          "name": "Defence cooperation framework programme (Programa-Quadro)",
+          "year": 2026
+        },
+        {
+          "name": "MoU to strengthen F-FDTL capabilities",
+          "year": 2026
+        }
+      ]
+    },
+    {
+      "country": "China",
+      "iso3": "CHN",
+      "types": [
+        "major-supplier",
+        "security-assistance"
+      ],
+      "depth": 2,
+      "relation": {
+        "text": "Sold the two Jaco-class patrol boats (2010), sends navy ships to Dili and is funding a military hospital for the F-FDTL (agreement 2025). Its defence minister visited in August 2026 and offered closer military ties. Ramos-Horta said in 2023 that military cooperation with China had 'never been discussed'.",
+        "confidence": "claimed",
+        "sourceIds": [
+          "s17",
+          "s61",
+          "s29",
+          "s30",
+          "s70",
+          "s67"
+        ]
+      },
+      "agreements": [
+        {
+          "name": "Military hospital agreement",
+          "year": 2025
+        },
+        {
+          "name": "Hospital implementation agreement",
+          "year": 2026
+        }
+      ]
+    },
+    {
+      "country": "Indonesia",
+      "iso3": "IDN",
+      "types": [
+        "neighbour"
+      ],
+      "depth": 2,
+      "relation": {
+        "text": "The only land neighbour and Timor-Leste's champion for ASEAN entry. In June 2025 the defence ministers agreed to expand joint exercises, border security cooperation, training and Indonesian defence scholarships; land border issues are still being negotiated.",
+        "confidence": "claimed",
+        "sourceIds": [
+          "s89",
+          "s148",
+          "s100",
+          "s42",
+          "s149"
+        ]
+      },
+      "agreements": []
+    },
+    {
+      "country": "New Zealand",
+      "iso3": "NZL",
+      "types": [
+        "defence-mou",
+        "exercise-partner"
+      ],
+      "depth": 2,
+      "relation": {
+        "text": "Signed a defence cooperation arrangement on 11 June 2026; New Zealand Army instructors train F-FDTL personnel in Timor-Leste and NZDF joins Hari'i Hamutuk.",
+        "confidence": "claimed",
+        "sourceIds": [
+          "s88",
+          "s145",
+          "s140",
+          "s54"
+        ]
+      },
+      "agreements": [
+        {
+          "name": "Defence cooperation arrangement",
+          "year": 2026
+        }
+      ]
+    },
+    {
+      "country": "Japan",
+      "iso3": "JPN",
+      "types": [
+        "security-assistance"
+      ],
+      "depth": 1,
+      "relation": {
+        "text": "Agreed Timor-Leste's first Official Security Assistance in August 2025, and the Ground Self-Defense Force has taught F-FDTL engineers and logisticians (2024-25).",
+        "confidence": "claimed",
+        "sourceIds": [
+          "s59",
+          "s32"
+        ]
+      },
+      "agreements": [
+        {
+          "name": "Official Security Assistance (first project)",
+          "year": 2025
+        }
+      ]
+    },
+    {
+      "country": "Malaysia",
+      "iso3": "MYS",
+      "types": [
+        "defence-mou"
+      ],
+      "depth": 1,
+      "relation": {
+        "text": "Signed a defence cooperation MoU in Kuala Lumpur on 31 October 2025, as Timor-Leste joined ASEAN; Timor-Leste ratified it days later.",
+        "confidence": "claimed",
+        "sourceIds": [
+          "s87",
+          "s139"
+        ]
+      },
+      "agreements": [
+        {
+          "name": "MoU on defence cooperation",
+          "year": 2025
+        }
+      ]
+    }
+  ],
+  "photos": [
+    {
+      "key": "sym-flag-tls",
+      "subject": "Timor-Leste",
+      "kind": "symbol",
+      "src": "img/sym-flag-tls.svg",
+      "file_page": "https://commons.wikimedia.org/wiki/File:Flag_of_East_Timor.svg",
+      "author": "Unknown (see Commons file history)",
+      "license": "Public domain",
+      "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "caption": "Flag of Timor-Leste",
+      "w": 1200,
+      "h": 600
+    },
+    {
+      "key": "kdl-tls-klamarfuik",
+      "subject": "Rear Adm Donaciano Gomes ('Pedro Klamar Fuik')",
+      "kind": "kdl",
+      "src": "img/kdl-tls-klamarfuik.jpg",
+      "file_page": "https://commons.wikimedia.org/wiki/File:2025-04-03_Pedro_Klamar_Fuik.jpg",
+      "author": "Master Sgt. Zach Sheely, U.S. Army National Guard",
+      "license": "Public domain",
+      "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "caption": "Minister of Defence Rear Adm Donaciano Gomes ('Pedro Klamar Fuik') during a US National Guard Bureau visit, Dili, 3 April 2025",
+      "w": 500,
+      "h": 585
+    },
+    {
+      "key": "kdl-tls-falur",
+      "subject": "Lt Gen Falur Rate Laek",
+      "kind": "kdl",
+      "src": "img/kdl-tls-falur.jpg",
+      "file_page": "https://commons.wikimedia.org/wiki/File:2022-02-15_Falur_Rate_Laek.jpg",
+      "author": "Juliao Fernandes, Presidency of Timor-Leste",
+      "license": "Public domain",
+      "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "caption": "Lt Gen Falur Rate Laek, Chief of Defence Force, February 2022",
+      "w": 500,
+      "h": 577
+    },
+    {
+      "key": "kdl-tls-coliati",
+      "subject": "Maj Gen Calisto dos Santos ('Coliati')",
+      "kind": "kdl",
+      "src": "img/kdl-tls-coliati.jpg",
+      "file_page": "https://commons.wikimedia.org/wiki/File:Brigadegeneral_Calisto_dos_Santos.jpg",
+      "author": "Presidency of Timor-Leste",
+      "license": "Public domain",
+      "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "caption": "Calisto dos Santos ('Coliati') as a brigadier general, 2021; now Vice Chief of Defence Force",
+      "w": 500,
+      "h": 638
+    },
+    {
+      "key": "hero-tls-infantry",
+      "subject": "F-FDTL Land Component",
+      "kind": "hero",
+      "src": "img/hero-tls-infantry.jpg",
+      "file_page": "https://commons.wikimedia.org/wiki/File:F-FDTL_Infanteria_Componente_Terrestre.jpg",
+      "author": "J. F. Guterres, Presidency of Timor-Leste",
+      "license": "Public domain",
+      "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "caption": "F-FDTL Land Component infantry on parade, 3 March 2019",
+      "w": 1200,
+      "h": 830
+    }
+  ],
+  "hero_photo": "hero-tls-infantry",
+  "symbols": [
+    {
+      "key": "sym-flag-tls",
+      "role": "flag",
+      "type": "flag",
+      "label": "National flag",
+      "name": "Timor-Leste",
+      "name_local": "Bandeira Nacional",
+      "lang": "pt"
+    }
+  ],
+  "scholars": [
+    {
+      "name": "Rebecca Strating",
+      "affiliation": "La Trobe University",
+      "country": "Australia",
+      "focus": [
+        "Timor-Leste security policy",
+        "Maritime boundaries"
+      ],
+      "works": [
+        {
+          "title": "The Post-Colonial Security Dilemma: Timor-Leste and the International Community",
+          "url": "https://bookshop.iseas.edu.sg/publication/2351",
+          "date": "2019",
+          "publisher": "ISEAS-Yusof Ishak Institute"
+        },
+        {
+          "title": "Timor-Leste's national security agenda (chapter)",
+          "url": "https://resolve.cambridge.org/core/books/abs/postcolonial-security-dilemma/timorlestes-national-security-agenda/CBE178225EB47B0C4EDEF4FFFBDC5E49",
+          "date": "2019",
+          "publisher": "Cambridge Core"
+        }
+      ],
+      "takeaway": "The standard book on how Timor-Leste thinks about security as a small post-colonial state.",
+      "tier": "academic"
+    },
+    {
+      "name": "Michael Leach",
+      "affiliation": "Swinburne University of Technology",
+      "country": "Australia",
+      "focus": [
+        "Timor-Leste politics",
+        "ASEAN accession"
+      ],
+      "works": [
+        {
+          "title": "Timor-Leste and ASEAN: Rising above a difficult history",
+          "url": "https://asialink.unimelb.edu.au/diplomacy/timor-leste-and-asean-rising-above-difficult-history/",
+          "date": "2025-10",
+          "publisher": "Asialink"
+        }
+      ],
+      "takeaway": "Explains why ASEAN membership, and good ties with Indonesia, sit at the core of Dili's security thinking.",
+      "tier": "academic"
+    },
+    {
+      "name": "Loro Horta",
+      "affiliation": "Timorese diplomat and analyst",
+      "country": "Timor-Leste",
+      "focus": [
+        "China-Timor-Leste relations",
+        "Defence diplomacy"
+      ],
+      "works": [
+        {
+          "title": "Timor-Leste and China (RSIS Commentary)",
+          "url": "https://rsis.edu.sg/rsis-publication/rsis/980-timor-leste-and-china-the-dra/",
+          "date": "2007-09-17",
+          "publisher": "RSIS"
+        },
+        {
+          "title": "Singapore's New Ground for Overseas Military Training: The Case for Timor-Leste",
+          "url": "https://rsis.edu.sg/rsis-publication/rsis/1312-singapores-new-ground-for-o/",
+          "date": "2010-02-22",
+          "publisher": "RSIS"
+        }
+      ],
+      "takeaway": "A Timorese insider's view of China's early defence sales and of a possible SAF role.",
+      "tier": "think-tank"
+    },
+    {
+      "name": "Ong Wei Chong",
+      "affiliation": "S. Rajaratnam School of International Studies (RSIS)",
+      "country": "Singapore",
+      "focus": [
+        "SAF overseas training",
+        "Military transformation"
+      ],
+      "works": [
+        {
+          "title": "Singapore's New Ground for Overseas Military Training: The Case for Timor-Leste",
+          "url": "https://rsis.edu.sg/rsis-publication/rsis/1312-singapores-new-ground-for-o/",
+          "date": "2010-02-22",
+          "publisher": "RSIS"
+        }
+      ],
+      "takeaway": "The only Singapore study found that looks at Timor-Leste from the SAF's point of view.",
+      "tier": "think-tank"
+    },
+    {
+      "name": "Lili Chen",
+      "affiliation": "S. Rajaratnam School of International Studies (RSIS)",
+      "country": "Singapore",
+      "focus": [
+        "Timor-Leste in ASEAN"
+      ],
+      "works": [
+        {
+          "title": "Timor-Leste's Agency at the 25th ASEAN-EU Ministerial Meeting and the 48th ASEAN Summit",
+          "url": "https://rsis.edu.sg/rsis-publication/rsis/timor-lestes-agency-at-the-25th-asean-eu-ministerial-meeting-and-the-48th-asean-summit/",
+          "date": "2026-05-26",
+          "publisher": "RSIS"
+        }
+      ],
+      "takeaway": "Tracks how Dili uses ASEAN meetings to build influence before its 2029 chair.",
+      "tier": "think-tank"
+    },
+    {
+      "name": "Ruth Nuttall",
+      "affiliation": "Australian National University",
+      "country": "Australia",
+      "focus": [
+        "2006 crisis",
+        "Security forces"
+      ],
+      "works": [
+        {
+          "title": "The Origins and Onset of the 2006 Crisis in Timor-Leste",
+          "url": "https://openresearch-repository.anu.edu.au/handle/1885/117527",
+          "date": "2017",
+          "publisher": "Australian National University"
+        }
+      ],
+      "takeaway": "The deepest account of why the F-FDTL broke apart in 2006.",
+      "tier": "academic"
+    },
+    {
+      "name": "Bu V. E. Wilson",
+      "affiliation": "Australian National University",
+      "country": "Australia",
+      "focus": [
+        "Police development",
+        "Security sector reform"
+      ],
+      "works": [
+        {
+          "title": "Smoke and mirrors: the development of the East Timorese police 1999-2009",
+          "url": "https://openresearch-repository.anu.edu.au/items/f10f3d51-fa91-420e-af7c-3d64186ce02e",
+          "date": "2010",
+          "publisher": "Australian National University"
+        }
+      ],
+      "takeaway": "Shows the limits of outside help in building Timorese security institutions.",
+      "tier": "academic"
+    },
+    {
+      "name": "Mark Dodd",
+      "affiliation": "Journalist; contributor to ASPI The Strategist",
+      "country": "Australia",
+      "focus": [
+        "China's navy in Timor-Leste",
+        "Australian defence cooperation"
+      ],
+      "works": [
+        {
+          "title": "China's navy is making friends in Dili",
+          "url": "https://www.aspistrategist.org.au/chinas-navy-is-making-friends-in-dili/",
+          "date": "2019-10-23",
+          "publisher": "ASPI The Strategist"
+        }
+      ],
+      "takeaway": "Documents Chinese naval outreach to the F-FDTL and its link to Australian delays.",
+      "tier": "think-tank"
+    },
+    {
+      "name": "Christine Cabasset",
+      "affiliation": "IRASEC (Research Institute on Contemporary Southeast Asia)",
+      "country": "France",
+      "focus": [
+        "Timorese maritime space",
+        "China in Timor-Leste"
+      ],
+      "works": [
+        {
+          "title": "Timor-Leste and its partners need to step up as Chinese interest in Timorese waters increases",
+          "url": "https://www.aspistrategist.org.au/timor-leste-and-its-partners-need-to-step-up-as-chinese-interest-in-timorese-waters-increases/",
+          "date": null,
+          "publisher": "ASPI The Strategist"
+        }
+      ],
+      "takeaway": "Makes the case for partners to help Timor-Leste watch waters next to Australia's zone.",
+      "tier": "think-tank"
+    }
+  ],
+  "institutions": [
+    {
+      "name": "National Defence Institute (Instituto de Defesa Nacional)",
+      "url": "https://timor-leste.gov.tl/wp-content/uploads/2012/05/Swearing-in-of-the-Director-of-the-NDI-3.5.12.pdf",
+      "kind": "government",
+      "note": "The Ministry of Defence's institute for defence studies and courses; the current minister was its director from 2012. No website of its own was found.",
+      "gov_linked": true
+    },
+    {
+      "name": "Fundasaun Mahein",
+      "url": "https://www.fundasaunmahein.org/",
+      "kind": "think-tank",
+      "note": "Timorese security-sector NGO that publishes regular analysis of the F-FDTL, police and defence policy.",
+      "gov_linked": false
+    },
+    {
+      "name": "La'o Hamutuk",
+      "url": "https://www.laohamutuk.org/",
+      "kind": "think-tank",
+      "note": "Timorese institute that monitors the budget, the Petroleum Fund and foreign aid, including defence spending.",
+      "gov_linked": false
+    },
+    {
+      "name": "S. Rajaratnam School of International Studies (RSIS)",
+      "url": "https://rsis.edu.sg/research/idss/research-programmes/regional-security-architecture-programme/",
+      "kind": "think-tank",
+      "note": "Singapore school that has hosted Xanana Gusmão (2025) and publishes on Timor-Leste in ASEAN.",
+      "gov_linked": false
+    },
+    {
+      "name": "ISEAS-Yusof Ishak Institute",
+      "url": "https://bookshop.iseas.edu.sg/publication/2351",
+      "kind": "think-tank",
+      "note": "Singapore institute; published the main book on Timor-Leste's security thinking.",
+      "gov_linked": true
+    },
+    {
+      "name": "Lowy Institute",
+      "url": "https://www.lowyinstitute.org/the-interpreter/timor-s-asean-accession-what-next",
+      "kind": "think-tank",
+      "note": "Australian institute; The Interpreter covers Timor-Leste's ASEAN path, and the Asia Power Index carries IISS strength figures.",
+      "gov_linked": false
+    },
+    {
+      "name": "Australian Strategic Policy Institute (ASPI)",
+      "url": "https://www.aspistrategist.org.au/chinas-navy-is-making-friends-in-dili/",
+      "kind": "think-tank",
+      "note": "Australian institute part-funded by government; The Strategist covers China's interest in Timor-Leste.",
+      "gov_linked": true
+    },
+    {
+      "name": "Asialink, University of Melbourne",
+      "url": "https://asialink.unimelb.edu.au/diplomacy/timor-leste-and-asean-rising-above-difficult-history/",
+      "kind": "academic",
+      "note": "Publishes analysis of Timor-Leste's ASEAN accession and regional diplomacy.",
+      "gov_linked": false
+    },
+    {
+      "name": "Australian National University (Timor-Leste studies)",
+      "url": "https://openresearch-repository.anu.edu.au/handle/1885/117527",
+      "kind": "academic",
+      "note": "Home of much of the research on the 2006 crisis and on the security forces.",
+      "gov_linked": false
+    },
+    {
+      "name": "Nação e Defesa (Instituto da Defesa Nacional, Portugal)",
+      "url": "https://revistas.rcaap.pt/nacao/article/view/38407",
+      "kind": "academic",
+      "note": "Portuguese defence journal that publishes on Timorese security, reflecting close Portugal-Timor-Leste defence ties.",
+      "gov_linked": true
+    },
+    {
+      "name": "Centre on Asia and Globalisation, NUS",
+      "url": "https://lkyspp.nus.edu.sg/cag/publications/center-publications/publication-article/detail/is-asean-ready-for-timor-leste",
+      "kind": "academic",
+      "note": "Singapore centre whose Counterpoint series examined Timor-Leste's ASEAN readiness.",
+      "gov_linked": false
+    },
+    {
+      "name": "Sea Power Centre - Australia",
+      "url": "https://seapower.navy.gov.au/node/6961",
+      "kind": "government",
+      "note": "Royal Australian Navy centre; published a maritime strategy paper for Timor-Leste.",
+      "gov_linked": true
+    }
+  ],
+  "gaps": [
+    {
+      "part": "leaders",
+      "text": "The service commanders could not be confirmed: the Land Component commander is not named in open sources; Commodore Higino das Neves was last named as Naval Component chief in March 2024 and Lt Col Hélder Costa as Air Component commander in 2023. The six profiles therefore cover the President, Prime Minister, Minister, Chief of Defence Force, Vice Chief and Chief of Staff instead of three service chiefs."
+    },
+    {
+      "part": "leaders",
+      "text": "No freely licensed portrait could be downloaded for Ramos-Horta, Xanana Gusmão or Soares (Wikimedia Commons rate limits). Birth years for Klamar Fuik and Soares, and education for all six, were not found in citable sources."
+    },
+    {
+      "part": "leaders",
+      "text": "Coliati's and Soares's careers rest on a mirror of Indonesian Wikipedia (p2k.stekom.ac.id) and should be checked against Presidency or Ministry of Defence records."
+    },
+    {
+      "part": "budget",
+      "text": "No Ministry of Defence or F-FDTL line was found in the 2026 state budget; the latest figure is SIPRI's 2025 estimate based on the adopted budget."
+    },
+    {
+      "part": "manpower",
+      "text": "There is no official personnel figure; IISS (2,250-2,280) and the Australian Army (about 2,000) are estimates. Whether conscription under Force 2020 is in force was not confirmed."
+    },
+    {
+      "part": "force",
+      "text": "Sources disagree on which battalion is at Baucau and which at Metinaro; the status of the two Albatroz-class boats, the readiness of the Hera port and the F-FDTL's internal staff structure are unclear."
+    },
+    {
+      "part": "force",
+      "text": "Several sites (Tatoli, Wikipedia, pmo.gov.sg, mfa.gov.sg) could not be opened from the build environment; claims citing them rest on search-result extracts. Open them before validation."
+    },
+    {
+      "part": "capabilities",
+      "text": "No SIPRI arms-transfer breakdown was found, so the supplier mix is empty. The Guardian-class patrol boat transfer remains unresolved in open sources."
+    },
+    {
+      "part": "doctrine",
+      "text": "The 2016 Strategic Concept for Defence and Security has not been published; doctrine is inferred from Law 3/2010, Force 2020 and partner programmes."
+    },
+    {
+      "part": "engage",
+      "text": "No Singapore-Timor-Leste defence agreement, bilateral exercise, staff talks or course exchange was found, and it is not known whether F-FDTL officers have attended SAF courses."
+    },
+    {
+      "part": "signals",
+      "text": "Several 2026 items (Indonesia border talks, F-FDTL hosting the CPLP FELINO exercise in 2027, the CPLP defence meeting in Dili) were reported only by the state news agency Tatoli and are left out of signals."
+    }
+  ],
+  "review": [
+    {
+      "part": "leaders",
+      "text": "Confirm Rear Adm Donaciano Gomes is still Minister of Defence: Lusa named the Interior Minister as acting defence minister during the August 2026 Chinese visit, and PM Xanana Gusmão signed the October 2026 Australian framework as acting minister."
+    }
+  ],
+  "overview": {
+    "as_of": "2026-12-09",
+    "items": [
+      {
+        "text": "Australia and Timor-Leste signed a Defence Cooperation Framework in Dili on 22 October 2026, with Prime Minister Xanana Gusmão signing as acting defence minister. Australia committed about A$62 million (US$44 million) over five years for cyber security, maritime security, infrastructure, disaster relief, peacekeeping and English training, including new patrol vessels for the national police. It builds on the 'Parseria Foun ba Era Foun' (new partnership for a new era) declared in January 2026.",
+        "confidence": "claimed",
+        "sourceIds": [
+          "s7",
+          "s14",
+          "s58",
+          "s57",
+          "s81"
+        ],
+        "headline": "A five-year defence framework with Australia",
+        "when": "Oct 2026"
+      },
+      {
+        "text": "China's defence minister Dong Jun visited Dili in August 2026, during the Falintil anniversary; Lusa called it the first visit by a Chinese defence minister. He praised Timor-Leste's 'strategic autonomy' and offered to take military ties to a new level. No new defence agreement was published; China is already funding a military hospital (agreement August 2025, implementation agreement July 2026).",
+        "confidence": "claimed",
+        "sourceIds": [
+          "s70",
+          "s90",
+          "s29",
+          "s60"
+        ],
+        "headline": "China's defence minister in Dili",
+        "when": "Aug 2026"
+      },
+      {
+        "text": "At the 20th ADMM in Cebu (October 2026) ministers backed Timor-Leste's integration into the ADMM and ADMM-Plus, and Minister Chan Chun Sing met Timor-Leste's representatives. In November ASEAN kept its alphabetical rotation, so Timor-Leste chairs in 2029; Singapore hosts the 21st ADMM in 2027.",
+        "confidence": "claimed",
+        "sourceIds": [
+          "s119",
+          "s120",
+          "s6",
+          "s150"
+        ],
+        "headline": "ASEAN chair in 2029",
+        "when": "Oct-Nov 2026"
+      },
+      {
+        "text": "PM Lawrence Wong made the first official visit by a Singapore prime minister on 2-3 July 2026. Singapore expanded its eSTARS training package with ASEAN programmes and chairmanship workshops in Dili, will take Timorese workers from 2027, and said it has trained more than 1,300 Timorese officials; Wong received the Order of Timor-Leste.",
+        "confidence": "claimed",
+        "sourceIds": [
+          "s75",
+          "s118",
+          "s138",
+          "s83",
+          "s74"
+        ],
+        "headline": "First visit by a Singapore PM",
+        "when": "Jul 2026"
+      },
+      {
+        "text": "Other partners moved too: New Zealand signed a defence cooperation arrangement on 11 June 2026; Portugal's defence minister marked a new four-year defence cooperation programme in July; US Army Pacific's deputy commander visited Dili in July; and the US Navy-led Pacific Partnership 2026 worked in Dili from 13 to 26 August.",
+        "confidence": "claimed",
+        "sourceIds": [
+          "s88",
+          "s145",
+          "s96",
+          "s103",
+          "s94",
+          "s126"
+        ],
+        "headline": "New Zealand, Portugal and the US step up",
+        "when": "Jun-Aug 2026"
+      },
+      {
+        "text": "Illegal fishing was in the news through April and May 2026. The police maritime unit seized an Indonesian boat with 9 tonnes of catch, the National Maritime Authority reported more than 50 illegal foreign vessels in five months, and the defence minister blamed the lack of patrol vessels.",
+        "confidence": "claimed",
+        "sourceIds": [
+          "s21",
+          "s55",
+          "s56",
+          "s20"
+        ],
+        "headline": "Illegal fishing exposes the patrol gap",
+        "when": "Apr-May 2026"
+      }
+    ]
+  },
+  "talking_points": {
+    "context": "For a first conversation with an F-FDTL or Ministry of Defence counterpart, in Dili or on the margins of the ADMM or the Shangri-La Dialogue. The relationship is warm but thin: the SAF served in UN missions there in 1999-2003 and 2008-12 and Singapore now trains Timorese officials for ASEAN, but there is no defence agreement, exercise or course exchange. Lead with ASEAN integration and shared history; keep clear of the 2006 crisis, domestic politics and great-power rivalry.",
+    "points": [
+      {
+        "kind": "open",
+        "text": "Recall the SAF's service in Timor-Leste: more than 1,000 personnel, landing ships and UH-1H helicopters with UN missions in 1999-2003 and 2008-12, and Maj Gen Tan Huck Gim as UNMISET Force Commander in 2002-03.",
+        "why": "Shared history that the Falintil generation still leading the F-FDTL remembers.",
+        "sourceIds": [
+          "s8",
+          "s107"
+        ]
+      },
+      {
+        "kind": "open",
+        "text": "Congratulate them on full ADMM and ADMM-Plus membership and on the 2029 ASEAN chair; note that Singapore hosts the 21st ADMM in 2027.",
+        "why": "Gives a natural reason to offer help and to keep talking.",
+        "sourceIds": [
+          "s5",
+          "s120",
+          "s6"
+        ]
+      },
+      {
+        "kind": "open",
+        "text": "Refer to PM Wong's July 2026 visit and the eSTARS programme, which has trained more than 1,300 Timorese officials.",
+        "why": "Shows the defence offer sits within a whole-of-government commitment.",
+        "sourceIds": [
+          "s75",
+          "s138"
+        ]
+      },
+      {
+        "kind": "ask",
+        "text": "Ask what the F-FDTL needs to take part in ADMM-Plus experts' working groups and ASEAN exercises, which Malaysia said ASEAN would help it join.",
+        "why": "Finds a concrete gap Singapore can fill before 2027.",
+        "sourceIds": [
+          "s121",
+          "s5"
+        ]
+      },
+      {
+        "kind": "ask",
+        "text": "Ask how the Australian framework, the Portuguese programme and US training divide the work, so a Singapore offer adds to them.",
+        "why": "Avoids duplicating larger partners and signals respect for their coordination.",
+        "sourceIds": [
+          "s7",
+          "s96",
+          "s103"
+        ]
+      },
+      {
+        "kind": "ask",
+        "text": "Ask how they want to watch their sea and share information on illegal fishing, now that the National Maritime Authority reports dozens of foreign boats.",
+        "why": "Opens the door to IFC information-sharing.",
+        "sourceIds": [
+          "s21",
+          "s56"
+        ]
+      },
+      {
+        "kind": "offer",
+        "text": "Offer places on SAF courses, starting with the Goh Keng Swee Command and Staff College, which takes international officers each year.",
+        "why": "PME builds ties with the next generation of F-FDTL officers.",
+        "sourceIds": [
+          "s122"
+        ]
+      },
+      {
+        "kind": "offer",
+        "text": "Offer a Changi RHCC familiarisation on multinational disaster coordination; Timor-Leste pledged about 120 engineers and firefighters to the Philippines in November 2025 but the deployment was held back.",
+        "why": "Builds on their wish to contribute to regional HADR.",
+        "sourceIds": [
+          "s105",
+          "s143",
+          "s106"
+        ]
+      },
+      {
+        "kind": "offer",
+        "text": "Offer contact with the Information Fusion Centre and its maritime information-sharing tools.",
+        "why": "Low-cost help for a navy with very few ships.",
+        "sourceIds": [
+          "s133"
+        ]
+      },
+      {
+        "kind": "avoid",
+        "text": "Do not reopen the 2006 crisis, the dismissal of almost 600 petitioners, or the 2021 removal of the Chief of Staff.",
+        "why": "Sensitive episodes for serving leaders.",
+        "sourceIds": [
+          "s40",
+          "s98"
+        ]
+      },
+      {
+        "kind": "avoid",
+        "text": "Do not frame engagement as countering China or ask them to choose; President Ramos-Horta stresses non-alignment and China's minister praised Timor-Leste's 'strategic autonomy'.",
+        "why": "Dili takes help from all sides and resists being cast in a rivalry.",
+        "sourceIds": [
+          "s67",
+          "s70"
+        ]
+      },
+      {
+        "kind": "avoid",
+        "text": "Do not raise SAF training areas in Timor-Leste in a first meeting; the idea was floated by RSIS scholars in 2010, not by either government.",
+        "why": "Could read as Singapore wanting land rather than partnership.",
+        "sourceIds": [
+          "s151"
+        ]
+      }
+    ]
+  }
+}
