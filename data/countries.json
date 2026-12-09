@@ -751,6 +751,151 @@
       ]
     },
     {
+      "iso3": "mmr",
+      "name": "Myanmar",
+      "name_local": "မြန်မာ",
+      "lang": "my",
+      "region": "Indo-Pacific",
+      "sub_region": "Southeast Asia",
+      "file": "mmr.json",
+      "flag": "img/sym-flag-mmr.svg",
+      "status": "draft",
+      "last_refresh": "2026-12-09",
+      "sources": 217,
+      "coverage": 9,
+      "engagement": {
+        "level": 1,
+        "label": "Knowledge exchange",
+        "target": 2
+      },
+      "bluf": "Myanmar's military has ruled since the February 2021 coup and is fighting a civil war on many fronts that it came close to losing in 2023-24. Conscription, air power, drones and Chinese pressure on its opponents have won back some ground, and in April 2026 its leader became president after an election ASEAN did not recognise. For the SAF, Myanmar is not a defence partner: contact stays inside ASEAN's rules, limited to disaster relief and the threats that reach Singapore, and the war is studied from open sources.",
+      "spend": {
+        "pct_gdp": 6.6,
+        "year": 2024,
+        "basis": "SIPRI",
+        "estimate": true
+      },
+      "personnel": {
+        "value": 204000,
+        "year": 2026
+      },
+      "hero": {
+        "src": "img/hero-mmr-navy.jpg",
+        "alt": "Myanmar Navy stealth missile fast attack craft 492 (resized)",
+        "credit": "Myo Sann · CC BY-SA 4.0"
+      },
+      "leaders": [
+        {
+          "name": "Yar Pyae",
+          "short": "Yar Pyae",
+          "role": "Minister of Defence",
+          "photo": null
+        },
+        {
+          "name": "Ye Win Oo",
+          "short": "Ye Win Oo",
+          "role": "Commander-in-Chief",
+          "photo": null
+        },
+        {
+          "name": "Kyaw Swar Lin",
+          "short": "Kyaw Swar Lin",
+          "role": "Deputy Commander-in-Chief",
+          "photo": null
+        },
+        {
+          "name": "Htein Win",
+          "short": "Htein Win",
+          "role": "Navy chief",
+          "photo": null
+        },
+        {
+          "name": "Tun Win",
+          "short": "Tun Win",
+          "role": "Air Force chief",
+          "photo": null
+        },
+        {
+          "name": "Min Aung Hlaing",
+          "short": "Min Aung Hlaing",
+          "role": "President",
+          "photo": "img/kdl-mmr-minaunghlaing.jpg"
+        }
+      ],
+      "signals": [
+        {
+          "date": "2026-12",
+          "short": "Offensive into the central heartland",
+          "event_date": "2026-12-01"
+        },
+        {
+          "date": "2026-11",
+          "short": "ASEAN keeps Myanmar limits, opens a path",
+          "event_date": "2026-11-15"
+        },
+        {
+          "date": "2026-11",
+          "short": "Army claims resistance HQ seized",
+          "event_date": "2026-11-10"
+        },
+        {
+          "date": "2026-10",
+          "short": "ASEAN envoy presses on aid access",
+          "event_date": "2026-10-30"
+        },
+        {
+          "date": "2026-10",
+          "short": "Singapore takes the 2027 ADMM chair",
+          "event_date": "2026-10-29"
+        },
+        {
+          "date": "2026-10",
+          "short": "Yar Pyae named defence minister",
+          "event_date": "2026-10-15"
+        },
+        {
+          "date": "2026-10",
+          "short": "President visits Malaysia",
+          "event_date": "2026-10-07"
+        },
+        {
+          "date": "2026-10",
+          "short": "Kyauktaw air strikes kill 50 or more",
+          "event_date": "2026-09-28"
+        },
+        {
+          "date": "2026-08",
+          "short": "How the military is regaining ground",
+          "event_date": "2026-08-30"
+        },
+        {
+          "date": "2026-08",
+          "short": "Putin hosts Min Aung Hlaing",
+          "event_date": "2026-08-18"
+        },
+        {
+          "date": "2026-07",
+          "short": "Civilian killings rise, ACLED warns",
+          "event_date": "2026-07-27"
+        },
+        {
+          "date": "2026-07",
+          "short": "Singapore joins Bangkok Myanmar talks",
+          "event_date": "2026-07-12"
+        },
+        {
+          "date": "2026-06",
+          "short": "Xi pledges support on state visit",
+          "event_date": "2026-06-16"
+        },
+        {
+          "date": "2026-06",
+          "short": "Record meth seizures in the region",
+          "event_date": "2026-06-12"
+        }
+      ]
+    },
+    {
       "iso3": "mys",
       "name": "Malaysia",
       "name_local": "Malaysia",
