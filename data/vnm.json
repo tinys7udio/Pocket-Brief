@@ -6790,5 +6790,11 @@
       "s243",
       "s244"
     ]
-  }
+  },
+  "review": [
+    {
+      "part": "leaders",
+      "text": "Career: rank dates that conflict between sources were left out (Cuong's Major General and Lieutenant General, Nghia's Lieutenant General, Son's Major General). Giang's Military Region 1 dates differ by a month, so only years are shown. Early careers are mostly undated for Cuong, Nghia, Nghiem and Son."
+    }
+  ]
 }
