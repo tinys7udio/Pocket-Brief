@@ -976,6 +976,15 @@ button.rail-country:hover { background: var(--bg-hover); }
 .hm-sgp-l { position: absolute; transform: translate(-50%, 12px); font: 600 11px/1 var(--font-mono); letter-spacing: .06em; color: var(--home); pointer-events: none; }
 .hm-edge { position: absolute; display: inline-flex; align-items: center; gap: 6px; padding: 5px 9px; border-radius: 8px; background: color-mix(in srgb, var(--bg) 92%, transparent); box-shadow: inset 0 0 0 1px color-mix(in srgb, var(--home) 50%, transparent); font: 600 12px/1 var(--font-mono); color: var(--home); white-space: nowrap; pointer-events: none; }
 .hm-edge i { width: 8px; height: 8px; transform: rotate(45deg); background: var(--home); }
+.hm-far { position: absolute; z-index: 3; display: inline-flex; align-items: center; gap: 6px; height: 30px; padding: 0 8px 0 7px; border-radius: 999px; border: 0; background: color-mix(in srgb, var(--bg) 92%, transparent); box-shadow: inset 0 0 0 1px color-mix(in srgb, var(--accent) 45%, transparent); font: 600 13px/1 var(--font-body); color: var(--fg); cursor: pointer; }
+.hm-far .flag { width: 18px; } .hm-far .ar { display: inline-flex; color: var(--accent); } .hm-far .ar .ic { width: 14px; height: 14px; }
+.hm-idx { display: none; }
+@media (max-width: 639px) {
+  .hm-idx { display: grid; grid-template-columns: 1fr 1fr; gap: 6px; }
+  .hm-idx button { display: flex; align-items: center; gap: 8px; min-height: 44px; padding: 6px 10px; border: 0; border-radius: 12px; background: var(--bg); box-shadow: inset 0 0 0 1px var(--line-strong); font: 600 14px/1.2 var(--font-body); color: var(--fg); text-align: left; cursor: pointer; }
+  .hm-idx button .flag { width: 22px; flex: none; } .hm-idx button span:not(.lv) { flex: 1; min-width: 0; }
+  .hm-idx .lv { font: 600 11px/1 var(--font-mono); color: var(--accent); }
+}
 .hm-note { margin: 0; font-size: 11.5px; color: var(--fg-3); }
 .hm-regions { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 10px; }
 .hm-rt { display: flex; flex-direction: column; gap: 10px; padding: 14px; border-radius: 16px; background: var(--bg-raised); box-shadow: inset 0 0 0 1px var(--line); text-align: left; transition: box-shadow .2s; }
@@ -2146,7 +2155,7 @@ button.rail-country:hover { background: var(--bg-hover); }
   function declutter(cv) {
     const pins = [...cv.querySelectorAll('.hm-pin')]; if (!pins.length) return;
     const box = cv.getBoundingClientRect(), over = (a, b) => a.left < b.right && a.right > b.left && a.top < b.bottom && a.bottom > b.top;
-    const taken = [...cv.querySelectorAll('.hm-sgp, .hm-sgp-l, .hm-edge')].map(e => e.getBoundingClientRect());
+    const taken = [...cv.querySelectorAll('.hm-sgp, .hm-sgp-l, .hm-edge, .hm-far')].map(e => e.getBoundingClientRect());
     pins.forEach(p => { if (p.dataset.l0 === undefined) p.dataset.l0 = p.classList.contains('l') ? '1' : ''; p.classList.remove('c'); p.classList.toggle('l', !!p.dataset.l0); p.style.translate = ''; });
     // A full label must not cover another brief's point; one that cannot fit becomes a flag badge on its own point.
     const at = p => [p.offsetLeft, p.offsetTop], near = p => { const [x, y] = at(p); return pins.filter(o => o !== p && Math.hypot(at(o)[0] - x, at(o)[1] - y) < 90).length; };
@@ -2177,6 +2186,7 @@ button.rail-country:hover { background: var(--bg-hover); }
       taken.push(r);
     });
   }
+  matchMedia('(max-width: 639px)').addEventListener('change', () => { if (VIEW === 'home' && HOME.region) renderHome(); });
   let declutterT = 0;
   window.addEventListener('resize', () => { if (VIEW !== 'home') return; clearTimeout(declutterT); declutterT = setTimeout(() => $$('#home .hm-canvas').forEach(declutter), 120); });
   function worldHtml() {
@@ -2210,12 +2220,42 @@ button.rail-country:hover { background: var(--bg-hover); }
       <div class="hm-pg-w"><div class="hm-pg" style="--cols:${cols.length}"><span class="hm-corner"></span>${cols.map(k => `<span class="hm-mh${k === cur ? ' now' : ''}">${mon(k)}${k === cur ? ' · now' : ''}</span>`).join('')}${rows}</div></div>
       <div class="hm-pl">${cols.slice().reverse().filter(k => items.some(x => x.m === k)).map(k => `<span class="hm-mh${k === cur ? ' now' : ''}">${mon(k)}${k === cur ? ' · now' : ''}</span>${items.filter(x => x.m === k).sort((a, b) => key(b).localeCompare(key(a))).map(x => sigChip(x.c, x.s, x.up, true)).join('')}`).join('')}</div></section>`;
   }
+  // On a phone a region whose briefs crowd one part of the map is shown closer: the frame closes on the briefs and
+  // Singapore, and a brief far outside the cluster (Japan, seen from Southeast Asia) waits at the frame's edge, pointing
+  // the way. Returns null when cropping would gain little.
+  const isPhone = () => matchMedia('(max-width: 639px)').matches;
+  function phoneCrop(m, pts, hub) {
+    if (!isPhone() || pts.length < 4) return null;
+    const area = q => { const xs = q.map(p => p[1][0]), ys = q.map(p => p[1][1]); return (Math.max(...xs) - Math.min(...xs) + m.step) * (Math.max(...ys) - Math.min(...ys) + m.step); };
+    let keep = pts.slice(); const out = [];
+    for (let k = 0; k < 2 && keep.length > 3; k++) {
+      const all = area(keep.concat([['', hub]])), best = keep.map((p, i) => [i, area(keep.filter((_, j) => j !== i).concat([['', hub]]))]).sort((a, b) => a[1] - b[1])[0];
+      if (best[1] > all * 0.6) break;
+      out.push(keep[best[0]][0]); keep = keep.filter((_, j) => j !== best[0]);
+    }
+    const xs = keep.map(p => p[1][0]).concat(hub[0]), ys = keep.map(p => p[1][1]).concat(hub[1]);
+    let x0 = Math.min(...xs), x1 = Math.max(...xs), y0 = Math.min(...ys), y1 = Math.max(...ys);
+    const pad = Math.max(x1 - x0, y1 - y0) * 0.16 + m.step * 4; x0 -= pad; x1 += pad; y0 -= pad; y1 += pad;
+    let w = x1 - x0, h = y1 - y0;
+    if (w < h * 0.95) { x0 -= (h * 0.95 - w) / 2; w = h * 0.95; } else if (h < w / 1.15) { y0 -= (w / 1.15 - h) / 2; h = w / 1.15; }
+    w = Math.min(w, m.w); h = Math.min(h, m.h); x0 = Math.min(Math.max(x0, 0), m.w - w); y0 = Math.min(Math.max(y0, 0), m.h - h);
+    return w * h > m.w * m.h * 0.6 ? null : { x0, y0, w, h, out: new Set(out) };
+  }
   function regionHtml(reg) {
-    const m = WORLD.maps[reg.id], P = mapPaths(reg.id, reg.id), B = briefs().filter(c => c.rid === reg.id), sw = (m.step * 0.42).toFixed(2);
-    const sgpIn = m.points[WORLD.home.iso3], sgp = sgpIn || project(m, WORLD.home.lon, WORLD.home.lat), shown = B.filter(c => m.points[c.ISO]);
-    const svg = `<svg viewBox="0 0 ${m.w} ${m.h}" role="img" aria-label="Map of ${esc(reg.name)}. ${B.length ? `Briefs live: ${esc(B.map(c => c.name).join(', '))}.` : 'No brief here yet.'}">
+    const m0 = WORLD.maps[reg.id], P = mapPaths(reg.id, reg.id), B = briefs().filter(c => c.rid === reg.id), sw = (m0.step * 0.42).toFixed(2);
+    const sgpIn0 = m0.points[WORLD.home.iso3], sgp0 = sgpIn0 || project(m0, WORLD.home.lon, WORLD.home.lat), shown0 = B.filter(c => m0.points[c.ISO]);
+    const cr = phoneCrop(m0, shown0.map(c => [c.iso3, m0.points[c.ISO]]), sgp0);
+    // Positions below are in the frame's own coordinates; the SVG keeps the map's and only moves its view box.
+    const m = cr ? Object.assign({}, m0, { w: cr.w, h: cr.h, points: Object.fromEntries(Object.entries(m0.points).map(([k, p]) => [k, [p[0] - cr.x0, p[1] - cr.y0]])) }) : m0;
+    const sgpIn = sgpIn0 && (!cr || (sgp0[0] >= cr.x0 && sgp0[0] <= cr.x0 + cr.w && sgp0[1] >= cr.y0 && sgp0[1] <= cr.y0 + cr.h)) ? m.points[WORLD.home.iso3] : null;
+    const sgp = sgpIn || (cr ? [sgp0[0] - cr.x0, sgp0[1] - cr.y0] : sgp0), shown = shown0.filter(c => !cr || !cr.out.has(c.iso3)), far = cr ? shown0.filter(c => cr.out.has(c.iso3)) : [];
+    const svg = `<svg viewBox="${cr ? `${cr.x0.toFixed(1)} ${cr.y0.toFixed(1)} ${cr.w.toFixed(1)} ${cr.h.toFixed(1)}` : `0 0 ${m.w} ${m.h}`}" role="img" aria-label="Map of ${esc(reg.name)}. ${B.length ? `Briefs live: ${esc(B.map(c => c.name).join(', '))}.` : 'No brief here yet.'}">
       <path class="dots none" d="${P.out || ''}" stroke-width="${sw}"/><path class="dots has" d="${P.in || ''}" stroke-width="${sw}"/><path class="dots live" d="${P.live || ''}" stroke-width="${(m.step * 0.46).toFixed(2)}"/>
-      ${shown.map(c => arcEl(sgp, m.points[c.ISO], (c.engagement || {}).level || 0)).join('')}</svg>`;
+      ${shown0.map(c => arcEl(sgp0, m0.points[c.ISO], (c.engagement || {}).level || 0)).join('')}</svg>`;
+    // A brief outside the phone frame: a marker on the edge, pointing towards it.
+    const edge = far.map(c => { const p = m.points[c.ISO], cx = m.w / 2, cy = m.h / 2, dx = p[0] - cx, dy = p[1] - cy, t = Math.min(Math.abs((cx - m.w * 0.06) / (dx || 1e-6)), Math.abs((cy - m.h * 0.07) / (dy || 1e-6)));
+      const q = [cx + dx * t, cy + dy * t], deg = Math.atan2(dy, dx) * 180 / Math.PI, tx = q[0] > m.w * 0.6 ? '-100%' : q[0] < m.w * 0.4 ? '0%' : '-50%', ty = q[1] > m.h * 0.6 ? '-100%' : q[1] < m.h * 0.4 ? '0%' : '-50%';
+      return `<button class="hm-far" style="${pos(m, q)};transform:translate(${tx},${ty})" data-act="open-brief" data-v="${esc(c.iso3)}" aria-label="${esc(c.name)}, off this map: open the brief">${cFlag(c)}<span>${esc(c.name)}</span><span class="ar" style="transform:rotate(${deg.toFixed(0)}deg)">${icon('arrowRight')}</span></button>`; }).join('');
     const pins = shown.map(c => { const p = m.points[c.ISO]; return `<span class="hm-halo big" style="${pos(m, p)}"></span><button class="hm-pin big${p[0] / m.w > 0.62 ? ' l' : ''}" style="${pos(m, p)}" data-act="open-brief" data-v="${esc(c.iso3)}" aria-label="${esc(c.name)}: open the brief" title="${esc(c.name)}">${cFlag(c)}<span class="nm">${esc(c.name)}</span>${c.engagement ? `<span class="lv">L${c.engagement.level}</span>` : ''}</button>`; }).join('');
     let home = '';
     if (sgpIn) home = `<span class="hm-sgp" style="${pos(m, sgp)}"></span><span class="hm-sgp-l" style="${pos(m, sgp)}">Singapore</span>`;
@@ -2224,9 +2264,11 @@ button.rail-country:hover { background: var(--bg-hover); }
       const tx = sgp[0] > m.w ? '-100%' : sgp[0] < 0 ? '0%' : '-50%', ty = sgp[1] > m.h ? '-100%' : sgp[1] < 0 ? '0%' : '-50%';
       home = `<span class="hm-edge" style="${pos(m, [x, y])};transform:translate(${tx},${ty})"><i></i>Singapore</span>`;
     }
+    // On a phone every brief in the region is one tap away, straight under the map.
+    const idx = `<nav class="hm-idx" aria-label="Briefs in ${esc(reg.name)}">${B.map(c => `<button data-act="open-brief" data-v="${esc(c.iso3)}">${cFlag(c)}<span>${esc(c.name)}</span>${c.engagement ? `<span class="lv">L${esc(c.engagement.level)}</span>` : ''}</button>`).join('')}</nav>`;
     const side = B.length ? B.map(homeCard).join('') : `<div class="hm-empty">${icon('globe')}<b>No brief here yet</b><p>IREO adds a country only after it has been researched in full.</p><button class="pbtn" data-act="library">All briefs ${icon('arrowRight')}</button></div>`;
     return `<div class="hm-title"><a class="hm-back" href="./" data-act="home">${icon('arrowLeft')}World</a><h1>${esc(reg.name)}</h1>${B.length ? `<span class="hm-count"><i></i>${plural(B.length, 'brief')} live</span>` : ''}</div>
-      <div class="hm-reg"><section class="hm-map" aria-label="${esc(reg.name)} map"><div class="hm-canvas">${svg}${pins}${home}</div><p class="hm-note">${esc(WORLD.note)}</p></section><div class="hm-side">${side}</div></div>`;
+      <div class="hm-reg"><section class="hm-map${cr ? ' zoomed' : ''}" aria-label="${esc(reg.name)} map"><div class="hm-canvas">${svg}${pins}${home}${edge}</div>${B.length > 3 ? idx : ''}<p class="hm-note">${esc(WORLD.note)}</p></section><div class="hm-side">${side}</div></div>`;
   }
   // A brief's card in its region: photo, symbols, three measures, the key people and the latest signals. All from the manifest.
   function homeCard(c) {
