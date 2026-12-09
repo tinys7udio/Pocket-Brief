@@ -9,7 +9,7 @@
   "status": "draft",
   "reviewed_by": null,
   "last_reviewed": null,
-  "last_refresh": "2026-12-09",
+  "last_refresh": "2026-12-10",
   "sources": [
     {
       "id": "s1",
@@ -696,8 +696,8 @@
       "id": "s88",
       "title": "New Zealand signs defence arrangement with Timor-Leste",
       "url": "https://www.national.org.nz/news/260611-new-zealand-signs-defence-arrangement-wi",
-      "tier": "official",
-      "publisher": "Hon Chris Penk, NZ Minister of Defence (New Zealand National Party site)",
+      "tier": "press",
+      "publisher": "New Zealand National Party site (NZ defence minister's release)",
       "date": "2026-06-11"
     },
     {
@@ -1747,7 +1747,7 @@
         ]
       },
       {
-        "text": "Air: a Cessna 206 surveillance aircraft from the US (June 2023), the force's first military aircraft, and a Cessna 172P; US Air Force advisers trained the air component in Baucau and Dili in June 2023.",
+        "text": "Air: a second-hand Cessna 206 surveillance aircraft handed over by the US in June 2023 and a Cessna 172P; US Air Force advisers trained the air component the same month.",
         "confidence": "claimed",
         "sourceIds": [
           "s23",
@@ -1771,7 +1771,7 @@
         ]
       },
       {
-        "text": "Maritime policing: the police maritime unit, not the navy, made the April 2026 seizure of an Indonesian fishing boat, and the government reports more than 50 illegal foreign vessels in five months and losses of over US$48 million since 2024.",
+        "text": "Maritime policing: the police maritime unit, not the navy, made the April 2026 seizure of an Indonesian fishing boat, and Tatoli reports more than 50 illegal foreign vessels in five months and losses of over US$48 million since 2024.",
         "confidence": "claimed",
         "sourceIds": [
           "s55",
@@ -1807,7 +1807,7 @@
         ]
       },
       {
-        "text": "China is funding a military hospital behind the F-FDTL headquarters in Dili for soldiers, veterans and police (agreement August 2025, implementation agreement July 2026), and had earlier offered to upgrade the Hera naval base.",
+        "text": "China is funding a military hospital behind the F-FDTL headquarters in Dili for soldiers, veterans and police (agreement August 2025; Tatoli reports an implementation agreement in July 2026), and had earlier offered to upgrade the Hera naval base.",
         "confidence": "claimed",
         "sourceIds": [
           "s29",
@@ -2199,11 +2199,12 @@
           ]
         },
         {
-          "text": "Signed the 2025 agreement for a China-funded military hospital and briefed the cabinet on it in July 2026.",
-          "confidence": "claimed",
+          "text": "His ministry handles the China-funded military hospital for the F-FDTL: agreement signed August 2025; Tatoli reports an implementation agreement in July 2026.",
+          "confidence": "assessed",
           "sourceIds": [
             "s29",
-            "s30"
+            "s30",
+            "s60"
           ]
         }
       ],
@@ -2356,7 +2357,7 @@
           ]
         },
         {
-          "text": "Received Portugal's Grand Cross of the Order of Military Merit in February 2026.",
+          "text": "Tatoli reports he received Portugal's Grand Cross of the Order of Military Merit in February 2026, as Portugal renewed its defence programme with Timor-Leste.",
           "confidence": "claimed",
           "sourceIds": [
             "s95",
@@ -2913,7 +2914,7 @@
     {
       "domain": "Disaster response with few assets",
       "why": {
-        "text": "The F-FDTL relies on engineers, partner-built facilities (the Baucau relief warehouse and hangar, 2025) and annual Hari'i Hamutuk construction work. In November 2025 it offered about 120 engineers and firefighters to the Philippines, but the deployment was held back over transport and approvals.",
+        "text": "The F-FDTL relies on engineers, partner-built facilities (the Baucau relief warehouse and hangar, 2025) and annual Hari'i Hamutuk construction work. In November 2025 it offered about 120 engineers and firefighters to the Philippines, but Tatoli reported that the deployment was held back over airspace clearance and the host's decision.",
         "confidence": "claimed",
         "sourceIds": [
           "s12",
@@ -3451,7 +3452,7 @@
         "name": "HADR coordination",
         "objective": "Help the F-FDTL plug into regional disaster response through Changi RHCC and ADMM-Plus HADR work.",
         "basis": {
-          "text": "Timor-Leste wants to contribute to regional relief (its Philippines pledge in November 2025) but the deployment stalled; its forces practise HADR every year in Hari'i Hamutuk and gained a relief warehouse and hangar at Baucau in 2025.",
+          "text": "Timor-Leste wants to contribute to regional relief (its Philippines pledge in November 2025), though Tatoli reported the deployment stalled; its forces practise HADR every year in Hari'i Hamutuk and gained a relief warehouse and hangar at Baucau in 2025.",
           "confidence": "assessed",
           "sourceIds": [
             "s105",
@@ -3668,7 +3669,7 @@
       "headline": "Minister Chan Chun Sing met representatives of Timor-Leste at the 20th ADMM in Cebu, where ministers backed its integration into the ADMM process.",
       "short": "Chan meets Timor-Leste at 20th ADMM",
       "event_date": "2026-10-28",
-      "sowhat": "The first recorded bilateral defence meeting since Timor-Leste joined; a base for policy talks.",
+      "sowhat": "A ministerial-level defence meeting inside the ADMM; a base for policy talks.",
       "url": "https://www.mindef.gov.sg/news-and-events/latest-releases/28oct26-nr/",
       "publisher": "MINDEF Singapore",
       "tier": "official",
@@ -3958,13 +3959,13 @@
         "headline": "National Defence Law"
       },
       {
-        "text": "The F-FDTL began sending military observers to South Sudan, after serving with UN forces in Lebanon and Kosovo.",
+        "text": "The F-FDTL began sending military observers to South Sudan; it has also served with UN forces in Lebanon and Kosovo.",
         "confidence": "claimed",
         "sourceIds": [
           "s52"
         ],
         "date": "2011",
-        "headline": "First UN observers abroad"
+        "headline": "Observers to South Sudan"
       },
       {
         "text": "The Council of Ministers approved the first Strategic Concept for Defence and Security.",
@@ -3986,14 +3987,14 @@
         "headline": "Generational change of command"
       },
       {
-        "text": "The US handed the Air Component a Cessna 206 surveillance aircraft, its first military aircraft.",
+        "text": "The US handed the Air Component a Cessna 206 surveillance aircraft and US Air Force advisers trained its crews.",
         "confidence": "claimed",
         "sourceIds": [
           "s23",
           "s34"
         ],
         "date": "2023-06",
-        "headline": "First military aircraft"
+        "headline": "Surveillance aircraft from the US"
       },
       {
         "text": "Australia marked training of F-FDTL crews for Guardian-class patrol boats, which have still not entered Timorese service.",
@@ -4024,7 +4025,7 @@
         "headline": "Into the ADMM"
       },
       {
-        "text": "Timor-Leste pledged about 120 engineers and firefighters to the Philippines after a typhoon; the deployment was later held back.",
+        "text": "Timor-Leste pledged about 120 engineers and firefighters to the Philippines after a typhoon; Tatoli reported the deployment was later held back.",
         "confidence": "claimed",
         "sourceIds": [
           "s105",
@@ -4032,7 +4033,7 @@
           "s106"
         ],
         "date": "2025-11-07",
-        "headline": "First offer of regional HADR"
+        "headline": "HADR pledge to the Philippines"
       }
     ],
     "relations": [
@@ -4167,7 +4168,7 @@
         "headline": "Portugal programme"
       },
       {
-        "text": "Dong Jun visited Dili and offered closer military ties; Lusa called it the first such visit.",
+        "text": "Dong Jun visited Dili, praised Timor-Leste's 'strategic autonomy' and offered closer military ties.",
         "confidence": "claimed",
         "sourceIds": [
           "s70",
@@ -4302,7 +4303,7 @@
       ],
       "depth": 2,
       "relation": {
-        "text": "Former colonial power and CPLP partner that trains F-FDTL officers. In July 2026 Portugal's defence minister marked a new four-year defence cooperation programme, and Timor-Leste approved it with an MoU on F-FDTL capabilities; Portugal gave the CDF its Grand Cross of Military Merit in February 2026. Through the CPLP the F-FDTL is due to host the FELINO exercise in 2027.",
+        "text": "Former colonial power and CPLP partner that trains F-FDTL officers. In July 2026 Portugal's defence minister marked a new four-year defence cooperation programme, and Timor-Leste approved it with an MoU on F-FDTL capabilities; Tatoli reports that Portugal gave the CDF its Grand Cross of Military Merit (February 2026) and that the F-FDTL will host the CPLP's FELINO exercise in 2027.",
         "confidence": "claimed",
         "sourceIds": [
           "s96",
@@ -4862,7 +4863,7 @@
         "when": "Oct 2026"
       },
       {
-        "text": "China's defence minister Dong Jun visited Dili in August 2026, during the Falintil anniversary; Lusa called it the first visit by a Chinese defence minister. He praised Timor-Leste's 'strategic autonomy' and offered to take military ties to a new level. No new defence agreement was published; China is already funding a military hospital (agreement August 2025, implementation agreement July 2026).",
+        "text": "China's defence minister Dong Jun visited Dili in August 2026. He praised Timor-Leste's 'strategic autonomy' and offered to take military ties to a new level. No new defence agreement was published; China is already funding a military hospital (agreement August 2025; the state news agency Tatoli reports an implementation agreement in July 2026).",
         "confidence": "claimed",
         "sourceIds": [
           "s70",
@@ -4913,7 +4914,7 @@
         "when": "Jun-Aug 2026"
       },
       {
-        "text": "Illegal fishing was in the news through April and May 2026. The police maritime unit seized an Indonesian boat with 9 tonnes of catch, the National Maritime Authority reported more than 50 illegal foreign vessels in five months, and the defence minister blamed the lack of patrol vessels.",
+        "text": "Illegal fishing was in the news through April and May 2026. The police maritime unit seized an Indonesian boat with 9 tonnes of catch, the state news agency Tatoli reported more than 50 illegal foreign vessels in five months, and the defence minister blamed the lack of patrol vessels.",
         "confidence": "claimed",
         "sourceIds": [
           "s21",
@@ -4995,7 +4996,7 @@
       },
       {
         "kind": "offer",
-        "text": "Offer a Changi RHCC familiarisation on multinational disaster coordination; Timor-Leste pledged about 120 engineers and firefighters to the Philippines in November 2025 but the deployment was held back.",
+        "text": "Offer a Changi RHCC familiarisation on multinational disaster coordination; Timor-Leste pledged about 120 engineers and firefighters to the Philippines in November 2025 but, Tatoli reported, the deployment was held back.",
         "why": "Builds on their wish to contribute to regional HADR.",
         "sourceIds": [
           "s105",

@@ -1526,6 +1526,146 @@
       ]
     },
     {
+      "iso3": "tls",
+      "name": "Timor-Leste",
+      "name_local": "Timor Lorosa'e",
+      "lang": "pt",
+      "region": "Indo-Pacific",
+      "sub_region": "Southeast Asia",
+      "file": "tls.json",
+      "flag": "img/sym-flag-tls.svg",
+      "status": "draft",
+      "last_refresh": "2026-12-10",
+      "sources": 151,
+      "coverage": 9,
+      "engagement": {
+        "level": 1,
+        "label": "Knowledge exchange",
+        "target": 5
+      },
+      "bluf": "Timor-Leste's F-FDTL is a light force of about 2,000-2,300 people (IISS gives 2,250) on a budget SIPRI puts at US$48 million in 2025, 2.25% of GDP: two infantry battalions, a few patrol boats and two light aircraft, paid for from a Petroleum Fund the IMF says could run out by the end of the 2030s. A full member of ASEAN and the ADMM since October 2025 and ASEAN chair in 2029, it relies on Australia, the US, Portugal and others for training and equipment while also taking Chinese aid; for the SAF it is a former peacekeeping theatre where defence ties must be built almost from zero.",
+      "spend": {
+        "pct_gdp": 2.25,
+        "year": 2025,
+        "basis": "SIPRI",
+        "estimate": false
+      },
+      "personnel": {
+        "value": 2250,
+        "year": 2026
+      },
+      "hero": {
+        "src": "img/hero-tls-infantry.jpg",
+        "alt": "F-FDTL Land Component infantry on parade, 3 March 2019",
+        "credit": "J. F. Guterres, Presidency of Timor-Leste · Public domain"
+      },
+      "leaders": [
+        {
+          "name": "José Ramos-Horta",
+          "short": "Ramos-Horta",
+          "role": "President, Supreme Commander",
+          "photo": null
+        },
+        {
+          "name": "Xanana Gusmão",
+          "short": "Xanana",
+          "role": "Prime Minister",
+          "photo": null
+        },
+        {
+          "name": "Donaciano do Rosário da Costa Gomes",
+          "short": "Klamar Fuik",
+          "role": "Minister of Defence",
+          "photo": "img/kdl-tls-klamarfuik.jpg"
+        },
+        {
+          "name": "Domingos Raul",
+          "short": "Falur Rate Laek",
+          "role": "Chief of Defence Force",
+          "photo": "img/kdl-tls-falur.jpg"
+        },
+        {
+          "name": "Calisto dos Santos",
+          "short": "Coliati",
+          "role": "Vice Chief of Defence Force",
+          "photo": "img/kdl-tls-coliati.jpg"
+        },
+        {
+          "name": "José da Costa Soares",
+          "short": "Trix",
+          "role": "Chief of Staff",
+          "photo": null
+        }
+      ],
+      "signals": [
+        {
+          "date": "2026-11",
+          "short": "Timor-Leste to chair ASEAN in 2029",
+          "event_date": "2026-11-14"
+        },
+        {
+          "date": "2026-10",
+          "short": "Chan meets Timor-Leste at 20th ADMM",
+          "event_date": "2026-10-28"
+        },
+        {
+          "date": "2026-10",
+          "short": "Australia signs defence framework",
+          "event_date": "2026-10-22"
+        },
+        {
+          "date": "2026-08",
+          "short": "China's defence minister visits Dili"
+        },
+        {
+          "date": "2026-08",
+          "short": "Pacific Partnership returns to Dili",
+          "event_date": "2026-08-13",
+          "event_end": "2026-08-26"
+        },
+        {
+          "date": "2026-07",
+          "short": "US Army Pacific deputy visits Dili",
+          "event_date": "2026-07-28",
+          "event_end": "2026-07-30"
+        },
+        {
+          "date": "2026-07",
+          "short": "Portugal renews defence programme",
+          "event_date": "2026-07-27"
+        },
+        {
+          "date": "2026-07",
+          "short": "PM Wong makes first visit to Dili",
+          "event_date": "2026-07-02",
+          "event_end": "2026-07-03"
+        },
+        {
+          "date": "2026-06",
+          "short": "New Zealand defence arrangement signed",
+          "event_date": "2026-06-11"
+        },
+        {
+          "date": "2026-05",
+          "short": "Ramos-Horta gives SLD special address",
+          "event_date": "2026-05-30"
+        },
+        {
+          "date": "2026-05",
+          "short": "Marles visits Dili"
+        },
+        {
+          "date": "2026-04",
+          "short": "Illegal fishing exposes patrol gap"
+        },
+        {
+          "date": "2026-01",
+          "short": "Australia, Timor-Leste 'new era' pact",
+          "event_date": "2026-01-29"
+        }
+      ]
+    },
+    {
       "iso3": "vnm",
       "name": "Viet Nam",
       "name_local": "Việt Nam",
