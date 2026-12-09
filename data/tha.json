@@ -9,7 +9,7 @@
   "status": "draft",
   "reviewed_by": null,
   "last_reviewed": null,
-  "last_refresh": "2026-12-09",
+  "last_refresh": "2026-12-10",
   "sources": [
     {
       "id": "s1",
@@ -4683,6 +4683,17 @@
     ]
   },
   "signals": [
+    {
+      "date": "2026-12",
+      "headline": "On 9 Dec 2026 the Thai army defended opening Ta Kwai temple and Hill 350 to visitors after Cambodia protested, saying the temple is in Thai territory and that the protest had not changed the situation on the ground.",
+      "short": "Army rejects Cambodia's Ta Kwai protest",
+      "event_date": "2026-12-09",
+      "sowhat": "Border sites remain a flashpoint despite the ceasefire and the observer mission Singapore is due to lead in 2027.",
+      "url": "https://www.khaosodenglish.com/news/2026/12/09/thai-army-brushes-off-cambodian-protest-says-ta-kwai-temple-is-in-thai-territory/",
+      "publisher": "Khaosod English",
+      "tier": "press",
+      "auto": true
+    },
     {
       "date": "2026-12",
       "event_date": "2026-12-07",
