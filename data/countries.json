@@ -2,6 +2,150 @@
   "default": "pol",
   "countries": [
     {
+      "iso3": "brn",
+      "name": "Brunei",
+      "name_local": "Negara Brunei Darussalam",
+      "lang": "ms",
+      "region": "Indo-Pacific",
+      "sub_region": "Southeast Asia",
+      "file": "brn.json",
+      "flag": "img/sym-flag-brn.svg",
+      "status": "draft",
+      "last_refresh": "2026-12-09",
+      "sources": 173,
+      "coverage": 9,
+      "engagement": {
+        "level": 6,
+        "label": "Exercise participant",
+        "target": 6
+      },
+      "bluf": "Brunei keeps a small, professional force of about 7,000 (no official figure) on a budget SIPRI puts at 3.65% of GDP in 2024 (US$0.56 billion): a light infantry brigade, a patrol navy and an air force of helicopters, transports and drones, with no combat aircraft. It gets its security from partners as much as from its own forces, hosting a British Gurkha battalion and five decades of SAF training while exercising with the US, Australia and China, and in 2026 it launched a white paper update, Force 2035 and a joint Special Operations Command.",
+      "spend": {
+        "pct_gdp": 3.65,
+        "year": 2024,
+        "basis": "SIPRI",
+        "estimate": false
+      },
+      "personnel": {
+        "value": 7000,
+        "year": 2023
+      },
+      "hero": {
+        "src": "img/hero-brn-pahlawanwarrior.jpg",
+        "alt": "The Royal Brunei Armed Forces Band leads the formation at the opening of Exercise Pahlawan Warrior 26, Tutong Camp, August 2026",
+        "credit": "Sgt. Danielle Rayon, U.S. Army · Public domain"
+      },
+      "leaders": [
+        {
+          "name": "Sultan Haji Hassanal Bolkiah",
+          "short": "Hassanal Bolkiah",
+          "role": "Supreme Commander and Minister of Defence",
+          "photo": "img/kdl-brn-hassanal.jpg"
+        },
+        {
+          "name": "Halbi Mohd Yussof",
+          "short": "Halbi",
+          "role": "Minister of Defence II",
+          "photo": "img/kdl-brn-halbi.jpg"
+        },
+        {
+          "name": "Muhammad Haszaimi Bol Hassan",
+          "short": "Haszaimi",
+          "role": "Commander RBAF",
+          "photo": null
+        },
+        {
+          "name": "Aldi Hassan",
+          "short": "Aldi",
+          "role": "Commander RBLF",
+          "photo": null
+        },
+        {
+          "name": "Sahibul Bahari Zainal Abidin",
+          "short": "Sahibul",
+          "role": "Commander RBN",
+          "photo": null
+        },
+        {
+          "name": "Haszahaidi Ahmad Daud",
+          "short": "Haszahaidi",
+          "role": "Commander RBAirF",
+          "photo": null
+        }
+      ],
+      "signals": [
+        {
+          "date": "2026-11",
+          "short": "Brunei, China co-host peacekeeping drill",
+          "event_date": "2026-11-30"
+        },
+        {
+          "date": "2026-11",
+          "short": "Golden Jubilee year closes",
+          "event_date": "2026-11-21"
+        },
+        {
+          "date": "2026-10",
+          "short": "Joint parade marks 50 years of ties",
+          "event_date": "2026-10-10"
+        },
+        {
+          "date": "2026-10",
+          "short": "Navies open underwater demolition range",
+          "event_date": "2026-10-08"
+        },
+        {
+          "date": "2026-10",
+          "short": "Air forces launch Exercise Vanguard",
+          "event_date": "2026-10-01"
+        },
+        {
+          "date": "2026-10",
+          "short": "First H145M helicopters near delivery"
+        },
+        {
+          "date": "2026-09",
+          "short": "Halbi meets Dong Jun at Xiangshan"
+        },
+        {
+          "date": "2026-08",
+          "short": "US Pacific Angel relief drill at Rimba",
+          "event_date": "2026-08-31"
+        },
+        {
+          "date": "2026-08",
+          "short": "Pahlawan Warrior 26 with US Guard",
+          "event_date": "2026-08-11"
+        },
+        {
+          "date": "2026-07",
+          "short": "First PLA Navy fleet visit to Brunei",
+          "event_date": "2026-07-24",
+          "event_end": "2026-07-28"
+        },
+        {
+          "date": "2026-06",
+          "short": "Cabinet reshuffle; Sultan keeps defence",
+          "event_date": "2026-06-04"
+        },
+        {
+          "date": "2026-06",
+          "short": "Sultan approves special operations command",
+          "event_date": "2026-05-31"
+        },
+        {
+          "date": "2026-06",
+          "short": "US MQ-9 makes first landing in Brunei",
+          "event_date": "2026-05-29"
+        },
+        {
+          "date": "2026-04",
+          "short": "New RBLF chief visits Singapore",
+          "event_date": "2026-04-27"
+        }
+      ]
+    },
+    {
       "iso3": "idn",
       "name": "Indonesia",
       "name_local": "Indonesia",
