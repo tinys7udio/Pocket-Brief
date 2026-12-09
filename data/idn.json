@@ -2791,6 +2791,7 @@
  "leadership": [
   {
    "name": "Sjafrie Sjamsoeddin",
+   "short_name": "Sjafrie",
    "name_local": "Sjafrie Sjamsoeddin",
    "appointment": "Minister of Defence (Menteri Pertahanan)",
    "role_short": "Minister of Defence",
@@ -2990,6 +2991,7 @@
   },
   {
    "name": "Agus Subiyanto",
+   "short_name": "Agus",
    "name_local": "Jenderal TNI Agus Subiyanto",
    "appointment": "Commander of the Indonesian National Armed Forces (Panglima TNI)",
    "role_short": "Commander of the TNI",
@@ -3167,6 +3169,7 @@
   },
   {
    "name": "Tandyo Budi Revita",
+   "short_name": "Tandyo",
    "name_local": "Jenderal TNI Tandyo Budi Revita",
    "appointment": "Chief of Staff of the Indonesian Army (Kepala Staf TNI Angkatan Darat, KSAD)",
    "role_short": "Army Chief of Staff",
@@ -3309,6 +3312,7 @@
   },
   {
    "name": "Muhammad Ali",
+   "short_name": "Ali",
    "name_local": "Laksamana TNI Muhammad Ali",
    "appointment": "Chief of Staff of the Indonesian Navy (Kepala Staf TNI Angkatan Laut, KSAL)",
    "role_short": "Navy Chief of Staff",
@@ -3469,6 +3473,7 @@
   },
   {
    "name": "Mohamad Tonny Harjono",
+   "short_name": "Tonny",
    "name_local": "Marsekal TNI Mohamad Tonny Harjono",
    "appointment": "Chief of Staff of the Indonesian Air Force (Kepala Staf TNI Angkatan Udara, KSAU)",
    "role_short": "Air Force Chief of Staff",
@@ -3646,6 +3651,7 @@
   },
   {
    "name": "Maruli Simanjuntak",
+   "short_name": "Maruli",
    "name_local": "Jenderal TNI Maruli Simanjuntak",
    "appointment": "Deputy Commander of the TNI (Wakil Panglima TNI) and Head of the National Border Management Agency (BNPP)",
    "role_short": "Deputy Commander of the TNI",
