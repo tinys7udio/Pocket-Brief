@@ -58,6 +58,9 @@ These were hard-won in the prototype. Keep them conceptually even though the cod
 - No secrets in the repo. Deploy config and tokens stay out of git.
 - People: public role information only. No family names, children, addresses or private accounts (see
   `schema/` privacy rule). The app is published on the open internet, so treat every field as public.
+  One exception (December 2026, owner's decision): a relative who holds or held public office may be named where
+  the relationship is part of the public record of an appointment or succession (e.g. Cambodia's father-to-son
+  successions).
 - The app follows IREO's research stages: **Frame → Collect → Analyse → Present**, then Sources.
 
 ## Stack (see HANDOVER.md for the full spec)

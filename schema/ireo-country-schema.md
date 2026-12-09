@@ -222,3 +222,8 @@ points) from word count, so the layer stays honest about its length as the data 
 Public role information only. `interests` must be self-disclosed or reported by reputable press.
 `family` only as stated in an official biography, summarised (e.g. "Married, two sons"): no names of
 family members, nothing about children beyond a count, no addresses, no private or unverified accounts.
+
+**Exception (owner's decision, December 2026):** a relative who holds or held public office may be named, with the
+relationship, where that relationship is part of the public record of an appointment or succession (e.g. a son who
+succeeded his father as defence minister or service chief). Cite a reputable source for it, say it in the leader's
+`bio` or `note`, not in `family`, and say nothing about that relative beyond the public office.
