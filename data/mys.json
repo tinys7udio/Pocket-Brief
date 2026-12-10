@@ -1738,6 +1738,295 @@
       "tier": "reference",
       "publisher": "Janes",
       "date": "2026"
+    },
+    {
+      "id": "s220",
+      "title": "Mohamed Khaled Nordin (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Mohamed_Khaled_Nordin",
+      "tier": "reference",
+      "publisher": "Wikipedia"
+    },
+    {
+      "id": "s221",
+      "title": "Khaled helms Higher Education Ministry for a second time",
+      "url": "https://www.thestar.com.my/news/nation/2022/12/02/khaled-helms-higher-education-ministry-for-a-second-time",
+      "tier": "press",
+      "publisher": "The Star",
+      "date": "2022-12-02"
+    },
+    {
+      "id": "s222",
+      "title": "Khaled Nordin Boustead's new chairman",
+      "url": "https://nst.com.my/amp/business/2020/04/588833/khaled-nordin-bousteads-new-chairman",
+      "tier": "press",
+      "publisher": "New Straits Times",
+      "date": "2020-04"
+    },
+    {
+      "id": "s223",
+      "title": "Bernama report on Malek Razak's appointment as Chief of Defence Force (career from Sandhurst, 1985)",
+      "url": "https://bernama.com/en/news.php?id=2520070",
+      "tier": "press",
+      "publisher": "Bernama",
+      "date": "2026-01"
+    },
+    {
+      "id": "s224",
+      "title": "Hajiji menerima cenderamata daripada Noorrul (5th Division handover, 11 September 2024)",
+      "url": "https://wartaoriental.com/?p=139709",
+      "tier": "press",
+      "publisher": "Warta Oriental",
+      "date": "2024-09"
+    },
+    {
+      "id": "s225",
+      "title": "Malek Razak dilantik Panglima 2 Briged baharu",
+      "url": "https://www.sinarharian.com.my/ampArticle/34819",
+      "tier": "press",
+      "publisher": "Sinar Harian"
+    },
+    {
+      "id": "s226",
+      "title": "First batch of Malbatt 850-6 departs for Lebanon",
+      "url": "https://www.malaymail.com/news/malaysia/2018/09/06/first-batch-of-malbatt-850-6-departs-for-lebanon/1670155",
+      "tier": "press",
+      "publisher": "Malay Mail",
+      "date": "2018-09-06"
+    },
+    {
+      "id": "s227",
+      "title": "Malbatt 850-6 departs Lebanon",
+      "url": "https://nst.com.my/amp/news/nation/2018/09/409012/malbatt-850-6-departs-lebanon",
+      "tier": "press",
+      "publisher": "New Straits Times",
+      "date": "2018-09"
+    },
+    {
+      "id": "s228",
+      "title": "Pembawa pulang kapal selam pertama Malaysia kini Panglima Tentera Laut ke-19",
+      "url": "https://www.sinarharian.com.my/article/687134/berita/nasional/pembawa-pulang-kapal-selam-pertama-malaysia-kini-panglima-tentera-laut-ke-19",
+      "tier": "press",
+      "publisher": "Sinar Harian",
+      "date": "2024-09"
+    },
+    {
+      "id": "s229",
+      "title": "Zulhelmy is new deputy chief of Navy",
+      "url": "https://www.thestar.com.my/news/nation/2023/08/12/zulhelmy-is-new-deputy-chief-of-navy",
+      "tier": "press",
+      "publisher": "The Star",
+      "date": "2023-08-12"
+    },
+    {
+      "id": "s230",
+      "title": "Datuk Zulhelmy dilantik Panglima Tentera Laut ke-19",
+      "url": "https://www.utusan.com.my/nasional/2024/09/datuk-zulhelmy-dilantik-panglima-tentera-laut-ke-19",
+      "tier": "press",
+      "publisher": "Utusan Malaysia",
+      "date": "2024-09"
+    },
+    {
+      "id": "s231",
+      "title": "TLDM Dapat Timbalan Panglima Tentera Laut Yang Baru, Kedua Dalam Tempoh 8 Bulan",
+      "url": "https://defencesecurityasia.com/tldm-timbalan-panglima-lantik/",
+      "tier": "press",
+      "publisher": "Defence Security Asia",
+      "date": "2023-08"
+    },
+    {
+      "id": "s232",
+      "title": "Komander Bawa Pulang Kapal Selam Negara Pertama Dari Perancis Dilantik Panglima TLDM",
+      "url": "https://defencesecurityasia.com/komander-bawa-pulang-kapal-selam-negara-pertama-dari-perancis-dilantik-panglima-tldm/",
+      "tier": "press",
+      "publisher": "Defence Security Asia",
+      "date": "2024-09"
+    },
+    {
+      "id": "s233",
+      "title": "RMN Admirals (Royal Malaysian Navy leadership biographies)",
+      "url": "https://navy.mil.my/index.php/en/leadership/196-officer-leadership/235-officer-leadership",
+      "tier": "official",
+      "publisher": "Royal Malaysian Navy"
+    },
+    {
+      "id": "s234",
+      "title": "Muhamad Norazlan dilantik Panglima Tentera Udara ke-21",
+      "url": "https://www.bharian.com.my/amp/berita/nasional/2025/06/1412627/muhamad-norazlan-dilantik-panglima-tentera-udara-ke-21",
+      "tier": "press",
+      "publisher": "Berita Harian",
+      "date": "2025-06"
+    },
+    {
+      "id": "s235",
+      "title": "Berita Harian report: RMAF chief awarded the PASKAU blue beret after completing PASKAU specialist training",
+      "url": "https://www.bharian.com.my/amp/berita/nasional/2025/11/1466638/bhplus",
+      "tier": "press",
+      "publisher": "Berita Harian",
+      "date": "2025-11"
+    },
+    {
+      "id": "s236",
+      "title": "'Proud and excited': RMAF chief leads National Day flypast",
+      "url": "https://www.nst.com.my/amp/news/nation/2026/08/1522397/proud-and-excited-rmaf-chief-leads-national-day-flypast-watch",
+      "tier": "press",
+      "publisher": "New Straits Times",
+      "date": "2026-08"
+    },
+    {
+      "id": "s237",
+      "title": "Tengku Fauzi appointed joint forces commander",
+      "url": "https://fmtv5.freemalaysiatoday.com/category/nation/2026/02/06/tengku-fauzi-appointed-joint-forces-commander",
+      "tier": "press",
+      "publisher": "Free Malaysia Today",
+      "date": "2026-02-06"
+    },
+    {
+      "id": "s238",
+      "title": "Elite airborne unit now permanent element in EssZone",
+      "url": "https://www.freemalaysiatoday.com/category/nation/2017/11/23/elite-airborne-unit-now-permanent-element-in-esszone",
+      "tier": "press",
+      "publisher": "Free Malaysia Today",
+      "date": "2017-11-23"
+    },
+    {
+      "id": "s239",
+      "title": "Berita Harian report naming him Commander, 10th Parachute Brigade (February 2018)",
+      "url": "https://www.bharian.com.my/amp/berita/nasional/2018/02/391129/bhplus",
+      "tier": "press",
+      "publisher": "Berita Harian",
+      "date": "2018-02"
+    },
+    {
+      "id": "s240",
+      "title": "TDM akan terima dua kepimpinan tertinggi baharu esok",
+      "url": "https://www.sinarharian.com.my/article/277284/berita/nasional/tdm-akan-terima-dua-kepimpinan-tertinggi-baharu-esok",
+      "tier": "press",
+      "publisher": "Sinar Harian",
+      "date": "2023-09"
+    },
+    {
+      "id": "s241",
+      "title": "The Sun (Malaysia), 6 September 2023: new Army leadership (Tengku Muhammad Fauzi to be Deputy Chief of Army)",
+      "url": "https://www.pressreader.com/malaysia/the-sun-malaysia/20230906/281560885372669",
+      "tier": "press",
+      "publisher": "The Sun (via PressReader)",
+      "date": "2023-09-06"
+    },
+    {
+      "id": "s242",
+      "title": "Lieutenant General Dato' Tengku Muhammad Fauzi bin Tengku Ibrahim, Joint Forces Commander of Malaysia's working visit to Lebanon",
+      "url": "https://www.kln.gov.my/web/lbn_beirut/post/lieutenant-general-dato-tengku-muhammad-fauzi-bin-tengku-ibrahim-joint-forces-commander-of-malaysia-s-working-visit-to-lebanon",
+      "tier": "official",
+      "publisher": "Embassy of Malaysia, Beirut (Ministry of Foreign Affairs)",
+      "date": "2026"
+    },
+    {
+      "id": "s243",
+      "title": "Video games to maintain troops' morale",
+      "url": "https://www.thestar.com.my/news/focus/2026/11/20/video-games-to-maintain-troops-morale",
+      "tier": "press",
+      "publisher": "The Star",
+      "date": "2026-11-20"
+    },
+    {
+      "id": "s244",
+      "title": "Pengukuhan strategi Tentera Darat ke arah merealisasi matlamat 'Kemahuan Untuk Menang'",
+      "url": "https://www.utusan.com.my/pilihan-utusan/2026/03/pengukuhan-strategi-tentera-darat-ke-arah-merealisasi-matlamat-kemahuan-untuk-menang/",
+      "tier": "press",
+      "publisher": "Utusan Malaysia",
+      "date": "2026-03"
+    },
+    {
+      "id": "s245",
+      "title": "TDM tetap hala tuju bersedia untuk masa depan",
+      "url": "https://www.utusan.com.my/nasional/2026/04/tdm-tetap-hala-tuju-bersedia-untuk-masa-depan/",
+      "tier": "press",
+      "publisher": "Utusan Malaysia",
+      "date": "2026-04"
+    },
+    {
+      "id": "s246",
+      "title": "Lieutenant Adnan and the Battle at Bukit Chandu",
+      "url": "https://www.roots.gov.sg/en/stories-landing/stories/lieutenant-adnan-and-the-battle-of-bukit-chandu/story",
+      "tier": "official",
+      "publisher": "National Heritage Board, Singapore (Roots.gov.sg)"
+    },
+    {
+      "id": "s247",
+      "title": "Reflections at Bukit Chandu: visitor guide",
+      "url": "https://www.nhb.gov.sg/bukitchandu/-/media/rbc/visit/visitor-guides/2023-rbc-english-guide-as-of-090523.pdf",
+      "tier": "official",
+      "publisher": "National Heritage Board, Singapore",
+      "date": "2023"
+    },
+    {
+      "id": "s248",
+      "title": "Public Officers (Conduct and Discipline) Regulations 1993 [P.U.(A) 395/1993], online consolidated version 2025",
+      "url": "https://www.audit.gov.my/images/PDF/2025/P.U._A_395.1993_Versi_Dalam_talian_2025.pdf",
+      "tier": "official",
+      "publisher": "Attorney General's Chambers text, hosted by the National Audit Department",
+      "date": "2025"
+    },
+    {
+      "id": "s249",
+      "title": "No gift too small to count",
+      "url": "https://www.thestar.com.my/news/nation/2026/10/03/no-gift-too-small-to-count",
+      "tier": "press",
+      "publisher": "The Star",
+      "date": "2026-10-03"
+    },
+    {
+      "id": "s250",
+      "title": "Civil servants must report gifts linked to gratification",
+      "url": "https://www.thestar.com.my/news/nation/2026/10/03/civil-servants-must-report-gifts-linked-to-gratification",
+      "tier": "press",
+      "publisher": "The Star",
+      "date": "2026-10-03"
+    },
+    {
+      "id": "s251",
+      "title": "Polisi Larangan Pemberian dan Penerimaan Hadiah, Kementerian Pertahanan (in force from 21 March 2019)",
+      "url": "https://www.mod.gov.my/images/mindef/upload/msiso/hadiah.pdf",
+      "tier": "official",
+      "publisher": "Ministry of Defence Malaysia",
+      "date": "2019"
+    },
+    {
+      "id": "s252",
+      "title": "CMS Expert Guide to anti-bribery and corruption laws: Malaysia",
+      "url": "https://cms.law/en/int/expert-guides/cms-expert-guide-to-anti-bribery-and-corruption-laws/malaysia",
+      "tier": "reference",
+      "publisher": "CMS"
+    },
+    {
+      "id": "s253",
+      "title": "Malaysian Anti-Corruption Commission Act 2009 (Act 694)",
+      "url": "https://sustainability.um.edu.my/doc/Sustainability%20UM/Policies%2C%20Guidelines%2C%20Handbook/Act%20694_MACC.pdf",
+      "tier": "official",
+      "publisher": "Laws of Malaysia (copy hosted by Universiti Malaya)"
+    },
+    {
+      "id": "s254",
+      "title": "Etiquette guide: Dos and don'ts of gift-giving in Malaysia",
+      "url": "https://www.thestar.com.my/news/nation/2017/11/30/etiquette-guide-dos-and-donts-of-gift-giving-in-malaysia/",
+      "tier": "press",
+      "publisher": "The Star",
+      "date": "2017-11-30"
+    },
+    {
+      "id": "s255",
+      "title": "Malaysian Culture: Etiquette (gift giving)",
+      "url": "https://culturalatlas.sbs.com.au/malaysian-culture/malaysian-culture-etiquette",
+      "tier": "reference",
+      "publisher": "SBS Cultural Atlas"
+    },
+    {
+      "id": "s256",
+      "title": "Year of the Pig: in Muslim Malaysia, brands tread carefully for Chinese New Year",
+      "url": "https://m.scmp.com/week-asia/politics/article/2184750/year-pig-muslim-malaysia-brands-tread-carefully-chinese-new-year",
+      "tier": "press",
+      "publisher": "South China Morning Post",
+      "date": "2019"
     }
   ],
   "snapshot": {
@@ -2601,19 +2890,84 @@
       },
       "career": [
         {
-          "years": "2013-2018",
-          "role": "Menteri Besar (Chief Minister) of Johor"
+          "years": "1982",
+          "start": "1982",
+          "end": "1982",
+          "role": "Law degree, University of Malaya",
+          "kind": "education"
         },
         {
-          "years": "earlier; dates not confirmed here",
-          "role": "Minister of Higher Education"
+          "years": "1990–2004",
+          "start": "1990",
+          "end": "2004",
+          "role": "Member of Parliament for Johor Bahru (UMNO; first elected in 1990, aged 31)",
+          "kind": "political"
         },
         {
-          "years": "2023-present",
-          "role": "Minister of Defence"
+          "years": "2004–2008",
+          "start": "2004",
+          "end": "2008",
+          "role": "Minister of Entrepreneur and Co-operative Development",
+          "kind": "political"
+        },
+        {
+          "years": "2004–2013",
+          "start": "2004",
+          "end": "2013",
+          "role": "Member of Parliament for Pasir Gudang",
+          "kind": "political"
+        },
+        {
+          "years": "2008–2013",
+          "start": "2008",
+          "end": "2013",
+          "role": "Minister of Higher Education (first term)",
+          "kind": "political"
+        },
+        {
+          "years": "2013–2018",
+          "start": "2013-05",
+          "end": "2018-05",
+          "role": "Menteri Besar (Chief Minister) of Johor, the 15th",
+          "kind": "political"
+        },
+        {
+          "years": "2018–present",
+          "start": "2018-06",
+          "role": "Vice-President, UMNO",
+          "kind": "political"
+        },
+        {
+          "years": "2020",
+          "start": "2020-04",
+          "end": "2020",
+          "role": "Chairman, Boustead Holdings",
+          "kind": "other"
+        },
+        {
+          "years": "2022–present",
+          "start": "2022-11",
+          "role": "Member of Parliament for Kota Tinggi",
+          "kind": "political"
+        },
+        {
+          "years": "2022–2023",
+          "start": "2022-12",
+          "end": "2023-12",
+          "role": "Minister of Higher Education (second term)",
+          "kind": "political"
+        },
+        {
+          "years": "2023–present",
+          "start": "2023-12",
+          "role": "Minister of Defence (from 12 December 2023)",
+          "kind": "political"
         }
       ],
       "careerSourceIds": [
+        "s220",
+        "s221",
+        "s222",
         "s25",
         "s96"
       ],
@@ -2745,7 +3099,39 @@
           ]
         }
       ],
-      "photo": "kdl-mys-khaled"
+      "photo": "kdl-mys-khaled",
+      "gifts": [
+        {
+          "idea": "A framed photograph of his meeting with Minister Chan Chun Sing at the 23rd Shangri-La Dialogue (30 May 2026), signed by Minister Chan",
+          "text": "He and Minister Chan keep a regular minister-level channel: he hosted Chan's introductory visit in August 2025 and they met again at DSA in April 2026 and at the SLD in May 2026. A signed photograph marks that rapport and has no resale value.",
+          "confidence": "assessed",
+          "sourceIds": [
+            "s107",
+            "s108",
+            "s109"
+          ]
+        },
+        {
+          "idea": "A recent ISEAS-Yusof Ishak Institute or RSIS publication on Johor-Singapore links, inscribed by Singapore's Minister for Defence",
+          "text": "A former Menteri Besar of Johor (2013–2018) and twice Minister of Higher Education, he knows the cross-border economy first-hand, and Minister Chan raised the Johor-Singapore Special Economic Zone in his Kuala Lumpur speech. A serious book on it suits him better than a plate.",
+          "confidence": "assessed",
+          "sourceIds": [
+            "s25",
+            "s220",
+            "s221",
+            "s110"
+          ]
+        },
+        {
+          "idea": "A Singapore pewter paperweight bearing the crests of both defence ministries, presented ministry to ministry",
+          "text": "Malaysia's MINDEF bars its officers and staff from accepting personal gifts, so a modest institutional memento, handed over openly and addressed to the ministry, is the safe form for the minister-to-minister relationship.",
+          "confidence": "assessed",
+          "sourceIds": [
+            "s251",
+            "s107"
+          ]
+        }
+      ]
     },
     {
       "name": "Malek Razak Sulaiman",
@@ -2767,30 +3153,53 @@
       },
       "career": [
         {
+          "years": "1985–1987",
+          "start": "1985",
+          "end": "1987",
+          "role": "Overseas officer cadet, Royal Military Academy Sandhurst (UK)",
+          "kind": "education"
+        },
+        {
           "years": "1987",
-          "role": "Commissioned as second lieutenant after officer cadet training at Sandhurst (from 1985)"
+          "start": "1987-12",
+          "end": "1987-12",
+          "rank": "Second Lieutenant",
+          "role": "Commissioned into the Royal Malay Regiment (11 December 1987); first post platoon commander, 21st Battalion",
+          "kind": "command"
         },
         {
-          "years": "earlier career",
-          "role": "Platoon commander, 21st Royal Malay Regiment; Commanding Officer, 25th Royal Malay Regiment"
+          "years": "2024–2025",
+          "start": "2024-09",
+          "end": "2025-02",
+          "rank": "Major General",
+          "role": "Assistant Chief of Staff, Defence Operations and Training Division (BOLP), MAF Headquarters, after handing over the 5th Infantry Division (Sabah) on 11 September 2024",
+          "kind": "staff"
         },
         {
-          "years": "earlier career",
-          "role": "Commander, 2nd Infantry Brigade; General Officer Commanding, 5th Infantry Division"
+          "years": "2025–2026",
+          "start": "2025-02",
+          "end": "2026-01",
+          "rank": "Lieutenant General",
+          "role": "Commander, Western Field Command (Army), from 3 February 2025",
+          "kind": "command"
         },
         {
-          "years": "2025-2026",
-          "role": "Commander, Western Field Command (Army)"
-        },
-        {
-          "years": "2026-present",
-          "role": "Chief of Defence Force"
+          "years": "2026–present",
+          "start": "2026-02",
+          "rank": "General",
+          "role": "Chief of Defence Force, the 24th (from 1 February 2026)",
+          "kind": "command"
         }
       ],
       "careerSourceIds": [
+        "s223",
         "s35",
+        "s224",
+        "s121",
+        "s15",
+        "s30",
         "s112",
-        "s30"
+        "s225"
       ],
       "education": [
         {
@@ -2891,7 +3300,23 @@
         }
       ],
       "social": [],
-      "interests": [],
+      "interests": [
+        {
+          "text": "Integrity in the armed forces: his public cause since taking office, from the 'total clean-up' pledge reported by Malay Mail on 5 February 2026 to the integrity plan to 2030 he announced on 3 December 2026 (The Star).",
+          "confidence": "claimed",
+          "sourceIds": [
+            "s114",
+            "s117"
+          ]
+        },
+        {
+          "text": "Troop morale: The Star (20 November 2026) reported him backing video games and digital entertainment as healthy recreation to help personnel manage stress and avoid unhealthy habits.",
+          "confidence": "claimed",
+          "sourceIds": [
+            "s243"
+          ]
+        }
+      ],
       "family": null,
       "hooks": [
         {
@@ -2917,6 +3342,51 @@
             "s115"
           ]
         }
+      ],
+      "promotions": [
+        {
+          "rank": "Second Lieutenant",
+          "date": "1987-12"
+        },
+        {
+          "rank": "Lieutenant General",
+          "date": "2025-02"
+        },
+        {
+          "rank": "General",
+          "date": "2026-02"
+        }
+      ],
+      "gifts": [
+        {
+          "idea": "A desk model of the RSAF A330 Multi-Role Tanker Transport in 112 Squadron markings",
+          "text": "On his April 2026 introductory visit to Singapore he toured 112 Squadron's A330 MRTT; a small model recalls that visit and the air-mobility interest it showed.",
+          "confidence": "assessed",
+          "sourceIds": [
+            "s118"
+          ]
+        },
+        {
+          "idea": "A volume of POINTER, the Journal of the Singapore Armed Forces, with articles on digital and cyber defence, inscribed by the SAF Chief of Defence Force",
+          "text": "He is standing up a Cyber Force as the MAF's fourth service by 2030 and was briefed at the SAF's Cyber Defence Test and Experimentation Centre in April 2026; the SAF's experience building the Digital and Intelligence Service is the shared story.",
+          "confidence": "assessed",
+          "sourceIds": [
+            "s21",
+            "s116",
+            "s118",
+            "s119"
+          ]
+        },
+        {
+          "idea": "A framed photograph from his April 2026 introductory visit to Singapore, signed by the SAF Chief of Defence Force",
+          "text": "He has made integrity and a 'total clean-up' his public cause, so a memento with no resale value, given openly between the two CDFs, suits both his own rules and the relationship.",
+          "confidence": "assessed",
+          "sourceIds": [
+            "s118",
+            "s114",
+            "s117"
+          ]
+        }
       ]
     },
     {
@@ -2938,30 +3408,63 @@
       },
       "career": [
         {
-          "years": "1987-1989",
-          "role": "Officer cadet; commissioned into the Royal Malay Regiment"
+          "years": "1987–1989",
+          "start": "1987",
+          "end": "1989",
+          "role": "Officer cadet, Sungai Besi; commissioned into the Royal Malay Regiment on 29 July 1989; first post platoon leader, 11th Battalion",
+          "kind": "education"
         },
         {
-          "years": "earlier career",
-          "role": "General Officer Commanding, 2nd Infantry Division"
+          "years": "2002",
+          "start": "2002",
+          "end": "2002",
+          "role": "Diploma in Strategic and Defence Studies, University of Malaya",
+          "kind": "education"
         },
         {
-          "years": "2024-2025",
-          "role": "Assistant Chief of Staff, Operations and Training, Army HQ"
+          "years": "2007",
+          "start": "2007-05",
+          "rank": "Lieutenant Colonel",
+          "role": "Commanding Officer, 24th Battalion, Royal Malay Regiment",
+          "kind": "command"
+        },
+        {
+          "years": "2018–2019",
+          "start": "2018-09",
+          "end": "2019",
+          "rank": "Colonel",
+          "role": "Commander, MALBATT 850-6, UN Interim Force in Lebanon (UNIFIL); the contingent included Royal Brunei Armed Forces personnel",
+          "kind": "overseas"
+        },
+        {
+          "years": "2024–2025",
+          "start": "2024",
+          "end": "2025",
+          "role": "Assistant Chief of Staff, Operations and Training, Army HQ",
+          "kind": "staff"
         },
         {
           "years": "2025",
-          "role": "Chief of Staff, MAF Headquarters"
+          "start": "2025",
+          "end": "2025",
+          "role": "Chief of Staff, MAF Headquarters",
+          "kind": "staff"
         },
         {
-          "years": "2026-present",
-          "role": "Chief of Army"
+          "years": "2026–present",
+          "start": "2026-01",
+          "rank": "General",
+          "role": "Chief of Army, the 31st (from 1 January 2026)",
+          "kind": "command"
         }
       ],
       "careerSourceIds": [
         "s32",
+        "s226",
+        "s227",
         "s120",
-        "s121"
+        "s121",
+        "s29"
       ],
       "education": [
         {
@@ -3045,7 +3548,16 @@
         }
       ],
       "social": [],
-      "interests": [],
+      "interests": [
+        {
+          "text": "'Kemahuan Untuk Menang' (Will to Win): the theme of the Army's 93rd anniversary in 2026, which he frames as readiness and deterrence rather than aggression, calling for soldiers with a 'warfighter' mindset, discipline and integrity (Utusan Malaysia, March and April 2026).",
+          "confidence": "claimed",
+          "sourceIds": [
+            "s244",
+            "s245"
+          ]
+        }
+      ],
       "family": null,
       "hooks": [
         {
@@ -3060,6 +3572,50 @@
           "confidence": "assessed",
           "sourceIds": [
             "s34"
+          ]
+        }
+      ],
+      "promotions": [
+        {
+          "rank": "Second Lieutenant",
+          "date": "1989-07"
+        },
+        {
+          "rank": "Lieutenant Colonel",
+          "date": "2007-05"
+        },
+        {
+          "rank": "General",
+          "date": "2026-01"
+        }
+      ],
+      "gifts": [
+        {
+          "idea": "A book or framed print on the Malay Regiment's stand at Bukit Chandu, Pasir Panjang (February 1942), obtained through Singapore's Reflections at Bukit Chandu and inscribed by the Chief of Army",
+          "text": "A Royal Malay Regiment officer whose 2026 theme is 'Will to Win' would recognise Lt Adnan Saidi's platoon, whose last stand in Singapore the National Heritage Board commemorates. It honours shared history and carries no resale value.",
+          "confidence": "assessed",
+          "sourceIds": [
+            "s32",
+            "s244",
+            "s246",
+            "s247"
+          ]
+        },
+        {
+          "idea": "A framed commemorative print marking 30 years of Exercise Semangat Bersatu, bearing the Singapore Army and Malaysian Army crests",
+          "text": "Both armies marked 30 years of Semangat Bersatu during his August 2026 visit, which he spent with the 3rd Singapore Division at Jurong Camp; the 3rd Division-to-3rd Division programme has run since 1996.",
+          "confidence": "assessed",
+          "sourceIds": [
+            "s127",
+            "s34"
+          ]
+        },
+        {
+          "idea": "A small desk model of the Hunter armoured bridge-layer",
+          "text": "He was shown the Hunter bridge-layer, the TPQ-53 radar and the VELOCE 15 mini-drone at Jurong Camp in August 2026; a model of the vehicle he saw is a personal reminder of that visit at token value.",
+          "confidence": "assessed",
+          "sourceIds": [
+            "s127"
           ]
         }
       ]
@@ -3084,35 +3640,92 @@
       },
       "career": [
         {
+          "years": "1981–1985",
+          "start": "1981",
+          "end": "1985",
+          "role": "Royal Military College (Maktab Tentera Diraja), Sungai Besi: secondary schooling",
+          "kind": "education"
+        },
+        {
+          "years": "1986–1988",
+          "start": "1986-08",
+          "end": "1988",
+          "role": "Joined the Royal Malaysian Navy as an officer cadet on 6 August 1986; commissioned in 1988",
+          "kind": "education"
+        },
+        {
           "years": "1993",
-          "role": "Qualified as a submariner (HMAS Platypus, Australia)"
+          "start": "1993",
+          "end": "1993",
+          "role": "Submarine training at HMAS Platypus, Australia; awarded the submarine specialist badge",
+          "kind": "education"
         },
         {
-          "years": "earlier career",
-          "role": "Commander, Submarine Force; Commander, Naval Region 1"
+          "years": "2005–2009",
+          "start": "2005",
+          "end": "2009",
+          "role": "Submarine course with the French Navy (NAVFCO), Brest, France; qualified as an Agosta-class submarine commanding officer",
+          "kind": "education"
         },
         {
-          "years": "earlier career",
-          "role": "ACOS J5 (Development), Joint Forces HQ; ACOS Planning and Development, Navy HQ"
+          "years": "2009",
+          "start": "2009",
+          "end": "2009",
+          "role": "Commanding officer of KD Tunku Abdul Rahman, Malaysia's first submarine; brought her home from France in 2009, a voyage of about two months",
+          "kind": "command"
         },
         {
-          "years": "earlier career",
-          "role": "President, National Defence Studies Centre (PUSPAHANAS)"
+          "years": "2022–2023",
+          "start": "2022-10",
+          "end": "2023-08",
+          "role": "President, National Centre for Defence Studies (PUSPAHANAS), from 6 October 2022",
+          "kind": "staff"
         },
         {
-          "years": "2023-2024",
-          "role": "Deputy Chief of Navy"
+          "years": "2023–2024",
+          "start": "2023-08",
+          "end": "2024-07",
+          "rank": "Vice Admiral",
+          "role": "Deputy Chief of Navy",
+          "kind": "staff"
         },
         {
-          "years": "2024-present",
-          "role": "Chief of Navy (acting CDF, Dec 2025-Jan 2026)"
+          "years": "2024",
+          "start": "2024-08",
+          "end": "2024-09",
+          "rank": "Vice Admiral",
+          "role": "Acting Chief of Navy, from 1 August 2024",
+          "kind": "command"
+        },
+        {
+          "years": "2024–present",
+          "start": "2024-09",
+          "rank": "Admiral",
+          "role": "Chief of Navy, the 19th (from 23 September 2024); the first submariner to lead the RMN",
+          "kind": "command"
+        },
+        {
+          "years": "2025–2026",
+          "start": "2025-12",
+          "end": "2026-01",
+          "rank": "Admiral",
+          "role": "Acting Chief of Defence Force (from 27 December 2025 until the new CDF took office on 1 February 2026), while Chief of Navy",
+          "kind": "command"
         }
       ],
       "careerSourceIds": [
-        "s130",
+        "s228",
+        "s229",
+        "s230",
+        "s231",
+        "s232",
+        "s233",
         "s44",
-        "s131",
-        "s129"
+        "s38",
+        "s128",
+        "s129",
+        "s130",
+        "s30"
       ],
       "education": [
         {
@@ -3229,6 +3842,43 @@
             "s110"
           ]
         }
+      ],
+      "promotions": [
+        {
+          "rank": "Admiral",
+          "date": "2024-09"
+        }
+      ],
+      "gifts": [
+        {
+          "idea": "A framed commemorative print of the 40th-anniversary Exercise Malapura (2024), signed by the Chief of Navy",
+          "text": "He opened the 40th-anniversary Malapura during his November 2024 introductory visit to Singapore and toured the Information Fusion Centre, so the print marks his own part in the RSN-RMN exercise series.",
+          "confidence": "assessed",
+          "sourceIds": [
+            "s136"
+          ]
+        },
+        {
+          "idea": "A Singapore pewter plaque with the RSN and RMN crests and a submarine motif, marking the 2025 arrangement on mutual submarine rescue support",
+          "text": "A submariner since 1993 who brought Malaysia's first submarine home from France in 2009, he signed the RSN-RMN submarine rescue arrangement in August 2025; the plaque celebrates both submarine services at token value.",
+          "confidence": "assessed",
+          "sourceIds": [
+            "s107",
+            "s228",
+            "s44"
+          ]
+        },
+        {
+          "idea": "A set of recent RSIS publications on maritime security, presented to PUSPAHANAS's library in his name",
+          "text": "As president of PUSPAHANAS (2022–2023) and a graduate of the US Naval War College and the Royal College of Defence Studies, he values professional military education; a gift to the institution also sits cleanly within MINDEF's no-gift policy.",
+          "confidence": "assessed",
+          "sourceIds": [
+            "s231",
+            "s130",
+            "s131",
+            "s251"
+          ]
+        }
       ]
     },
     {
@@ -3251,22 +3901,42 @@
       },
       "career": [
         {
-          "years": "earlier career",
-          "role": "Fighter pilot: MB-339, A-4PTM Skyhawk, MiG-29N/UB"
+          "years": "1985–1987",
+          "start": "1985",
+          "end": "1987",
+          "role": "Officer cadet, Royal Military College (Maktab Tentera Diraja), Sungai Besi, before flying training",
+          "kind": "education"
         },
         {
-          "years": "2022-2025",
-          "role": "Deputy Chief of the RMAF"
+          "years": "2022",
+          "start": "2022-03",
+          "end": "2022-06",
+          "role": "Commander, Air Operations Command, from 8 March 2022",
+          "kind": "command"
         },
         {
-          "years": "2025-present",
-          "role": "Chief of the RMAF"
+          "years": "2022–2025",
+          "start": "2022-06",
+          "end": "2025-06",
+          "rank": "Lieutenant General",
+          "role": "Deputy Chief of the RMAF, from 28 June 2022",
+          "kind": "staff"
+        },
+        {
+          "years": "2025–present",
+          "start": "2025-06",
+          "rank": "General",
+          "role": "Chief of the RMAF, the 21st (from 26 June 2025); led the National Day flypasts of 2025 and 2026 from the cockpit",
+          "kind": "command"
         }
       ],
       "careerSourceIds": [
+        "s234",
         "s139",
+        "s45",
         "s137",
-        "s138"
+        "s138",
+        "s236"
       ],
       "education": [],
       "positions": [
@@ -3334,7 +4004,23 @@
         }
       ],
       "social": [],
-      "interests": [],
+      "interests": [
+        {
+          "text": "Flying: he still flies fast jets as chief. Malay Mail reported him leading the 31 August 2025 National Day flypast in a Su-30MKM, and the New Straits Times (August 2026) reported him leading the 2026 flypast, saying he was 'proud and excited'.",
+          "confidence": "claimed",
+          "sourceIds": [
+            "s138",
+            "s236"
+          ]
+        },
+        {
+          "text": "Special forces: Berita Harian reported in November 2025 that he completed PASKAU specialist training and was the first RMAF chief awarded the PASKAU blue beret.",
+          "confidence": "claimed",
+          "sourceIds": [
+            "s235"
+          ]
+        }
+      ],
       "family": null,
       "hooks": [
         {
@@ -3350,6 +4036,42 @@
           "sourceIds": [
             "s141",
             "s110"
+          ]
+        }
+      ],
+      "promotions": [
+        {
+          "rank": "General",
+          "date": "2025-06"
+        }
+      ],
+      "gifts": [
+        {
+          "idea": "A framed photograph of his RSAF Honorary Wings ceremony (August 2025)",
+          "text": "He received RSAF Honorary Wings on his August 2025 introductory visit; a photograph of that moment is personal to him and has no resale value.",
+          "confidence": "assessed",
+          "sourceIds": [
+            "s143"
+          ]
+        },
+        {
+          "idea": "A framed print of RSAF and RMAF fighters on a bilateral landaway, signed by the RSAF Chief of Air Force",
+          "text": "A fighter pilot who still leads National Day flypasts himself, he would value a flying image, and the RSAF named fighter landaways and SAREX MALSING as the two air forces' links when it gave him honorary wings.",
+          "confidence": "assessed",
+          "sourceIds": [
+            "s143",
+            "s138",
+            "s236"
+          ]
+        },
+        {
+          "idea": "A display board of RSAF squadron patches",
+          "text": "A pilot-to-pilot memento of token value for a chief who has flown the MB-339, A-4 Skyhawk and MiG-29 and still flies the Su-30MKM.",
+          "confidence": "assessed",
+          "sourceIds": [
+            "s45",
+            "s139",
+            "s138"
           ]
         }
       ]
@@ -3374,21 +4096,67 @@
       },
       "career": [
         {
-          "years": "1988",
-          "role": "Joined the Army"
+          "years": "1988–1990",
+          "start": "1988",
+          "end": "1990-06",
+          "role": "Officer cadet, Royal Military College; commissioned into the Royal Malay Regiment on 6 June 1990",
+          "kind": "education"
         },
         {
-          "years": "2023-2026",
-          "role": "Deputy Chief of Army"
+          "years": "2017–2018",
+          "start": "2017",
+          "end": "2018",
+          "rank": "Brigadier General",
+          "role": "Commander, 10th Parachute Brigade, the Army's rapid deployment force (in post November 2017 and February 2018)",
+          "kind": "command"
         },
         {
-          "years": "2026-present",
-          "role": "Joint Forces Commander"
+          "years": "2019–2022",
+          "start": "2019-07",
+          "end": "2022-08",
+          "role": "General Officer Commanding, 3rd Infantry Division, from 20 July 2019 to 23 August 2022",
+          "kind": "command"
+        },
+        {
+          "years": "2022–2023",
+          "start": "2022-08",
+          "end": "2023-04",
+          "role": "Commander, Army Training and Doctrine Command, the 23rd (from 24 August 2022)",
+          "kind": "command"
+        },
+        {
+          "years": "2023",
+          "start": "2023-04",
+          "end": "2023-09",
+          "role": "Commander, Western Field Command (Army)",
+          "kind": "command"
+        },
+        {
+          "years": "2023–2026",
+          "start": "2023-09",
+          "end": "2026-01",
+          "role": "Deputy Chief of Army, the 27th (from 6 September 2023)",
+          "kind": "staff"
+        },
+        {
+          "years": "2026–present",
+          "start": "2026-01",
+          "rank": "Lieutenant General",
+          "role": "Joint Forces Commander (appointment effective 1 January 2026; took over from Lt Gen Zahani Zainal Abidin on 6 February 2026)",
+          "kind": "command"
         }
       ],
       "careerSourceIds": [
         "s146",
-        "s28"
+        "s237",
+        "s238",
+        "s239",
+        "s240",
+        "s241",
+        "s28",
+        "s144",
+        "s145",
+        "s242"
       ],
       "education": [],
       "positions": [
@@ -3439,7 +4207,16 @@
         }
       ],
       "social": [],
-      "interests": [],
+      "interests": [
+        {
+          "text": "Peacekeeping: Bernama (9 September 2026) reported him saying the MALBATT deployment to UNIFIL strengthens Malaysia's peacekeeping credentials, and the Malaysian Embassy in Beirut reported his working visit to Lebanon as Joint Forces Commander.",
+          "confidence": "claimed",
+          "sourceIds": [
+            "s147",
+            "s242"
+          ]
+        }
+      ],
       "family": null,
       "hooks": [
         {
@@ -3455,6 +4232,36 @@
           "sourceIds": [
             "s19",
             "s149"
+          ]
+        }
+      ],
+      "gifts": [
+        {
+          "idea": "A framed photograph of the Exercise Bersama Lima 2026 opening in Singapore, signed by the SAF Chief of Defence Force",
+          "text": "He co-officiated the opening of the FPDA's Bersama Lima 2026 with CDF VADM Aaron Beng in October 2026, so the photograph marks a working tie he already has at the top of the SAF.",
+          "confidence": "assessed",
+          "sourceIds": [
+            "s148"
+          ]
+        },
+        {
+          "idea": "A Peranakan-tile plaque bearing the SAF and Malaysian Joint Forces HQ crests, presented headquarters to headquarters",
+          "text": "Joint Forces HQ runs Malaysia's joint operations and is the SAF Joint Staff's natural counterpart for HADR and maritime coordination; a Singapore heritage-craft piece given to the institution fits MINDEF's no-gift policy.",
+          "confidence": "assessed",
+          "sourceIds": [
+            "s19",
+            "s149",
+            "s251"
+          ]
+        },
+        {
+          "idea": "A framed print of the Malay Regiment's stand at Bukit Chandu, Pasir Panjang (1942), obtained through Singapore's Reflections at Bukit Chandu",
+          "text": "Commissioned into the Royal Malay Regiment in 1990, he would recognise the regiment's 1942 last stand in Singapore, which the National Heritage Board commemorates; it is shared history, not value.",
+          "confidence": "assessed",
+          "sourceIds": [
+            "s237",
+            "s246",
+            "s247"
           ]
         }
       ]
@@ -5914,5 +6721,30 @@
         ]
       }
     ]
-  }
+  },
+  "gift_protocol": {
+    "text": "Regulation 8 of Malaysia's Public Officers (Conduct and Discipline) Regulations 1993 bars public officers from receiving gifts linked to their official duties. The Public Service Department's revised gift circular (MyPPSM UP.7.2.5, reported by The Star on 3 October 2026) lets an officer keep a gift worth under RM300, requires head-of-department approval for one worth RM300 or more received on an official invitation, and requires any gift carrying an element of gratification to be reported; the MACC Act 2009 makes corruptly accepting gratification an offence (s.16) and obliges anyone offered gratification to report it (s.25). MINDEF goes further: its gift-prohibition policy, in force since 21 March 2019, bars its officers and staff from accepting any gift and tells them to return one politely, so give only token, institution-to-institution mementos, handed over openly at the call and addressed to the office. Malaysia is Muslim-majority: no alcohol or pork-related products (and no pigskin), halal-certified food only, no images of dogs or pigs, present with the right hand or both hands, and do not expect the gift to be opened in front of you.",
+    "confidence": "claimed",
+    "sourceIds": [
+      "s248",
+      "s249",
+      "s250",
+      "s253",
+      "s252",
+      "s251",
+      "s254",
+      "s255",
+      "s256"
+    ]
+  },
+  "review": [
+    {
+      "part": "leaders",
+      "text": "Gift limits conflict: the Public Service Department circular (as reported by The Star, October 2026) lets an officer keep a gift under RM300, MINDEF's own anti-corruption policy cites a different limit (under a quarter of monthly pay or RM500), and MINDEF's 2019 policy bars its staff from accepting any gift. Confirm which rule applies to uniformed MAF officers before the gift ideas are used."
+    },
+    {
+      "part": "leaders",
+      "text": "The careers and interests added in December 2026 rest on search extracts IREO could not open. Check Zulhelmy's 1981–1985 schooling and his Brest course (2005–2009), Norazlan's cadet years (1985–1987), and Tengku Fauzi's dates at 3rd Division, Training and Doctrine Command and Western Field Command, which come from Wikipedia extracts."
+    }
+  ]
 }

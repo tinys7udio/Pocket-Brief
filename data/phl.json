@@ -2298,6 +2298,165 @@
       "tier": "official",
       "publisher": "MINDEF Singapore",
       "date": "2025-06-19"
+    },
+    {
+      "id": "s294",
+      "title": "CA confirms appointment of 19 DFA, 36 AFP officials",
+      "url": "https://abs-cbn.com/news/nation/2025/2/4/ca-confirms-appointment-of-19-dfa-36-afp-officials-2118",
+      "tier": "press",
+      "publisher": "ABS-CBN News",
+      "date": "2025-02-04"
+    },
+    {
+      "id": "s295",
+      "title": "CA confirms AFP chief Nafarrete, 37 other officers",
+      "url": "https://www.gmanetwork.com/news/topstories/nation/998450/ca-confirms-afp-chief-nafarrete-37-other-officers/story/",
+      "tier": "press",
+      "publisher": "GMA News",
+      "date": "2026-08-13"
+    },
+    {
+      "id": "s296",
+      "title": "New Army 'Tabak' commander assumes post",
+      "url": "https://www.philstar.com/nation/2022/08/13/2202270/new-army-tabak-commander-assumes-post",
+      "tier": "press",
+      "publisher": "The Philippine Star",
+      "date": "2022-08-13"
+    },
+    {
+      "id": "s297",
+      "title": "Nafarrete is new 6th Infantry 'Kampilan' Division chief",
+      "url": "https://mindanews.com/top-stories/2024/07/nafarrete-is-new-6th-infantry-kampilan-division-chief/",
+      "tier": "press",
+      "publisher": "MindaNews",
+      "date": "2024-07"
+    },
+    {
+      "id": "s298",
+      "title": "Kalinaw News: change of command, 1101st Infantry 'Gagandilan' Brigade, Jolo (repost)",
+      "url": "https://retiredanalyst.blogspot.com/2020/07/kalinaw-news-1101st-infantry-gagandilan.html",
+      "tier": "press",
+      "publisher": "Kalinaw News, reposted on the Retired Analyst blog",
+      "date": "2020-07-16"
+    },
+    {
+      "id": "s299",
+      "title": "Marcos appoints Nafarrete as new AFP chief",
+      "url": "https://www.gmanetwork.com/news/topstories/nation/995557/marcos-appoints-nafarrete-as-new-afp-chief/story/",
+      "tier": "press",
+      "publisher": "GMA News",
+      "date": "2026-07"
+    },
+    {
+      "id": "s300",
+      "title": "Army's 6th ID has new commander",
+      "url": "https://www.philstar.com/nation/2025/01/25/2416815/armys-6th-id-has-new-commander",
+      "tier": "press",
+      "publisher": "The Philippine Star",
+      "date": "2025-01-25"
+    },
+    {
+      "id": "s301",
+      "title": "Local sectors support new Central Mindanao Army chief",
+      "url": "https://www.philstar.com/nation/2025/01/26/2417029/local-sectors-supports-new-central-mindanao-army-chief",
+      "tier": "press",
+      "publisher": "The Philippine Star",
+      "date": "2025-01-26"
+    },
+    {
+      "id": "s302",
+      "title": "Cordura named AFP's number two man",
+      "url": "https://mb.com.ph/2022/11/24/cordura-named-afps-number-two-man",
+      "tier": "press",
+      "publisher": "Manila Bulletin",
+      "date": "2022-11-24"
+    },
+    {
+      "id": "s303",
+      "title": "Army dons star ranks to newly promoted generals",
+      "url": "https://army.mil.ph/home/index.php/press-releases-2/328-army-dons-star-ranks-to-newly-promoted-generals",
+      "tier": "official",
+      "publisher": "Philippine Army",
+      "date": "2018-10-01"
+    },
+    {
+      "id": "s304",
+      "title": "AFP CRS: BGen Madriaga retires, Col Palma assumes (repost of an AFP Civil Relations Service release)",
+      "url": "https://retiredanalyst.blogspot.com/2020/08/afp-crs-bgen-madriaga-retires-col-palma.html",
+      "tier": "press",
+      "publisher": "AFP Civil Relations Service, reposted on the Retired Analyst blog",
+      "date": "2020-08-03"
+    },
+    {
+      "id": "s305",
+      "title": "Gibo Teodoro files certificate of candidacy for senator",
+      "url": "https://www.rappler.com/nation/elections/gibo-teodoro-files-certificate-candidacy-senator-2022",
+      "tier": "press",
+      "publisher": "Rappler",
+      "date": "2021-10-07"
+    },
+    {
+      "id": "s306",
+      "title": "Losing 'humbles, matures you': Gibo Teodoro on 2010 presidential defeat",
+      "url": "https://abs-cbn.com/news/06/07/21/gibo-teodoro-2010-elections-loss-reaction",
+      "tier": "press",
+      "publisher": "ABS-CBN News",
+      "date": "2021-06-07"
+    },
+    {
+      "id": "s307",
+      "title": "Our Armed Forces are in good hands (column)",
+      "url": "https://www.philstar.com/opinion/2023/09/17/2296836/our-armed-forces-are-good-hands",
+      "tier": "press",
+      "publisher": "The Philippine Star",
+      "date": "2023-09-17"
+    },
+    {
+      "id": "s308",
+      "title": "Republic Act No. 6713: Code of Conduct and Ethical Standards for Public Officials and Employees",
+      "url": "https://www.officialgazette.gov.ph/1989/02/20/republic-act-no-06713/",
+      "tier": "official",
+      "publisher": "Official Gazette of the Republic of the Philippines",
+      "date": "1989-02-20"
+    },
+    {
+      "id": "s309",
+      "title": "Republic Act No. 6713 (full text)",
+      "url": "https://lawphil.net/statutes/repacts/ra1989/ra_6713_1989.html",
+      "tier": "reference",
+      "publisher": "Lawphil Project, Arellano Law Foundation",
+      "date": "1989-02-20"
+    },
+    {
+      "id": "s310",
+      "title": "Rules Implementing the Code of Conduct and Ethical Standards for Public Officials and Employees",
+      "url": "https://www.ombudsman.gov.ph/docs/republicacts/Implementing_Rules_of_RA_6713.pdf",
+      "tier": "official",
+      "publisher": "Office of the Ombudsman (copy of the Civil Service Commission's implementing rules)",
+      "date": "1989"
+    },
+    {
+      "id": "s311",
+      "title": "'Bawal ang korap na sundalo': Brawner reminds troops AFP has zero tolerance for corruption",
+      "url": "https://mb.com.ph/2025/08/20/bawal-ang-korap-na-sundalo-brawner-reminds-troops-afp-has-zero-tolerance-for-corruption",
+      "tier": "press",
+      "publisher": "Manila Bulletin",
+      "date": "2025-08-20"
+    },
+    {
+      "id": "s312",
+      "title": "Business culture and etiquette (Philippines)",
+      "url": "https://um.dk/filippinerne/en/trade-council/philippines-as-a-promising-market/business-culture-and-etiquette/",
+      "tier": "official",
+      "publisher": "Ministry of Foreign Affairs of Denmark, Trade Council, Manila"
+    },
+    {
+      "id": "s313",
+      "title": "The Guide, from The Report: Philippines 2017",
+      "url": "https://oxfordbusinessgroup.com/reports/philippines/2017-report/the-guide",
+      "tier": "reference",
+      "publisher": "Oxford Business Group",
+      "date": "2017"
     }
   ],
   "snapshot": {
@@ -3172,22 +3331,58 @@
       },
       "career": [
         {
+          "years": "1989–1996",
+          "start": "1989",
+          "end": "1996",
+          "role": "Lawyer at the Estelito P. Mendoza law firm, after placing first in the 1989 bar examination",
+          "kind": "other"
+        },
+        {
+          "years": "1997",
+          "start": "1997",
+          "role": "Master of Laws, Harvard Law School, United States; admitted to the New York State Bar the same year",
+          "kind": "education"
+        },
+        {
           "years": "1998–2007",
-          "role": "Member of the House of Representatives, 1st District of Tarlac"
+          "start": "1998",
+          "end": "2007",
+          "role": "Member of the House of Representatives, 1st District of Tarlac (three terms)",
+          "kind": "political"
         },
         {
           "years": "2007–2009",
-          "role": "Secretary of National Defense (first term)"
+          "start": "2007",
+          "end": "2009",
+          "role": "Secretary of National Defense (first term), the youngest to hold the post",
+          "kind": "political"
+        },
+        {
+          "years": "2010",
+          "start": "2010",
+          "role": "Presidential candidate of Lakas-Kampi-CMD in the May 2010 election, which he lost",
+          "kind": "political"
+        },
+        {
+          "years": "2021–2022",
+          "start": "2021-10",
+          "end": "2022",
+          "role": "Candidate for the Senate in the May 2022 elections (certificate of candidacy filed 7 October 2021), ending a decade-long political hiatus",
+          "kind": "political"
         },
         {
           "years": "2023–present",
-          "role": "Secretary of National Defense (from 5 June 2023)"
+          "start": "2023-06",
+          "role": "Secretary of National Defense (from 5 June 2023)",
+          "kind": "political"
         }
       ],
       "careerSourceIds": [
         "s165",
         "s166",
-        "s167"
+        "s167",
+        "s306",
+        "s305"
       ],
       "education": [
         {
@@ -3245,7 +3440,16 @@
         }
       ],
       "social": [],
-      "interests": [],
+      "interests": [
+        {
+          "text": "Flying: The Philippine Star (column, 17 September 2023) describes him as a licensed commercial pilot; his Wikipedia entry also lists him as a colonel in the Philippine Air Force Reserve Command with a Learjet 31 type rating.",
+          "confidence": "claimed",
+          "sourceIds": [
+            "s307",
+            "s167"
+          ]
+        }
+      ],
       "family": null,
       "hooks": [
         {
@@ -3329,7 +3533,38 @@
           "note": "His defence of the Typhon deployment."
         }
       ],
-      "photo": "kdl-phl-teodoro"
+      "photo": "kdl-phl-teodoro",
+      "gifts": [
+        {
+          "idea": "A desk model of an RSAF aircraft on a plain stand engraved with the MINDEF crest",
+          "text": "He is a licensed commercial pilot and an Air Force reservist, so an aviation keepsake from Singapore's air force speaks to a reported personal interest while staying a token-value souvenir.",
+          "confidence": "assessed",
+          "sourceIds": [
+            "s307",
+            "s167"
+          ]
+        },
+        {
+          "idea": "A framed photograph of the July 2024 signing of the Singapore-Philippines Defence Cooperation MOU, signed by Singapore's Minister for Defence",
+          "text": "He signed the MOU with Dr Ng Eng Hen and has met Singapore's defence minister at every Shangri-La Dialogue since 2024; a photograph marks that relationship rather than any deal.",
+          "confidence": "assessed",
+          "sourceIds": [
+            "s177",
+            "s174",
+            "s175",
+            "s176"
+          ]
+        },
+        {
+          "idea": "A Peranakan-tile paperweight or pewter plaque marking the ADMM chair passing from the Philippines (2026) to Singapore (2027)",
+          "text": "He handed the ADMM chair to Minister Chan Chun Sing in Cebu on 29 October 2026; a heritage-craft keepsake of the handover honours his chair year and signals continuity on his agenda.",
+          "confidence": "assessed",
+          "sourceIds": [
+            "s48",
+            "s46"
+          ]
+        }
+      ]
     },
     {
       "name": "Gen. Antonio G. Nafarrete",
@@ -3353,35 +3588,94 @@
       "career": [
         {
           "years": "1990",
-          "role": "Commissioned from the PMA; platoon leader, 10th Infantry Battalion, 1st Infantry Division, Zamboanga del Sur"
+          "start": "1990",
+          "role": "Commissioned from the PMA ('Bigkis-Lahi' class of 1990); platoon leader, 10th Infantry Battalion, 1st Infantry Division, Zamboanga del Sur",
+          "kind": "command"
+        },
+        {
+          "years": "1991",
+          "start": "1991",
+          "role": "Among the pioneer organisers of the 1st Scout Ranger Company when the First Scout Ranger Regiment was reactivated",
+          "kind": "other"
         },
         {
           "years": "1992",
-          "role": "Section leader in operations against the NPA in Kalinga-Apayao"
+          "start": "1992",
+          "role": "Section leader in operations against the NPA in Kalinga-Apayao",
+          "kind": "command"
         },
         {
-          "years": "n.d.",
-          "role": "Commander, 1101st Infantry Brigade"
+          "years": "1996",
+          "start": "1996",
+          "role": "Commander, 6th Scout Ranger Company",
+          "kind": "command"
         },
         {
-          "years": "n.d.",
-          "role": "Commander, 1st Infantry Division"
+          "years": "1997–1999",
+          "start": "1997",
+          "end": "1999",
+          "role": "Intelligence and Operations Officer, 2nd Scout Ranger Battalion",
+          "kind": "staff"
         },
         {
-          "years": "to Jan 2025",
-          "role": "Commander, 6th Infantry Division"
+          "years": "2008–2010",
+          "start": "2008",
+          "end": "2010",
+          "role": "Commander, 1st Scout Ranger Battalion, Visayas",
+          "kind": "command"
         },
         {
-          "years": "n.d.",
-          "role": "Acting Commander, Western Mindanao Command"
+          "years": "2010–2015",
+          "start": "2010",
+          "end": "2015",
+          "role": "Presidential Security Group: Assistant Chief of Staff for Operations (G3), then Chief of Staff",
+          "kind": "staff"
+        },
+        {
+          "years": "2020",
+          "start": "2020",
+          "end": "2020-07",
+          "rank": "Brigadier General",
+          "role": "Commander, 1101st Infantry 'Gagandilan' Brigade, 11th Infantry Division, Sulu (in post by April 2020; handed over on 12 July 2020)",
+          "kind": "command"
+        },
+        {
+          "years": "2022",
+          "start": "2022-08",
+          "rank": "Brigadier General",
+          "role": "Commander, 1st Infantry 'Tabak' Division (assumed August 2022; end date not found)",
+          "kind": "command"
+        },
+        {
+          "years": "2024–2025",
+          "start": "2024-07",
+          "end": "2025-01",
+          "rank": "Major General",
+          "role": "Commander, 6th Infantry 'Kampilan' Division, Maguindanao (from 23 July 2024 until January 2025)",
+          "kind": "command"
+        },
+        {
+          "years": "2024–2025",
+          "start": "2024-11",
+          "end": "2025-07",
+          "rank": "Major General",
+          "role": "Commander, Western Mindanao Command (19th; acting from 20 November 2024 while still leading the 6th Infantry Division; confirmed as lieutenant general in February 2025)",
+          "kind": "command"
         },
         {
           "years": "2025–2026",
-          "role": "Commanding General, Philippine Army (from 31 July 2025)"
+          "start": "2025-07",
+          "end": "2026-07",
+          "rank": "Lieutenant General",
+          "role": "Commanding General, Philippine Army (67th; from 31 July 2025)",
+          "kind": "command"
         },
         {
           "years": "2026–present",
-          "role": "Chief of Staff, AFP (61st; from 21 July 2026)"
+          "start": "2026-07",
+          "rank": "General",
+          "role": "Chief of Staff, AFP (61st; from 21 July 2026; confirmed by the Commission on Appointments on 13 August 2026)",
+          "kind": "command"
         }
       ],
       "careerSourceIds": [
@@ -3392,7 +3686,13 @@
         "s74",
         "s182",
         "s21",
-        "s184"
+        "s184",
+        "s298",
+        "s296",
+        "s297",
+        "s294",
+        "s299",
+        "s295"
       ],
       "education": [
         {
@@ -3431,7 +3731,15 @@
         }
       ],
       "social": [],
-      "interests": [],
+      "interests": [
+        {
+          "text": "Farming: Manila Bulletin's August 2025 profile reports a real inclination toward farming, rooted in boyhood summers spent on rice and sugarcane land in Calinog, Iloilo.",
+          "confidence": "claimed",
+          "sourceIds": [
+            "s181"
+          ]
+        }
+      ],
       "family": null,
       "hooks": [
         {
@@ -3513,7 +3821,40 @@
           "note": "Analysis of the challenges facing him."
         }
       ],
-      "photo": "kdl-phl-nafarrete"
+      "photo": "kdl-phl-nafarrete",
+      "promotions": [
+        {
+          "rank": "General",
+          "date": "2026-07"
+        }
+      ],
+      "gifts": [
+        {
+          "idea": "A Singapore book on urban and high-tech farming and food security, inscribed by the Chief of Defence Force",
+          "text": "His reported love of farming makes Singapore's push to grow food on a crowded island a personal talking point that steers clear of anything of resale value.",
+          "confidence": "assessed",
+          "sourceIds": [
+            "s181"
+          ]
+        },
+        {
+          "idea": "A plaque or coin bearing the crest of the SAF Commando Formation",
+          "text": "He is a career Scout Ranger who helped stand up the reactivated First Scout Ranger Regiment in 1991 and later commanded the 1st Scout Ranger Battalion; the SAF Commandos are the natural counterpart.",
+          "confidence": "assessed",
+          "sourceIds": [
+            "s180",
+            "s78"
+          ]
+        },
+        {
+          "idea": "A framed photograph of his October 2025 meeting with Singapore's defence attaché, mounted with the Singapore Army crest",
+          "text": "As Army chief he received Singapore's defence attaché and tied the relationship to modernisation and professional military education ahead of the Army Working Group; the photograph marks the Army-to-Army channel he knows first hand.",
+          "confidence": "assessed",
+          "sourceIds": [
+            "s188"
+          ]
+        }
+      ]
     },
     {
       "name": "Lt. Gen. Donald Gumiran",
@@ -3536,27 +3877,38 @@
       "career": [
         {
           "years": "1992",
-          "role": "Commissioned from the PMA"
+          "start": "1992",
+          "role": "Commissioned from the PMA ('Tanglaw-Diwa' class of 1992)",
+          "kind": "education"
         },
         {
-          "years": "n.d.",
-          "role": "Battalion commander, central Mindanao"
-        },
-        {
-          "years": "n.d.",
-          "role": "Commander, 602nd Infantry Brigade, North Cotabato"
+          "years": "c. 2023–2025",
+          "start": "2023",
+          "end": "2025-01",
+          "role": "Commander, 602nd Infantry Brigade, North Cotabato (about two years, to January 2025); helped local officials settle 34 clan wars in Cotabato",
+          "kind": "command"
         },
         {
           "years": "2025",
-          "role": "Commander, 6th Infantry Division (from January 2025)"
+          "start": "2025-01",
+          "end": "2025",
+          "role": "Commander, 6th Infantry 'Kampilan' Division (from January 2025; held concurrently after he took Western Mindanao Command)",
+          "kind": "command"
         },
         {
           "years": "2025–2026",
-          "role": "Commander, Western Mindanao Command (installed 20 October 2025)"
+          "start": "2025-10",
+          "end": "2026-08",
+          "rank": "Lieutenant General",
+          "role": "Commander, Western Mindanao Command (installed 20 October 2025)",
+          "kind": "command"
         },
         {
           "years": "2026–present",
-          "role": "Commanding General, Philippine Army (68th; from 11 August 2026)"
+          "start": "2026-08",
+          "rank": "Lieutenant General",
+          "role": "Commanding General, Philippine Army (68th; from 11 August 2026)",
+          "kind": "command"
         }
       ],
       "careerSourceIds": [
@@ -3564,7 +3916,10 @@
         "s83",
         "s72",
         "s24",
-        "s53"
+        "s53",
+        "s300",
+        "s301",
+        "s299"
       ],
       "education": [
         {
@@ -3602,7 +3957,16 @@
         }
       ],
       "social": [],
-      "interests": [],
+      "interests": [
+        {
+          "text": "Peacebuilding in Mindanao: The Philippine Star (January 2025) reported that as 602nd Brigade commander he worked with local officials to settle 34 clan wars (rido) in Cotabato and that 264 Dawlah Islamiya and BIFF members surrendered through his intercession.",
+          "confidence": "claimed",
+          "sourceIds": [
+            "s301",
+            "s300"
+          ]
+        }
+      ],
       "family": null,
       "hooks": [
         {
@@ -3669,6 +4033,37 @@
           "sourceTier": "press",
           "note": "Taking Western Mindanao Command, October 2025."
         }
+      ],
+      "gifts": [
+        {
+          "idea": "A signed copy of an issue of POINTER, the Journal of the Singapore Armed Forces, on land warfare or strategy",
+          "text": "He holds a master's in strategic studies from the US Army War College, and President Marcos cited that education when he took the Army; an SAF professional journal fits a strategist and invites an exchange of papers.",
+          "confidence": "assessed",
+          "sourceIds": [
+            "s191",
+            "s193",
+            "s194"
+          ]
+        },
+        {
+          "idea": "A framed print from the Singapore Army's December 2017 urban-operations exchange with the Philippine Army, with the Singapore Army crest",
+          "text": "His career has been spent in central and western Mindanao, and the Singapore Army hosted the Philippine Army for an urban-operations exchange drawing on the Marawi siege; the print honours that shared history.",
+          "confidence": "assessed",
+          "sourceIds": [
+            "s190",
+            "s72",
+            "s83"
+          ]
+        },
+        {
+          "idea": "A Singapore Army crest plaque presented at the next Philippines-Singapore Army Working Group round",
+          "text": "He inherits the Army Working Group his predecessor pushed in 2025, so a modest plaque at the first meeting marks the start of his own term in the channel.",
+          "confidence": "assessed",
+          "sourceIds": [
+            "s188",
+            "s24"
+          ]
+        }
       ]
     },
     {
@@ -3692,27 +4087,31 @@
       "career": [
         {
           "years": "c. 2020–2022",
-          "role": "Deputy Commander, Naval Forces Western Mindanao (about two years)"
+          "start": "2020",
+          "end": "2022-03",
+          "role": "Deputy Commander, Naval Forces Western Mindanao (almost two years, to March 2022)",
+          "kind": "staff"
         },
         {
           "years": "2022",
-          "role": "Commander, Naval Forces West (from March 2022, as a captain)"
-        },
-        {
-          "years": "n.d.",
-          "role": "Commander, Western Naval Command (Naval Forces West renamed)"
-        },
-        {
-          "years": "n.d.",
-          "role": "Chief of Naval Staff"
+          "start": "2022-03",
+          "rank": "Captain",
+          "role": "Commander, Naval Forces West, Puerto Princesa, Palawan (from March 2022); the command was later renamed the Western Naval Command",
+          "kind": "command"
         },
         {
           "years": "2026",
-          "role": "Commander, Western Command (from 26 April 2026)"
+          "start": "2026-04",
+          "end": "2026-11",
+          "role": "Commander, Western Command, the AFP's joint command for the West Philippine Sea (from 26 April 2026)",
+          "kind": "command"
         },
         {
           "years": "2026–present",
-          "role": "Flag Officer-in-Command, Philippine Navy (42nd; from 13 November 2026)"
+          "start": "2026-11",
+          "rank": "Vice Admiral",
+          "role": "Flag Officer-in-Command, Philippine Navy (42nd; from 13 November 2026)",
+          "kind": "command"
         }
       ],
       "careerSourceIds": [
@@ -3721,7 +4120,8 @@
         "s25",
         "s197",
         "s65",
-        "s67"
+        "s67",
+        "s66"
       ],
       "education": [],
       "positions": [
@@ -3809,6 +4209,27 @@
           "sourceTier": "press",
           "note": "Earlier command, March 2022."
         }
+      ],
+      "gifts": [
+        {
+          "idea": "A framed print of the RSN-led group sail to RIMPAC 2026 that included Philippine ships, signed by Singapore's Chief of Navy",
+          "text": "The RSN and the Philippine Navy already sail together: RSS Steadfast led a group sail and a RIMPAC 2026 task unit with Philippine ships, which makes a fitting first keepsake for a new Navy chief.",
+          "confidence": "assessed",
+          "sourceIds": [
+            "s200",
+            "s197"
+          ]
+        },
+        {
+          "idea": "A commemorative coin or plaque of Singapore's Information Fusion Centre at Changi, offered with an invitation to visit it",
+          "text": "His stated priority on taking Western Command was stronger maritime domain awareness in the West Philippine Sea, and the IFC's information-sharing system was used with the Philippine Navy at the ASEAN-India maritime exercise off Subic.",
+          "confidence": "assessed",
+          "sourceIds": [
+            "s66",
+            "s67",
+            "s199"
+          ]
+        }
       ]
     },
     {
@@ -3833,22 +4254,39 @@
       "career": [
         {
           "years": "1990",
-          "role": "Commissioned from the PMA; PAF Flying School"
+          "start": "1990",
+          "role": "Commissioned from the PMA (class of 1990); PAF Flying School",
+          "kind": "education"
+        },
+        {
+          "years": "2015",
+          "start": "2015",
+          "rank": "Colonel",
+          "role": "First commander, Air Force Strategy Management Office",
+          "kind": "staff"
         },
         {
           "years": "2022–2024",
-          "role": "Vice Chief of Staff, AFP (from 22 November 2022)"
+          "start": "2022-11",
+          "end": "2024-12",
+          "role": "Vice Chief of Staff, AFP (from 22 November 2022; designated as a major general)",
+          "kind": "staff"
         },
         {
           "years": "2024–present",
-          "role": "Commanding General, Philippine Air Force (40th; from 19 December 2024)"
+          "start": "2024-12",
+          "rank": "Lieutenant General",
+          "role": "Commanding General, Philippine Air Force (40th; from 19 December 2024)",
+          "kind": "command"
         }
       ],
       "careerSourceIds": [
         "s58",
         "s59",
         "s201",
-        "s202"
+        "s202",
+        "s138",
+        "s302"
       ],
       "education": [
         {
@@ -3946,7 +4384,35 @@
           "note": "US Air Force photo record of the meeting."
         }
       ],
-      "photo": "kdl-phl-cordura"
+      "photo": "kdl-phl-cordura",
+      "promotions": [
+        {
+          "rank": "Brigadier General",
+          "date": "2019-09"
+        }
+      ],
+      "gifts": [
+        {
+          "idea": "A plaque with the crest of the RSAF's Air Defence and Operations Command",
+          "text": "Building an integrated air defence system is his stated priority as PAF chief and is core RSAF business; the plaque doubles as an opening for a staff exchange on air defence integration.",
+          "confidence": "assessed",
+          "sourceIds": [
+            "s138",
+            "s59",
+            "s139"
+          ]
+        },
+        {
+          "idea": "A commemorative book on the history of the Republic of Singapore Air Force, inscribed by the Chief of Air Force",
+          "text": "He set out the 'FOCUS PAF' agenda and was the first head of the PAF's strategy management office in 2015; the story of how the RSAF built itself up suits an air chief working on force development.",
+          "confidence": "assessed",
+          "sourceIds": [
+            "s138",
+            "s139",
+            "s202"
+          ]
+        }
+      ]
     },
     {
       "name": "Ignacio B. Madriaga",
@@ -3970,22 +4436,43 @@
       "career": [
         {
           "years": "1988",
-          "role": "Commissioned from the PMA; later retired as brigadier general"
+          "start": "1988",
+          "role": "Commissioned from the PMA ('Maringal' class of 1988) into the Philippine Army; intelligence officer with a master's in strategic security studies",
+          "kind": "education"
+        },
+        {
+          "years": "1996",
+          "start": "1996",
+          "role": "Assigned to Philippine Army headquarters, working in intelligence, personnel management, training and operations",
+          "kind": "staff"
+        },
+        {
+          "years": "2020",
+          "start": "2020-07",
+          "rank": "Brigadier General",
+          "role": "Chief, Office for Strategic Studies and Strategy Management (OSSSM), AFP, until he retired from the service on 30 July 2020",
+          "kind": "staff"
         },
         {
           "years": "2022–present",
-          "role": "Undersecretary for Strategic Assessment and Planning, DND (named July 2022)"
+          "start": "2022-07",
+          "role": "Undersecretary for Strategic Assessment and Planning, DND (named July 2022; kept on by later secretaries)",
+          "kind": "political"
         },
         {
           "years": "2026",
-          "role": "Chair, ASEAN Defence Senior Officials' Meeting (ADSOM) and ADSOM-Plus"
+          "start": "2026",
+          "role": "Chair, ASEAN Defence Senior Officials' Meeting (ADSOM) and ADSOM-Plus, Philippine chair year",
+          "kind": "other"
         }
       ],
       "careerSourceIds": [
         "s206",
         "s207",
         "s208",
-        "s210"
+        "s210",
+        "s303",
+        "s304"
       ],
       "education": [
         {
@@ -4082,7 +4569,42 @@
           "note": "Official record of the meetings he chaired."
         }
       ],
-      "photo": "kdl-phl-madriaga"
+      "photo": "kdl-phl-madriaga",
+      "promotions": [
+        {
+          "rank": "Brigadier General",
+          "date": "2018-10"
+        }
+      ],
+      "gifts": [
+        {
+          "idea": "A framed photograph from the July 2024 signing of the Singapore-Philippines Defence Cooperation MOU",
+          "text": "He was in the Philippine delegation that signed the MOU in Singapore and is the natural Philippine owner of work under it.",
+          "confidence": "assessed",
+          "sourceIds": [
+            "s177"
+          ]
+        },
+        {
+          "idea": "A pewter or Peranakan-tile keepsake marking the ADSOM chair passing from the Philippines (2026) to Singapore (2027)",
+          "text": "He chaired ADSOM and ADSOM-Plus in the Philippines' 2026 chair year, just before Singapore's; a keepsake of the handover recognises his year and the continuity both sides want.",
+          "confidence": "assessed",
+          "sourceIds": [
+            "s210",
+            "s48"
+          ]
+        },
+        {
+          "idea": "A signed volume from a Singapore strategic-studies institute (for example an RSIS book on ASEAN defence diplomacy)",
+          "text": "He is a strategic-studies specialist who led the AFP's Office for Strategic Studies and Strategy Management before retiring and now runs the DND's strategic assessment and planning.",
+          "confidence": "assessed",
+          "sourceIds": [
+            "s303",
+            "s304",
+            "s206"
+          ]
+        }
+      ]
     }
   ],
   "outlets": [
@@ -6486,7 +7008,7 @@
     },
     {
       "part": "leaders",
-      "text": "Birth years were confirmed only for Secretary Teodoro (1964; birthplace reported inconsistently). Teodoro's reported Harvard law degree was not confirmed and is left out. Exact dates for several career steps (marked n.d.) were not found. Vice Adm. Javier's PMA class and education, and the four priorities he announced on taking command, were not captured. Madriaga's exact appointment date and service branch were not confirmed."
+      "text": "Birth years were confirmed only for Secretary Teodoro (1964; birthplace reported inconsistently). Teodoro's Harvard LL.M. (1997) rests on a search extract of a Manila Bulletin page IREO could not open. Still undated: Nafarrete's J3 post and his 2015–2020 posts, Gumiran's 7th Infantry Battalion command, Madriaga's 302nd Brigade command, and Javier's Western Naval Command and Chief of Naval Staff posts. Gumiran's 602nd Brigade and Javier's Naval Forces Western Mindanao start years are worked back from reported durations (marked c.). Javier's PMA class and education, his four priorities on taking command, and Madriaga's appointment date were not found."
     },
     {
       "part": "leaders",
@@ -6494,7 +7016,7 @@
     },
     {
       "part": "leaders",
-      "text": "Official social-media accounts for the six leaders were not verified, so 'social' is left empty. No self-disclosed interests were found."
+      "text": "Official social-media accounts for the six leaders were not verified, so 'social' is left empty. The interests shown come from press reports (Teodoro's flying, Nafarrete's farming, Gumiran's peace work in Cotabato), not from the leaders' own statements."
     },
     {
       "part": "leaders",
@@ -6731,5 +7253,23 @@
         ]
       }
     ]
-  }
+  },
+  "gift_protocol": {
+    "text": "Section 7(d) of Republic Act 6713, the Code of Conduct and Ethical Standards for Public Officials and Employees (1989), bars Philippine officials, AFP officers included, from soliciting or accepting any gift, gratuity or anything of monetary value in connection with their office; for gifts from foreign governments, Congress consents only to a gift of nominal value given and received as a souvenir or mark of courtesy, to scholarship, fellowship or medical-treatment grants, and to travel grants for travel wholly outside the Philippines that the head of agency permits, with the Ombudsman setting the reporting rules (the implementing rules also exclude an unsolicited gift of nominal value not given in anticipation of a favour). The AFP adds a zero-tolerance line: in August 2025 the Chief of Staff barred every soldier, officer and unit from soliciting or accepting any kickback, commission or favour from contractors, suppliers or project proponents, so a gift must never touch procurement or industry business. By custom, gifts are appreciated but not expected, a small token at a first meeting is welcome, and the recipient usually does not open it in the giver's presence; titles and rank matter, so present it formally.",
+    "confidence": "claimed",
+    "sourceIds": [
+      "s308",
+      "s309",
+      "s310",
+      "s311",
+      "s312",
+      "s313"
+    ]
+  },
+  "review": [
+    {
+      "part": "leaders",
+      "text": "Most career steps added in December 2026 rest on search extracts IREO could not open, and two cite blog reposts (the 1101st Brigade handover and Madriaga's retirement). Nafarrete's Presidential Security Group years are 2010–2015 here but 2011–2015 in another copy, and no promotion date to lieutenant general was found for him. Check before quoting."
+    }
+  ]
 }
