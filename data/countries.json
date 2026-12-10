@@ -315,7 +315,7 @@
       "flag": "img/sym-flag-jpn.svg",
       "status": "draft",
       "last_refresh": "2026-12-10",
-      "sources": 483,
+      "sources": 492,
       "coverage": 9,
       "engagement": {
         "level": 6,
@@ -1225,7 +1225,7 @@
       "flag": "img/sym-flag-pol.svg",
       "status": "draft",
       "last_refresh": "2026-12-10",
-      "sources": 217,
+      "sources": 243,
       "coverage": 9,
       "engagement": {
         "level": 1,
@@ -1269,7 +1269,7 @@
           "photo": "img/kdl-sokolowski.jpg"
         },
         {
-          "name": "Maj Gen Ireneusz Nowak",
+          "name": "Lt Gen Ireneusz Nowak",
           "role": "Operational Commander",
           "photo": "img/kdl-nowak.jpg"
         },

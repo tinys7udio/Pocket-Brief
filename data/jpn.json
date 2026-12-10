@@ -3807,6 +3807,74 @@
       "url": "https://culturalatlas.sbs.com.au/japanese-culture/japanese-culture-etiquette",
       "tier": "reference",
       "publisher": "Cultural Atlas (SBS)"
+    },
+    {
+      "id": "s484",
+      "title": "さきがけ［７師団］第382号: 第38代第7師団長 着任 (career table, command policy and requirement of Lt. Gen. Endo Makoto)",
+      "url": "https://www.mod.go.jp/gsdf/nae/7d/sakigake/sakigake382.pdf",
+      "tier": "official",
+      "publisher": "JGSDF 7th Division",
+      "date": "2023-04"
+    },
+    {
+      "id": "s485",
+      "title": "しこく 第163号 (令和2年10・11月): 旅団長初度視察; masthead gives the brigade commander's command policy 「任務必成」 and requirement 「プロであれ」",
+      "url": "https://www.mod.go.jp/gsdf/mae/14b/14bhp/shikoku/kiji/163.pdf",
+      "tier": "official",
+      "publisher": "JGSDF 14th Brigade",
+      "date": "2020-10"
+    },
+    {
+      "id": "s486",
+      "title": "小泉 進次郎 (環境大臣) 閣僚等名簿・プロフィール (趣味, 座右の銘, 職歴), 第4次安倍第2次改造内閣",
+      "url": "https://www.kantei.go.jp/jp/98_abe/meibo/daijin/koizumi_shinjiro.html",
+      "tier": "official",
+      "publisher": "首相官邸 (Prime Minister's Office of Japan)",
+      "date": "2019-09"
+    },
+    {
+      "id": "s487",
+      "title": "Number Web article on Koizumi Shinjiro's high-school baseball (vice-captain, Kanto Gakuin Mutsuura; title not captured)",
+      "url": "https://number.bunshun.jp/articles/-/863599",
+      "tier": "press",
+      "publisher": "Number Web (Bungeishunju)"
+    },
+    {
+      "id": "s488",
+      "title": "Senkyo.com article on Koizumi Shinjiro (surfing off Fukushima, September 2023; title not captured)",
+      "url": "https://go2senkyo.com/articles/?p=99676",
+      "tier": "press",
+      "publisher": "選挙ドットコム (go2senkyo)"
+    },
+    {
+      "id": "s489",
+      "title": "倫理の保持のためのルール (SDF Personnel Ethics Act and Ethics Code: rules of conduct and the gift-report rule)",
+      "url": "https://www.mod.go.jp/j/policy/agenda/meeting/rinri/pdf/gaiyo_01c.pdf",
+      "tier": "official",
+      "publisher": "Ministry of Defense, Japan",
+      "date": "2021-12"
+    },
+    {
+      "id": "s490",
+      "title": "コンプライアンス・ガイダンス: 自衛隊員倫理規程 (prohibited acts, notifications and the gift report under art. 11)",
+      "url": "https://www.mod.go.jp/igo/compliance/guidance/pdf/kanri07-rinrikitei.pdf",
+      "tier": "official",
+      "publisher": "Inspector General's Office of Legal Compliance, Ministry of Defense",
+      "date": "2022-01"
+    },
+    {
+      "id": "s491",
+      "title": "令和6年度 年次報告書 第2編 国家公務員倫理審査会の業務 (gift reports by officials at assistant-director level and above)",
+      "url": "https://www.jinji.go.jp/kouho_houdo/koumuinhakusyo/hakusho/R6/2-2.html",
+      "tier": "official",
+      "publisher": "National Personnel Authority (National Public Service Ethics Board)"
+    },
+    {
+      "id": "s492",
+      "title": "A Basic Guide to Japanese Etiquette: gift-giving etiquette in Japan",
+      "url": "https://www.nippon.com/en/guide-to-japan/gu020008/gift-giving-etiquette-in-japan.html",
+      "tier": "press",
+      "publisher": "Nippon.com (Nippon Communications Foundation)"
     }
   ],
   "snapshot": {
@@ -4841,29 +4909,74 @@
           "kind": "education"
         },
         {
-          "years": "2006–2009",
-          "start": "2006",
-          "end": "2009",
-          "role": "Researcher, Center for Strategic and International Studies (CSIS), Washington; then secretary to his father, former Prime Minister Koizumi Jun'ichiro, before succeeding him in the Kanagawa 11th district seat",
+          "years": "2006–2007",
+          "start": "2006-06",
+          "end": "2007-05",
+          "role": "Researcher, Center for Strategic and International Studies (CSIS), Washington",
           "kind": "other"
         },
         {
+          "years": "2007–2009",
+          "start": "2007-09",
+          "end": "2009-07",
+          "role": "Secretary to his father, former Prime Minister Koizumi Jun'ichiro, then a member of the House of Representatives, before succeeding him in the Kanagawa 11th district seat",
+          "kind": "political"
+        },
+        {
+          "years": "2008",
+          "start": "2008",
+          "role": "Head, Liberal Democratic Party (LDP) Kanagawa 11th district branch",
+          "kind": "political"
+        },
+        {
           "years": "2009–present",
-          "start": "2009",
-          "role": "Member, House of Representatives, Kanagawa 11th district (re-elected, most recently in the February 2026 general election)",
+          "start": "2009-08",
+          "role": "Member, House of Representatives, Kanagawa 11th district (first elected August 2009; re-elected, most recently in the February 2026 general election)",
+          "kind": "political"
+        },
+        {
+          "years": "2011",
+          "start": "2011",
+          "role": "Director, LDP Youth Division",
+          "kind": "political"
+        },
+        {
+          "years": "2013–2015",
+          "start": "2013-09",
+          "end": "2015-10",
+          "role": "Parliamentary Vice-Minister, Cabinet Office, and Parliamentary Vice-Minister for Reconstruction (2nd and 3rd Abe cabinets)",
+          "kind": "political"
+        },
+        {
+          "years": "2015",
+          "start": "2015",
+          "role": "Director, LDP Agriculture and Forestry Division",
+          "kind": "political"
+        },
+        {
+          "years": "2017",
+          "start": "2017",
+          "role": "Executive Deputy Secretary-General, LDP",
+          "kind": "political"
+        },
+        {
+          "years": "2018",
+          "start": "2018",
+          "role": "Director, LDP Health, Labour and Welfare Division",
           "kind": "political"
         },
         {
           "years": "2019–2021",
-          "start": "2019",
-          "end": "2021",
-          "role": "Minister of the Environment and Minister of State for Nuclear Emergency Preparedness",
+          "start": "2019-09",
+          "end": "2021-10",
+          "role": "Minister of the Environment and Minister of State for Nuclear Emergency Preparedness (Abe and Suga cabinets)",
           "kind": "political"
         },
         {
           "years": "2024",
-          "start": "2024",
-          "role": "Chair, House of Representatives Committee on Security; ran for LDP president (placed third)",
+          "start": "2024-01",
+          "end": "2024-09",
+          "role": "Chair, House of Representatives Committee on Security (January to September 2024); ran for LDP president in September 2024 (placed third)",
           "kind": "political"
         },
         {
@@ -4891,7 +5004,8 @@
         "s90",
         "s91",
         "s92",
-        "s93"
+        "s93",
+        "s486"
       ],
       "education": [
         {
@@ -4967,7 +5081,37 @@
           "url": "https://x.com/ModJapan_en"
         }
       ],
-      "interests": [],
+      "interests": [
+        {
+          "text": "Lists his hobbies as baseball, surfing, reading, rakugo (comic storytelling) and bunraku (puppet theatre) (Prime Minister's Office cabinet profile, 2019).",
+          "confidence": "claimed",
+          "sourceIds": [
+            "s486"
+          ]
+        },
+        {
+          "text": "Gives his motto as 'ishi tōitsu' (異志統一): bringing differing aims together and steering different views in one direction (Prime Minister's Office cabinet profile, 2019).",
+          "confidence": "claimed",
+          "sourceIds": [
+            "s486"
+          ]
+        },
+        {
+          "text": "Baseball: vice-captain of the Kanto Gakuin Mutsuura High School team that reached the last 16 of the Kanagawa summer tournament; he often reaches for baseball metaphors at press conferences (Number Web).",
+          "confidence": "claimed",
+          "sourceIds": [
+            "s487",
+            "s486"
+          ]
+        },
+        {
+          "text": "Surfing: in September 2023 he surfed off the Fukushima coast to counter reputational damage after the release of treated water from the Fukushima Daiichi plant (reported by Senkyo.com).",
+          "confidence": "claimed",
+          "sourceIds": [
+            "s488"
+          ]
+        }
+      ],
       "family": null,
       "hooks": [
         {
@@ -5089,6 +5233,14 @@
             "s98",
             "s99",
             "s100"
+          ]
+        },
+        {
+          "idea": "A copy of Lee Kuan Yew's memoir 'From Third World to First', inscribed by Singapore's Minister for Defence",
+          "text": "Reading is one of his listed hobbies, and his motto is about bringing differing views together in one direction; Singapore's story of uniting a diverse society speaks to both. A single book is token in value.",
+          "confidence": "assessed",
+          "sourceIds": [
+            "s486"
           ]
         }
       ]
@@ -5697,26 +5849,128 @@
       "career": [
         {
           "years": "1990",
-          "start": "1990",
-          "role": "Graduated from the National Defense Academy (34th class, international relations major) and joined the GSDF",
+          "start": "1990-03",
+          "role": "Graduated from the National Defense Academy (34th class, international relations major) and entered the GSDF Officer Candidate School, Maekawara (March 1990)",
           "kind": "education"
         },
         {
-          "years": "1996",
-          "start": "1996-03",
-          "role": "Posted to the 1st Tank Group, Kita-Eniwa, Hokkaido",
+          "years": "1991–1994",
+          "start": "1991-03",
+          "end": "1994-03",
+          "role": "12th Reconnaissance Unit, Somagahara (first unit posting)",
           "kind": "other"
         },
         {
-          "years": "2005",
+          "years": "1994–1996",
+          "start": "1994-03",
+          "end": "1996-03",
+          "role": "Posted to the National Defense Academy, Yokosuka",
+          "kind": "other"
+        },
+        {
+          "years": "1996–1998",
+          "start": "1996-03",
+          "end": "1998-08",
+          "role": "1st Tank Group, Kita-Eniwa, Hokkaido",
+          "kind": "other"
+        },
+        {
+          "years": "1998–2000",
+          "start": "1998-08",
+          "end": "2000-08",
+          "role": "Command and General Staff Course, GSDF Staff College, Meguro",
+          "kind": "education"
+        },
+        {
+          "years": "2000–2002",
+          "start": "2000-08",
+          "end": "2002-03",
+          "role": "Armor Department, GSDF Fuji School, Fuji",
+          "kind": "staff"
+        },
+        {
+          "years": "2002–2005",
+          "start": "2002-03",
+          "end": "2005-08",
+          "role": "Defense Division, Defense Department, Ground Staff Office, Ichigaya",
+          "kind": "staff"
+        },
+        {
+          "years": "2005–2006",
           "start": "2005-08",
+          "end": "2006-08",
           "role": "Commander, 10th Reconnaissance Unit, Kasugai",
           "kind": "command"
         },
         {
-          "years": "2010",
+          "years": "2006–2009",
+          "start": "2006-08",
+          "end": "2009-08",
+          "role": "Defense Division, Defense Department, Ground Staff Office, Ichigaya (second tour)",
+          "kind": "staff"
+        },
+        {
+          "years": "2009–2010",
+          "start": "2009-08",
+          "end": "2010-08",
+          "role": "General Course, National Institute for Defense Studies (attached to the GSDF Staff College), Meguro",
+          "kind": "education"
+        },
+        {
+          "years": "2010–2012",
           "start": "2010-08",
+          "end": "2012-08",
           "role": "Chief, Defense and Security Section, 1st Operations Division, Operations Department (J3), Joint Staff, Ichigaya",
+          "kind": "staff"
+        },
+        {
+          "years": "2012–2013",
+          "start": "2012-08",
+          "end": "2013-12",
+          "role": "Commander, 2nd Tank Regiment, Kamifurano",
+          "kind": "command"
+        },
+        {
+          "years": "2013–2015",
+          "start": "2013-12",
+          "end": "2015-08",
+          "role": "Defense Division, Defense Plans and Policy Department, Joint Staff, seconded to the National Security Secretariat, Cabinet Secretariat, Tokyo",
+          "kind": "staff"
+        },
+        {
+          "years": "2015–2016",
+          "start": "2015-08",
+          "end": "2016-07",
+          "role": "Deputy Chief of Staff, Western Army Headquarters, Kengun (Kumamoto)",
+          "kind": "staff"
+        },
+        {
+          "years": "2016–2018",
+          "start": "2016-07",
+          "end": "2018-03",
+          "role": "Director, General Research Department, GSDF Research and Development Command, Asaka",
+          "kind": "staff"
+        },
+        {
+          "years": "2018",
+          "start": "2018-03",
+          "end": "2018-08",
+          "role": "Director, Research Department, GSDF Training Evaluation Research and Development Command, Meguro",
+          "kind": "staff"
+        },
+        {
+          "years": "2018–2019",
+          "start": "2018-08",
+          "end": "2019-08",
+          "role": "Chief, SDF Tokyo Provincial Cooperation Office, Ichigaya",
+          "kind": "staff"
+        },
+        {
+          "years": "2019–2021",
+          "start": "2019-08",
+          "end": "2021-12",
+          "rank": "Major General",
+          "role": "Director General, Defense Plans and Policy Department, Ground Staff Office, Ichigaya",
           "kind": "staff"
         },
         {
@@ -5828,7 +6082,15 @@
         }
       ],
       "social": [],
-      "interests": [],
+      "interests": [
+        {
+          "text": "Command watchwords: on taking command of the 3rd Division in December 2021 he set 'respond at once to orders', 'steady training' and 'ties with the community' as his requirements, and said he would hold 'ninmu hissei' (the mission must be accomplished) and 'building strong units' to heart (3rd Division newsletter, January 2022).",
+          "confidence": "claimed",
+          "sourceIds": [
+            "s356"
+          ]
+        }
+      ],
       "family": null,
       "hooks": [
         {
@@ -5999,11 +6261,12 @@
         },
         {
           "idea": "A desk model of a Singapore Army Leopard 2SG tank",
-          "text": "He is an armour and reconnaissance officer (1st Tank Group, 2nd Tank Regiment). Avoid live-fire or Type 10 imagery: three GSDF soldiers died in a Type 10 firing accident at Hijudai in April 2026.",
+          "text": "An armour and reconnaissance officer who commanded the 10th Reconnaissance Unit (2005) and the 2nd Tank Regiment at Kamifurano (2012). Avoid live-fire or Type 10 imagery: three GSDF soldiers died in a Type 10 firing accident at Hijudai in April 2026.",
           "confidence": "assessed",
           "sourceIds": [
             "s353",
-            "s148"
+            "s148",
+            "s356"
           ]
         }
       ]
@@ -6031,6 +6294,105 @@
           "start": "1991",
           "role": "Graduated from the National Defense Academy (35th class) and joined the GSDF",
           "kind": "education"
+        },
+        {
+          "years": "1991–1996",
+          "start": "1991-10",
+          "end": "1996-03",
+          "role": "44th Infantry Regiment, Fukushima (first unit posting)",
+          "kind": "other"
+        },
+        {
+          "years": "1996–2001",
+          "start": "1996-03",
+          "end": "2001-08",
+          "role": "Infantry School Regiment, Takigahara",
+          "kind": "other"
+        },
+        {
+          "years": "2001–2004",
+          "start": "2001-08",
+          "end": "2004-02",
+          "role": "Company commander, 43rd Infantry Regiment, Miyakonojo",
+          "kind": "command"
+        },
+        {
+          "years": "2004",
+          "start": "2004-02",
+          "role": "Commander, 17th GSDF Golan Heights transport unit, serving with the UN Disengagement Observer Force (UNDOF)",
+          "kind": "overseas"
+        },
+        {
+          "years": "2005–2008",
+          "start": "2005-03",
+          "end": "2008-03",
+          "role": "Education and Training Planning Division, Ground Staff Office, Ichigaya",
+          "kind": "staff"
+        },
+        {
+          "years": "2008–2011",
+          "start": "2008-03",
+          "end": "2011-04",
+          "role": "Operational Support Division, Ground Staff Office, Ichigaya",
+          "kind": "staff"
+        },
+        {
+          "years": "2011–2013",
+          "start": "2011-04",
+          "end": "2013-04",
+          "role": "Chief, Planning Section, Equipment Planning Division, Ground Staff Office, Ichigaya",
+          "kind": "staff"
+        },
+        {
+          "years": "2013–2014",
+          "start": "2013-04",
+          "end": "2014-08",
+          "role": "Commander, 25th Infantry Regiment, and Commander, Camp Engaru, Hokkaido",
+          "kind": "command"
+        },
+        {
+          "years": "2014–2016",
+          "start": "2014-08",
+          "end": "2016-07",
+          "role": "Chief, Equipment Planning Division, Ground Staff Office, Ichigaya",
+          "kind": "staff"
+        },
+        {
+          "years": "2016–2017",
+          "start": "2016-07",
+          "end": "2017-12",
+          "role": "Deputy Chief of Staff, Eastern Army Headquarters, Asaka",
+          "kind": "staff"
+        },
+        {
+          "years": "2017–2019",
+          "start": "2017-12",
+          "end": "2019-08",
+          "role": "Commander, 3rd Engineer Brigade, and Commander, Camp Minami-Eniwa, Hokkaido",
+          "kind": "command"
+        },
+        {
+          "years": "2019–2020",
+          "start": "2019-08",
+          "end": "2020-08",
+          "role": "Director, Infantry Department, GSDF Fuji School, and Deputy Director, Combined Arms Center, Fuji",
+          "kind": "staff"
+        },
+        {
+          "years": "2020–2023",
+          "start": "2020-08",
+          "end": "2023-03",
+          "rank": "Major General",
+          "role": "Commander, 14th Brigade, Zentsuji (Shikoku)",
+          "kind": "command"
+        },
+        {
+          "years": "2023–2024",
+          "start": "2023-03",
+          "end": "2024-03",
+          "rank": "Lieutenant General",
+          "role": "Commanding General, 7th Division, Higashi-Chitose (38th), on promotion to lieutenant general (30 Mar 2023)",
+          "kind": "command"
         },
         {
           "years": "2024–2025",
@@ -6066,7 +6428,10 @@
         "s367",
         "s364",
         "s365",
-        "s368"
+        "s368",
+        "s484",
+        "s485",
+        "s357"
       ],
       "education": [
         {
@@ -6089,7 +6454,16 @@
         }
       ],
       "social": [],
-      "interests": [],
+      "interests": [
+        {
+          "text": "Leadership motto 'ninmu hissei' (the mission must be accomplished) with the charge 'puro de are' (be professionals): printed as his command policy and requirement by the 14th Brigade (October 2020) and again when he took the 7th Division (April 2023).",
+          "confidence": "claimed",
+          "sourceIds": [
+            "s485",
+            "s484"
+          ]
+        }
+      ],
       "family": null,
       "hooks": [
         {
@@ -6198,6 +6572,20 @@
             "s99",
             "s100"
           ]
+        },
+        {
+          "idea": "A book on the SAF's overseas peace-support and humanitarian operations, inscribed by the Chief of Army",
+          "text": "In 2004 he commanded the GSDF's 17th transport unit with the UN Disengagement Observer Force on the Golan Heights; a record of the SAF's own missions abroad marks a shared experience of UN and coalition service.",
+          "confidence": "assessed",
+          "sourceIds": [
+            "s484"
+          ]
+        }
+      ],
+      "promotions": [
+        {
+          "rank": "Lieutenant General",
+          "date": "2023-03"
         }
       ]
     },
@@ -9837,22 +10225,23 @@
     ]
   },
   "gift_protocol": {
-    "text": "Japan's National Public Service Ethics Act (Act No. 129 of 1999) and the parallel Self-Defense Forces Personnel Ethics Act (Act No. 130 of 1999), with their ethics codes, bar officials and SDF members from accepting gifts from parties with an interest in their duties, and require officials at assistant-director level and above to report gifts or hospitality from businesses and other organisations worth more than 5,000 yen. Defence-to-defence gifts should therefore be modest official mementos, exchanged openly at the call, with nothing of resale value. Customs: give and receive with both hands, wrap the gift neatly, avoid sets of four or nine (the numbers sound like 'death' and 'suffering'), and expect the gift to be opened later and a return courtesy to follow.",
+    "text": "Japan's National Public Service Ethics Act and the parallel Self-Defense Forces Personnel Ethics Act (both 1999), with their ethics codes, bar officials and SDF members from accepting gifts or entertainment from anyone with an interest in their duties, and from others beyond what social convention accepts. Officials from assistant-director level up, and SDF personnel from major (3rd-class officer) up, must report each quarter any gift or benefit worth more than 5,000 yen received from businesses and other organisations. Defence-to-defence gifts should therefore be modest official mementos, exchanged openly at the call, with nothing of resale value. Customs: avoid sets of four or nine, whose readings (shi, ku) echo 'death' and 'suffering', even though such taboos are loosening.",
     "confidence": "claimed",
     "sourceIds": [
-      "s481",
-      "s482",
-      "s483"
+      "s489",
+      "s490",
+      "s491",
+      "s492"
     ]
   },
   "review": [
     {
       "part": "leaders",
-      "text": "The gift rules cite Japan's ethics statutes on e-Gov and a Cultural Atlas etiquette page that IREO could not open in this pass. Check the links and wording before the gift ideas are used."
+      "text": "The gift rules' ¥5,000 reporting threshold is confirmed in Ministry of Defense documents, but the civil-service side rests on a search extract of a National Personnel Authority page and the customs line (no sets of four or nine) on an extract of a nippon.com article. Check both before the gift ideas are used."
     },
     {
       "part": "leaders",
-      "text": "Arai's (1990) and Endo's (1991) commissioning years are worked out from their Defense Academy class numbers, not stated by a source. Confirm them before quoting."
+      "text": "Endo's commissioning year (1991) is inferred: his official career table opens with his first unit posting in October 1991 but does not print the commissioning date. Arai's (1990) is confirmed by the 3rd Division's official career table."
     }
   ]
 }
