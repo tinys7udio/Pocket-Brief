@@ -11,7 +11,7 @@
       "file": "brn.json",
       "flag": "img/sym-flag-brn.svg",
       "status": "draft",
-      "last_refresh": "2026-12-10",
+      "last_refresh": "2026-12-11",
       "sources": 196,
       "coverage": 9,
       "engagement": {
@@ -159,7 +159,7 @@
       "file": "idn.json",
       "flag": "img/sym-flag-idn.svg",
       "status": "draft",
-      "last_refresh": "2026-12-10",
+      "last_refresh": "2026-12-11",
       "sources": 276,
       "coverage": 9,
       "engagement": {
@@ -314,7 +314,7 @@
       "file": "jpn.json",
       "flag": "img/sym-flag-jpn.svg",
       "status": "draft",
-      "last_refresh": "2026-12-10",
+      "last_refresh": "2026-12-11",
       "sources": 492,
       "coverage": 9,
       "engagement": {
@@ -481,7 +481,7 @@
       "file": "khm.json",
       "flag": "img/sym-flag-khm.svg",
       "status": "draft",
-      "last_refresh": "2026-12-10",
+      "last_refresh": "2026-12-11",
       "sources": 240,
       "coverage": 9,
       "engagement": {
@@ -633,7 +633,7 @@
       "file": "lao.json",
       "flag": "img/sym-flag-lao.svg",
       "status": "draft",
-      "last_refresh": "2026-12-10",
+      "last_refresh": "2026-12-11",
       "sources": 214,
       "coverage": 9,
       "engagement": {
@@ -773,7 +773,7 @@
       "file": "mmr.json",
       "flag": "img/sym-flag-mmr.svg",
       "status": "draft",
-      "last_refresh": "2026-12-10",
+      "last_refresh": "2026-12-11",
       "sources": 233,
       "coverage": 9,
       "engagement": {
@@ -836,6 +836,11 @@
         }
       ],
       "signals": [
+        {
+          "date": "2026-12",
+          "short": "Junta defence ministry at Hanoi expo",
+          "event_date": "2026-12-09"
+        },
         {
           "date": "2026-12",
           "short": "Offensive into the central heartland",
@@ -922,7 +927,7 @@
       "file": "mys.json",
       "flag": "img/sym-flag-mys.svg",
       "status": "draft",
-      "last_refresh": "2026-12-10",
+      "last_refresh": "2026-12-11",
       "sources": 256,
       "coverage": 9,
       "engagement": {
@@ -1007,6 +1012,10 @@
         },
         {
           "date": "2026-12",
+          "short": "Anwar raises Balabac build-up with Marcos"
+        },
+        {
+          "date": "2026-12",
           "short": "Armed Filipinos held off Lahad Datu"
         },
         {
@@ -1070,7 +1079,7 @@
       "file": "phl.json",
       "flag": "img/sym-flag-phl.svg",
       "status": "draft",
-      "last_refresh": "2026-12-10",
+      "last_refresh": "2026-12-11",
       "sources": 313,
       "coverage": 9,
       "engagement": {
@@ -1140,6 +1149,10 @@
           "date": "2026-12",
           "short": "640 officers in largest joint commissioning",
           "event_date": "2026-12-04"
+        },
+        {
+          "date": "2026-12",
+          "short": "Malaysia uneasy over Balabac expansion"
         },
         {
           "date": "2026-11",
@@ -1224,7 +1237,7 @@
       "file": "pol.json",
       "flag": "img/sym-flag-pol.svg",
       "status": "draft",
-      "last_refresh": "2026-12-10",
+      "last_refresh": "2026-12-11",
       "sources": 243,
       "coverage": 9,
       "engagement": {
@@ -1307,6 +1320,11 @@
         },
         {
           "date": "2026-12",
+          "short": "Would aid neighbours before NATO acts",
+          "event_date": "2026-12-02"
+        },
+        {
+          "date": "2026-12",
           "short": "Kukuła unveils Theory of Victory",
           "event_date": "2026-12-01"
         },
@@ -1384,7 +1402,7 @@
       "file": "tha.json",
       "flag": "img/sym-flag-tha.svg",
       "status": "draft",
-      "last_refresh": "2026-12-10",
+      "last_refresh": "2026-12-11",
       "sources": 210,
       "coverage": 9,
       "engagement": {
@@ -1535,7 +1553,7 @@
       "file": "tls.json",
       "flag": "img/sym-flag-tls.svg",
       "status": "draft",
-      "last_refresh": "2026-12-10",
+      "last_refresh": "2026-12-11",
       "sources": 187,
       "coverage": 9,
       "engagement": {
@@ -1615,13 +1633,13 @@
         },
         {
           "date": "2026-08",
-          "short": "China's defence minister visits Dili"
-        },
-        {
-          "date": "2026-08",
           "short": "Pacific Partnership returns to Dili",
           "event_date": "2026-08-13",
           "event_end": "2026-08-26"
+        },
+        {
+          "date": "2026-08",
+          "short": "China's defence minister visits Dili"
         },
         {
           "date": "2026-07",
@@ -1675,7 +1693,7 @@
       "file": "vnm.json",
       "flag": "img/sym-flag-vnm.svg",
       "status": "draft",
-      "last_refresh": "2026-12-10",
+      "last_refresh": "2026-12-11",
       "sources": 244,
       "coverage": 9,
       "engagement": {
@@ -1743,6 +1761,11 @@
           "short": "Hanoi defence expo shows home-built sub",
           "event_date": "2026-12-10",
           "event_end": "2026-12-13"
+        },
+        {
+          "date": "2026-12",
+          "short": "Expo pitches for arms supply-chain role",
+          "event_date": "2026-12-09"
         },
         {
           "date": "2026-12",

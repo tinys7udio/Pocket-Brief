@@ -9,7 +9,7 @@
   "status": "draft",
   "reviewed_by": null,
   "last_reviewed": null,
-  "last_refresh": "2026-12-10",
+  "last_refresh": "2026-12-11",
   "sources": [
     {
       "id": "s1",
@@ -5805,6 +5805,16 @@
       "sowhat": "A record joint intake signals the AFP's push for jointness and growth in its officer corps as it shifts to territorial defence.",
       "url": "https://mb.com.ph/2026/12/04/marcos-assures-new-afp-officers-of-support-for-military-modernization",
       "publisher": "Manila Bulletin",
+      "tier": "press",
+      "auto": true
+    },
+    {
+      "date": "2026-12",
+      "headline": "Malaysian PM Anwar Ibrahim said he raised the Philippines' expansion of air and maritime security capabilities at Balabac Island with President Marcos, who told him it is meant to counter China's growing military strength.",
+      "short": "Malaysia uneasy over Balabac expansion",
+      "sowhat": "Manila's southwest build-up has an ASEAN neighbour watching closely, a friction point to keep in mind in trilateral Sulu Sea cooperation.",
+      "url": "https://www.freemalaysiatoday.com/category/nation/2026/12/10/anwar-says-he-discussed-philippines-military-expansion-on-balabac-with-marcos",
+      "publisher": "Free Malaysia Today",
       "tier": "press",
       "auto": true
     },

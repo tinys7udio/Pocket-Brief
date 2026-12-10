@@ -4,7 +4,7 @@
   "status": "draft",
   "reviewed_by": null,
   "last_reviewed": null,
-  "last_refresh": "2026-12-10",
+  "last_refresh": "2026-12-11",
   "sources": [
     {
       "id": "s1",
@@ -4960,6 +4960,17 @@
       "sowhat": "Poland is buying drones in thousands from domestic suppliers on short delivery times: a model worth studying for SAF drone mass and local supply chains.",
       "url": "https://defence24.pl/przemysl/kolejne-bezzalogowce-dla-wojska-polskiego-cztery-nowe-umowy",
       "publisher": "Defence24.pl",
+      "tier": "press",
+      "auto": true
+    },
+    {
+      "date": "2026-12",
+      "headline": "Defence Minister Kosiniak-Kamysz said Poland would 'immediately' come to the aid of regional allies attacked by Russia, even before NATO had approved support.",
+      "short": "Would aid neighbours before NATO acts",
+      "event_date": "2026-12-02",
+      "sowhat": "Warsaw is signalling it will act as a first responder on the eastern flank, which raises the stakes of any Baltic crisis for the whole alliance.",
+      "url": "https://notesfrompoland.com/2026/12/02/poland-would-aid-neighbours-under-attack-even-if-nato-did-not-act-says-defence-minister/",
+      "publisher": "Notes from Poland",
       "tier": "press",
       "auto": true
     },
