@@ -1454,6 +1454,89 @@
       "url": "https://www.globalsecurity.org/military/world/brunei/sultan-hassanal.htm",
       "tier": "think-tank",
       "publisher": "GlobalSecurity.org"
+    },
+    {
+      "id": "s186",
+      "title": "Prevention of Corruption Act, Chapter 131 (Revised Edition 2019), text of the Brunei Act",
+      "url": "https://aipalync.org/document/view/2236",
+      "tier": "official",
+      "publisher": "ASEAN Inter-Parliamentary Assembly legal portal (AIPALYNC)",
+      "date": "2019"
+    },
+    {
+      "id": "s187",
+      "title": "Country paper: Brunei Darussalam (anti-corruption framework and the Anti-Corruption Bureau), UNAFEI Good Governance seminar GG12",
+      "url": "https://www.unafei.or.jp/publications/pdf/GG12/13_GG12_CP_Brunei.pdf",
+      "tier": "reference",
+      "publisher": "UNAFEI (United Nations Asia and Far East Institute)"
+    },
+    {
+      "id": "s188",
+      "title": "Buku GO Edisi Ke-Dua (guide to the General Orders for public servants, second edition)",
+      "url": "https://www.jpa.gov.bn/Shared%20Documents/e-Buku/Buku%20GO%20Edisi%20Ke-Dua.pdf",
+      "tier": "official",
+      "publisher": "Public Service Department (Jabatan Perkhidmatan Awam), Prime Minister's Office, Brunei"
+    },
+    {
+      "id": "s189",
+      "title": "Senior chief immigration officer in Brunei sentenced to three years' jail for graft",
+      "url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2024/10/28/senior-chief-immigration-officer-in-brunei-sentenced-to-three-years-jail-for-graft",
+      "tier": "press",
+      "publisher": "The Star (Malaysia) / Borneo Bulletin (ANN)",
+      "date": "2024-10-28"
+    },
+    {
+      "id": "s190",
+      "title": "Rug pulled from under senior officer's feet",
+      "url": "https://borneobulletin.com.bn/rug-pulled-from-under-senior-officers-feet/",
+      "tier": "press",
+      "publisher": "Borneo Bulletin",
+      "date": "2024-04"
+    },
+    {
+      "id": "s191",
+      "title": "Singapore and Brunei Navies Conduct Bilateral Exercise Pelican",
+      "url": "https://www.mindef.gov.sg/news-and-events/latest-releases/06aug24_nr/",
+      "tier": "official",
+      "publisher": "Ministry of Defence Singapore",
+      "date": "2024-08-06"
+    },
+    {
+      "id": "s192",
+      "title": "Mohamad Sarif Pudin",
+      "url": "https://en.wikipedia.org/wiki/Mohamad_Sarif_Pudin",
+      "tier": "reference",
+      "publisher": "Wikipedia"
+    },
+    {
+      "id": "s193",
+      "title": "Brunei-Australia defence ties strengthened (Indo-Pacific Endeavour opening ceremony)",
+      "url": "https://borneobulletin.com.bn/brunei-australia-defence-ties-strengthened",
+      "tier": "press",
+      "publisher": "Borneo Bulletin"
+    },
+    {
+      "id": "s194",
+      "title": "CARAT Brunei 2022 photo (caption names Lt Col Aldi bin Haji Hassan, Acting Deputy Joint Force Commander)",
+      "url": "https://www.cpf.navy.mil/Photo-Gallery/igphoto/2003102919",
+      "tier": "official",
+      "publisher": "US Pacific Fleet",
+      "date": "2022"
+    },
+    {
+      "id": "s195",
+      "title": "Media release: Indo-Pacific Endeavour Returns to Brunei Darussalam in Operation Oboe 80th Anniversary Year",
+      "url": "https://bruneidarussalam.highcommission.gov.au/files/bnei/250915%20Media%20Release%20-%20Indo-Pacific%20Endeavour%20Returns%20to%20Brunei%20Darussalam%20in%20Operation%20Oboe%2080th%20Anniversary%20Year.pdf",
+      "tier": "official",
+      "publisher": "Australian High Commission, Brunei Darussalam",
+      "date": "2025-09-15"
+    },
+    {
+      "id": "s196",
+      "title": "List of high commissioners of Brunei to Malaysia",
+      "url": "https://en.wikipedia.org/wiki/List_of_high_commissioners_of_Brunei_to_Malaysia",
+      "tier": "reference",
+      "publisher": "Wikipedia"
     }
   ],
   "snapshot": {
@@ -2482,6 +2565,19 @@
           "kind": "command"
         },
         {
+          "years": "2010",
+          "start": "2010-03",
+          "end": "2010-05",
+          "role": "High Commissioner of Brunei to Malaysia (4 March to 29 May 2010), after retiring from the armed forces",
+          "kind": "overseas"
+        },
+        {
+          "years": "2010",
+          "start": "2010-05",
+          "role": "Deputy Minister of Home Affairs (appointed in the cabinet reshuffle of 29 May 2010; end date not confirmed)",
+          "kind": "political"
+        },
+        {
           "years": "2015–2018",
           "start": "2015",
           "end": "2018",
@@ -2512,7 +2608,8 @@
         "s180",
         "s181",
         "s13",
-        "s14"
+        "s14",
+        "s196"
       ],
       "education": [],
       "positions": [
@@ -2843,6 +2940,10 @@
       ],
       "promotions": [
         {
+          "rank": "Colonel",
+          "date": "2014-05"
+        },
+        {
           "rank": "Major General",
           "date": "2022-03"
         }
@@ -2878,18 +2979,28 @@
       "since": "2025-08",
       "born": null,
       "bio": {
-        "text": "Took command of the Land Force in August 2025 as a colonel, with a welcome parade at Berakas Garrison where he urged personnel to support Brunei Vision 2035. By January 2026 he was a brigadier general. Earlier career not found.",
+        "text": "Took command of the Land Force in August 2025 as a colonel, with a welcome parade at Berakas Garrison where he urged personnel to support Brunei Vision 2035. By September 2025 he was a brigadier general. In 2022, as a lieutenant colonel and Acting Deputy Joint Force Commander, he co-chaired the opening of Indo-Pacific Endeavour.",
         "confidence": "claimed",
         "sourceIds": [
           "s29",
-          "s31"
+          "s31",
+          "s195",
+          "s193",
+          "s194"
         ]
       },
       "career": [
         {
+          "years": "2022",
+          "start": "2022",
+          "rank": "Lieutenant Colonel",
+          "role": "Acting Deputy Joint Force Commander, Joint Force Headquarters, RBAF; in this post he co-chaired the opening of the Australian-led Indo-Pacific Endeavour activities in Brunei (14 November 2022) and appears in CARAT Brunei 2022 with the US Navy",
+          "kind": "command"
+        },
+        {
           "years": "2025–present",
           "start": "2025-08",
-          "rank": "Colonel, Brigadier General by January 2026",
+          "rank": "Colonel on appointment; Brigadier General by 15 September 2025",
           "role": "Commander, Royal Brunei Land Force (15th, from 1 August 2025), moving up from Acting Joint Force Commander, RBAF",
           "kind": "command"
         }
@@ -2898,7 +3009,10 @@
         "s29",
         "s31",
         "s30",
-        "s184"
+        "s184",
+        "s193",
+        "s194",
+        "s195"
       ],
       "education": [],
       "positions": [
@@ -2986,7 +3100,13 @@
           ]
         }
       ],
-      "photo": "kdl-brn-aldi"
+      "photo": "kdl-brn-aldi",
+      "promotions": [
+        {
+          "rank": "Brigadier General",
+          "date": "2025"
+        }
+      ]
     },
     {
       "name": "Sahibul Bahari Zainal Abidin",
@@ -2994,13 +3114,15 @@
       "name_local": "First Admiral Sahibul Bahari bin Haji Zainal Abidin",
       "appointment": "Commander of the Royal Brunei Navy",
       "role_short": "Commander RBN",
-      "since": "2023",
+      "since": "2025-01",
       "born": null,
       "bio": {
-        "text": "Commander of the Royal Brunei Navy, taking over from an acting commander (reported by the Asian Defence Journal; exact date not confirmed). In 2026 he hosted Singapore's Chief of Navy, made an introductory visit to Singapore and co-hosted the 44th Exercise Pelican.",
+        "text": "Commander of the Royal Brunei Navy since January 2025, taking over from an acting commander; he was Fleet Commander in August 2024. Commissioned from Dartmouth in 1996. In 2026 he hosted Singapore's Chief of Navy, made an introductory visit to Singapore and co-hosted the 44th Exercise Pelican.",
         "confidence": "claimed",
         "sourceIds": [
           "s105",
+          "s191",
+          "s192",
           "s106",
           "s107",
           "s35"
@@ -3008,13 +3130,32 @@
       },
       "career": [
         {
-          "years": "c. 2023-present",
-          "role": "Commander, Royal Brunei Navy"
+          "years": "1996",
+          "start": "1996-11",
+          "role": "Commissioned from Britannia Royal Naval College, Dartmouth (United Kingdom), November 1996",
+          "kind": "education"
+        },
+        {
+          "years": "2024",
+          "start": "2024",
+          "rank": "Captain",
+          "role": "Fleet Commander, Royal Brunei Navy; in post in August 2024, when he co-officiated the closing of Exercise Pelican with the RSN",
+          "kind": "command"
+        },
+        {
+          "years": "2025–present",
+          "start": "2025-01",
+          "rank": "Captain on appointment; First Admiral by April 2026",
+          "role": "Commander, Royal Brunei Navy, taking over from the acting commander, Capt Mohamad Sarif Pudin, whose acting tenure ended on 10 January 2025",
+          "kind": "command"
         }
       ],
       "careerSourceIds": [
         "s105",
-        "s107"
+        "s191",
+        "s192",
+        "s107",
+        "s106"
       ],
       "education": [],
       "positions": [
@@ -3107,6 +3248,15 @@
           "sourceIds": [
             "s35",
             "s107"
+          ]
+        },
+        {
+          "idea": "A Singapore pewter plaque with the RSN and RBN crests and the Exercise Pelican emblem, engraved with the 2024 and 2026 editions",
+          "text": "He co-officiated Exercise Pelican in August 2024 as Fleet Commander and co-hosted the 2026 edition as Commander of the Navy, so the plaque marks his own run with the RSN across both posts.",
+          "confidence": "assessed",
+          "sourceIds": [
+            "s191",
+            "s35"
           ]
         }
       ],
@@ -5808,9 +5958,14 @@
     ]
   },
   "gift_protocol": {
-    "text": "Brunei is a Malay Islamic Monarchy that has applied a Syariah Penal Code since 2019, so protocol gifts must respect Islamic custom: no alcohol and no pork-derived items, and nothing of real resale value that could look like a personal favour. Institutional honours and mementos are the established currency between the two forces: Singapore has conferred its highest military award on RBAF commanders (Maj Gen Halbi in 2004, Maj Gen Haszaimi in 2024), and token items celebrating the 50-year defence relationship fit that pattern.",
-    "confidence": "assessed",
+    "text": "Brunei's Prevention of Corruption Act (Cap. 131, Revised Edition 2019), enforced by the Anti-Corruption Bureau, counts any gift as 'gratification' and reaches both giver and receiver; the Penal Code (s. 165) also punishes a public servant who takes a valuable thing from anyone concerned in their official business, and in 2024 a senior immigration officer was jailed after taking carpets and other items from business owners. The Public Service Department's guide to the General Orders bars public servants from accepting gifts of money, goods or free travel: a gift received on the government's behalf or in ceremonial exchange must be handed over to the government, and one that cannot be refused must be reported. Brunei is a Malay Islamic Monarchy that has applied a Syariah Penal Code since 2019, so gifts must also respect Islamic custom: no alcohol and no pork-derived items. Gifts should therefore be token, institutional mementos rather than personal favours; between the two forces Singapore has marked RBAF commanders with honours instead (its highest military award to Maj Gen Halbi in 2004 and Maj Gen Haszaimi in 2024).",
+    "confidence": "claimed",
     "sourceIds": [
+      "s186",
+      "s187",
+      "s188",
+      "s189",
+      "s190",
       "s12",
       "s176",
       "s180",
@@ -5820,11 +5975,11 @@
   "review": [
     {
       "part": "leaders",
-      "text": "The gift rules cover Islamic custom but not yet Brunei's own rules for public officers (Anti-Corruption Bureau, Prevention of Corruption Act). Add them before the gift ideas are used."
+      "text": "The gift rules now cite Brunei's Prevention of Corruption Act and the Public Service Department's guide to the General Orders, but IREO could not open either page in this pass, nor confirm whether the General Orders gift rules cover RBAF officers. Open both before the gift ideas are used."
     },
     {
       "part": "leaders",
-      "text": "The earlier careers of the Navy, Air Force and Land Force commanders have not yet been researched. Halbi's 2010 posting as High Commissioner to Malaysia and the dates of the Sultan's honorary RAF and Army ranks are unconfirmed and left out."
+      "text": "Not yet found: the Air Force commander's earlier career and the dates of the Sultan's honorary RAF and British Army ranks. Halbi's 2010 posts (High Commissioner to Malaysia, Deputy Minister of Home Affairs) rest on Wikipedia, and Sahibul's January 2025 start on Wikipedia and an Asian Defence Journal report IREO could not open."
     }
   ]
 }
