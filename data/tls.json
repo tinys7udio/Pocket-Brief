@@ -9,7 +9,7 @@
   "status": "draft",
   "reviewed_by": null,
   "last_reviewed": null,
-  "last_refresh": "2026-12-10",
+  "last_refresh": "2026-12-11",
   "sources": [
     {
       "id": "s1",
@@ -4413,16 +4413,6 @@
     },
     {
       "date": "2026-08",
-      "headline": "China's defence minister Dong Jun visited Dili, praised Timor-Leste's 'strategic autonomy' and offered closer military ties; no new agreement was published.",
-      "short": "China's defence minister visits Dili",
-      "sowhat": "Dili is courted from all sides; engagement framed as countering China would be unwelcome.",
-      "url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/08/20/chinese-defence-minister-commends-timor-leste-for-upholding-strategic-autonomy",
-      "publisher": "The Star (Malaysia)",
-      "tier": "press",
-      "auto": false
-    },
-    {
-      "date": "2026-08",
       "headline": "The US Navy-led Pacific Partnership 2026 worked in Dili for two weeks, with medical, engineering and disaster-preparedness projects.",
       "short": "Pacific Partnership returns to Dili",
       "event_date": "2026-08-13",
@@ -4431,6 +4421,16 @@
       "url": "https://www.cpf.navy.mil/Newsroom/News/Article/4575387/pacific-partnership-2026-arrives-in-dili-timor-leste/",
       "publisher": "US Pacific Fleet",
       "tier": "official",
+      "auto": false
+    },
+    {
+      "date": "2026-08",
+      "headline": "China's defence minister Dong Jun visited Dili, praised Timor-Leste's 'strategic autonomy' and offered closer military ties; no new agreement was published.",
+      "short": "China's defence minister visits Dili",
+      "sowhat": "Dili is courted from all sides; engagement framed as countering China would be unwelcome.",
+      "url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/08/20/chinese-defence-minister-commends-timor-leste-for-upholding-strategic-autonomy",
+      "publisher": "The Star (Malaysia)",
+      "tier": "press",
       "auto": false
     },
     {

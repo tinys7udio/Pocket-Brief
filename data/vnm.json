@@ -9,7 +9,7 @@
   "status": "draft",
   "reviewed_by": null,
   "last_reviewed": null,
-  "last_refresh": "2026-12-10",
+  "last_refresh": "2026-12-11",
   "sources": [
     {
       "id": "s1",
@@ -5343,6 +5343,17 @@
       "publisher": "The Star (Malaysia)",
       "tier": "press",
       "auto": false
+    },
+    {
+      "date": "2026-12",
+      "headline": "Reuters reported that Viet Nam opened its largest international defence fair in Hanoi, with about 370 companies registered, seeking foreign partnerships and technology transfer as it tries to reduce reliance on Russian arms; Iran's and Myanmar's defence ministries also attended.",
+      "short": "Expo pitches for arms supply-chain role",
+      "event_date": "2026-12-09",
+      "sowhat": "Viet Nam wants a place in regional defence supply chains, which opens industrial-cooperation angles for Singapore's defence industry.",
+      "url": "https://www.usnews.com/news/world/articles/2026-12-09/vietnam-opens-its-biggest-defence-fair-to-seek-bigger-role-in-arms-supply-chains",
+      "publisher": "Reuters (via US News)",
+      "tier": "press",
+      "auto": true
     },
     {
       "date": "2026-12",
