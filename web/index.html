@@ -1777,7 +1777,7 @@ button.rail-country:hover { background: var(--bg-hover); }
   function findClaim(id) { let f = null; walkClaims(S.d, (c, p, cid) => { if (cid === id) f = c; }); return f; }
 
   /* ===== leader profile drawer ===== */
-  const KIND = { command: 'Command', staff: 'Staff', education: 'Study', overseas: 'Overseas', political: 'Public office', other: '' };
+  const KIND = { command: 'Command', staff: 'Staff', education: 'Study', overseas: 'Overseas', political: 'Political', other: '' };
   // Career progression: the rank ladder, then each post in order with how long it lasted. Year-only dates give an
   // approximate length ("c."), so the timeline never claims more precision than its sources.
   function careerHtml(L, now) {
