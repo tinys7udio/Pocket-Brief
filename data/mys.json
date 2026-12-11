@@ -9,7 +9,7 @@
   "status": "draft",
   "reviewed_by": null,
   "last_reviewed": null,
-  "last_refresh": "2026-12-11",
+  "last_refresh": "2026-12-12",
   "sources": [
     {
       "id": "s1",
@@ -5507,6 +5507,16 @@
       "publisher": "New Straits Times",
       "tier": "press",
       "auto": false
+    },
+    {
+      "date": "2026-12",
+      "headline": "Defence Minister Khaled Nordin said his cabinet post is for PM Anwar to decide, amid calls to resign over the alleged use of military assets in drug smuggling; police have arrested 26 people, including nine RMAF officers, and seized 1,136 kg of drugs.",
+      "short": "Khaled under pressure over RMAF drug case",
+      "sowhat": "A scandal reaching into the air force puts the defence minister's position in question; watch for a change at the top of MINDEF Malaysia.",
+      "url": "https://www.malaysiakini.com/news/916274-khaled-leaves-cabinet-fate-to-pm-amid-resignation-calls-over-rmaf-drug-smuggling",
+      "publisher": "Malaysiakini",
+      "tier": "press",
+      "auto": true
     },
     {
       "date": "2026-12",

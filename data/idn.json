@@ -9,7 +9,7 @@
   "status": "draft",
   "reviewed_by": null,
   "last_reviewed": null,
-  "last_refresh": "2026-12-11",
+  "last_refresh": "2026-12-12",
   "sources": [
     {
       "id": "s1",
@@ -6200,6 +6200,16 @@
       "sowhat": "Indonesia keeps widening its Indian Ocean partnerships and promoting its defence industry, which competes for the same regional training and sales slots as Singapore's.",
       "url": "https://island.lk/lanka-indonesia-strengthen-defence-ties/",
       "publisher": "The Island (Sri Lanka)",
+      "tier": "press",
+      "auto": true
+    },
+    {
+      "date": "2026-12",
+      "headline": "Defence Minister Sjafrie Sjamsoeddin held talks in Doha with Qatar's Deputy Prime Minister and Minister of State for Defence Affairs; the two agreed to expand military training cooperation, including education places for TNI personnel from all three services and for medical staff.",
+      "short": "Qatar to train TNI personnel",
+      "sowhat": "Indonesia keeps diversifying where its officers train, which widens the set of militaries shaping TNI thinking alongside SAF exchanges.",
+      "url": "https://mediaindonesia.com/politik-dan-hukum/966142/ri-dan-qatar-sepakati-peluang-pendidikan-prajurit-tni-tiga-matra-dan-tenaga-medis",
+      "publisher": "Media Indonesia",
       "tier": "press",
       "auto": true
     },

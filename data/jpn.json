@@ -9,7 +9,7 @@
   "status": "draft",
   "reviewed_by": null,
   "last_reviewed": null,
-  "last_refresh": "2026-12-11",
+  "last_refresh": "2026-12-12",
   "sources": [
     {
       "id": "s1",
@@ -8226,12 +8226,34 @@
   "signals": [
     {
       "date": "2026-12",
+      "headline": "At his 11 Dec 2026 press conference Koizumi condemned the September death of a GSDF officer after unofficial 'private training', saying it 'does not deserve to be called training'. He said he was told of the death the day after it happened but it was not made public until the media reported it; LDP lawmakers criticised the GSDF for not acting.",
+      "short": "Koizumi condemns GSDF 'training' death",
+      "event_date": "2026-12-11",
+      "sowhat": "A discipline and disclosure failure at a time of recruiting shortfalls; expect tighter oversight of unit culture in the GSDF.",
+      "url": "https://www.japantimes.co.jp/news/2026/12/11/japan/crime-legal/gsdf-restrained/",
+      "publisher": "The Japan Times",
+      "tier": "press",
+      "auto": true
+    },
+    {
+      "date": "2026-12",
       "headline": "MOD moved launchers for the GSDF's Type 25 hyper-velocity gliding projectile into Camp Kamifurano, Hokkaido, on 3 December and says the unit deploys there on 11 December. It is the second long-range missile site after Camp Fuji and the first in Hokkaido; Camp Ebino (Miyazaki) is due later in FY2026.",
       "short": "Glide-missile unit to Hokkaido 11 Dec",
       "event_date": "2026-12-11",
       "sowhat": "Japan's stand-off strike force is spreading north as well as southwest, so SAF planners should read Japan's 'denial' posture as national, not only a Taiwan-front story.",
       "url": "https://kumanichi.com/articles/2064625",
       "publisher": "Kyodo News (via Kumamoto Nichinichi Shimbun)",
+      "tier": "press",
+      "auto": true
+    },
+    {
+      "date": "2026-12",
+      "headline": "Defense Minister Koizumi brushed off questions about US pressure on Japan to spend more on defence, saying Secretary Hegseth's remarks 'cover it all', as talks on the next five-year spending plan continue.",
+      "short": "Koizumi deflects US spending pressure",
+      "event_date": "2026-12-08",
+      "sowhat": "Tokyo wants its build-up seen as its own choice, not a US demand; worth bearing in mind when discussing burden-sharing with Japanese counterparts.",
+      "url": "https://www.japantimes.co.jp/news/2026/12/08/japan/politics/japan-us-defense-spending-koizumi/",
+      "publisher": "The Japan Times",
       "tier": "press",
       "auto": true
     },

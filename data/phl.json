@@ -9,7 +9,7 @@
   "status": "draft",
   "reviewed_by": null,
   "last_reviewed": null,
-  "last_refresh": "2026-12-11",
+  "last_refresh": "2026-12-12",
   "sources": [
     {
       "id": "s1",
@@ -5786,6 +5786,17 @@
     ]
   },
   "signals": [
+    {
+      "date": "2026-12",
+      "headline": "The Department of National Defense warned on 9 Dec 2026 against drawing the AFP into partisan politics, and Defense Secretary Teodoro challenged former AFP chief Hermogenes Esperon Jr. to explain remarks suggesting soldiers could rise up. The AFP said it remains non-partisan.",
+      "short": "DND warns against politicising the AFP",
+      "event_date": "2026-12-09",
+      "sowhat": "Civil-military friction is surfacing amid the Vice President's impeachment trial; AFP leadership is publicly holding the constitutional line.",
+      "url": "https://newsinfo.inquirer.net/2355045/teodoro-challenges-esperon-to-clarify-call-for-soldiers-to-rise",
+      "publisher": "Philippine Daily Inquirer",
+      "tier": "press",
+      "auto": true
+    },
     {
       "date": "2026-12",
       "headline": "Defence Secretary Teodoro and Viet Nam's Defence Minister Phan Van Giang signed a memorandum of understanding on mutual logistics support in Hanoi, the Philippines' first such pact with a fellow ASEAN member. The DND has not yet published its provisions.",
