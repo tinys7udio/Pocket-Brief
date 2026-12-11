@@ -831,10 +831,11 @@
     },
     {
       "id": "s104",
-      "title": "Army reshuffle list naming Lt Gen Ukris Boontanondha (Class 24), Director of Army Operations, as Army Chief of Staff (in Thai)",
+      "title": "Royal command names Gen Pana Army Commander-in-Chief and Adm Jirapol Navy Commander-in-Chief; the September 2024 list also moves Gen Ukris Boontanondha (Class 24) to Deputy Chief of Defence Forces (in Thai)",
       "url": "https://www.thaipost.net/hi-light/660842/",
       "tier": "press",
-      "publisher": "Thai Post"
+      "publisher": "Thai Post",
+      "date": "2024-09"
     },
     {
       "id": "s105",
@@ -1668,6 +1669,110 @@
       "url": "https://thethaiger.com/news/national/the-etiquette-of-gift-giving-in-thailand",
       "tier": "press",
       "publisher": "The Thaiger"
+    },
+    {
+      "id": "s211",
+      "title": "อดุลย์ บุญธรรมเจริญ (Adul Boonthamcharoen), Thai Wikipedia",
+      "url": "https://th.wikipedia.org/wiki/%E0%B8%AD%E0%B8%94%E0%B8%B8%E0%B8%A5%E0%B8%A2%E0%B9%8C_%E0%B8%9A%E0%B8%B8%E0%B8%8D%E0%B8%98%E0%B8%A3%E0%B8%A3%E0%B8%A1%E0%B9%80%E0%B8%88%E0%B8%A3%E0%B8%B4%E0%B8%8D",
+      "tier": "reference",
+      "publisher": "Wikipedia (Thai)",
+      "date": "2026"
+    },
+    {
+      "id": "s212",
+      "title": "ตัวเต็งนั่งกลาโหม \"พลโท อดุลย์ บุญธรรมเจริญ\" ประวัตินักรบอีสานใต้ สู่เก้าอี้ ครม. อนุทิน 2 (career profile of Lt Gen Adul, in Thai)",
+      "url": "https://www.thairath.co.th/scoop/interview/2919097",
+      "tier": "press",
+      "publisher": "Thairath",
+      "date": "2026-03"
+    },
+    {
+      "id": "s213",
+      "title": "ทัพ 2 เฮ \"บิ๊กดุลย์\" ผงาดขึ้น มทภ.2 ความหวังคนอีสาน ทหารยอดนักรบ (Maj Gen Adul, deputy commander, named Second Army Area commander; in Thai)",
+      "url": "https://www.thairath.co.th/news/local/northeast/2721507",
+      "tier": "press",
+      "publisher": "Thairath",
+      "date": "2023-08-31"
+    },
+    {
+      "id": "s214",
+      "title": "Thailand's Royal Gazette Announces New Cabinet Under PM Anutin",
+      "url": "https://thailand.prd.go.th/en/content/category/detail/id/2078/iid/490466",
+      "tier": "official",
+      "publisher": "Government Public Relations Department, Thailand",
+      "date": "2026-03-31"
+    },
+    {
+      "id": "s215",
+      "title": "อุกฤษฎ์ บุญตานนท์ (Ukris Boontanondha), Thai Wikipedia",
+      "url": "https://th.wikipedia.org/wiki/%E0%B8%AD%E0%B8%B8%E0%B8%81%E0%B8%A4%E0%B8%A9%E0%B8%8E%E0%B9%8C_%E0%B8%9A%E0%B8%B8%E0%B8%8D%E0%B8%95%E0%B8%B2%E0%B8%99%E0%B8%99%E0%B8%97%E0%B9%8C",
+      "tier": "reference",
+      "publisher": "Wikipedia (Thai)",
+      "date": "2026"
+    },
+    {
+      "id": "s217",
+      "title": "Royal command appoints 808 military officers, effective 1 October 2024 (in Thai)",
+      "url": "https://thestandard.co/his-majesty-appointed-808-military-officers/",
+      "tier": "press",
+      "publisher": "The Standard (Thailand)",
+      "date": "2024-09-21"
+    },
+    {
+      "id": "s218",
+      "title": "พนา แคล้วปลอดทุกข์ (Pana Klaeoplodtuk), Thai Wikipedia",
+      "url": "https://th.wikipedia.org/wiki/%E0%B8%9E%E0%B8%99%E0%B8%B2_%E0%B9%81%E0%B8%84%E0%B8%A5%E0%B9%89%E0%B8%A7%E0%B8%9B%E0%B8%A5%E0%B8%AD%E0%B8%94%E0%B8%97%E0%B8%B8%E0%B8%81%E0%B8%82%E0%B9%8C",
+      "tier": "reference",
+      "publisher": "Wikipedia (Thai)",
+      "date": "2026"
+    },
+    {
+      "id": "s219",
+      "title": "ส่องโยกย้ายทหาร เปลี่ยนโผเด็ก \"บิ๊กป้อม\" ตกเก้าอี้แม่ทัพภาคที่ 1 (2022 reshuffle: Maj Gen Pana, deputy First Army Area commander, to army-area commander; in Thai)",
+      "url": "https://www.thansettakij.com/politics/539968",
+      "tier": "press",
+      "publisher": "Thansettakij",
+      "date": "2022"
+    },
+    {
+      "id": "s220",
+      "title": "Navy sets a 12-year development framework, moving towards autonomous and unmanned systems (in Thai)",
+      "url": "https://www.bangkokbiznews.com/politics/1254902",
+      "tier": "press",
+      "publisher": "Krungthep Turakij (Bangkok Biz News)",
+      "date": "2026-10-04"
+    },
+    {
+      "id": "s221",
+      "title": "Air chief links Queen's first solo Gripen flight on October 8 to troop morale",
+      "url": "https://www.nationthailand.com/news/40072159",
+      "tier": "press",
+      "publisher": "The Nation (Thailand)",
+      "date": "2026-10"
+    },
+    {
+      "id": "s222",
+      "title": "ประกาศคณะกรรมการ ป.ป.ช. เรื่อง หลักเกณฑ์การรับทรัพย์สินหรือประโยชน์อื่นใดโดยธรรมจรรยาของเจ้าพนักงานของรัฐ พ.ศ. 2563 (NACC notification on the ethical receipt of property or other benefits by state officials, 2020; in Thai)",
+      "url": "https://www.nacc.go.th/files/article/attachments/7cdbe453c67382e65486ecfc3380240c.pdf",
+      "tier": "official",
+      "publisher": "National Anti-Corruption Commission (NACC), Thailand",
+      "date": "2020"
+    },
+    {
+      "id": "s223",
+      "title": "SEC-NACC Guidelines on Ethical Gifts 2020",
+      "url": "https://www.sec.or.th/TH/Documents/AboutUs/SEC-NACC-Guidelines-On-Ethical-Gifts-2020.pdf",
+      "tier": "official",
+      "publisher": "Securities and Exchange Commission, Thailand",
+      "date": "2020"
+    },
+    {
+      "id": "s224",
+      "title": "\"บิ๊กดุลย์\" ตรวจเยี่ยมการเกณฑ์ทหาร ลั่นลูกหลานต้องปลอดภัย สั่งลงโทษเด็ดขาดเคสทำร้ายร่างกายทหาร (defence minister at the conscription draw: conscripts must be kept safe; in Thai)",
+      "url": "https://www.thairath.co.th/news/politic/2924635",
+      "tier": "press",
+      "publisher": "Thairath",
+      "date": "2026-04"
     }
   ],
   "snapshot": {
@@ -2510,6 +2615,20 @@
       },
       "career": [
         {
+          "years": "2007–2008",
+          "start": "2007",
+          "end": "2008",
+          "role": "Commander, Pattani Task Force 24, in the insurgency-hit southern border provinces",
+          "kind": "command"
+        },
+        {
+          "years": "2008–2009",
+          "start": "2008",
+          "end": "2009",
+          "role": "Infantry battalion commander with the Suranaree Task Force in the Preah Vihear temple area on the Cambodian border",
+          "kind": "command"
+        },
+        {
           "years": "2018–2019",
           "start": "2018",
           "end": "2019",
@@ -2517,9 +2636,17 @@
           "kind": "education"
         },
         {
+          "years": "2023",
+          "start": "2023",
+          "end": "2023-09",
+          "rank": "Major General",
+          "role": "Deputy Commander, Second Army Area (the post he held when the list gazetted on 30 August 2023 named him army-area commander; start date not found)",
+          "kind": "staff"
+        },
+        {
           "years": "2023–2024",
           "start": "2023-10",
-          "end": "2024",
+          "end": "2024-09",
           "rank": "Lieutenant General",
           "role": "Commander, Second Army Area (the north-east, including the Cambodian border); promoted from deputy commander of the same army area",
           "kind": "command"
@@ -2528,13 +2655,13 @@
           "years": "2025–2026",
           "start": "2025-09",
           "end": "2026-03",
-          "role": "Deputy Minister of Defence, first Anutin cabinet (appointed after retiring from the army)",
+          "role": "Deputy Minister of Defence, first Anutin cabinet (royal command of 19 September 2025, after retiring from the army)",
           "kind": "political"
         },
         {
           "years": "2026–present",
           "start": "2026-03",
-          "role": "Minister of Defence, second Anutin cabinet (royal command of 30–31 March 2026, formally took office 24 April 2026); the first lieutenant general to hold the post",
+          "role": "Minister of Defence, second Anutin cabinet (royal command countersigned on 30 March 2026 and published in the Royal Gazette on 31 March 2026; formally took office 24 April 2026); the first lieutenant general to hold the post",
           "kind": "political"
         }
       ],
@@ -2545,7 +2672,11 @@
         "s197",
         "s198",
         "s199",
-        "s96"
+        "s96",
+        "s211",
+        "s212",
+        "s213",
+        "s214"
       ],
       "education": [
         {
@@ -2651,7 +2782,16 @@
         }
       ],
       "social": [],
-      "interests": [],
+      "interests": [
+        {
+          "text": "Conscript welfare: as minister he has made the safety of conscripts his own cause, vowing in April 2026 to punish abuse of conscripts and of soldiers used as servants and the skimming of their pay, and telling families at that month's conscription draw that their sons must be kept safe (PPTV HD36 and Thairath, April 2026).",
+          "confidence": "claimed",
+          "sourceIds": [
+            "s100",
+            "s224"
+          ]
+        }
+      ],
       "family": null,
       "hooks": [
         {
@@ -2681,7 +2821,7 @@
           ]
         }
       ],
-      "note": "MINDEF Singapore spells his name Adul Boonthumjaroen. Lists differ on whether the royal command was dated 30 or 31 March 2026; he formally took office on 24 April 2026.",
+      "note": "MINDEF Singapore spells his name Adul Boonthumjaroen. The royal command was countersigned on 30 March 2026 and published in the Royal Gazette on 31 March; he formally took office on 24 April 2026.",
       "photo": "kdl-tha-boonthamcharoen",
       "gifts": [
         {
@@ -2696,10 +2836,11 @@
         },
         {
           "idea": "A commemorative book on Singapore's National Service, inscribed by Singapore's defence leadership",
-          "text": "As minister he has vowed to punish the abuse of conscripts and the skimming of their pay, and Thailand is moving towards volunteers; Singapore's experience of running National Service fits that stated priority.",
+          "text": "As minister he has vowed to punish the abuse of conscripts and the skimming of their pay, and at the April 2026 conscription he said conscripts must be kept safe; Thailand is also moving towards volunteers. Singapore's experience of running National Service fits that stated priority.",
           "confidence": "assessed",
           "sourceIds": [
             "s100",
+            "s224",
             "s15"
           ]
         },
@@ -2711,6 +2852,12 @@
             "s207",
             "s101"
           ]
+        }
+      ],
+      "promotions": [
+        {
+          "rank": "Lieutenant General",
+          "date": "2023"
         }
       ]
     },
@@ -2728,22 +2875,23 @@
         "sourceIds": [
           "s104",
           "s38",
-          "s17"
+          "s17",
+          "s215"
         ]
       },
       "career": [
         {
           "years": "2022–2023",
           "start": "2022-10",
-          "end": "2023",
-          "rank": "Lieutenant General",
+          "end": "2023-09",
+          "rank": "General",
           "role": "Army Chief of Staff, Royal Thai Army",
           "kind": "staff"
         },
         {
           "years": "2023–2024",
           "start": "2023-10",
-          "end": "2024",
+          "end": "2024-09",
           "rank": "General",
           "role": "Assistant Commander-in-Chief, Royal Thai Army (put forward by the Pheu Thai government for army chief in 2024, without success)",
           "kind": "staff"
@@ -2751,9 +2899,9 @@
         {
           "years": "2024–2025",
           "start": "2024-10",
-          "end": "2025",
+          "end": "2025-09",
           "rank": "General",
-          "role": "Deputy Chief of Defence Forces, Royal Thai Armed Forces Headquarters",
+          "role": "Deputy Chief of Defence Forces, Royal Thai Armed Forces Headquarters (royal command gazetted 21 September 2024)",
           "kind": "staff"
         },
         {
@@ -2770,7 +2918,9 @@
         "s202",
         "s104",
         "s203",
-        "s38"
+        "s38",
+        "s215",
+        "s217"
       ],
       "education": [
         {
@@ -2949,9 +3099,24 @@
       },
       "career": [
         {
+          "years": "2019–2021",
+          "start": "2019-10",
+          "end": "2021-09",
+          "role": "Commander, 11th Infantry Division",
+          "kind": "command"
+        },
+        {
+          "years": "2022",
+          "start": "2022",
+          "end": "2022-09",
+          "rank": "Major General",
+          "role": "Deputy Commander, First Army Area (the post he held when the September 2022 list named him army-area commander; start date not found)",
+          "kind": "staff"
+        },
+        {
           "years": "2022–2023",
           "start": "2022-10",
-          "end": "2023",
+          "end": "2023-09",
           "rank": "Lieutenant General",
           "role": "Commander, First Army Area (took over from Gen Suksan Nongbualang on 30 September 2022)",
           "kind": "command"
@@ -2959,7 +3124,7 @@
         {
           "years": "2023–2024",
           "start": "2023-10",
-          "end": "2024",
+          "end": "2024-09",
           "rank": "General",
           "role": "Army Chief of Staff, Royal Thai Army",
           "kind": "staff"
@@ -2968,7 +3133,7 @@
           "years": "2024–present",
           "start": "2024-10",
           "rank": "General",
-          "role": "Commander-in-Chief, Royal Thai Army (the 44th), due to retire on 30 September 2027",
+          "role": "Commander-in-Chief, Royal Thai Army (the 44th; royal command gazetted 21 September 2024), due to retire on 30 September 2027",
           "kind": "command"
         }
       ],
@@ -2977,7 +3142,11 @@
         "s197",
         "s40",
         "s108",
-        "s202"
+        "s202",
+        "s218",
+        "s219",
+        "s217",
+        "s104"
       ],
       "education": [
         {
@@ -3114,9 +3283,16 @@
           "confidence": "assessed",
           "sourceIds": [
             "s108",
+            "s218",
             "s47",
             "s207"
           ]
+        }
+      ],
+      "promotions": [
+        {
+          "rank": "Lieutenant General",
+          "date": "2022"
         }
       ]
     },
@@ -3284,6 +3460,21 @@
           "sourceIds": [
             "s118"
           ]
+        },
+        {
+          "idea": "A desk model of an RSN unmanned surface vessel in RSN markings",
+          "text": "Under his command the navy has set out a 12-year development plan that moves it towards autonomous systems and unmanned vessels (October 2026); a model of the RSN's own unmanned craft opens a conversation where the RSN has experience to share.",
+          "confidence": "assessed",
+          "sourceIds": [
+            "s220",
+            "s49"
+          ]
+        }
+      ],
+      "promotions": [
+        {
+          "rank": "Admiral",
+          "date": "2025"
         }
       ]
     },
@@ -3309,7 +3500,7 @@
         {
           "years": "2024–2025",
           "start": "2024-10",
-          "end": "2025",
+          "end": "2025-09",
           "rank": "Air Chief Marshal",
           "role": "Assistant Commander-in-Chief, Royal Thai Air Force",
           "kind": "staff"
@@ -3326,7 +3517,8 @@
         "s203",
         "s53",
         "s119",
-        "s120"
+        "s120",
+        "s221"
       ],
       "education": [
         {
@@ -3525,7 +3717,8 @@
         "s205",
         "s37",
         "s124",
-        "s125"
+        "s125",
+        "s206"
       ],
       "education": [
         {
@@ -6436,9 +6629,11 @@
     ]
   },
   "gift_protocol": {
-    "text": "Thai state officials, military officers included, may accept a gift on a customary occasion only up to THB 3,000 per giver per occasion, under the NACC's rules made under the Organic Act on Anti-Corruption 2018 and the Prime Minister's Office regulation on gifts in force since 13 January 2023. A gift from abroad worth more than that, or not stated to be personal, must be reported to the head of the officer's agency, who decides whether it may be kept. By custom, gifts are given and received with the right hand or both hands, black wrapping is avoided because it signals mourning, and knives or other sharp objects are best avoided.",
+    "text": "Thai state officials, military officers included, may accept a gift on a customary occasion only up to THB 3,000 per giver per occasion, under the NACC's 2020 notification on the ethical receipt of property or other benefits by state officials (made under section 128 of the Organic Act on Anti-Corruption 2018) and the Prime Minister's Office regulation on gifts in force since 13 January 2023. A gift from abroad worth more than that, or not stated to be personal, must be reported to the head of the officer's agency, who decides whether it may be kept. By custom, gifts are given and received with the right hand or both hands, black wrapping is avoided because it signals mourning, and knives or other sharp objects are best avoided.",
     "confidence": "claimed",
     "sourceIds": [
+      "s222",
+      "s223",
       "s207",
       "s208",
       "s209",
@@ -6448,7 +6643,7 @@
   "review": [
     {
       "part": "leaders",
-      "text": "Career dates to confirm: Sakesan's post before Air Force chief is now given as Assistant Commander-in-Chief, as in the handover report (s53), not Deputy. His October 2024 start, and Sarun's October 2025 start as Deputy Permanent Secretary, each rest on one Asian Defence Journal list. Check what s104 (Thai Post) supports: it may be the September 2024 list that made Ukris Deputy Chief of Defence Forces, not the one naming him Army Chief of Staff."
+      "text": "Career checks: Sakesan's October 2024 start as Assistant Commander-in-Chief still rests on one Asian Defence Journal list, and Sarun's October 2025 start as Deputy Permanent Secretary on two reshuffle reports but not the Royal Gazette. Adul's 2007–2009 steps and Pana's 11th Infantry Division dates rest on Thai Wikipedia extracts. Nares's and Sarun's careers before 2025 were not found."
     }
   ]
 }
