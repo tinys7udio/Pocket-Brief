@@ -9,7 +9,7 @@
   "status": "draft",
   "reviewed_by": null,
   "last_reviewed": null,
-  "last_refresh": "2026-12-11",
+  "last_refresh": "2026-12-12",
   "sources": [
     {
       "id": "s1",
@@ -4741,6 +4741,17 @@
     ]
   },
   "signals": [
+    {
+      "date": "2026-12",
+      "headline": "The Irrawaddy reported that resistance fighters seized and destroyed a military outpost guarding an offtake station for the Chinese oil and gas pipelines in Mandalay Region on 10 Dec 2026; a local source said the soldiers fled.",
+      "short": "Pipeline guard outpost overrun",
+      "event_date": "2026-12-10",
+      "sowhat": "Attacks near China's pipelines raise the stakes for Beijing's backing of the junta and for the security of a strategic energy corridor.",
+      "url": "https://www.irrawaddy.com/news/war-against-the-junta/myanmar-regime-outpost-falls-as-battle-rages-around-chinese-pipelines.html",
+      "publisher": "The Irrawaddy",
+      "tier": "press",
+      "auto": true
+    },
     {
       "date": "2026-12",
       "headline": "Reuters reported that Myanmar's defence ministry attended the Viet Nam International Defence Expo in Hanoi, alongside Iran's; no details of its delegation were given.",

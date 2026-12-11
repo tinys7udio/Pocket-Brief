@@ -11,7 +11,7 @@
       "file": "brn.json",
       "flag": "img/sym-flag-brn.svg",
       "status": "draft",
-      "last_refresh": "2026-12-11",
+      "last_refresh": "2026-12-12",
       "sources": 196,
       "coverage": 9,
       "engagement": {
@@ -159,7 +159,7 @@
       "file": "idn.json",
       "flag": "img/sym-flag-idn.svg",
       "status": "draft",
-      "last_refresh": "2026-12-11",
+      "last_refresh": "2026-12-12",
       "sources": 276,
       "coverage": 9,
       "engagement": {
@@ -230,6 +230,10 @@
           "date": "2026-12",
           "short": "Defence letter of intent with Sri Lanka",
           "event_date": "2026-12-02"
+        },
+        {
+          "date": "2026-12",
+          "short": "Qatar to train TNI personnel"
         },
         {
           "date": "2026-12",
@@ -314,7 +318,7 @@
       "file": "jpn.json",
       "flag": "img/sym-flag-jpn.svg",
       "status": "draft",
-      "last_refresh": "2026-12-11",
+      "last_refresh": "2026-12-12",
       "sources": 492,
       "coverage": 9,
       "engagement": {
@@ -377,8 +381,18 @@
       "signals": [
         {
           "date": "2026-12",
+          "short": "Koizumi condemns GSDF 'training' death",
+          "event_date": "2026-12-11"
+        },
+        {
+          "date": "2026-12",
           "short": "Glide-missile unit to Hokkaido 11 Dec",
           "event_date": "2026-12-11"
+        },
+        {
+          "date": "2026-12",
+          "short": "Koizumi deflects US spending pressure",
+          "event_date": "2026-12-08"
         },
         {
           "date": "2026-12",
@@ -481,7 +495,7 @@
       "file": "khm.json",
       "flag": "img/sym-flag-khm.svg",
       "status": "draft",
-      "last_refresh": "2026-12-11",
+      "last_refresh": "2026-12-12",
       "sources": 240,
       "coverage": 9,
       "engagement": {
@@ -544,6 +558,10 @@
         }
       ],
       "signals": [
+        {
+          "date": "2026-12",
+          "short": "Observers visit; Cambodia seeks demarcation"
+        },
         {
           "date": "2026-12",
           "short": "Phnom Penh urges Thailand back to talks"
@@ -633,7 +651,7 @@
       "file": "lao.json",
       "flag": "img/sym-flag-lao.svg",
       "status": "draft",
-      "last_refresh": "2026-12-11",
+      "last_refresh": "2026-12-12",
       "sources": 214,
       "coverage": 9,
       "engagement": {
@@ -773,7 +791,7 @@
       "file": "mmr.json",
       "flag": "img/sym-flag-mmr.svg",
       "status": "draft",
-      "last_refresh": "2026-12-11",
+      "last_refresh": "2026-12-12",
       "sources": 233,
       "coverage": 9,
       "engagement": {
@@ -836,6 +854,11 @@
         }
       ],
       "signals": [
+        {
+          "date": "2026-12",
+          "short": "Pipeline guard outpost overrun",
+          "event_date": "2026-12-10"
+        },
         {
           "date": "2026-12",
           "short": "Junta defence ministry at Hanoi expo",
@@ -927,7 +950,7 @@
       "file": "mys.json",
       "flag": "img/sym-flag-mys.svg",
       "status": "draft",
-      "last_refresh": "2026-12-11",
+      "last_refresh": "2026-12-12",
       "sources": 256,
       "coverage": 9,
       "engagement": {
@@ -1012,6 +1035,10 @@
         },
         {
           "date": "2026-12",
+          "short": "Khaled under pressure over RMAF drug case"
+        },
+        {
+          "date": "2026-12",
           "short": "Anwar raises Balabac build-up with Marcos"
         },
         {
@@ -1079,7 +1106,7 @@
       "file": "phl.json",
       "flag": "img/sym-flag-phl.svg",
       "status": "draft",
-      "last_refresh": "2026-12-11",
+      "last_refresh": "2026-12-12",
       "sources": 313,
       "coverage": 9,
       "engagement": {
@@ -1140,6 +1167,11 @@
         }
       ],
       "signals": [
+        {
+          "date": "2026-12",
+          "short": "DND warns against politicising the AFP",
+          "event_date": "2026-12-09"
+        },
         {
           "date": "2026-12",
           "short": "First ASEAN logistics pact, with Viet Nam",
@@ -1237,7 +1269,7 @@
       "file": "pol.json",
       "flag": "img/sym-flag-pol.svg",
       "status": "draft",
-      "last_refresh": "2026-12-11",
+      "last_refresh": "2026-12-12",
       "sources": 243,
       "coverage": 9,
       "engagement": {
@@ -1402,7 +1434,7 @@
       "file": "tha.json",
       "flag": "img/sym-flag-tha.svg",
       "status": "draft",
-      "last_refresh": "2026-12-11",
+      "last_refresh": "2026-12-12",
       "sources": 210,
       "coverage": 9,
       "engagement": {
@@ -1553,7 +1585,7 @@
       "file": "tls.json",
       "flag": "img/sym-flag-tls.svg",
       "status": "draft",
-      "last_refresh": "2026-12-11",
+      "last_refresh": "2026-12-12",
       "sources": 187,
       "coverage": 9,
       "engagement": {
@@ -1693,7 +1725,7 @@
       "file": "vnm.json",
       "flag": "img/sym-flag-vnm.svg",
       "status": "draft",
-      "last_refresh": "2026-12-11",
+      "last_refresh": "2026-12-12",
       "sources": 244,
       "coverage": 9,
       "engagement": {

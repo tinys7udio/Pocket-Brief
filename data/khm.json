@@ -9,7 +9,7 @@
   "status": "draft",
   "reviewed_by": null,
   "last_reviewed": null,
-  "last_refresh": "2026-12-11",
+  "last_refresh": "2026-12-12",
   "sources": [
     {
       "id": "s1",
@@ -4920,6 +4920,16 @@
     ]
   },
   "signals": [
+    {
+      "date": "2026-12",
+      "headline": "After ASEAN observers inspected an affected area in Banteay Meanchey province, Cambodia urged Thailand to resume border survey and demarcation work and let displaced civilians return home.",
+      "short": "Observers visit; Cambodia seeks demarcation",
+      "sowhat": "The ASEAN observer mission is now the venue for both sides' claims, a preview of what the Singapore-led team will handle in 2027.",
+      "url": "https://www.khmertimeskh.com/502070900/aot-witnesses-border-tensions-as-cambodia-seeks-demarcation",
+      "publisher": "Khmer Times",
+      "tier": "press",
+      "auto": true
+    },
     {
       "date": "2026-12",
       "headline": "Cambodia's government protested Thai military activities along the border and urged Thailand to resume border talks and de-escalation measures.",
