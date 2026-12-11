@@ -809,7 +809,7 @@
       "url": "https://phnompenhpost.com/national/defence-ministers-son-elevated-siem-reap",
       "tier": "press",
       "publisher": "Phnom Penh Post",
-      "date": "2018-12"
+      "date": "2017-06"
     },
     {
       "id": "s103",
@@ -1900,6 +1900,234 @@
       "url": "https://expatarrivals.com/node/12590",
       "tier": "reference",
       "publisher": "Expat Arrivals"
+    },
+    {
+      "id": "s241",
+      "title": "Defence minister's son elevated in Siem Reap (repost of the Phnom Penh Post report)",
+      "url": "https://khmercircle.blogspot.com/2017/06/defence-ministers-son-elevated-in-siem.html",
+      "tier": "press",
+      "publisher": "Khmer Circle (blog repost of a Phnom Penh Post report)",
+      "date": "2017-06-28"
+    },
+    {
+      "id": "s242",
+      "title": "Sar Thet Made New National Police Chief",
+      "url": "https://www.cambodianess.com/index.php/article/sar-thet-made-new-national-police-chief",
+      "tier": "press",
+      "publisher": "Cambodianess",
+      "date": "2023-08"
+    },
+    {
+      "id": "s243",
+      "title": "Cambodian defense minister's son visits China-funded naval base",
+      "url": "https://rfa.org/english/news/cambodia/tea-seiha-ream-07312023015611.html",
+      "tier": "press",
+      "publisher": "Radio Free Asia",
+      "date": "2023-07-31"
+    },
+    {
+      "id": "s244",
+      "title": "Bloody Brigade 70 Celebrates 20th Anniversary",
+      "url": "https://english.cambodiadaily.com/?p=69752",
+      "tier": "press",
+      "publisher": "The Cambodia Daily",
+      "date": "2014"
+    },
+    {
+      "id": "s245",
+      "title": "Singapore keen to support Cambodian army, forge stronger ties",
+      "url": "https://phnompenhpost.com/national/singapore-keen-support-cambodian-army-forge-stronger-ties",
+      "tier": "press",
+      "publisher": "The Phnom Penh Post",
+      "date": "2022-02"
+    },
+    {
+      "id": "s246",
+      "title": "Military chief read riot act",
+      "url": "https://www.phnompenhpost.com/national/military-chief-read-riot-act",
+      "tier": "press",
+      "publisher": "The Phnom Penh Post",
+      "date": "2013"
+    },
+    {
+      "id": "s247",
+      "title": "PM Turns Over Commander-in-Chief Post",
+      "url": "https://english.cambodiadaily.com/?p=7276",
+      "tier": "press",
+      "publisher": "The Cambodia Daily",
+      "date": "1999-01-29"
+    },
+    {
+      "id": "s248",
+      "title": "Generals receive promotion",
+      "url": "https://phnompenhpost.com/national/generals-receive-promotion",
+      "tier": "press",
+      "publisher": "The Phnom Penh Post",
+      "date": "2018"
+    },
+    {
+      "id": "s249",
+      "title": "West Point clarifies education received by Manet at academy",
+      "url": "https://www.phnompenhpost.com/national-politics/west-point-clarifies-education-received-manet-academy",
+      "tier": "press",
+      "publisher": "The Phnom Penh Post",
+      "date": "2021-12"
+    },
+    {
+      "id": "s250",
+      "title": "PM's Son Faces Reform Challenge",
+      "url": "https://www.rfa.org/english/news/cambodia/promotion-01042011160213.html",
+      "tier": "press",
+      "publisher": "Radio Free Asia",
+      "date": "2011-01-04"
+    },
+    {
+      "id": "s251",
+      "title": "Premier's son earns military promotion",
+      "url": "https://www.phnompenhpost.com/national/premier%e2%80%99s-son-earns-military-promotion",
+      "tier": "press",
+      "publisher": "The Phnom Penh Post",
+      "date": "2011"
+    },
+    {
+      "id": "s252",
+      "title": "Hun Sen's sons given military promotions",
+      "url": "https://www.phnompenhpost.com/national/hun-sen%e2%80%99s-sons-given-military-promotions",
+      "tier": "press",
+      "publisher": "The Phnom Penh Post",
+      "date": "2013-07"
+    },
+    {
+      "id": "s253",
+      "title": "Hun Sen's son given key army posts",
+      "url": "https://bangkokpost.com/world/1495146/hun-sens-son-given-key-army-posts",
+      "tier": "press",
+      "publisher": "Bangkok Post",
+      "date": "2018"
+    },
+    {
+      "id": "s254",
+      "title": "Cambodian PM's son gets military roles amid human rights concerns",
+      "url": "https://www.aljazeera.com/news/2018/7/1/cambodian-pms-son-gets-military-roles-amid-human-rights-concerns",
+      "tier": "press",
+      "publisher": "Al Jazeera",
+      "date": "2018-07-01"
+    },
+    {
+      "id": "s255",
+      "title": "Cambodia PM Hun Sen's son becomes four-star general",
+      "url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2023/04/20/cambodia-pm-hun-sen039s-son-becomes-four-star-general",
+      "tier": "press",
+      "publisher": "The Star (Malaysia)",
+      "date": "2023-04-20"
+    },
+    {
+      "id": "s256",
+      "title": "Manet enters next chapter of his career with four-star general rank",
+      "url": "https://phnompenhpost.com/national/manet-enters-next-chapter-his-career-four-star-general-rank",
+      "tier": "press",
+      "publisher": "The Phnom Penh Post",
+      "date": "2023-04"
+    },
+    {
+      "id": "s257",
+      "title": "Hun Manet Appointed to Lead Ruling Party's Youth Movement",
+      "url": "https://vodenglish.news/hun-manet-appointed-to-lead-ruling-partys-youth-movement/",
+      "tier": "press",
+      "publisher": "VOD",
+      "date": "2020-06"
+    },
+    {
+      "id": "s258",
+      "title": "Hun Manet Appointed Head of CPP's Youth Wing",
+      "url": "https://www.cambodianess.com/article/hun-manet-appointed-head-of-cpps-youth-wing",
+      "tier": "press",
+      "publisher": "Cambodianess",
+      "date": "2020-06"
+    },
+    {
+      "id": "s259",
+      "title": "Hun Manet Elected CPP's Deputy President",
+      "url": "https://cambodianess.com/index.php/article/hun-manet-elected-cpps-deputy-president",
+      "tier": "press",
+      "publisher": "Cambodianess",
+      "date": "2023-12"
+    },
+    {
+      "id": "s260",
+      "title": "Cambodian Prime Minister Hun Manet's Rise to the Top of the CPP Leadership",
+      "url": "https://magazine.thediplomat.com/2024-02/cambodian-prime-minister-hun-manets-rise-to-the-top-of-the-cpp-leadership",
+      "tier": "press",
+      "publisher": "The Diplomat",
+      "date": "2024-02"
+    },
+    {
+      "id": "s261",
+      "title": "USARPAC General Clark '88 Meets With Fellow Grad Cambodian Prime Minister Hun Manet '99",
+      "url": "https://sallyport.westpointaog.org/news/2561018",
+      "tier": "reference",
+      "publisher": "West Point Association of Graduates"
+    },
+    {
+      "id": "s262",
+      "title": "Hun Sen's Manet in wager with Rainsy over West Point degree",
+      "url": "https://thestar.com.my/aseanplus/aseanplus-news/2021/12/29/hun-sen039s-manet-in-wager-with-rainsy-over-west-point-degree",
+      "tier": "press",
+      "publisher": "The Star (Malaysia)",
+      "date": "2021-12-29"
+    },
+    {
+      "id": "s263",
+      "title": "National Social Security Fund signing a memorandum of understanding with Samdech Techo Volunteer Youth Doctor Association (TYDA)",
+      "url": "https://www.nssf.gov.kh/2018/05/21/national-social-security-fund-signing-a-memorandum-of-understanding-with-samdech-techo-volunteer-youth-doctor-association-tyda/",
+      "tier": "official",
+      "publisher": "National Social Security Fund, Cambodia",
+      "date": "2018-05-21"
+    },
+    {
+      "id": "s264",
+      "title": "TYDA extend decade-long medical tour",
+      "url": "https://www.pressreader.com/cambodia/the-phnom-penh-post/20240130/281543705807520",
+      "tier": "press",
+      "publisher": "The Phnom Penh Post (via PressReader)",
+      "date": "2024-01-30"
+    },
+    {
+      "id": "s265",
+      "title": "Cambodia & PM: 'It is essential to promote the bokator internationally'",
+      "url": "https://www.cambodgemag.com/en/post/cambodia-pm-it-is-essential-to-promote-the-bokator-internationally",
+      "tier": "press",
+      "publisher": "Cambodge Mag"
+    },
+    {
+      "id": "s266",
+      "title": "Lbokator vs Kun Khmer? PM Manet announces first all-Khmer-style MMA competition",
+      "url": "https://asianews.network/?p=157365",
+      "tier": "press",
+      "publisher": "Asia News Network"
+    },
+    {
+      "id": "s267",
+      "title": "Law on Anti-Corruption (Kingdom of Cambodia, 2010), English text",
+      "url": "https://faolex.fao.org/docs/pdf/cam202848.pdf",
+      "tier": "reference",
+      "publisher": "FAOLEX database (FAO)",
+      "date": "2010"
+    },
+    {
+      "id": "s268",
+      "title": "ACU Places Cap on Gifts to Officials",
+      "url": "https://english.cambodiadaily.com/news/acu-places-cap-on-gifts-to-officials-76905",
+      "tier": "press",
+      "publisher": "The Cambodia Daily",
+      "date": "2015-02"
+    },
+    {
+      "id": "s269",
+      "title": "ACU lays out rules on receiving gifts",
+      "url": "https://opendevelopmentcambodia.net/news/acu-lays-out-rules-on-receiving-gifts/",
+      "tier": "reference",
+      "publisher": "Open Development Cambodia"
     }
   ],
   "snapshot": {
@@ -2726,31 +2954,34 @@
       "career": [
         {
           "years": "2017–2018",
-          "start": "2017",
+          "start": "2017-06",
           "end": "2018-12",
           "rank": "Major General",
-          "role": "Deputy Governor, Siem Reap province (appointed by sub-decree), after heading the provincial branch of the Union of Youth Federations of Cambodia",
+          "role": "Deputy Governor, Siem Reap province (named by sub-decree in June 2017), after working at the defence ministry and heading the Siem Reap branch of the Union of Youth Federations of Cambodia",
           "kind": "political"
         },
         {
           "years": "2018–2023",
           "start": "2018-12",
           "end": "2023-08",
-          "role": "Governor, Siem Reap province (12 December 2018 to 21 August 2023)",
+          "role": "Governor, Siem Reap province (12 December 2018 to 21 August 2023); reported as a three-star general of the Royal Cambodian Army in July 2023",
           "kind": "political"
         },
         {
           "years": "2023–present",
           "start": "2023-08",
           "rank": "General",
-          "role": "Deputy Prime Minister and Minister of National Defence (from 22 August 2023); member of the National Assembly for Siem Reap",
+          "role": "Deputy Prime Minister and Minister of National Defence (from 22 August 2023; promoted to four-star general by royal decree of 23 August 2023); member of the National Assembly for Siem Reap",
           "kind": "political"
         }
       ],
       "careerSourceIds": [
         "s15",
         "s102",
+        "s241",
         "s234",
+        "s243",
+        "s242",
         "s78"
       ],
       "education": [
@@ -2909,7 +3140,13 @@
           ]
         }
       ],
-      "photo": "kdl-khm-seiha"
+      "photo": "kdl-khm-seiha",
+      "promotions": [
+        {
+          "rank": "General",
+          "date": "2023-08"
+        }
+      ]
     },
     {
       "name": "Gen Vong Pisen",
@@ -2931,6 +3168,13 @@
       },
       "career": [
         {
+          "years": "2013",
+          "start": "2013",
+          "rank": "Lieutenant General",
+          "role": "Deputy Commander, National Military Police, and chief of staff of the Phnom Penh municipal military police (as reported after the July 2013 election-day riot at Stung Meanchey)",
+          "kind": "command"
+        },
+        {
           "years": "2017–2018",
           "start": "2017",
           "end": "2018-09",
@@ -2946,9 +3190,10 @@
         }
       ],
       "careerSourceIds": [
+        "s246",
+        "s235",
         "s41",
-        "s16",
-        "s235"
+        "s16"
       ],
       "education": [],
       "positions": [
@@ -3088,6 +3333,15 @@
             "s43",
             "s110"
           ]
+        },
+        {
+          "idea": "A crest plaque of the SAF Military Police Command",
+          "text": "He rose through Cambodia's military police (chief of staff of the Phnom Penh military police and a deputy commander of the National Military Police between 2013 and 2018) before taking command of the RCAF; a crest from Singapore's military police honours that part of his career at token value.",
+          "confidence": "assessed",
+          "sourceIds": [
+            "s246",
+            "s235"
+          ]
         }
       ]
     },
@@ -3109,10 +3363,17 @@
       },
       "career": [
         {
+          "years": "1994–2023",
+          "start": "1994",
+          "end": "2023-08",
+          "role": "Commander, Brigade 70, the elite brigade under the RCAF High Command, from its formation as a brigade (a lieutenant general by 2014; still in command in 2023)",
+          "kind": "command"
+        },
+        {
           "years": "2023",
           "start": "2023",
           "end": "2023-08",
-          "role": "Deputy Commander of the Royal Cambodian Army and Commander, Brigade 70, the elite brigade under the RCAF High Command (in post in 2023)",
+          "role": "Deputy Commander of the Royal Cambodian Army (in post by May 2023) while still commanding Brigade 70; named in March 2023, as a lieutenant general, to succeed Hun Manet as army commander",
           "kind": "command"
         },
         {
@@ -3124,10 +3385,12 @@
         }
       ],
       "careerSourceIds": [
+        "s236",
+        "s244",
+        "s245",
         "s17",
         "s118",
-        "s8",
-        "s236"
+        "s8"
       ],
       "education": [],
       "positions": [
@@ -3252,10 +3515,11 @@
         },
         {
           "idea": "A history of the Singapore Army inscribed by the Chief of Army",
-          "text": "He called on the Chief of Army in October 2025 and runs Cambodia's army-to-army ties; an army history from his counterpart keeps the gift between the two services.",
+          "text": "He called on the Chief of Army in October 2025, and as a lieutenant general at the Singapore Airshow in February 2022 he asked the Singapore Army for continued help in training Cambodia's army; an army history from his counterpart keeps the gift between the two services.",
           "confidence": "assessed",
           "sourceIds": [
-            "s8"
+            "s8",
+            "s245"
           ]
         }
       ]
@@ -3280,6 +3544,13 @@
       },
       "career": [
         {
+          "years": "2023",
+          "start": "2023",
+          "rank": "Major General",
+          "role": "Officer of the Royal Cambodian Navy at major-general rank (reported July 2023; his post was not named)",
+          "kind": "other"
+        },
+        {
           "years": "2025–present",
           "start": "2025-02",
           "rank": "Vice Admiral",
@@ -3288,6 +3559,7 @@
         }
       ],
       "careerSourceIds": [
+        "s243",
         "s52",
         "s53"
       ],
@@ -3402,18 +3674,20 @@
         {
           "years": "1999–present",
           "start": "1999-01",
-          "role": "Commander of the Royal Cambodian Air Force (start date per Wikipedia, not confirmed elsewhere)",
+          "role": "Commander of the Royal Cambodian Air Force (named in the January 1999 reshuffle in which Gen Ke Kim Yan became RCAF commander-in-chief; Wikipedia gives 24 January 1999)",
           "kind": "command"
         },
         {
           "years": "2018–present",
           "start": "2018-03",
-          "role": "Deputy Commander-in-Chief of the RCAF (from March 2018)",
+          "role": "Deputy Commander-in-Chief of the RCAF (from March 2018, by royal decree signed by acting head of state Say Chhum)",
           "kind": "command"
         }
       ],
       "careerSourceIds": [
         "s133",
+        "s247",
+        "s248",
         "s57",
         "s58"
       ],
@@ -3487,6 +3761,16 @@
             "s157",
             "s133"
           ]
+        },
+        {
+          "idea": "A history of the Republic of Singapore Air Force, inscribed by the Chief of Air Force",
+          "text": "He has commanded Cambodia's air force since January 1999 and still represents it among regional air chiefs (Pacific Air Chiefs Symposium, May 2026); a history of the RSAF from his counterpart keeps the gift between the two air forces.",
+          "confidence": "assessed",
+          "sourceIds": [
+            "s247",
+            "s133",
+            "s58"
+          ]
         }
       ]
     },
@@ -3511,9 +3795,10 @@
       },
       "career": [
         {
-          "years": "1999",
-          "start": "1999",
-          "role": "Graduated from the US Military Academy, West Point (the first Cambodian to do so) and joined the RCAF",
+          "years": "1995–1999",
+          "start": "1995",
+          "end": "1999",
+          "role": "Cadet, US Military Academy, West Point (entered 1995; graduated in May 1999 with a BS, majoring in economics, the first Cambodian graduate) and joined the RCAF",
           "kind": "education"
         },
         {
@@ -3529,6 +3814,21 @@
           "kind": "education"
         },
         {
+          "years": "2010–2018",
+          "start": "2010-09",
+          "end": "2018",
+          "role": "Deputy Commander, Prime Minister's Bodyguard Unit (from September 2010), while director of the defence ministry's anti-terrorism department; he still held both posts in mid-2018",
+          "kind": "command"
+        },
+        {
+          "years": "2018",
+          "start": "2018-06",
+          "end": "2018-09",
+          "rank": "Lieutenant General",
+          "role": "Acting Chief of the RCAF Joint Staff and commander of the army headquarters (named at the end of June 2018)",
+          "kind": "staff"
+        },
+        {
           "years": "2018–2023",
           "start": "2018-09",
           "end": "2023-08",
@@ -3536,18 +3836,48 @@
           "kind": "command"
         },
         {
+          "years": "2018–present",
+          "start": "2018",
+          "role": "Member of the Standing Committee of the Cambodian People's Party",
+          "kind": "political"
+        },
+        {
+          "years": "2020",
+          "start": "2020-06",
+          "role": "Head of the CPP's Central Youth wing (appointed by a letter of 8 June 2020, promoted from deputy head)",
+          "kind": "political"
+        },
+        {
           "years": "2023–present",
           "start": "2023-08",
           "role": "Prime Minister of Cambodia (from 22 August 2023)",
+          "kind": "political"
+        },
+        {
+          "years": "2023–present",
+          "start": "2023-12",
+          "role": "Vice-President of the Cambodian People's Party (elected at the party congress of 9–10 December 2023)",
           "kind": "political"
         }
       ],
       "careerSourceIds": [
         "s18",
         "s134",
+        "s249",
+        "s251",
+        "s250",
+        "s252",
+        "s254",
+        "s253",
         "s135",
         "s136",
-        "s159"
+        "s159",
+        "s257",
+        "s258",
+        "s255",
+        "s256",
+        "s259",
+        "s260"
       ],
       "education": [
         {
@@ -3603,7 +3933,32 @@
         }
       ],
       "social": [],
-      "interests": [],
+      "interests": [
+        {
+          "text": "West Point, his alma mater: he publicly stood by his West Point degree, offering a wager, when it was questioned in December 2021 (The Star), and the West Point Association of Graduates reported his meeting with US Army Pacific's Gen Ronald Clark as a meeting of fellow graduates ('88 and '99).",
+          "confidence": "claimed",
+          "sourceIds": [
+            "s262",
+            "s261"
+          ]
+        },
+        {
+          "text": "Volunteer medical outreach: Cambodia's National Social Security Fund named him president of the Samdech Techo Volunteer Youth Doctor Association (TYDA) in May 2018; the association runs free medical tours in the provinces (Phnom Penh Post, January 2024).",
+          "confidence": "claimed",
+          "sourceIds": [
+            "s263",
+            "s264"
+          ]
+        },
+        {
+          "text": "Khmer martial arts: he has called for Bokator to be promoted internationally and announced an all-Khmer-style mixed martial arts competition (Cambodge Mag; Asia News Network).",
+          "confidence": "claimed",
+          "sourceIds": [
+            "s265",
+            "s266"
+          ]
+        }
+      ],
       "family": null,
       "hooks": [
         {
@@ -3709,7 +4064,21 @@
           ]
         }
       ],
-      "photo": "kdl-khm-manet"
+      "photo": "kdl-khm-manet",
+      "promotions": [
+        {
+          "rank": "Major General",
+          "date": "2011-01"
+        },
+        {
+          "rank": "Lieutenant General",
+          "date": "2013-06"
+        },
+        {
+          "rank": "General",
+          "date": "2023-03"
+        }
+      ]
     }
   ],
   "outlets": [
@@ -6282,7 +6651,7 @@
     },
     {
       "part": "leaders",
-      "text": "Career and source checks: s102 (Phnom Penh Post) is dated December 2018 but appears to be the June 2017 report on Tea Seiha becoming deputy governor of Siem Reap. Mao Sophan's promotion to General rests on a blog repost of a Khmer Times story, and Soeung Samnang's 1999 start on Wikipedia alone. No dated promotions were found for Hun Manet."
+      "text": "Career checks: Mao Sophan's promotion to General (October 2023) still rests on a blog repost of a Khmer Times story, and Vong Pisen's 2013 military police post on an undated Phnom Penh Post report, dated from its account of the election-day riot. Most steps added in December 2026 rest on search extracts IREO could not open. Two sources cited only for dates carry sensitive titles (Al Jazeera on human-rights concerns, Cambodia Daily on Brigade 70); check how they appear before the brief is shown to Cambodian visitors."
     }
   ],
   "overview": {
@@ -6488,11 +6857,14 @@
     ]
   },
   "gift_protocol": {
-    "text": "Cambodia's 2010 Anti-Corruption Law bars giving public officials gifts in return for favours but exempts gifts given 'in accordance with custom and tradition'; law-firm guides read Cambodian law as banning any benefit meant to sway an official's duties, and the Anti-Corruption Unit enforces it. Small official gifts bearing an institution's logo are appreciated but not expected, and gifts are offered with both hands. Keep to token institutional items exchanged openly during official calls.",
+    "text": "Cambodia's 2010 Anti-Corruption Law exempts gifts given 'in accordance with custom or tradition' from its ban on benefits given in return for favours, and law-firm guides read Cambodian law, including the Criminal Code's bribery articles, as banning any benefit meant to sway an official's duties. The Anti-Corruption Unit enforces the law; its own 2015 internal rules bar ACU staff from accepting gifts worth more than US$25, a useful benchmark, although no general cash ceiling for other officials was found. Small official gifts bearing an institution's logo are appreciated but not expected, and gifts are offered with both hands. Keep to token institutional items exchanged openly during official calls.",
     "confidence": "claimed",
     "sourceIds": [
+      "s267",
       "s237",
       "s238",
+      "s268",
+      "s269",
       "s239",
       "s240"
     ]
