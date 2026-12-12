@@ -11,7 +11,7 @@
       "file": "brn.json",
       "flag": "img/sym-flag-brn.svg",
       "status": "draft",
-      "last_refresh": "2026-12-12",
+      "last_refresh": "2026-12-13",
       "sources": 196,
       "coverage": 9,
       "engagement": {
@@ -159,7 +159,7 @@
       "file": "idn.json",
       "flag": "img/sym-flag-idn.svg",
       "status": "draft",
-      "last_refresh": "2026-12-12",
+      "last_refresh": "2026-12-13",
       "sources": 276,
       "coverage": 9,
       "engagement": {
@@ -226,6 +226,11 @@
         }
       ],
       "signals": [
+        {
+          "date": "2026-12",
+          "short": "170 TNI medics sent to Papua",
+          "event_date": "2026-12-04"
+        },
         {
           "date": "2026-12",
           "short": "Defence letter of intent with Sri Lanka",
@@ -318,7 +323,7 @@
       "file": "jpn.json",
       "flag": "img/sym-flag-jpn.svg",
       "status": "draft",
-      "last_refresh": "2026-12-12",
+      "last_refresh": "2026-12-13",
       "sources": 492,
       "coverage": 9,
       "engagement": {
@@ -379,6 +384,11 @@
         }
       ],
       "signals": [
+        {
+          "date": "2026-12",
+          "short": "Panel reports; ¥66.3T five-year plan",
+          "event_date": "2026-12-11"
+        },
         {
           "date": "2026-12",
           "short": "Koizumi condemns GSDF 'training' death",
@@ -495,7 +505,7 @@
       "file": "khm.json",
       "flag": "img/sym-flag-khm.svg",
       "status": "draft",
-      "last_refresh": "2026-12-12",
+      "last_refresh": "2026-12-13",
       "sources": 269,
       "coverage": 9,
       "engagement": {
@@ -558,6 +568,14 @@
         }
       ],
       "signals": [
+        {
+          "date": "2026-12",
+          "short": "Golden Dragon ends; Hun Manet urges upgrade"
+        },
+        {
+          "date": "2026-12",
+          "short": "Probe into Cambodians sent to fight Russia's war"
+        },
         {
           "date": "2026-12",
           "short": "Observers visit; Cambodia seeks demarcation"
@@ -651,7 +669,7 @@
       "file": "lao.json",
       "flag": "img/sym-flag-lao.svg",
       "status": "draft",
-      "last_refresh": "2026-12-12",
+      "last_refresh": "2026-12-13",
       "sources": 214,
       "coverage": 9,
       "engagement": {
@@ -791,7 +809,7 @@
       "file": "mmr.json",
       "flag": "img/sym-flag-mmr.svg",
       "status": "draft",
-      "last_refresh": "2026-12-12",
+      "last_refresh": "2026-12-13",
       "sources": 233,
       "coverage": 9,
       "engagement": {
@@ -854,6 +872,11 @@
         }
       ],
       "signals": [
+        {
+          "date": "2026-12",
+          "short": "Kyaukphyu fighting; junta reinforces by sea",
+          "event_date": "2026-12-12"
+        },
         {
           "date": "2026-12",
           "short": "Pipeline guard outpost overrun",
@@ -950,7 +973,7 @@
       "file": "mys.json",
       "flag": "img/sym-flag-mys.svg",
       "status": "draft",
-      "last_refresh": "2026-12-12",
+      "last_refresh": "2026-12-13",
       "sources": 256,
       "coverage": 9,
       "engagement": {
@@ -1035,6 +1058,10 @@
         },
         {
           "date": "2026-12",
+          "short": "Anwar agrees to RCI on RMAF drug case"
+        },
+        {
+          "date": "2026-12",
           "short": "Khaled under pressure over RMAF drug case"
         },
         {
@@ -1106,7 +1133,7 @@
       "file": "phl.json",
       "flag": "img/sym-flag-phl.svg",
       "status": "draft",
-      "last_refresh": "2026-12-12",
+      "last_refresh": "2026-12-13",
       "sources": 313,
       "coverage": 9,
       "engagement": {
@@ -1269,7 +1296,7 @@
       "file": "pol.json",
       "flag": "img/sym-flag-pol.svg",
       "status": "draft",
-      "last_refresh": "2026-12-12",
+      "last_refresh": "2026-12-13",
       "sources": 243,
       "coverage": 9,
       "engagement": {
@@ -1362,6 +1389,10 @@
         },
         {
           "date": "2026-12",
+          "short": "Kaliningrad plan 'no surprise': minister"
+        },
+        {
+          "date": "2026-12",
           "short": "Swedish Patriots take over at Rzeszów"
         },
         {
@@ -1434,7 +1465,7 @@
       "file": "tha.json",
       "flag": "img/sym-flag-tha.svg",
       "status": "draft",
-      "last_refresh": "2026-12-12",
+      "last_refresh": "2026-12-13",
       "sources": 223,
       "coverage": 9,
       "engagement": {
@@ -1497,6 +1528,11 @@
         }
       ],
       "signals": [
+        {
+          "date": "2026-12",
+          "short": "Bilateral talks on; border stays shut",
+          "event_date": "2026-12-12"
+        },
         {
           "date": "2026-12",
           "short": "Army rejects Cambodia's Ta Kwai protest",
@@ -1585,7 +1621,7 @@
       "file": "tls.json",
       "flag": "img/sym-flag-tls.svg",
       "status": "draft",
-      "last_refresh": "2026-12-12",
+      "last_refresh": "2026-12-13",
       "sources": 187,
       "coverage": 9,
       "engagement": {
@@ -1725,7 +1761,7 @@
       "file": "vnm.json",
       "flag": "img/sym-flag-vnm.svg",
       "status": "draft",
-      "last_refresh": "2026-12-12",
+      "last_refresh": "2026-12-13",
       "sources": 244,
       "coverage": 9,
       "engagement": {

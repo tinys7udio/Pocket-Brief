@@ -9,7 +9,7 @@
   "status": "draft",
   "reviewed_by": null,
   "last_reviewed": null,
-  "last_refresh": "2026-12-12",
+  "last_refresh": "2026-12-13",
   "sources": [
     {
       "id": "s1",
@@ -8224,6 +8224,17 @@
     ]
   },
   "signals": [
+    {
+      "date": "2026-12",
+      "headline": "The government's expert panel on the three security documents delivered its report on 11 Dec 2026. Kyodo reports that core defence spending is set at about ¥66.3 trillion over the five years from FY2027, roughly 50% more than the current plan; the panel also calls for a 'comprehensive judgment' on nuclear-powered submarines.",
+      "short": "Panel reports; ¥66.3T five-year plan",
+      "event_date": "2026-12-11",
+      "sowhat": "Japan is locking in a much larger build-up through 2031; the revised documents due this month will set how far its forces, and its partnerships in Southeast Asia, grow.",
+      "url": "https://www.bernama.com/en/world/news.php?id=2647136",
+      "publisher": "Bernama (citing Kyodo)",
+      "tier": "press",
+      "auto": true
+    },
     {
       "date": "2026-12",
       "headline": "At his 11 Dec 2026 press conference Koizumi condemned the September death of a GSDF officer after unofficial 'private training', saying it 'does not deserve to be called training'. He said he was told of the death the day after it happened but it was not made public until the media reported it; LDP lawmakers criticised the GSDF for not acting.",

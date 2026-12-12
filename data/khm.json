@@ -9,7 +9,7 @@
   "status": "draft",
   "reviewed_by": null,
   "last_reviewed": null,
-  "last_refresh": "2026-12-12",
+  "last_refresh": "2026-12-13",
   "sources": [
     {
       "id": "s1",
@@ -5289,6 +5289,26 @@
     ]
   },
   "signals": [
+    {
+      "date": "2026-12",
+      "headline": "The eighth Cambodia-China Golden Dragon exercise ended in Kampong Speu after 15 days with 2,940 personnel (1,626 Cambodian, 1,314 Chinese); Hun Manet called for stronger armed forces and defence modernisation.",
+      "short": "Golden Dragon ends; Hun Manet urges upgrade",
+      "sowhat": "The largest drill yet ends with a call for modernisation, likely to lean further on Chinese equipment and training.",
+      "url": "https://www.khmertimeskh.com/502070162/cambodia-china-golden-dragon-drills-end-with-call-to-modernise-defence",
+      "publisher": "Khmer Times",
+      "tier": "press",
+      "auto": true
+    },
+    {
+      "date": "2026-12",
+      "headline": "PM Hun Manet ordered an investigation into reports that Cambodians were lured to Russia and forced to fight in Ukraine, and told immigration to tighten checks on Cambodians leaving for high-risk countries; the Russian embassy rejected the claims.",
+      "short": "Probe into Cambodians sent to fight Russia's war",
+      "sowhat": "Russia's foreign recruitment reaches into Southeast Asia; worth tracking as a regional human-security issue.",
+      "url": "https://www.scmp.com/news/asia/southeast-asia/article/3376593/cambodia-investigates-viral-plea-man-forced-fight-ukraine-war",
+      "publisher": "South China Morning Post",
+      "tier": "press",
+      "auto": true
+    },
     {
       "date": "2026-12",
       "headline": "After ASEAN observers inspected an affected area in Banteay Meanchey province, Cambodia urged Thailand to resume border survey and demarcation work and let displaced civilians return home.",

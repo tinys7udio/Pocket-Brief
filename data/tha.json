@@ -9,7 +9,7 @@
   "status": "draft",
   "reviewed_by": null,
   "last_reviewed": null,
-  "last_refresh": "2026-12-12",
+  "last_refresh": "2026-12-13",
   "sources": [
     {
       "id": "s1",
@@ -5181,6 +5181,17 @@
     ]
   },
   "signals": [
+    {
+      "date": "2026-12",
+      "headline": "PM Anutin said on 12 Dec 2026 that Thailand and Cambodia are moving towards direct bilateral talks, but reopening border checkpoints is not on the agenda.",
+      "short": "Bilateral talks on; border stays shut",
+      "event_date": "2026-12-12",
+      "sowhat": "Talks are back on a bilateral track while the border stays closed, a mixed picture for the ASEAN observer mission Singapore will lead.",
+      "url": "https://www.khaosodenglish.com/politics/2026/12/12/anutin-rules-out-border-reopening-as-thailand-and-cambodia-pursue-bilateral-talks/",
+      "publisher": "Khaosod English",
+      "tier": "press",
+      "auto": true
+    },
     {
       "date": "2026-12",
       "headline": "On 9 Dec 2026 the Thai army defended opening Ta Kwai temple and Hill 350 to visitors after Cambodia protested, saying the temple is in Thai territory and that the protest had not changed the situation on the ground.",

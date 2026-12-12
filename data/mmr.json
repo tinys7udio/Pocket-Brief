@@ -9,7 +9,7 @@
   "status": "draft",
   "reviewed_by": null,
   "last_reviewed": null,
-  "last_refresh": "2026-12-12",
+  "last_refresh": "2026-12-13",
   "sources": [
     {
       "id": "s1",
@@ -4741,6 +4741,17 @@
     ]
   },
   "signals": [
+    {
+      "date": "2026-12",
+      "headline": "Mizzima reported on 12 Dec 2026 that fighting between the Arakan Army and junta forces has intensified on several fronts in Kyaukphyu Township, with the junta sending new recruits by sea each month to reinforce its units.",
+      "short": "Kyaukphyu fighting; junta reinforces by sea",
+      "event_date": "2026-12-12",
+      "sowhat": "Kyaukphyu hosts China's deep-sea port and pipeline terminus, so the fight there bears directly on Chinese interests and Bay of Bengal security.",
+      "url": "https://eng.mizzima.com/2026/12/12/41867",
+      "publisher": "Mizzima",
+      "tier": "press",
+      "auto": true
+    },
     {
       "date": "2026-12",
       "headline": "The Irrawaddy reported that resistance fighters seized and destroyed a military outpost guarding an offtake station for the Chinese oil and gas pipelines in Mandalay Region on 10 Dec 2026; a local source said the soldiers fled.",

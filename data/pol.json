@@ -4,7 +4,7 @@
   "status": "draft",
   "reviewed_by": null,
   "last_reviewed": null,
-  "last_refresh": "2026-12-12",
+  "last_refresh": "2026-12-13",
   "sources": [
     {
       "id": "s1",
@@ -4982,6 +4982,16 @@
       "sowhat": "Poland's clearest public statement yet of how it would fight Russia: a reference point for SAF planners and a natural opener for staff-to-staff talks.",
       "url": "https://defence24.pl/polityka-obronna/strategia-gen-kukuly-jak-wojsko-polskie-planuje-pokonac-rosje",
       "publisher": "Defence24",
+      "tier": "press",
+      "auto": true
+    },
+    {
+      "date": "2026-12",
+      "headline": "Defence Minister Kosiniak-Kamysz said Putin's plan to deploy weapons in Kaliningrad was no surprise and 'consistent with the Russian Federation's line of conduct', pointing to Poland's East Shield border-defence programme as the answer.",
+      "short": "Kaliningrad plan 'no surprise': minister",
+      "sowhat": "Warsaw frames every Russian move as justification for East Shield, so expect border fortification and counter-drone spending to keep growing.",
+      "url": "https://www.pravda.com.ua/eng/news/2026/12/10/8067176/",
+      "publisher": "Ukrainska Pravda",
       "tier": "press",
       "auto": true
     },
