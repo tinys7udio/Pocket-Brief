@@ -9,7 +9,7 @@
   "status": "draft",
   "reviewed_by": null,
   "last_reviewed": null,
-  "last_refresh": "2026-12-12",
+  "last_refresh": "2026-12-13",
   "sources": [
     {
       "id": "s1",
@@ -5507,6 +5507,16 @@
       "publisher": "New Straits Times",
       "tier": "press",
       "auto": false
+    },
+    {
+      "date": "2026-12",
+      "headline": "PM Anwar agreed to a Royal Commission of Inquiry into the RMAF drug-smuggling case, saying enforcement should not wait for it. Three RMAF officers and three civilians have been charged over 96.2 kg of methamphetamine at Subang air base, and MINDEF is tightening screening at all air bases.",
+      "short": "Anwar agrees to RCI on RMAF drug case",
+      "sowhat": "A royal commission will put RMAF governance and base security under public scrutiny for months, and may decide the defence minister's future.",
+      "url": "https://malaymail.com/news/malaysia/2026/12/11/anwar-agrees-to-rci-into-rmaf-drug-smuggling-case-but-says-enforcement-shouldnt-wait/246859",
+      "publisher": "Malay Mail",
+      "tier": "press",
+      "auto": true
     },
     {
       "date": "2026-12",

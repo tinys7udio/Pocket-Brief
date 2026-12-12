@@ -9,7 +9,7 @@
   "status": "draft",
   "reviewed_by": null,
   "last_reviewed": null,
-  "last_refresh": "2026-12-12",
+  "last_refresh": "2026-12-13",
   "sources": [
     {
       "id": "s1",
@@ -6192,6 +6192,17 @@
     ]
   },
   "signals": [
+    {
+      "date": "2026-12",
+      "headline": "The TNI sent 170 medical and logistics personnel to Papua on 4 Dec 2026 to help residents affected by recent unrest, and the government is also deploying TNI personnel to keep schools running in affected areas.",
+      "short": "170 TNI medics sent to Papua",
+      "event_date": "2026-12-04",
+      "sowhat": "The TNI's domestic role keeps expanding into civil functions in Papua, which absorbs manpower and shapes its priorities.",
+      "url": "https://en.antaranews.com/news/447983/indonesia-deploys-170-military-medics-to-papua-after-unrest",
+      "publisher": "ANTARA",
+      "tier": "press",
+      "auto": true
+    },
     {
       "date": "2026-12",
       "headline": "Sri Lanka and Indonesia signed a Letter of Intent on 2 Dec 2026 to expand defence cooperation, covering military education and training, professional exchanges, maritime security and defence-industry collaboration.",
