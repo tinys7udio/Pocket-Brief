@@ -9,7 +9,7 @@
   "status": "draft",
   "reviewed_by": null,
   "last_reviewed": null,
-  "last_refresh": "2026-12-13",
+  "last_refresh": "2026-12-14",
   "sources": [
     {
       "id": "s1",
@@ -4784,6 +4784,16 @@
       "publisher": "The Kathmandu Post (Reuters)",
       "tier": "press",
       "auto": false
+    },
+    {
+      "date": "2026-12",
+      "headline": "BNI reports that the junta is running daily offensives across southern Myanmar (Mon, Karen, Bago and Tanintharyi), with ISP-Myanmar estimating at least 5,000 troops on the Karen front, its largest coordinated operation since the 2021 coup.",
+      "short": "Junta's biggest southern push since coup",
+      "sowhat": "The army is massing in the south near the Thai border and Andaman coast, with refugee and border-security spillover risks for Thailand.",
+      "url": "https://www.bnionline.net/en/news/junta-steps-daily-offensives-across-southern-myanmar",
+      "publisher": "BNI Online",
+      "tier": "press",
+      "auto": true
     },
     {
       "date": "2026-12",

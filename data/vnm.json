@@ -9,7 +9,7 @@
   "status": "draft",
   "reviewed_by": null,
   "last_reviewed": null,
-  "last_refresh": "2026-12-13",
+  "last_refresh": "2026-12-14",
   "sources": [
     {
       "id": "s1",
@@ -5363,6 +5363,16 @@
       "sowhat": "Viet Nam is deepening hands-on defence ties with a fellow claimant, a sign of growing ASEAN-internal cooperation the SAF can build on.",
       "url": "https://mb.com.ph/2026/12/09/first-asean-logistics-pact-signed-as-ph-vietnam-deepen-defense-cooperation",
       "publisher": "Manila Bulletin",
+      "tier": "press",
+      "auto": true
+    },
+    {
+      "date": "2026-12",
+      "headline": "Viet Nam International Defence Expo 2026 closed on 13 Dec; Polish firms report contracts and agreements covering military equipment support and ICT and software cooperation.",
+      "short": "Polish firms sign deals at Hanoi expo",
+      "sowhat": "European suppliers are winning a foothold as Viet Nam diversifies from Russian arms, a sign of the market Singapore's industry would compete in.",
+      "url": "https://milmag.pl/en/videx-2026-polish-companies-secure-contracts-and-agreements-in-vietnam/",
+      "publisher": "Milmag",
       "tier": "press",
       "auto": true
     },
