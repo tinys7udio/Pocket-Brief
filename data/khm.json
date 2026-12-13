@@ -9,7 +9,7 @@
   "status": "draft",
   "reviewed_by": null,
   "last_reviewed": null,
-  "last_refresh": "2026-12-13",
+  "last_refresh": "2026-12-14",
   "sources": [
     {
       "id": "s1",
@@ -5289,6 +5289,17 @@
     ]
   },
   "signals": [
+    {
+      "date": "2026-12",
+      "headline": "Senate President Hun Sen told Thailand to keep the land crossings closed and stop debating reopening them, saying Cambodia 'won't die' if the border stays shut.",
+      "short": "Hun Sen: keep the border closed",
+      "event_date": "2026-12-13",
+      "sowhat": "Hun Sen's hard line from outside the cabinet complicates the government's push for talks and keeps the border economy frozen.",
+      "url": "https://khaosodenglish.com/news/asean/2026/12/13/border-closed-for-500-years-hun-sen-says-cambodia-wont-die",
+      "publisher": "Khaosod English",
+      "tier": "press",
+      "auto": true
+    },
     {
       "date": "2026-12",
       "headline": "The eighth Cambodia-China Golden Dragon exercise ended in Kampong Speu after 15 days with 2,940 personnel (1,626 Cambodian, 1,314 Chinese); Hun Manet called for stronger armed forces and defence modernisation.",

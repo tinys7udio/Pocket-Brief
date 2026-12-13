@@ -4,7 +4,7 @@
   "status": "draft",
   "reviewed_by": null,
   "last_reviewed": null,
-  "last_refresh": "2026-12-13",
+  "last_refresh": "2026-12-14",
   "sources": [
     {
       "id": "s1",
@@ -4982,6 +4982,16 @@
       "sowhat": "Poland's clearest public statement yet of how it would fight Russia: a reference point for SAF planners and a natural opener for staff-to-staff talks.",
       "url": "https://defence24.pl/polityka-obronna/strategia-gen-kukuly-jak-wojsko-polskie-planuje-pokonac-rosje",
       "publisher": "Defence24",
+      "tier": "press",
+      "auto": true
+    },
+    {
+      "date": "2026-12",
+      "headline": "President Nawrocki is due to discuss a permanent US military base in Poland with President Trump at the G20 summit in Miami. Nawrocki says the Pentagon approved the proposal in November and the final decision rests with Trump.",
+      "short": "Base on Nawrocki-Trump G20 agenda",
+      "sowhat": "A permanent US base would lock in America's presence on NATO's eastern flank; the decision may come within days.",
+      "url": "https://censor.net/en/news/4038434/navrotskiy-will-discuss-establishment-of-permanent-us-military-base-in-poland-with-trump-at-g20",
+      "publisher": "Censor.net",
       "tier": "press",
       "auto": true
     },

@@ -9,7 +9,7 @@
   "status": "draft",
   "reviewed_by": null,
   "last_reviewed": null,
-  "last_refresh": "2026-12-13",
+  "last_refresh": "2026-12-14",
   "sources": [
     {
       "id": "s1",
@@ -5213,6 +5213,17 @@
       "publisher": "The Nation (Thailand)",
       "tier": "press",
       "auto": false
+    },
+    {
+      "date": "2026-12",
+      "headline": "Thailand's Supreme Commander inspected the Cambodia border fence in Chanthaburi on 2 Dec 2026; the first two phases (markers 52-55) are complete, a third phase is starting, and the military is testing an automated surveillance system.",
+      "short": "Border fence phase 3; automated sensors",
+      "event_date": "2026-12-02",
+      "sowhat": "Thailand is hardening the border physically and with sensors, a sign it expects a long standoff rather than a quick settlement.",
+      "url": "https://www.khaosodenglish.com/news/2026/12/02/thai-military-tests-automated-system-for-cambodia-border-fence/",
+      "publisher": "Khaosod English",
+      "tier": "press",
+      "auto": true
     },
     {
       "date": "2026-11",

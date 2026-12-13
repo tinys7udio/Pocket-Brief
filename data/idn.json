@@ -9,7 +9,7 @@
   "status": "draft",
   "reviewed_by": null,
   "last_reviewed": null,
-  "last_refresh": "2026-12-13",
+  "last_refresh": "2026-12-14",
   "sources": [
     {
       "id": "s1",
@@ -6192,6 +6192,17 @@
     ]
   },
   "signals": [
+    {
+      "date": "2026-12",
+      "headline": "An Indonesian Army Bell 412EP helicopter (HA-5176) crashed at Ciwidey, Bandung, West Java, at about 13:05 on Sunday 13 Dec 2026; two people died and one was taken to hospital. The army says the cause is under investigation.",
+      "short": "Army Bell 412 crashes in West Java",
+      "event_date": "2026-12-13",
+      "sowhat": "Another rotary-wing loss raises questions about the army's ageing helicopter fleet and maintenance standards.",
+      "url": "https://www.idntimes.com/news/indonesia/tni-ad-masih-selidiki-penyebab-jatuhnya-helikopter-di-ciwidey-bandung-00-rgfwk-svf466",
+      "publisher": "IDN Times",
+      "tier": "press",
+      "auto": true
+    },
     {
       "date": "2026-12",
       "headline": "The TNI sent 170 medical and logistics personnel to Papua on 4 Dec 2026 to help residents affected by recent unrest, and the government is also deploying TNI personnel to keep schools running in affected areas.",
