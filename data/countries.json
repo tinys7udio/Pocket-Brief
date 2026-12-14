@@ -11,7 +11,7 @@
       "file": "brn.json",
       "flag": "img/sym-flag-brn.svg",
       "status": "draft",
-      "last_refresh": "2026-12-14",
+      "last_refresh": "2026-12-15",
       "sources": 196,
       "coverage": 9,
       "engagement": {
@@ -74,6 +74,10 @@
         }
       ],
       "signals": [
+        {
+          "date": "2026-12",
+          "short": "RBAF commander at Hanoi defence expo"
+        },
         {
           "date": "2026-12",
           "short": "ADF maritime workshops with RBAF"
@@ -159,7 +163,7 @@
       "file": "idn.json",
       "flag": "img/sym-flag-idn.svg",
       "status": "draft",
-      "last_refresh": "2026-12-14",
+      "last_refresh": "2026-12-15",
       "sources": 276,
       "coverage": 9,
       "engagement": {
@@ -226,6 +230,11 @@
         }
       ],
       "signals": [
+        {
+          "date": "2026-12",
+          "short": "Jakarta denies S-400 buy from Turkey",
+          "event_date": "2026-12-14"
+        },
         {
           "date": "2026-12",
           "short": "Army Bell 412 crashes in West Java",
@@ -328,7 +337,7 @@
       "file": "jpn.json",
       "flag": "img/sym-flag-jpn.svg",
       "status": "draft",
-      "last_refresh": "2026-12-14",
+      "last_refresh": "2026-12-15",
       "sources": 492,
       "coverage": 9,
       "engagement": {
@@ -426,6 +435,10 @@
         },
         {
           "date": "2026-12",
+          "short": "Special inspection into GSDF death"
+        },
+        {
+          "date": "2026-12",
           "short": "Up to ¥70T five-year plan weighed"
         },
         {
@@ -510,7 +523,7 @@
       "file": "khm.json",
       "flag": "img/sym-flag-khm.svg",
       "status": "draft",
-      "last_refresh": "2026-12-14",
+      "last_refresh": "2026-12-15",
       "sources": 269,
       "coverage": 9,
       "engagement": {
@@ -679,7 +692,7 @@
       "file": "lao.json",
       "flag": "img/sym-flag-lao.svg",
       "status": "draft",
-      "last_refresh": "2026-12-14",
+      "last_refresh": "2026-12-15",
       "sources": 214,
       "coverage": 9,
       "engagement": {
@@ -819,7 +832,7 @@
       "file": "mmr.json",
       "flag": "img/sym-flag-mmr.svg",
       "status": "draft",
-      "last_refresh": "2026-12-14",
+      "last_refresh": "2026-12-15",
       "sources": 233,
       "coverage": 9,
       "engagement": {
@@ -987,7 +1000,7 @@
       "file": "mys.json",
       "flag": "img/sym-flag-mys.svg",
       "status": "draft",
-      "last_refresh": "2026-12-14",
+      "last_refresh": "2026-12-15",
       "sources": 256,
       "coverage": 9,
       "engagement": {
@@ -1147,7 +1160,7 @@
       "file": "phl.json",
       "flag": "img/sym-flag-phl.svg",
       "status": "draft",
-      "last_refresh": "2026-12-14",
+      "last_refresh": "2026-12-15",
       "sources": 313,
       "coverage": 9,
       "engagement": {
@@ -1208,6 +1221,16 @@
         }
       ],
       "signals": [
+        {
+          "date": "2026-12",
+          "short": "AFP turns 91 on 21 Dec",
+          "event_date": "2026-12-21"
+        },
+        {
+          "date": "2026-12",
+          "short": "AFP chief checks new frigate Diego Silang",
+          "event_date": "2026-12-11"
+        },
         {
           "date": "2026-12",
           "short": "DND warns against politicising the AFP",
@@ -1314,7 +1337,7 @@
       "file": "pol.json",
       "flag": "img/sym-flag-pol.svg",
       "status": "draft",
-      "last_refresh": "2026-12-14",
+      "last_refresh": "2026-12-15",
       "sources": 243,
       "coverage": 9,
       "engagement": {
@@ -1471,6 +1494,10 @@
           "event_date": "2026-10-10"
         },
         {
+          "date": "2026-10",
+          "short": "Poland picked for PAC-3 maintenance hub"
+        },
+        {
           "date": "2026-06",
           "short": "Nowak takes Operational Command",
           "event_date": "2026-06-02"
@@ -1487,7 +1514,7 @@
       "file": "tha.json",
       "flag": "img/sym-flag-tha.svg",
       "status": "draft",
-      "last_refresh": "2026-12-14",
+      "last_refresh": "2026-12-15",
       "sources": 223,
       "coverage": 9,
       "engagement": {
@@ -1552,6 +1579,11 @@
       "signals": [
         {
           "date": "2026-12",
+          "short": "822 border mines; Thailand urges clearance",
+          "event_date": "2026-12-14"
+        },
+        {
+          "date": "2026-12",
           "short": "Bilateral talks on; border stays shut",
           "event_date": "2026-12-12"
         },
@@ -1569,6 +1601,10 @@
           "date": "2026-12",
           "short": "Border fence phase 3; automated sensors",
           "event_date": "2026-12-02"
+        },
+        {
+          "date": "2026-12",
+          "short": "Army reports Cambodian build-up at Preah Vihear"
         },
         {
           "date": "2026-11",
@@ -1648,7 +1684,7 @@
       "file": "tls.json",
       "flag": "img/sym-flag-tls.svg",
       "status": "draft",
-      "last_refresh": "2026-12-14",
+      "last_refresh": "2026-12-15",
       "sources": 187,
       "coverage": 9,
       "engagement": {
@@ -1788,7 +1824,7 @@
       "file": "vnm.json",
       "flag": "img/sym-flag-vnm.svg",
       "status": "draft",
-      "last_refresh": "2026-12-14",
+      "last_refresh": "2026-12-15",
       "sources": 244,
       "coverage": 9,
       "engagement": {

@@ -9,7 +9,7 @@
   "status": "draft",
   "reviewed_by": null,
   "last_reviewed": null,
-  "last_refresh": "2026-12-14",
+  "last_refresh": "2026-12-15",
   "sources": [
     {
       "id": "s1",
@@ -4666,6 +4666,16 @@
     ]
   },
   "signals": [
+    {
+      "date": "2026-12",
+      "headline": "An RBAF delegation led by RBAF Commander Maj Gen Muhammad Haszaimi Bol Hassan toured the Viet Nam International Defence Expo 2026 in Hanoi.",
+      "short": "RBAF commander at Hanoi defence expo",
+      "sowhat": "Brunei is scouting beyond its traditional suppliers, a hint at future procurement choices.",
+      "url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/12/11/brunei-delegation-attends-vietnam-international-defence-expo",
+      "publisher": "The Star (citing Borneo Bulletin)",
+      "tier": "press",
+      "auto": true
+    },
     {
       "date": "2026-12",
       "headline": "Australian Defence reported on 8 Dec 2026 that ADF gender advisers, legal officers and maritime experts held workshops with Royal Brunei Armed Forces and government personnel on emerging maritime-domain challenges, under Indo-Pacific Endeavour 2026.",

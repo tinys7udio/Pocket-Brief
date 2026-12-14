@@ -9,7 +9,7 @@
   "status": "draft",
   "reviewed_by": null,
   "last_reviewed": null,
-  "last_refresh": "2026-12-14",
+  "last_refresh": "2026-12-15",
   "sources": [
     {
       "id": "s1",
@@ -5786,6 +5786,28 @@
     ]
   },
   "signals": [
+    {
+      "date": "2026-12",
+      "headline": "The AFP marks its 91st founding anniversary on 21 Dec 2026 under the theme 'AFP@91: One Force, One Mission – Defending Today, Securing Tomorrow', with wreath-laying ceremonies held nationwide beforehand.",
+      "short": "AFP turns 91 on 21 Dec",
+      "event_date": "2026-12-21",
+      "sowhat": "A date for SAF goodwill messages and for listening to the AFP's annual statement of priorities.",
+      "url": "https://thechronicle.com.ph/afp-honors-fallen-heroes-in-nationwide-tribute-marking-91st-anniversary/",
+      "publisher": "The Chronicle (thechronicle.com.ph)",
+      "tier": "press",
+      "auto": true
+    },
+    {
+      "date": "2026-12",
+      "headline": "AFP chief Gen. Antonio Nafarrete visited BRP Diego Silang (FFG-07), the Navy's newest guided-missile frigate, on 11 Dec 2026 to check the ship's and crew's readiness, ahead of the AFP's 91st anniversary.",
+      "short": "AFP chief checks new frigate Diego Silang",
+      "event_date": "2026-12-11",
+      "sowhat": "The second Miguel Malvar-class frigate is coming into service, adding to the ships the RSN may meet at sea.",
+      "url": "https://www.pna.gov.ph/article/afp-chief-checks-on-ph-navys-latest-guided-missile-frigate",
+      "publisher": "Philippine News Agency",
+      "tier": "press",
+      "auto": true
+    },
     {
       "date": "2026-12",
       "headline": "The Department of National Defense warned on 9 Dec 2026 against drawing the AFP into partisan politics, and Defense Secretary Teodoro challenged former AFP chief Hermogenes Esperon Jr. to explain remarks suggesting soldiers could rise up. The AFP said it remains non-partisan.",

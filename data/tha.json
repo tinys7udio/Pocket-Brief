@@ -9,7 +9,7 @@
   "status": "draft",
   "reviewed_by": null,
   "last_reviewed": null,
-  "last_refresh": "2026-12-14",
+  "last_refresh": "2026-12-15",
   "sources": [
     {
       "id": "s1",
@@ -5183,6 +5183,17 @@
   "signals": [
     {
       "date": "2026-12",
+      "headline": "Lt Gen Wanchana Sawasdee urged Cambodia to resume joint mine clearance, citing 822 anti-personnel mines recovered along the border and 15 Thai soldiers permanently injured; Thailand has cleared five areas on its side on its own.",
+      "short": "822 border mines; Thailand urges clearance",
+      "event_date": "2026-12-14",
+      "sowhat": "Landmines remain the most likely trigger for new clashes, and a mine-clearance angle is one area where neutral partners such as Singapore could help.",
+      "url": "https://www.nationthailand.com/news/general/40074605",
+      "publisher": "The Nation (Thailand)",
+      "tier": "press",
+      "auto": true
+    },
+    {
+      "date": "2026-12",
       "headline": "PM Anutin said on 12 Dec 2026 that Thailand and Cambodia are moving towards direct bilateral talks, but reopening border checkpoints is not on the agenda.",
       "short": "Bilateral talks on; border stays shut",
       "event_date": "2026-12-12",
@@ -5222,6 +5233,16 @@
       "sowhat": "Thailand is hardening the border physically and with sensors, a sign it expects a long standoff rather than a quick settlement.",
       "url": "https://www.khaosodenglish.com/news/2026/12/02/thai-military-tests-automated-system-for-cambodia-border-fence/",
       "publisher": "Khaosod English",
+      "tier": "press",
+      "auto": true
+    },
+    {
+      "date": "2026-12",
+      "headline": "The Thai army said Cambodia is adding troops and reinforcing positions at Preah Vihear temple and flying reconnaissance drones over Thai territory, and that it has set up Task Force 4 to counter the build-up. These are Thai claims.",
+      "short": "Army reports Cambodian build-up at Preah Vihear",
+      "sowhat": "Both sides are reinforcing despite the ceasefire, which raises the stakes for the ASEAN observers Singapore will lead.",
+      "url": "https://www.nationthailand.com/news/asean/40074627",
+      "publisher": "The Nation (Thailand)",
       "tier": "press",
       "auto": true
     },

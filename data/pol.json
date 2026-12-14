@@ -4,7 +4,7 @@
   "status": "draft",
   "reviewed_by": null,
   "last_reviewed": null,
-  "last_refresh": "2026-12-14",
+  "last_refresh": "2026-12-15",
   "sources": [
     {
       "id": "s1",
@@ -5128,6 +5128,16 @@
       "event_date": "2026-10-10",
       "sowhat": "Continuity at the top for the next three years: a stable counterpart for any CDF-level contact.",
       "url": "https://portalobronny.se.pl/polityka-obronna/gen-wieslaw-kukula-ponownie-na-czele-wojska-polskiego-kolejna-kadencja-szefa-sztabu-generalnego-w-obliczu-wschodnich-wyzwan-aa-qaRJ-gajf-KUGw.html",
+      "auto": true
+    },
+    {
+      "date": "2026-10",
+      "headline": "The US Department of Defense selected Poland to host Europe's first dedicated maintenance facility for Patriot PAC-3 missiles, covering repair, refurbishment and recertification; one report puts it at $250 million. No site, schedule or funding breakdown has been published.",
+      "short": "Poland picked for PAC-3 maintenance hub",
+      "sowhat": "A European PAC-3 hub on NATO's frontline shortens the interceptor repair cycle and could lead to PAC-3 production in Poland.",
+      "url": "https://breakingdefense.com/2026/10/defense-department-selects-poland-for-new-pac-3-maintenance-facility/",
+      "publisher": "Breaking Defense",
+      "tier": "press",
       "auto": true
     },
     {
