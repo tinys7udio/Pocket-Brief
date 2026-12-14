@@ -9,7 +9,7 @@
   "status": "draft",
   "reviewed_by": null,
   "last_reviewed": null,
-  "last_refresh": "2026-12-14",
+  "last_refresh": "2026-12-15",
   "sources": [
     {
       "id": "s1",
@@ -8298,6 +8298,16 @@
       "sowhat": "China-Japan military friction is rising into the year-end strategy rewrite; SAF assets transiting or exercising near the East China Sea should expect more intercepts and more pointed messaging.",
       "url": "https://jen.jiji.com/japan/politics/2026120300517/",
       "publisher": "Jiji Press",
+      "tier": "press",
+      "auto": true
+    },
+    {
+      "date": "2026-12",
+      "headline": "Defense Minister Koizumi ordered a 'special defense inspection' into the September death of a GSDF member after unofficial 'private training', including whether personnel are being forced into unofficial activities. He denied a cover-up over the delayed disclosure; police are reportedly considering charges such as manslaughter.",
+      "short": "Special inspection into GSDF death",
+      "sowhat": "A ministry-wide inspection of unit culture signals that discipline problems are now a political priority alongside the build-up.",
+      "url": "https://japantimes.co.jp/news/2026/12/14/japan/politics/koizumi-sdf-special-defense-inspection",
+      "publisher": "The Japan Times",
       "tier": "press",
       "auto": true
     },

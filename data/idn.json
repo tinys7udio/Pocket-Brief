@@ -9,7 +9,7 @@
   "status": "draft",
   "reviewed_by": null,
   "last_reviewed": null,
-  "last_refresh": "2026-12-14",
+  "last_refresh": "2026-12-15",
   "sources": [
     {
       "id": "s1",
@@ -6192,6 +6192,17 @@
     ]
   },
   "signals": [
+    {
+      "date": "2026-12",
+      "headline": "Indonesia's defence ministry denied reports that it had agreed to buy Russian-made S-400 air defence systems from Turkey, saying no decision has been taken and no procurement is planned while options are studied.",
+      "short": "Jakarta denies S-400 buy from Turkey",
+      "event_date": "2026-12-14",
+      "sowhat": "Indonesia keeps its air-defence options open but is avoiding a step that could trigger US sanctions; watch its final choice.",
+      "url": "https://cyprus-mail.com/2026/12/14/indonesia-denies-plans-to-purchase-turkeys-russian-s-400-systems",
+      "publisher": "Cyprus Mail",
+      "tier": "press",
+      "auto": true
+    },
     {
       "date": "2026-12",
       "headline": "An Indonesian Army Bell 412EP helicopter (HA-5176) crashed at Ciwidey, Bandung, West Java, at about 13:05 on Sunday 13 Dec 2026; two people died and one was taken to hospital. The army says the cause is under investigation.",
