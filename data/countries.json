@@ -11,7 +11,7 @@
       "file": "brn.json",
       "flag": "img/sym-flag-brn.svg",
       "status": "draft",
-      "last_refresh": "2026-12-15",
+      "last_refresh": "2026-12-16",
       "sources": 196,
       "coverage": 9,
       "engagement": {
@@ -163,7 +163,7 @@
       "file": "idn.json",
       "flag": "img/sym-flag-idn.svg",
       "status": "draft",
-      "last_refresh": "2026-12-15",
+      "last_refresh": "2026-12-16",
       "sources": 276,
       "coverage": 9,
       "engagement": {
@@ -337,7 +337,7 @@
       "file": "jpn.json",
       "flag": "img/sym-flag-jpn.svg",
       "status": "draft",
-      "last_refresh": "2026-12-15",
+      "last_refresh": "2026-12-16",
       "sources": 492,
       "coverage": 9,
       "engagement": {
@@ -400,6 +400,11 @@
       "signals": [
         {
           "date": "2026-12",
+          "short": "Koizumi: reporting 'issues' found",
+          "event_date": "2026-12-15"
+        },
+        {
+          "date": "2026-12",
           "short": "Panel reports; ¥66.3T five-year plan",
           "event_date": "2026-12-11"
         },
@@ -432,6 +437,10 @@
           "date": "2026-12",
           "short": "PLA air patrols aimed at Japan",
           "event_date": "2026-12-02"
+        },
+        {
+          "date": "2026-12",
+          "short": "¥66.3T core, ~¥90T total security spend"
         },
         {
           "date": "2026-12",
@@ -523,7 +532,7 @@
       "file": "khm.json",
       "flag": "img/sym-flag-khm.svg",
       "status": "draft",
-      "last_refresh": "2026-12-15",
+      "last_refresh": "2026-12-16",
       "sources": 269,
       "coverage": 9,
       "engagement": {
@@ -692,7 +701,7 @@
       "file": "lao.json",
       "flag": "img/sym-flag-lao.svg",
       "status": "draft",
-      "last_refresh": "2026-12-15",
+      "last_refresh": "2026-12-16",
       "sources": 214,
       "coverage": 9,
       "engagement": {
@@ -832,7 +841,7 @@
       "file": "mmr.json",
       "flag": "img/sym-flag-mmr.svg",
       "status": "draft",
-      "last_refresh": "2026-12-15",
+      "last_refresh": "2026-12-16",
       "sources": 233,
       "coverage": 9,
       "engagement": {
@@ -895,6 +904,11 @@
         }
       ],
       "signals": [
+        {
+          "date": "2026-12",
+          "short": "Min Aung Hlaing urges AA to lay down arms",
+          "event_date": "2026-12-15"
+        },
         {
           "date": "2026-12",
           "short": "Kyaukphyu fighting; junta reinforces by sea",
@@ -1000,7 +1014,7 @@
       "file": "mys.json",
       "flag": "img/sym-flag-mys.svg",
       "status": "draft",
-      "last_refresh": "2026-12-15",
+      "last_refresh": "2026-12-16",
       "sources": 256,
       "coverage": 9,
       "engagement": {
@@ -1063,6 +1077,11 @@
         }
       ],
       "signals": [
+        {
+          "date": "2026-12",
+          "short": "Khaled vows to rebuild trust in MINDEF",
+          "event_date": "2026-12-14"
+        },
         {
           "date": "2026-12",
           "short": "MAF chief orders integrity overhaul",
@@ -1160,7 +1179,7 @@
       "file": "phl.json",
       "flag": "img/sym-flag-phl.svg",
       "status": "draft",
-      "last_refresh": "2026-12-15",
+      "last_refresh": "2026-12-16",
       "sources": 313,
       "coverage": 9,
       "engagement": {
@@ -1337,7 +1356,7 @@
       "file": "pol.json",
       "flag": "img/sym-flag-pol.svg",
       "status": "draft",
-      "last_refresh": "2026-12-15",
+      "last_refresh": "2026-12-16",
       "sources": 243,
       "coverage": 9,
       "engagement": {
@@ -1514,7 +1533,7 @@
       "file": "tha.json",
       "flag": "img/sym-flag-tha.svg",
       "status": "draft",
-      "last_refresh": "2026-12-15",
+      "last_refresh": "2026-12-16",
       "sources": 223,
       "coverage": 9,
       "engagement": {
@@ -1684,7 +1703,7 @@
       "file": "tls.json",
       "flag": "img/sym-flag-tls.svg",
       "status": "draft",
-      "last_refresh": "2026-12-15",
+      "last_refresh": "2026-12-16",
       "sources": 187,
       "coverage": 9,
       "engagement": {
@@ -1824,7 +1843,7 @@
       "file": "vnm.json",
       "flag": "img/sym-flag-vnm.svg",
       "status": "draft",
-      "last_refresh": "2026-12-15",
+      "last_refresh": "2026-12-16",
       "sources": 244,
       "coverage": 9,
       "engagement": {
