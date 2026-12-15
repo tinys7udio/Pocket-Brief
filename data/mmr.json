@@ -9,7 +9,7 @@
   "status": "draft",
   "reviewed_by": null,
   "last_reviewed": null,
-  "last_refresh": "2026-12-15",
+  "last_refresh": "2026-12-16",
   "sources": [
     {
       "id": "s1",
@@ -4741,6 +4741,17 @@
     ]
   },
   "signals": [
+    {
+      "date": "2026-12",
+      "headline": "In a Rakhine State Day message on 15 Dec 2026, Min Aung Hlaing, now president, urged the Arakan Army to abandon armed struggle and return to political dialogue, as junta airstrikes continued. The AA holds 14 of Rakhine's 17 townships.",
+      "short": "Min Aung Hlaing urges AA to lay down arms",
+      "event_date": "2026-12-15",
+      "sowhat": "The junta is pairing peace overtures with air power in Rakhine; neither side looks ready to stop, keeping Kyaukphyu and Sittwe contested.",
+      "url": "https://www.irrawaddy.com/news/politics/min-aung-hlaing-urges-aa-to-abandon-armed-struggle-as-airstrikes-continue.html",
+      "publisher": "The Irrawaddy",
+      "tier": "press",
+      "auto": true
+    },
     {
       "date": "2026-12",
       "headline": "Mizzima reported on 12 Dec 2026 that fighting between the Arakan Army and junta forces has intensified on several fronts in Kyaukphyu Township, with the junta sending new recruits by sea each month to reinforce its units.",

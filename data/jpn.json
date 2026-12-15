@@ -9,7 +9,7 @@
   "status": "draft",
   "reviewed_by": null,
   "last_reviewed": null,
-  "last_refresh": "2026-12-15",
+  "last_refresh": "2026-12-16",
   "sources": [
     {
       "id": "s1",
@@ -8226,6 +8226,17 @@
   "signals": [
     {
       "date": "2026-12",
+      "headline": "Koizumi said the special inspection into the GSDF 'private training' death has already found 'issues' with how information was relayed inside the ministry and the SDF.",
+      "short": "Koizumi: reporting 'issues' found",
+      "event_date": "2026-12-15",
+      "sowhat": "Weak internal reporting is a command-and-control problem, not just a discipline one; expect reporting reforms.",
+      "url": "https://japantimes.co.jp/news/2026/12/15/japan/politics/koizumi-sdf-special-defense-inspection",
+      "publisher": "The Japan Times",
+      "tier": "press",
+      "auto": true
+    },
+    {
+      "date": "2026-12",
       "headline": "The government's expert panel on the three security documents delivered its report on 11 Dec 2026. Kyodo reports that core defence spending is set at about ¥66.3 trillion over the five years from FY2027, roughly 50% more than the current plan; the panel also calls for a 'comprehensive judgment' on nuclear-powered submarines.",
       "short": "Panel reports; ¥66.3T five-year plan",
       "event_date": "2026-12-11",
@@ -8298,6 +8309,16 @@
       "sowhat": "China-Japan military friction is rising into the year-end strategy rewrite; SAF assets transiting or exercising near the East China Sea should expect more intercepts and more pointed messaging.",
       "url": "https://jen.jiji.com/japan/politics/2026120300517/",
       "publisher": "Jiji Press",
+      "tier": "press",
+      "auto": true
+    },
+    {
+      "date": "2026-12",
+      "headline": "Nikkei reports the government has settled core defence spending of ¥66.3 trillion (about US$413bn) for FY2027-31; with other security-related funding (AI, space, infrastructure, US force realignment) the total reaches about ¥90 trillion. Drones and AI are central to the plan.",
+      "short": "¥66.3T core, ~¥90T total security spend",
+      "sowhat": "The wider ¥90T envelope means Japan's security investment, including dual-use infrastructure in the region, is far larger than the headline defence figure.",
+      "url": "https://asia.nikkei.com/politics/defense/japan-ramps-5-year-defense-budget-to-413bn-under-dual-us-china-pressure",
+      "publisher": "Nikkei Asia",
       "tier": "press",
       "auto": true
     },
