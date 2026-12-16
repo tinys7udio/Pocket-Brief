@@ -9,7 +9,7 @@
   "status": "draft",
   "reviewed_by": null,
   "last_reviewed": null,
-  "last_refresh": "2026-12-16",
+  "last_refresh": "2026-12-17",
   "sources": [
     {
       "id": "s1",
@@ -5794,6 +5794,17 @@
       "sowhat": "A date for SAF goodwill messages and for listening to the AFP's annual statement of priorities.",
       "url": "https://thechronicle.com.ph/afp-honors-fallen-heroes-in-nationwide-tribute-marking-91st-anniversary/",
       "publisher": "The Chronicle (thechronicle.com.ph)",
+      "tier": "press",
+      "auto": true
+    },
+    {
+      "date": "2026-12",
+      "headline": "The AFP reported 26 Chinese vessels at West Philippine Sea features for 8-14 Dec, down from the prior week, and said China has expanded military operations to Philippine Rise, Bajo de Masinloc and the northern islands; it expects China to further integrate its navy, coast guard and air assets in the WPS in 2027.",
+      "short": "China widens ops to PH Rise, north islands",
+      "event_date": "2026-12-16",
+      "sowhat": "Chinese pressure is spreading east and north of the Spratlys, towards the Luzon Strait where Philippine and US forces are concentrating.",
+      "url": "https://www.gmanetwork.com/news/topstories/nation/1012782/afp-monitors-26-chinese-vessels-in-wps-over-past-week/story/",
+      "publisher": "GMA News",
       "tier": "press",
       "auto": true
     },

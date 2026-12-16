@@ -4,7 +4,7 @@
   "status": "draft",
   "reviewed_by": null,
   "last_reviewed": null,
-  "last_refresh": "2026-12-16",
+  "last_refresh": "2026-12-17",
   "sources": [
     {
       "id": "s1",
@@ -4982,6 +4982,16 @@
       "sowhat": "Poland's clearest public statement yet of how it would fight Russia: a reference point for SAF planners and a natural opener for staff-to-staff talks.",
       "url": "https://defence24.pl/polityka-obronna/strategia-gen-kukuly-jak-wojsko-polskie-planuje-pokonac-rosje",
       "publisher": "Defence24",
+      "tier": "press",
+      "auto": true
+    },
+    {
+      "date": "2026-12",
+      "headline": "President Nawrocki discussed a permanent US base with President Trump on the sidelines of the G20 in Miami. He said Trump still wants the base but no final decision has been made while a review of US troop levels in Europe is under way.",
+      "short": "Trump meeting: base still undecided",
+      "sowhat": "The base now hangs on the US force-posture review for Europe; Poland's hoped-for early-December decision has slipped.",
+      "url": "https://defence24.com/defence-policy/nawrocki-spoke-to-trump-about-a-permanent-us-base-important-statement",
+      "publisher": "Defence24.com",
       "tier": "press",
       "auto": true
     },
