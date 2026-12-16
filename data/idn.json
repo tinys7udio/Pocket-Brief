@@ -9,7 +9,7 @@
   "status": "draft",
   "reviewed_by": null,
   "last_reviewed": null,
-  "last_refresh": "2026-12-16",
+  "last_refresh": "2026-12-17",
   "sources": [
     {
       "id": "s1",
@@ -6233,6 +6233,16 @@
       "sowhat": "Indonesia keeps widening its Indian Ocean partnerships and promoting its defence industry, which competes for the same regional training and sales slots as Singapore's.",
       "url": "https://island.lk/lanka-indonesia-strengthen-defence-ties/",
       "publisher": "The Island (Sri Lanka)",
+      "tier": "press",
+      "auto": true
+    },
+    {
+      "date": "2026-12",
+      "headline": "The government's communications chief said 100 TNI battalions are ready to protect President Prabowo, after briefing on an alleged treason and assassination plot; critics and analysts warned the claim risks chilling dissent and signals an expanding military role in domestic politics.",
+      "short": "Palace: 100 battalions ready to guard Prabowo",
+      "sowhat": "The TNI's visible political role is growing, which matters for how the SAF reads Indonesian civil-military relations and internal stability.",
+      "url": "https://en.tempo.co/read/2124796/prabowo-has-100-tni-battalions-ready-to-guard-him-says-palace",
+      "publisher": "Tempo English",
       "tier": "press",
       "auto": true
     },

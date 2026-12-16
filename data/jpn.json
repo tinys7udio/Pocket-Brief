@@ -9,7 +9,7 @@
   "status": "draft",
   "reviewed_by": null,
   "last_reviewed": null,
-  "last_refresh": "2026-12-16",
+  "last_refresh": "2026-12-17",
   "sources": [
     {
       "id": "s1",
@@ -8224,6 +8224,17 @@
     ]
   },
   "signals": [
+    {
+      "date": "2026-12",
+      "headline": "Kyodo reported on 16 Dec 2026 that the government is making final arrangements for cabinet approval of the revised National Security Strategy, National Defense Strategy and Defense Buildup Program as early as Friday 18 Dec, after the coalition partners narrowed differences on nuclear-powered submarines and the non-nuclear principles.",
+      "short": "Security documents due for cabinet 18 Dec",
+      "event_date": "2026-12-18",
+      "sowhat": "The documents will set Japan's force posture to the early 2030s, including its stance on nuclear-powered submarines, and frame its defence engagement with Southeast Asia.",
+      "url": "https://www.bernama.com/en/world/news.php?id=2648968",
+      "publisher": "Bernama (citing Kyodo)",
+      "tier": "press",
+      "auto": true
+    },
     {
       "date": "2026-12",
       "headline": "Koizumi said the special inspection into the GSDF 'private training' death has already found 'issues' with how information was relayed inside the ministry and the SDF.",

@@ -9,7 +9,7 @@
   "status": "draft",
   "reviewed_by": null,
   "last_reviewed": null,
-  "last_refresh": "2026-12-16",
+  "last_refresh": "2026-12-17",
   "sources": [
     {
       "id": "s1",
@@ -5297,6 +5297,16 @@
       "sowhat": "Hun Sen's hard line from outside the cabinet complicates the government's push for talks and keeps the border economy frozen.",
       "url": "https://khaosodenglish.com/news/asean/2026/12/13/border-closed-for-500-years-hun-sen-says-cambodia-wont-die",
       "publisher": "Khaosod English",
+      "tier": "press",
+      "auto": true
+    },
+    {
+      "date": "2026-12",
+      "headline": "Cambodia urged Thailand to honour the 27 Dec 2025 ceasefire and stop 'baseless' accusations, after Thai officials visiting Si Sa Ket alleged that Cambodian forces were reinforcing positions near Preah Vihear temple.",
+      "short": "Cambodia rejects Thai build-up claims",
+      "sowhat": "Both sides are trading accusations over Preah Vihear, the most sensitive point on the border for the observer mission.",
+      "url": "https://www.khmertimeskh.com/502074203/thailand-urged-to-honour-ceasefire-stop-baseless-claims",
+      "publisher": "Khmer Times",
       "tier": "press",
       "auto": true
     },
