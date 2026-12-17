@@ -11,7 +11,7 @@
       "file": "brn.json",
       "flag": "img/sym-flag-brn.svg",
       "status": "draft",
-      "last_refresh": "2026-12-17",
+      "last_refresh": "2026-12-18",
       "sources": 196,
       "coverage": 9,
       "engagement": {
@@ -163,7 +163,7 @@
       "file": "idn.json",
       "flag": "img/sym-flag-idn.svg",
       "status": "draft",
-      "last_refresh": "2026-12-17",
+      "last_refresh": "2026-12-18",
       "sources": 276,
       "coverage": 9,
       "engagement": {
@@ -341,7 +341,7 @@
       "file": "jpn.json",
       "flag": "img/sym-flag-jpn.svg",
       "status": "draft",
-      "last_refresh": "2026-12-17",
+      "last_refresh": "2026-12-18",
       "sources": 492,
       "coverage": 9,
       "engagement": {
@@ -406,6 +406,11 @@
           "date": "2026-12",
           "short": "Security documents due for cabinet 18 Dec",
           "event_date": "2026-12-18"
+        },
+        {
+          "date": "2026-12",
+          "short": "Coalition backs drafts; SSN call by FY2027",
+          "event_date": "2026-12-17"
         },
         {
           "date": "2026-12",
@@ -541,7 +546,7 @@
       "file": "khm.json",
       "flag": "img/sym-flag-khm.svg",
       "status": "draft",
-      "last_refresh": "2026-12-17",
+      "last_refresh": "2026-12-18",
       "sources": 269,
       "coverage": 9,
       "engagement": {
@@ -714,7 +719,7 @@
       "file": "lao.json",
       "flag": "img/sym-flag-lao.svg",
       "status": "draft",
-      "last_refresh": "2026-12-17",
+      "last_refresh": "2026-12-18",
       "sources": 214,
       "coverage": 9,
       "engagement": {
@@ -854,7 +859,7 @@
       "file": "mmr.json",
       "flag": "img/sym-flag-mmr.svg",
       "status": "draft",
-      "last_refresh": "2026-12-17",
+      "last_refresh": "2026-12-18",
       "sources": 233,
       "coverage": 9,
       "engagement": {
@@ -944,6 +949,10 @@
         },
         {
           "date": "2026-12",
+          "short": "Arakan Army rejects call to disarm"
+        },
+        {
+          "date": "2026-12",
           "short": "Junta's biggest southern push since coup"
         },
         {
@@ -1027,7 +1036,7 @@
       "file": "mys.json",
       "flag": "img/sym-flag-mys.svg",
       "status": "draft",
-      "last_refresh": "2026-12-17",
+      "last_refresh": "2026-12-18",
       "sources": 256,
       "coverage": 9,
       "engagement": {
@@ -1192,7 +1201,7 @@
       "file": "phl.json",
       "flag": "img/sym-flag-phl.svg",
       "status": "draft",
-      "last_refresh": "2026-12-17",
+      "last_refresh": "2026-12-18",
       "sources": 313,
       "coverage": 9,
       "engagement": {
@@ -1260,8 +1269,18 @@
         },
         {
           "date": "2026-12",
+          "short": "VP Sara Duterte convicted and removed",
+          "event_date": "2026-12-17"
+        },
+        {
+          "date": "2026-12",
           "short": "China widens ops to PH Rise, north islands",
           "event_date": "2026-12-16"
+        },
+        {
+          "date": "2026-12",
+          "short": "Teodoro: AFP neutral on impeachment verdict",
+          "event_date": "2026-12-15"
         },
         {
           "date": "2026-12",
@@ -1374,7 +1393,7 @@
       "file": "pol.json",
       "flag": "img/sym-flag-pol.svg",
       "status": "draft",
-      "last_refresh": "2026-12-17",
+      "last_refresh": "2026-12-18",
       "sources": 243,
       "coverage": 9,
       "engagement": {
@@ -1467,6 +1486,10 @@
         },
         {
           "date": "2026-12",
+          "short": "Tighter security at defence plants"
+        },
+        {
+          "date": "2026-12",
           "short": "Trump meeting: base still undecided"
         },
         {
@@ -1555,7 +1578,7 @@
       "file": "tha.json",
       "flag": "img/sym-flag-tha.svg",
       "status": "draft",
-      "last_refresh": "2026-12-17",
+      "last_refresh": "2026-12-18",
       "sources": 223,
       "coverage": 9,
       "engagement": {
@@ -1725,7 +1748,7 @@
       "file": "tls.json",
       "flag": "img/sym-flag-tls.svg",
       "status": "draft",
-      "last_refresh": "2026-12-17",
+      "last_refresh": "2026-12-18",
       "sources": 187,
       "coverage": 9,
       "engagement": {
@@ -1865,7 +1888,7 @@
       "file": "vnm.json",
       "flag": "img/sym-flag-vnm.svg",
       "status": "draft",
-      "last_refresh": "2026-12-17",
+      "last_refresh": "2026-12-18",
       "sources": 244,
       "coverage": 9,
       "engagement": {

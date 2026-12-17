@@ -9,7 +9,7 @@
   "status": "draft",
   "reviewed_by": null,
   "last_reviewed": null,
-  "last_refresh": "2026-12-17",
+  "last_refresh": "2026-12-18",
   "sources": [
     {
       "id": "s1",
@@ -4795,6 +4795,16 @@
       "publisher": "The Kathmandu Post (Reuters)",
       "tier": "press",
       "auto": false
+    },
+    {
+      "date": "2026-12",
+      "headline": "The Arakan Army rejected Min Aung Hlaing's call to disarm, saying the military he leads should be the first to lay down its arms. The junta has set a peace conference for 12 Feb 2027 but has not yet invited the AA or the KIA.",
+      "short": "Arakan Army rejects call to disarm",
+      "sowhat": "With the two strongest ethnic armies left out of the junta's peace process, the fighting in Rakhine and Kachin is likely to continue into 2027.",
+      "url": "https://www.narinjara.com/news/detail/6b22c8563d381afddf65fb53",
+      "publisher": "Narinjara",
+      "tier": "press",
+      "auto": true
     },
     {
       "date": "2026-12",

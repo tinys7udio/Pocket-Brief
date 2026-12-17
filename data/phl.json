@@ -9,7 +9,7 @@
   "status": "draft",
   "reviewed_by": null,
   "last_reviewed": null,
-  "last_refresh": "2026-12-17",
+  "last_refresh": "2026-12-18",
   "sources": [
     {
       "id": "s1",
@@ -5799,12 +5799,34 @@
     },
     {
       "date": "2026-12",
+      "headline": "The Senate impeachment court convicted Vice President Sara Duterte of unexplained wealth on 17 Dec 2026 by 15 votes to 4, removing her from office and barring her from public office; her lawyers say the vote count was insufficient and a legal challenge is expected.",
+      "short": "VP Sara Duterte convicted and removed",
+      "event_date": "2026-12-17",
+      "sowhat": "A first-ever conviction of an elected official tests the AFP's pledged neutrality; watch for unrest and how firmly the military stays out.",
+      "url": "https://www.gmanetwork.com/news/topstories/nation/1012946/senate-reaches-14-votes-to-convict-sara-duterte/story/",
+      "publisher": "GMA News",
+      "tier": "press",
+      "auto": true
+    },
+    {
+      "date": "2026-12",
       "headline": "The AFP reported 26 Chinese vessels at West Philippine Sea features for 8-14 Dec, down from the prior week, and said China has expanded military operations to Philippine Rise, Bajo de Masinloc and the northern islands; it expects China to further integrate its navy, coast guard and air assets in the WPS in 2027.",
       "short": "China widens ops to PH Rise, north islands",
       "event_date": "2026-12-16",
       "sowhat": "Chinese pressure is spreading east and north of the Spratlys, towards the Luzon Strait where Philippine and US forces are concentrating.",
       "url": "https://www.gmanetwork.com/news/topstories/nation/1012782/afp-monitors-26-chinese-vessels-in-wps-over-past-week/story/",
       "publisher": "GMA News",
+      "tier": "press",
+      "auto": true
+    },
+    {
+      "date": "2026-12",
+      "headline": "Defense Secretary Teodoro said there were no signs of internal security threats in the AFP ahead of the impeachment verdict and that the military would remain professional whatever the outcome; the AFP would support police security only if asked.",
+      "short": "Teodoro: AFP neutral on impeachment verdict",
+      "event_date": "2026-12-15",
+      "sowhat": "Defence leadership is publicly ruling out a military role in the political crisis, a key stability signal for partners.",
+      "url": "https://tribune.net.ph/2026/12/15/teodoro-sees-no-internal-security-threat-ahead-of-sara-verdict",
+      "publisher": "Daily Tribune",
       "tier": "press",
       "auto": true
     },
