@@ -9,7 +9,7 @@
   "status": "draft",
   "reviewed_by": null,
   "last_reviewed": null,
-  "last_refresh": "2026-12-17",
+  "last_refresh": "2026-12-18",
   "sources": [
     {
       "id": "s1",
@@ -8232,6 +8232,17 @@
       "sowhat": "The documents will set Japan's force posture to the early 2030s, including its stance on nuclear-powered submarines, and frame its defence engagement with Southeast Asia.",
       "url": "https://www.bernama.com/en/world/news.php?id=2648968",
       "publisher": "Bernama (citing Kyodo)",
+      "tier": "press",
+      "auto": true
+    },
+    {
+      "date": "2026-12",
+      "headline": "The LDP and Japan Innovation Party approved the draft revised security documents, which set a FY2027 deadline to decide on nuclear-powered submarines and state that US extended deterrence 'centering on nuclear deterrence' is indispensable; cabinet approval is expected on Friday 18 Dec.",
+      "short": "Coalition backs drafts; SSN call by FY2027",
+      "event_date": "2026-12-17",
+      "sowhat": "Japan has put a date on the nuclear-powered submarine decision, a capability shift that would reshape the regional undersea picture.",
+      "url": "https://thedefensepost.com/2026/12/17/japan-security-overhaul/",
+      "publisher": "The Defense Post",
       "tier": "press",
       "auto": true
     },

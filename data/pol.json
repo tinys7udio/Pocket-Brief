@@ -4,7 +4,7 @@
   "status": "draft",
   "reviewed_by": null,
   "last_reviewed": null,
-  "last_refresh": "2026-12-17",
+  "last_refresh": "2026-12-18",
   "sources": [
     {
       "id": "s1",
@@ -4982,6 +4982,16 @@
       "sowhat": "Poland's clearest public statement yet of how it would fight Russia: a reference point for SAF planners and a natural opener for staff-to-staff talks.",
       "url": "https://defence24.pl/polityka-obronna/strategia-gen-kukuly-jak-wojsko-polskie-planuje-pokonac-rosje",
       "publisher": "Defence24",
+      "tier": "press",
+      "auto": true
+    },
+    {
+      "date": "2026-12",
+      "headline": "Poland will tighten security at arms and ammunition plants after a deadly explosion at an explosives plant in Serbia: the Ministry of State Assets will draw up new security guidelines for PGZ, and Defence Minister Kosiniak-Kamysz received a report on Territorial Defence Force patrols around PGZ and other explosives makers.",
+      "short": "Tighter security at defence plants",
+      "sowhat": "Poland is treating its ammunition industry as a sabotage target and using its territorial troops to guard it, a homeland-defence model worth noting.",
+      "url": "https://www.pap.pl/en/news/poland-tighten-security-defence-plants-after-serbia-blast",
+      "publisher": "Polish Press Agency (PAP)",
       "tier": "press",
       "auto": true
     },
