@@ -9,7 +9,7 @@
   "status": "draft",
   "reviewed_by": null,
   "last_reviewed": null,
-  "last_refresh": "2026-12-18",
+  "last_refresh": "2026-12-19",
   "sources": [
     {
       "id": "s1",
@@ -8224,6 +8224,17 @@
     ]
   },
   "signals": [
+    {
+      "date": "2026-12",
+      "headline": "The cabinet approved revised versions of the National Security Strategy, National Defense Strategy and Defense Buildup Program on 18 Dec 2026, a year early. Core defence spending is about ¥66.3 trillion over FY2027-31 (about ¥90 trillion with related security spending), reaching roughly ¥20 trillion, about 3% of GDP, in FY2031; FY2027 is set as the deadline to decide on nuclear-powered submarines.",
+      "short": "Cabinet adopts new security documents",
+      "event_date": "2026-12-18",
+      "sowhat": "Japan's strategy is now fixed to the early 2030s: the baseline for every SAF assessment of Japanese capability, posture and regional engagement.",
+      "url": "https://www.japantimes.co.jp/news/2026/12/18/japan/politics/japan-revises-national-security-documents/",
+      "publisher": "The Japan Times",
+      "tier": "press",
+      "auto": true
+    },
     {
       "date": "2026-12",
       "headline": "Kyodo reported on 16 Dec 2026 that the government is making final arrangements for cabinet approval of the revised National Security Strategy, National Defense Strategy and Defense Buildup Program as early as Friday 18 Dec, after the coalition partners narrowed differences on nuclear-powered submarines and the non-nuclear principles.",
