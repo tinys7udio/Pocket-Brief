@@ -9,7 +9,7 @@
   "status": "draft",
   "reviewed_by": null,
   "last_reviewed": null,
-  "last_refresh": "2026-12-18",
+  "last_refresh": "2026-12-19",
   "sources": [
     {
       "id": "s1",
@@ -5233,6 +5233,16 @@
       "sowhat": "Thailand is hardening the border physically and with sensors, a sign it expects a long standoff rather than a quick settlement.",
       "url": "https://www.khaosodenglish.com/news/2026/12/02/thai-military-tests-automated-system-for-cambodia-border-fence/",
       "publisher": "Khaosod English",
+      "tier": "press",
+      "auto": true
+    },
+    {
+      "date": "2026-12",
+      "headline": "Thailand and Cambodia will resume compulsory conciliation proceedings on their overlapping maritime claims under UNCLOS in The Hague on 22 Jan 2027 for four days.",
+      "short": "Maritime conciliation resumes 22 Jan",
+      "sowhat": "The maritime track is moving even as the land border stays shut, an off-ramp worth watching for regional stability.",
+      "url": "https://www.nationthailand.com/news/general/40074800",
+      "publisher": "The Nation (Thailand)",
       "tier": "press",
       "auto": true
     },

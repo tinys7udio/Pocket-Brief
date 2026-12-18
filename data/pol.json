@@ -4,7 +4,7 @@
   "status": "draft",
   "reviewed_by": null,
   "last_reviewed": null,
-  "last_refresh": "2026-12-18",
+  "last_refresh": "2026-12-19",
   "sources": [
     {
       "id": "s1",
@@ -4982,6 +4982,16 @@
       "sowhat": "Poland's clearest public statement yet of how it would fight Russia: a reference point for SAF planners and a natural opener for staff-to-staff talks.",
       "url": "https://defence24.pl/polityka-obronna/strategia-gen-kukuly-jak-wojsko-polskie-planuje-pokonac-rosje",
       "publisher": "Defence24",
+      "tier": "press",
+      "auto": true
+    },
+    {
+      "date": "2026-12",
+      "headline": "State development bank BGK signed 31 agreements worth PLN 2.78bn (about €0.62bn) for security and defence projects, financed from Poland's PLN 23bn Security and Defence Fund under the EU recovery plan (KPO).",
+      "short": "PLN 2.78bn in EU-funded defence deals",
+      "sowhat": "Poland is tapping EU recovery money for defence alongside its national budget, a funding route that widens its industrial base.",
+      "url": "https://www.pap.pl/en/news/poland-spend-eur-062-bln-security-defence-eu-funds",
+      "publisher": "Polish Press Agency (PAP)",
       "tier": "press",
       "auto": true
     },
