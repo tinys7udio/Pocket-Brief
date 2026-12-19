@@ -9,7 +9,7 @@
   "status": "draft",
   "reviewed_by": null,
   "last_reviewed": null,
-  "last_refresh": "2026-12-19",
+  "last_refresh": "2026-12-20",
   "sources": [
     {
       "id": "s1",
@@ -5871,6 +5871,16 @@
       "sowhat": "A record joint intake signals the AFP's push for jointness and growth in its officer corps as it shifts to territorial defence.",
       "url": "https://mb.com.ph/2026/12/04/marcos-assures-new-afp-officers-of-support-for-military-modernization",
       "publisher": "Manila Bulletin",
+      "tier": "press",
+      "auto": true
+    },
+    {
+      "date": "2026-12",
+      "headline": "The AFP placed Metro Manila units, including the National Capital Region Command and the major service headquarters, on red alert ahead of the 17 Dec impeachment verdict, while saying the police lead on public order and the military remains non-partisan.",
+      "short": "Manila units on red alert for verdict",
+      "sowhat": "The AFP's posture during the verdict shows it preparing for unrest while staying out of politics; a useful baseline for crisis behaviour.",
+      "url": "https://www.sunstar.com.ph/manila/afp-places-metro-manila-units-on-red-alert-ahead-of-impeachment-promulgation",
+      "publisher": "SunStar",
       "tier": "press",
       "auto": true
     },

@@ -4,7 +4,7 @@
   "status": "draft",
   "reviewed_by": null,
   "last_reviewed": null,
-  "last_refresh": "2026-12-19",
+  "last_refresh": "2026-12-20",
   "sources": [
     {
       "id": "s1",
@@ -4919,6 +4919,18 @@
     ]
   },
   "signals": [
+    {
+      "date": "2026-12",
+      "headline": "Poland's Operational Command activated air defence on 18 Dec 2026 as Russia struck Ukraine and sent alerts to residents of Lublin province; the alert was lifted the next morning, with officials saying there was no threat on Polish territory.",
+      "short": "Air defence on alert during Russian strikes",
+      "event_date": "2026-12-18",
+      "event_end": "2026-12-19",
+      "sowhat": "Poland now routinely scrambles its air defence for every major Russian raid, a sustained readiness burden on its forces and allies.",
+      "url": "https://saudigazette.com.sa/article/667084/world/poland-lifts-air-security-alert-following-russian-attacks-on-ukraine",
+      "publisher": "Saudi Gazette (wire report)",
+      "tier": "press",
+      "auto": true
+    },
     {
       "date": "2026-12",
       "headline": "On 7 Dec 2026 President Nawrocki met Defence Minister Kosiniak-Kamysz, Chief of the General Staff Gen. Kukuła and BBN head Grodecki at the Presidential Palace after Gen. Kukuła's letter to NATO leaked. Grodecki said they discussed airspace protection and the US troop presence, and that the letter carried a classification marking.",
