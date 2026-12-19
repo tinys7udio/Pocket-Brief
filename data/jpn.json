@@ -9,7 +9,7 @@
   "status": "draft",
   "reviewed_by": null,
   "last_reviewed": null,
-  "last_refresh": "2026-12-19",
+  "last_refresh": "2026-12-20",
   "sources": [
     {
       "id": "s1",
@@ -8342,6 +8342,16 @@
       "sowhat": "China-Japan military friction is rising into the year-end strategy rewrite; SAF assets transiting or exercising near the East China Sea should expect more intercepts and more pointed messaging.",
       "url": "https://jen.jiji.com/japan/politics/2026120300517/",
       "publisher": "Jiji Press",
+      "tier": "press",
+      "auto": true
+    },
+    {
+      "date": "2026-12",
+      "headline": "Defense Minister Koizumi faces calls to resign after five former and current SDF members were arrested over the fatal 'private training' of a GSDF officer. He said the responsibility stops with him, acknowledged he knew in October of the police probe, and told a Diet committee on 18 Dec that he had received all three internal reports by email.",
+      "short": "Koizumi faces resignation calls",
+      "sowhat": "The minister driving the new security strategy is under political pressure; a change at the top of MOD would slow implementation of the newly adopted documents.",
+      "url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/12/17/japans-defence-minister-koizumi-battles-calls-to-resign-as-five-arrested-for-fatal-soldier-hazing",
+      "publisher": "The Star (Malaysia)",
       "tier": "press",
       "auto": true
     },

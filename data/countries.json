@@ -11,7 +11,7 @@
       "file": "brn.json",
       "flag": "img/sym-flag-brn.svg",
       "status": "draft",
-      "last_refresh": "2026-12-19",
+      "last_refresh": "2026-12-20",
       "sources": 196,
       "coverage": 9,
       "engagement": {
@@ -163,7 +163,7 @@
       "file": "idn.json",
       "flag": "img/sym-flag-idn.svg",
       "status": "draft",
-      "last_refresh": "2026-12-19",
+      "last_refresh": "2026-12-20",
       "sources": 276,
       "coverage": 9,
       "engagement": {
@@ -341,7 +341,7 @@
       "file": "jpn.json",
       "flag": "img/sym-flag-jpn.svg",
       "status": "draft",
-      "last_refresh": "2026-12-19",
+      "last_refresh": "2026-12-20",
       "sources": 492,
       "coverage": 9,
       "engagement": {
@@ -459,6 +459,10 @@
         },
         {
           "date": "2026-12",
+          "short": "Koizumi faces resignation calls"
+        },
+        {
+          "date": "2026-12",
           "short": "¥66.3T core, ~¥90T total security spend"
         },
         {
@@ -551,7 +555,7 @@
       "file": "khm.json",
       "flag": "img/sym-flag-khm.svg",
       "status": "draft",
-      "last_refresh": "2026-12-19",
+      "last_refresh": "2026-12-20",
       "sources": 269,
       "coverage": 9,
       "engagement": {
@@ -728,7 +732,7 @@
       "file": "lao.json",
       "flag": "img/sym-flag-lao.svg",
       "status": "draft",
-      "last_refresh": "2026-12-19",
+      "last_refresh": "2026-12-20",
       "sources": 214,
       "coverage": 9,
       "engagement": {
@@ -868,7 +872,7 @@
       "file": "mmr.json",
       "flag": "img/sym-flag-mmr.svg",
       "status": "draft",
-      "last_refresh": "2026-12-19",
+      "last_refresh": "2026-12-20",
       "sources": 233,
       "coverage": 9,
       "engagement": {
@@ -1049,7 +1053,7 @@
       "file": "mys.json",
       "flag": "img/sym-flag-mys.svg",
       "status": "draft",
-      "last_refresh": "2026-12-19",
+      "last_refresh": "2026-12-20",
       "sources": 256,
       "coverage": 9,
       "engagement": {
@@ -1214,7 +1218,7 @@
       "file": "phl.json",
       "flag": "img/sym-flag-phl.svg",
       "status": "draft",
-      "last_refresh": "2026-12-19",
+      "last_refresh": "2026-12-20",
       "sources": 313,
       "coverage": 9,
       "engagement": {
@@ -1317,6 +1321,10 @@
         },
         {
           "date": "2026-12",
+          "short": "Manila units on red alert for verdict"
+        },
+        {
+          "date": "2026-12",
           "short": "AFP chief inspects Spratly outposts"
         },
         {
@@ -1406,7 +1414,7 @@
       "file": "pol.json",
       "flag": "img/sym-flag-pol.svg",
       "status": "draft",
-      "last_refresh": "2026-12-19",
+      "last_refresh": "2026-12-20",
       "sources": 243,
       "coverage": 9,
       "engagement": {
@@ -1467,6 +1475,12 @@
         }
       ],
       "signals": [
+        {
+          "date": "2026-12",
+          "short": "Air defence on alert during Russian strikes",
+          "event_date": "2026-12-18",
+          "event_end": "2026-12-19"
+        },
         {
           "date": "2026-12",
           "short": "President convenes defence chiefs on letter",
@@ -1595,7 +1609,7 @@
       "file": "tha.json",
       "flag": "img/sym-flag-tha.svg",
       "status": "draft",
-      "last_refresh": "2026-12-19",
+      "last_refresh": "2026-12-20",
       "sources": 223,
       "coverage": 9,
       "engagement": {
@@ -1769,7 +1783,7 @@
       "file": "tls.json",
       "flag": "img/sym-flag-tls.svg",
       "status": "draft",
-      "last_refresh": "2026-12-19",
+      "last_refresh": "2026-12-20",
       "sources": 187,
       "coverage": 9,
       "engagement": {
@@ -1909,7 +1923,7 @@
       "file": "vnm.json",
       "flag": "img/sym-flag-vnm.svg",
       "status": "draft",
-      "last_refresh": "2026-12-19",
+      "last_refresh": "2026-12-20",
       "sources": 244,
       "coverage": 9,
       "engagement": {
