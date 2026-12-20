@@ -9,7 +9,7 @@
   "status": "draft",
   "reviewed_by": null,
   "last_reviewed": null,
-  "last_refresh": "2026-12-20",
+  "last_refresh": "2026-12-21",
   "sources": [
     {
       "id": "s1",
@@ -5464,6 +5464,17 @@
     ]
   },
   "signals": [
+    {
+      "date": "2026-12",
+      "headline": "Chief of Defence Force Gen. Malek Razak Sulaiman said on 20 Dec 2026 that the armed forces' Cyber Defence Operation Centre monitors threats round the clock and shares threat intelligence with international partners, as the National Cyber Threat Level is raised from Moderate to Caution from 24 Dec.",
+      "short": "ATM on cyber alert; threat level up 24 Dec",
+      "event_date": "2026-12-20",
+      "sowhat": "Malaysia is raising its national cyber posture at year-end, a cue for SAF cyber partners to expect more activity and information-sharing requests.",
+      "url": "https://thestar.com.my/news/nation/2026/12/20/armed-forces-on-highest-alert-for-cyber-threats-around-the-clock",
+      "publisher": "The Star (Malaysia)",
+      "tier": "press",
+      "auto": true
+    },
     {
       "date": "2026-12",
       "headline": "At the first MINDEF Appreciation Ceremony on 14 Dec 2026, Defence Minister Khaled Nordin pledged to restore public trust after misconduct damaged the ministry's and armed forces' reputation, citing about RM6bn in allocations, a new cyber unit and new assets including three ANKA-S drone systems and two FA-50M aircraft.",
