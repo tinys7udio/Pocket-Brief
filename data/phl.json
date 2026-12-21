@@ -9,7 +9,7 @@
   "status": "draft",
   "reviewed_by": null,
   "last_reviewed": null,
-  "last_refresh": "2026-12-21",
+  "last_refresh": "2026-12-22",
   "sources": [
     {
       "id": "s1",
@@ -5786,6 +5786,17 @@
     ]
   },
   "signals": [
+    {
+      "date": "2026-12",
+      "headline": "President Marcos, described as 'under the weather', skipped the AFP's 91st anniversary on 21 Dec 2026; Defense Secretary Teodoro read his speech, which said peace must be backed by strong defence, cited the Comprehensive Archipelagic Defense Concept and 3,149 maritime and surface patrols this year, and told troops to uphold the Constitution.",
+      "short": "AFP at 91: Teodoro reads Marcos speech",
+      "event_date": "2026-12-21",
+      "sowhat": "The message pairs external defence with constitutional loyalty days after the VP's removal; the President's absence will draw attention.",
+      "url": "https://mb.com.ph/2026/12/21/pursuit-of-peace-must-be-matched-by-strong-defense-capabilities-marcos",
+      "publisher": "Manila Bulletin",
+      "tier": "press",
+      "auto": true
+    },
     {
       "date": "2026-12",
       "headline": "The AFP marks its 91st founding anniversary on 21 Dec 2026 under the theme 'AFP@91: One Force, One Mission – Defending Today, Securing Tomorrow', with wreath-laying ceremonies held nationwide beforehand.",

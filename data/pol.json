@@ -4,7 +4,7 @@
   "status": "draft",
   "reviewed_by": null,
   "last_reviewed": null,
-  "last_refresh": "2026-12-21",
+  "last_refresh": "2026-12-22",
   "sources": [
     {
       "id": "s1",
@@ -4919,6 +4919,17 @@
     ]
   },
   "signals": [
+    {
+      "date": "2026-12",
+      "headline": "Reuters reported on 21 Dec 2026 from Poland's East Shield line on the border with Russia's Kaliningrad exclave and Belarus: an anti-tank ditch backed by three rows of concrete 'hedgehogs', built to slow an armoured advance along the roughly 700 km frontier.",
+      "short": "East Shield: ditches and hedgehogs",
+      "event_date": "2026-12-21",
+      "sowhat": "Poland is building a physical counter-mobility belt, a lesson in how a frontline state turns terrain into deterrence.",
+      "url": "https://usnews.com/news/world/articles/2026-12-21/poland-works-to-secure-natos-border-with-russian-exclave",
+      "publisher": "Reuters (via US News)",
+      "tier": "press",
+      "auto": true
+    },
     {
       "date": "2026-12",
       "headline": "Poland's Operational Command activated air defence on 18 Dec 2026 as Russia struck Ukraine and sent alerts to residents of Lublin province; the alert was lifted the next morning, with officials saying there was no threat on Polish territory.",

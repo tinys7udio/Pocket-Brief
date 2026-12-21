@@ -9,7 +9,7 @@
   "status": "draft",
   "reviewed_by": null,
   "last_reviewed": null,
-  "last_refresh": "2026-12-21",
+  "last_refresh": "2026-12-22",
   "sources": [
     {
       "id": "s1",
@@ -8224,6 +8224,17 @@
     ]
   },
   "signals": [
+    {
+      "date": "2026-12",
+      "headline": "The Defense Ministry said the GSDF officer's death was handled as a serious incident and that Koizumi was sent three briefing emails (25 Sept to 19 Oct). Polls show support for the Takaichi cabinet holding steady; in a Nikkei survey 51% saw no problem with Koizumi's handling of the case and 40% did.",
+      "short": "Polls split on Koizumi; cabinet steady",
+      "event_date": "2026-12-21",
+      "sowhat": "Public opinion is not forcing Koizumi out for now, which lowers the near-term risk of a change of defence minister.",
+      "url": "https://www.japantimes.co.jp/news/2026/12/21/japan/politics/cabinet-support-rate-december/",
+      "publisher": "The Japan Times",
+      "tier": "press",
+      "auto": true
+    },
     {
       "date": "2026-12",
       "headline": "The cabinet approved revised versions of the National Security Strategy, National Defense Strategy and Defense Buildup Program on 18 Dec 2026, a year early. Core defence spending is about ¥66.3 trillion over FY2027-31 (about ¥90 trillion with related security spending), reaching roughly ¥20 trillion, about 3% of GDP, in FY2031; FY2027 is set as the deadline to decide on nuclear-powered submarines.",

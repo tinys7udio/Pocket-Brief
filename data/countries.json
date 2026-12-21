@@ -11,7 +11,7 @@
       "file": "brn.json",
       "flag": "img/sym-flag-brn.svg",
       "status": "draft",
-      "last_refresh": "2026-12-21",
+      "last_refresh": "2026-12-22",
       "sources": 196,
       "coverage": 9,
       "engagement": {
@@ -74,6 +74,10 @@
         }
       ],
       "signals": [
+        {
+          "date": "2026-12",
+          "short": "178 RBAF recruits pass out"
+        },
         {
           "date": "2026-12",
           "short": "RBAF commander at Hanoi defence expo"
@@ -163,7 +167,7 @@
       "file": "idn.json",
       "flag": "img/sym-flag-idn.svg",
       "status": "draft",
-      "last_refresh": "2026-12-21",
+      "last_refresh": "2026-12-22",
       "sources": 276,
       "coverage": 9,
       "engagement": {
@@ -341,7 +345,7 @@
       "file": "jpn.json",
       "flag": "img/sym-flag-jpn.svg",
       "status": "draft",
-      "last_refresh": "2026-12-21",
+      "last_refresh": "2026-12-22",
       "sources": 492,
       "coverage": 9,
       "engagement": {
@@ -402,6 +406,11 @@
         }
       ],
       "signals": [
+        {
+          "date": "2026-12",
+          "short": "Polls split on Koizumi; cabinet steady",
+          "event_date": "2026-12-21"
+        },
         {
           "date": "2026-12",
           "short": "Cabinet adopts new security documents",
@@ -555,7 +564,7 @@
       "file": "khm.json",
       "flag": "img/sym-flag-khm.svg",
       "status": "draft",
-      "last_refresh": "2026-12-21",
+      "last_refresh": "2026-12-22",
       "sources": 269,
       "coverage": 9,
       "engagement": {
@@ -622,6 +631,10 @@
           "date": "2026-12",
           "short": "Hun Sen: keep the border closed",
           "event_date": "2026-12-13"
+        },
+        {
+          "date": "2026-12",
+          "short": "Hun Manet: peaceful path on border"
         },
         {
           "date": "2026-12",
@@ -732,7 +745,7 @@
       "file": "lao.json",
       "flag": "img/sym-flag-lao.svg",
       "status": "draft",
-      "last_refresh": "2026-12-21",
+      "last_refresh": "2026-12-22",
       "sources": 214,
       "coverage": 9,
       "engagement": {
@@ -872,7 +885,7 @@
       "file": "mmr.json",
       "flag": "img/sym-flag-mmr.svg",
       "status": "draft",
-      "last_refresh": "2026-12-21",
+      "last_refresh": "2026-12-22",
       "sources": 233,
       "coverage": 9,
       "engagement": {
@@ -1053,7 +1066,7 @@
       "file": "mys.json",
       "flag": "img/sym-flag-mys.svg",
       "status": "draft",
-      "last_refresh": "2026-12-21",
+      "last_refresh": "2026-12-22",
       "sources": 256,
       "coverage": 9,
       "engagement": {
@@ -1223,7 +1236,7 @@
       "file": "phl.json",
       "flag": "img/sym-flag-phl.svg",
       "status": "draft",
-      "last_refresh": "2026-12-21",
+      "last_refresh": "2026-12-22",
       "sources": 313,
       "coverage": 9,
       "engagement": {
@@ -1284,6 +1297,11 @@
         }
       ],
       "signals": [
+        {
+          "date": "2026-12",
+          "short": "AFP at 91: Teodoro reads Marcos speech",
+          "event_date": "2026-12-21"
+        },
         {
           "date": "2026-12",
           "short": "AFP turns 91 on 21 Dec",
@@ -1419,7 +1437,7 @@
       "file": "pol.json",
       "flag": "img/sym-flag-pol.svg",
       "status": "draft",
-      "last_refresh": "2026-12-21",
+      "last_refresh": "2026-12-22",
       "sources": 243,
       "coverage": 9,
       "engagement": {
@@ -1480,6 +1498,11 @@
         }
       ],
       "signals": [
+        {
+          "date": "2026-12",
+          "short": "East Shield: ditches and hedgehogs",
+          "event_date": "2026-12-21"
+        },
         {
           "date": "2026-12",
           "short": "Air defence on alert during Russian strikes",
@@ -1614,7 +1637,7 @@
       "file": "tha.json",
       "flag": "img/sym-flag-tha.svg",
       "status": "draft",
-      "last_refresh": "2026-12-21",
+      "last_refresh": "2026-12-22",
       "sources": 223,
       "coverage": 9,
       "engagement": {
@@ -1704,6 +1727,10 @@
         },
         {
           "date": "2026-12",
+          "short": "Ukris orders review of border fence claims"
+        },
+        {
+          "date": "2026-12",
           "short": "Maritime conciliation resumes 22 Jan"
         },
         {
@@ -1788,7 +1815,7 @@
       "file": "tls.json",
       "flag": "img/sym-flag-tls.svg",
       "status": "draft",
-      "last_refresh": "2026-12-21",
+      "last_refresh": "2026-12-22",
       "sources": 187,
       "coverage": 9,
       "engagement": {
@@ -1928,7 +1955,7 @@
       "file": "vnm.json",
       "flag": "img/sym-flag-vnm.svg",
       "status": "draft",
-      "last_refresh": "2026-12-21",
+      "last_refresh": "2026-12-22",
       "sources": 244,
       "coverage": 9,
       "engagement": {
