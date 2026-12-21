@@ -9,7 +9,7 @@
   "status": "draft",
   "reviewed_by": null,
   "last_reviewed": null,
-  "last_refresh": "2026-12-21",
+  "last_refresh": "2026-12-22",
   "sources": [
     {
       "id": "s1",
@@ -4666,6 +4666,16 @@
     ]
   },
   "signals": [
+    {
+      "date": "2026-12",
+      "headline": "Borneo Bulletin reported that 178 recruits completed 14 weeks of Basic Military Training with the Royal Brunei Armed Forces at a passing-out parade.",
+      "short": "178 RBAF recruits pass out",
+      "sowhat": "A steady recruit intake for a small force; relevant to the manpower base behind Brunei's training ties with the SAF.",
+      "url": "https://borneobulletin.com.bn/178-rbaf-recruits-complete-basic-military-training/",
+      "publisher": "Borneo Bulletin",
+      "tier": "press",
+      "auto": true
+    },
     {
       "date": "2026-12",
       "headline": "An RBAF delegation led by RBAF Commander Maj Gen Muhammad Haszaimi Bol Hassan toured the Viet Nam International Defence Expo 2026 in Hanoi.",
