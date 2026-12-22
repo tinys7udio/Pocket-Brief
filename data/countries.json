@@ -11,7 +11,7 @@
       "file": "brn.json",
       "flag": "img/sym-flag-brn.svg",
       "status": "draft",
-      "last_refresh": "2026-12-22",
+      "last_refresh": "2026-12-23",
       "sources": 196,
       "coverage": 9,
       "engagement": {
@@ -167,7 +167,7 @@
       "file": "idn.json",
       "flag": "img/sym-flag-idn.svg",
       "status": "draft",
-      "last_refresh": "2026-12-22",
+      "last_refresh": "2026-12-23",
       "sources": 276,
       "coverage": 9,
       "engagement": {
@@ -345,7 +345,7 @@
       "file": "jpn.json",
       "flag": "img/sym-flag-jpn.svg",
       "status": "draft",
-      "last_refresh": "2026-12-22",
+      "last_refresh": "2026-12-23",
       "sources": 492,
       "coverage": 9,
       "engagement": {
@@ -468,6 +468,10 @@
         },
         {
           "date": "2026-12",
+          "short": "FY2027 budget could reach ~¥13T"
+        },
+        {
+          "date": "2026-12",
           "short": "Koizumi faces resignation calls"
         },
         {
@@ -564,7 +568,7 @@
       "file": "khm.json",
       "flag": "img/sym-flag-khm.svg",
       "status": "draft",
-      "last_refresh": "2026-12-22",
+      "last_refresh": "2026-12-23",
       "sources": 269,
       "coverage": 9,
       "engagement": {
@@ -631,6 +635,10 @@
           "date": "2026-12",
           "short": "Hun Sen: keep the border closed",
           "event_date": "2026-12-13"
+        },
+        {
+          "date": "2026-12",
+          "short": "Only the JBC can verify border: Cambodia"
         },
         {
           "date": "2026-12",
@@ -745,7 +753,7 @@
       "file": "lao.json",
       "flag": "img/sym-flag-lao.svg",
       "status": "draft",
-      "last_refresh": "2026-12-22",
+      "last_refresh": "2026-12-23",
       "sources": 214,
       "coverage": 9,
       "engagement": {
@@ -885,7 +893,7 @@
       "file": "mmr.json",
       "flag": "img/sym-flag-mmr.svg",
       "status": "draft",
-      "last_refresh": "2026-12-22",
+      "last_refresh": "2026-12-23",
       "sources": 233,
       "coverage": 9,
       "engagement": {
@@ -1066,7 +1074,7 @@
       "file": "mys.json",
       "flag": "img/sym-flag-mys.svg",
       "status": "draft",
-      "last_refresh": "2026-12-22",
+      "last_refresh": "2026-12-23",
       "sources": 256,
       "coverage": 9,
       "engagement": {
@@ -1236,7 +1244,7 @@
       "file": "phl.json",
       "flag": "img/sym-flag-phl.svg",
       "status": "draft",
-      "last_refresh": "2026-12-22",
+      "last_refresh": "2026-12-23",
       "sources": 313,
       "coverage": 9,
       "engagement": {
@@ -1437,7 +1445,7 @@
       "file": "pol.json",
       "flag": "img/sym-flag-pol.svg",
       "status": "draft",
-      "last_refresh": "2026-12-22",
+      "last_refresh": "2026-12-23",
       "sources": 243,
       "coverage": 9,
       "engagement": {
@@ -1541,6 +1549,10 @@
         },
         {
           "date": "2026-12",
+          "short": "PGZ and Anduril to build cruise missiles"
+        },
+        {
+          "date": "2026-12",
           "short": "PLN 2.78bn in EU-funded defence deals"
         },
         {
@@ -1637,7 +1649,7 @@
       "file": "tha.json",
       "flag": "img/sym-flag-tha.svg",
       "status": "draft",
-      "last_refresh": "2026-12-22",
+      "last_refresh": "2026-12-23",
       "sources": 223,
       "coverage": 9,
       "engagement": {
@@ -1700,6 +1712,11 @@
         }
       ],
       "signals": [
+        {
+          "date": "2026-12",
+          "short": "Anutin to inspect border dam 23 Dec",
+          "event_date": "2026-12-23"
+        },
         {
           "date": "2026-12",
           "short": "822 border mines; Thailand urges clearance",
@@ -1815,7 +1832,7 @@
       "file": "tls.json",
       "flag": "img/sym-flag-tls.svg",
       "status": "draft",
-      "last_refresh": "2026-12-22",
+      "last_refresh": "2026-12-23",
       "sources": 187,
       "coverage": 9,
       "engagement": {
@@ -1955,7 +1972,7 @@
       "file": "vnm.json",
       "flag": "img/sym-flag-vnm.svg",
       "status": "draft",
-      "last_refresh": "2026-12-22",
+      "last_refresh": "2026-12-23",
       "sources": 244,
       "coverage": 9,
       "engagement": {

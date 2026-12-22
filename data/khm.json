@@ -9,7 +9,7 @@
   "status": "draft",
   "reviewed_by": null,
   "last_reviewed": null,
-  "last_refresh": "2026-12-22",
+  "last_refresh": "2026-12-23",
   "sources": [
     {
       "id": "s1",
@@ -5297,6 +5297,16 @@
       "sowhat": "Hun Sen's hard line from outside the cabinet complicates the government's push for talks and keeps the border economy frozen.",
       "url": "https://khaosodenglish.com/news/asean/2026/12/13/border-closed-for-500-years-hun-sen-says-cambodia-wont-die",
       "publisher": "Khaosod English",
+      "tier": "press",
+      "auto": true
+    },
+    {
+      "date": "2026-12",
+      "headline": "Cambodia said only the Joint Boundary Commission has the mandate to verify the border, responding to Thailand's review of its Chanthaburi fence line, and said it does not recognise any change to the border made by military force.",
+      "short": "Only the JBC can verify border: Cambodia",
+      "sowhat": "Phnom Penh is insisting on the bilateral legal mechanism, which keeps unilateral Thai fieldwork contested.",
+      "url": "https://www.khmertimeskh.com/502077881/cambodia-says-jbc-holds-sole-mandate-to-verify-border",
+      "publisher": "Khmer Times",
       "tier": "press",
       "auto": true
     },

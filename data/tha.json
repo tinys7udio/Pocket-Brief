@@ -9,7 +9,7 @@
   "status": "draft",
   "reviewed_by": null,
   "last_reviewed": null,
-  "last_refresh": "2026-12-22",
+  "last_refresh": "2026-12-23",
   "sources": [
     {
       "id": "s1",
@@ -5181,6 +5181,17 @@
     ]
   },
   "signals": [
+    {
+      "date": "2026-12",
+      "headline": "PM Anutin is due to visit the Cambodian border in Trat on 23 Dec 2026 to inspect a Cambodian silt-trap dam that Thai authorities blame for the loss of about 3,000 sq m of Thai coastal land.",
+      "short": "Anutin to inspect border dam 23 Dec",
+      "event_date": "2026-12-23",
+      "sowhat": "New non-military grievances keep adding to the dispute, making a negotiated settlement harder.",
+      "url": "https://www.nationthailand.com/news/general/40074791",
+      "publisher": "The Nation (Thailand)",
+      "tier": "press",
+      "auto": true
+    },
     {
       "date": "2026-12",
       "headline": "Lt Gen Wanchana Sawasdee urged Cambodia to resume joint mine clearance, citing 822 anti-personnel mines recovered along the border and 15 Thai soldiers permanently injured; Thailand has cleared five areas on its side on its own.",
