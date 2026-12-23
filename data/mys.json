@@ -9,7 +9,7 @@
   "status": "draft",
   "reviewed_by": null,
   "last_reviewed": null,
-  "last_refresh": "2026-12-23",
+  "last_refresh": "2026-12-24",
   "sources": [
     {
       "id": "s1",
@@ -5466,6 +5466,17 @@
   "signals": [
     {
       "date": "2026-12",
+      "headline": "Defence Minister Mohamed Khaled Nordin said on 23 Dec 2026 he will resign from the post effective 24 Dec, complying with Umno's directive that its ministers leave the unity government after Barisan Nasional withdrew support from PM Anwar; he also declined the deputy prime minister post Anwar had offered him. No successor has been named.",
+      "short": "Defence minister Khaled resigns",
+      "event_date": "2026-12-24",
+      "sowhat": "Malaysia's defence ministry loses its minister mid-crisis, with the RMAF drug inquiry, NSM replacement and Sabah build-up pending; SAF engagement will need a new counterpart.",
+      "url": "https://www.malaymail.com/news/malaysia/2026/12/23/khaled-nordin-to-resign-as-defence-minister-in-compliance-with-umno-decision/248227",
+      "publisher": "Malay Mail",
+      "tier": "press",
+      "auto": true
+    },
+    {
+      "date": "2026-12",
       "headline": "Chief of Defence Force Gen. Malek Razak Sulaiman said on 20 Dec 2026 that the armed forces' Cyber Defence Operation Centre monitors threats round the clock and shares threat intelligence with international partners, as the National Cyber Threat Level is raised from Moderate to Caution from 24 Dec.",
       "short": "ATM on cyber alert; threat level up 24 Dec",
       "event_date": "2026-12-20",
@@ -5529,6 +5540,16 @@
       "publisher": "New Straits Times",
       "tier": "press",
       "auto": false
+    },
+    {
+      "date": "2026-12",
+      "headline": "Outgoing Defence Minister Khaled said Malaysia expects to recover the full amount paid to Kongsberg for the cancelled Naval Strike Missile deal and will buy replacement missiles from Turkey's Roketsan.",
+      "short": "Full NSM refund expected; Roketsan next",
+      "sowhat": "Malaysia's anti-ship missile source is shifting to Turkey, which affects interoperability for the LCS programme.",
+      "url": "https://www.klsescreener.com/v2/news/view/1845190/Malaysia_expected_to_recover_full_payment_for_scrapped_missile_deal_says_defence_minister",
+      "publisher": "KLSE Screener (wire report)",
+      "tier": "press",
+      "auto": true
     },
     {
       "date": "2026-12",
