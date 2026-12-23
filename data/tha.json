@@ -9,7 +9,7 @@
   "status": "draft",
   "reviewed_by": null,
   "last_reviewed": null,
-  "last_refresh": "2026-12-23",
+  "last_refresh": "2026-12-24",
   "sources": [
     {
       "id": "s1",
@@ -5181,6 +5181,17 @@
     ]
   },
   "signals": [
+    {
+      "date": "2026-12",
+      "headline": "PM Anutin, with Defence Minister Adul, inspected the Cambodian silt-trap dam at Ban Hat Lek, Trat, on 23 Dec 2026 under heavy marine guard; he said Thailand cannot remove it unilaterally and will seek a negotiated solution, and that the border closure hurts Thai trade more than Cambodia's.",
+      "short": "Anutin at Trat dam: no unilateral action",
+      "event_date": "2026-12-23",
+      "sowhat": "A softer tone from Bangkok on the closure's costs could open room for partial reopening talks.",
+      "url": "https://www.nationthailand.com/news/asean/40074969",
+      "publisher": "The Nation (Thailand)",
+      "tier": "press",
+      "auto": true
+    },
     {
       "date": "2026-12",
       "headline": "PM Anutin is due to visit the Cambodian border in Trat on 23 Dec 2026 to inspect a Cambodian silt-trap dam that Thai authorities blame for the loss of about 3,000 sq m of Thai coastal land.",

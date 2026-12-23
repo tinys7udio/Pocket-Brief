@@ -4,7 +4,7 @@
   "status": "draft",
   "reviewed_by": null,
   "last_reviewed": null,
-  "last_refresh": "2026-12-23",
+  "last_refresh": "2026-12-24",
   "sources": [
     {
       "id": "s1",
@@ -4921,6 +4921,17 @@
   "signals": [
     {
       "date": "2026-12",
+      "headline": "On 21 Dec 2026 the Armament Agency ordered K-Crusher hand-launched interceptor drones from private Polish firm REAKTO for about PLN 40m, for delivery in 2027; reports put the order at 200 sets with 2,000 interceptors.",
+      "short": "2,000 hand-launched interceptor drones",
+      "event_date": "2026-12-21",
+      "sowhat": "Cheap, soldier-launched counter-drone interceptors are a fast-moving capability the SAF can benchmark.",
+      "url": "https://dronexl.co/2026/12/23/poland-maly-lowik-k-crusher-hand-launched-interceptor-order/",
+      "publisher": "DroneXL",
+      "tier": "press",
+      "auto": true
+    },
+    {
+      "date": "2026-12",
       "headline": "Reuters reported on 21 Dec 2026 from Poland's East Shield line on the border with Russia's Kaliningrad exclave and Belarus: an anti-tank ditch backed by three rows of concrete 'hedgehogs', built to slow an armoured advance along the roughly 700 km frontier.",
       "short": "East Shield: ditches and hedgehogs",
       "event_date": "2026-12-21",
@@ -5005,6 +5016,16 @@
       "sowhat": "Poland's clearest public statement yet of how it would fight Russia: a reference point for SAF planners and a natural opener for staff-to-staff talks.",
       "url": "https://defence24.pl/polityka-obronna/strategia-gen-kukuly-jak-wojsko-polskie-planuje-pokonac-rosje",
       "publisher": "Defence24",
+      "tier": "press",
+      "auto": true
+    },
+    {
+      "date": "2026-12",
+      "headline": "The Defence Ministry signed contracts worth over PLN 8bn for 46 Sajna fire-control radars, to be integrated with the US IBCS network and delivered from 2030 to 2036.",
+      "short": "PLN 8bn for 46 Sajna radars",
+      "sowhat": "Poland is building a networked air-defence sensor layer around IBCS, the architecture its allies' systems will plug into.",
+      "url": "https://defence24.com/industry/billions-for-radar-systems-for-polands-air-defence-forces-a-contract-and-an-important-change",
+      "publisher": "Defence24.com",
       "tier": "press",
       "auto": true
     },

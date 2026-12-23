@@ -11,7 +11,7 @@
       "file": "brn.json",
       "flag": "img/sym-flag-brn.svg",
       "status": "draft",
-      "last_refresh": "2026-12-23",
+      "last_refresh": "2026-12-24",
       "sources": 196,
       "coverage": 9,
       "engagement": {
@@ -167,7 +167,7 @@
       "file": "idn.json",
       "flag": "img/sym-flag-idn.svg",
       "status": "draft",
-      "last_refresh": "2026-12-23",
+      "last_refresh": "2026-12-24",
       "sources": 276,
       "coverage": 9,
       "engagement": {
@@ -345,7 +345,7 @@
       "file": "jpn.json",
       "flag": "img/sym-flag-jpn.svg",
       "status": "draft",
-      "last_refresh": "2026-12-23",
+      "last_refresh": "2026-12-24",
       "sources": 492,
       "coverage": 9,
       "engagement": {
@@ -568,7 +568,7 @@
       "file": "khm.json",
       "flag": "img/sym-flag-khm.svg",
       "status": "draft",
-      "last_refresh": "2026-12-23",
+      "last_refresh": "2026-12-24",
       "sources": 269,
       "coverage": 9,
       "engagement": {
@@ -753,7 +753,7 @@
       "file": "lao.json",
       "flag": "img/sym-flag-lao.svg",
       "status": "draft",
-      "last_refresh": "2026-12-23",
+      "last_refresh": "2026-12-24",
       "sources": 214,
       "coverage": 9,
       "engagement": {
@@ -893,7 +893,7 @@
       "file": "mmr.json",
       "flag": "img/sym-flag-mmr.svg",
       "status": "draft",
-      "last_refresh": "2026-12-23",
+      "last_refresh": "2026-12-24",
       "sources": 233,
       "coverage": 9,
       "engagement": {
@@ -1074,7 +1074,7 @@
       "file": "mys.json",
       "flag": "img/sym-flag-mys.svg",
       "status": "draft",
-      "last_refresh": "2026-12-23",
+      "last_refresh": "2026-12-24",
       "sources": 256,
       "coverage": 9,
       "engagement": {
@@ -1139,6 +1139,11 @@
       "signals": [
         {
           "date": "2026-12",
+          "short": "Defence minister Khaled resigns",
+          "event_date": "2026-12-24"
+        },
+        {
+          "date": "2026-12",
           "short": "ATM on cyber alert; threat level up 24 Dec",
           "event_date": "2026-12-20"
         },
@@ -1166,6 +1171,10 @@
           "date": "2026-12",
           "short": "RMAF starts near-24h Anka-S patrols",
           "event_date": "2026-12-01"
+        },
+        {
+          "date": "2026-12",
+          "short": "Full NSM refund expected; Roketsan next"
         },
         {
           "date": "2026-12",
@@ -1244,7 +1253,7 @@
       "file": "phl.json",
       "flag": "img/sym-flag-phl.svg",
       "status": "draft",
-      "last_refresh": "2026-12-23",
+      "last_refresh": "2026-12-24",
       "sources": 313,
       "coverage": 9,
       "engagement": {
@@ -1445,7 +1454,7 @@
       "file": "pol.json",
       "flag": "img/sym-flag-pol.svg",
       "status": "draft",
-      "last_refresh": "2026-12-23",
+      "last_refresh": "2026-12-24",
       "sources": 243,
       "coverage": 9,
       "engagement": {
@@ -1508,6 +1517,11 @@
       "signals": [
         {
           "date": "2026-12",
+          "short": "2,000 hand-launched interceptor drones",
+          "event_date": "2026-12-21"
+        },
+        {
+          "date": "2026-12",
           "short": "East Shield: ditches and hedgehogs",
           "event_date": "2026-12-21"
         },
@@ -1546,6 +1560,10 @@
           "date": "2026-12",
           "short": "Kukuła unveils Theory of Victory",
           "event_date": "2026-12-01"
+        },
+        {
+          "date": "2026-12",
+          "short": "PLN 8bn for 46 Sajna radars"
         },
         {
           "date": "2026-12",
@@ -1649,7 +1667,7 @@
       "file": "tha.json",
       "flag": "img/sym-flag-tha.svg",
       "status": "draft",
-      "last_refresh": "2026-12-23",
+      "last_refresh": "2026-12-24",
       "sources": 223,
       "coverage": 9,
       "engagement": {
@@ -1712,6 +1730,11 @@
         }
       ],
       "signals": [
+        {
+          "date": "2026-12",
+          "short": "Anutin at Trat dam: no unilateral action",
+          "event_date": "2026-12-23"
+        },
         {
           "date": "2026-12",
           "short": "Anutin to inspect border dam 23 Dec",
@@ -1832,7 +1855,7 @@
       "file": "tls.json",
       "flag": "img/sym-flag-tls.svg",
       "status": "draft",
-      "last_refresh": "2026-12-23",
+      "last_refresh": "2026-12-24",
       "sources": 187,
       "coverage": 9,
       "engagement": {
@@ -1972,7 +1995,7 @@
       "file": "vnm.json",
       "flag": "img/sym-flag-vnm.svg",
       "status": "draft",
-      "last_refresh": "2026-12-23",
+      "last_refresh": "2026-12-24",
       "sources": 244,
       "coverage": 9,
       "engagement": {
