@@ -9,7 +9,7 @@
   "status": "draft",
   "reviewed_by": null,
   "last_reviewed": null,
-  "last_refresh": "2026-12-24",
+  "last_refresh": "2026-12-25",
   "sources": [
     {
       "id": "s1",
@@ -6192,6 +6192,17 @@
     ]
   },
   "signals": [
+    {
+      "date": "2026-12",
+      "headline": "On 22 Dec 2026 Indonesia's Constitutional Court rejected an NGO petition to bar active-duty officers from key civilian government posts; the revised TNI law had expanded the ministries and agencies where serving soldiers can work from 10 to 14.",
+      "short": "Court lets serving officers hold civil posts",
+      "event_date": "2026-12-22",
+      "sowhat": "The ruling cements the TNI's wider role in government, which shapes who SAF counterparts meet in Indonesian ministries.",
+      "url": "https://www.malaymail.com/news/world/2026/12/22/indonesia-court-rejects-bid-to-bar-active-duty-soldiers-from-govt-jobs/248133",
+      "publisher": "Malay Mail",
+      "tier": "press",
+      "auto": true
+    },
     {
       "date": "2026-12",
       "headline": "Indonesia's defence ministry denied reports that it had agreed to buy Russian-made S-400 air defence systems from Turkey, saying no decision has been taken and no procurement is planned while options are studied.",

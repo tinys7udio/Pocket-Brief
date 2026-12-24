@@ -9,7 +9,7 @@
   "status": "draft",
   "reviewed_by": null,
   "last_reviewed": null,
-  "last_refresh": "2026-12-24",
+  "last_refresh": "2026-12-25",
   "sources": [
     {
       "id": "s1",
@@ -4741,6 +4741,18 @@
     ]
   },
   "signals": [
+    {
+      "date": "2026-12",
+      "headline": "Min Aung Hlaing declared a 36-hour nationwide pause in offensive military operations over Christmas, from 24 to 26 Dec 2026, excluding actions of 'self-defence'.",
+      "short": "36-hour Christmas pause in offensives",
+      "event_date": "2026-12-24",
+      "event_end": "2026-12-26",
+      "sowhat": "A token truce with a self-defence loophole; watch whether air strikes actually stop before treating it as a de-escalation signal.",
+      "url": "https://nationthailand.com/news/asean/40075029",
+      "publisher": "The Nation (Thailand)",
+      "tier": "press",
+      "auto": true
+    },
     {
       "date": "2026-12",
       "headline": "In a Rakhine State Day message on 15 Dec 2026, Min Aung Hlaing, now president, urged the Arakan Army to abandon armed struggle and return to political dialogue, as junta airstrikes continued. The AA holds 14 of Rakhine's 17 townships.",

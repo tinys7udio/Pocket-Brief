@@ -9,7 +9,7 @@
   "status": "draft",
   "reviewed_by": null,
   "last_reviewed": null,
-  "last_refresh": "2026-12-24",
+  "last_refresh": "2026-12-25",
   "sources": [
     {
       "id": "s1",
@@ -5289,6 +5289,17 @@
     ]
   },
   "signals": [
+    {
+      "date": "2026-12",
+      "headline": "Cambodia's military rejected Thai allegations that its troops had laid new landmines around Preah Vihear temple.",
+      "short": "Cambodia denies new mines at Preah Vihear",
+      "event_date": "2026-12-22",
+      "sowhat": "Landmine accusations are the sharpest edge of the dispute and a likely trigger for any new incident.",
+      "url": "https://english.cambodiadaily.com/2026/12/22/cambodia-denies-thai-claims-of-new-mines-near-preah-vihear-temple/",
+      "publisher": "The Cambodia Daily",
+      "tier": "press",
+      "auto": true
+    },
     {
       "date": "2026-12",
       "headline": "Senate President Hun Sen told Thailand to keep the land crossings closed and stop debating reopening them, saying Cambodia 'won't die' if the border stays shut.",
