@@ -4,7 +4,7 @@
   "status": "draft",
   "reviewed_by": null,
   "last_reviewed": null,
-  "last_refresh": "2026-12-24",
+  "last_refresh": "2026-12-25",
   "sources": [
     {
       "id": "s1",
@@ -5016,6 +5016,16 @@
       "sowhat": "Poland's clearest public statement yet of how it would fight Russia: a reference point for SAF planners and a natural opener for staff-to-staff talks.",
       "url": "https://defence24.pl/polityka-obronna/strategia-gen-kukuly-jak-wojsko-polskie-planuje-pokonac-rosje",
       "publisher": "Defence24",
+      "tier": "press",
+      "auto": true
+    },
+    {
+      "date": "2026-12",
+      "headline": "Ukraine's ambassador to Poland said Poland is preparing its 51st military aid package for Ukraine, focused on strengthening Ukraine's air defence.",
+      "short": "51st aid package for Ukraine in prep",
+      "sowhat": "Poland keeps arming Ukraine while building up at home, a measure of how much industrial and stock depth it is carrying.",
+      "url": "https://www.ukrinform.net/rubric-polytics/4198430-poland-preparing-51st-military-aid-package-for-ukraine-ambassador-says.html",
+      "publisher": "Ukrinform",
       "tier": "press",
       "auto": true
     },
