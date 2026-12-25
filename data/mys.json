@@ -9,7 +9,7 @@
   "status": "draft",
   "reviewed_by": null,
   "last_reviewed": null,
-  "last_refresh": "2026-12-25",
+  "last_refresh": "2026-12-26",
   "sources": [
     {
       "id": "s1",
@@ -5464,6 +5464,17 @@
     ]
   },
   "signals": [
+    {
+      "date": "2026-12",
+      "headline": "The King ordered cabinet members who resigned this week to stay in their posts for stability, but Umno rejected the call. PM Anwar said he is putting new cabinet appointments on hold until he receives formal resignations from Barisan Nasional ministers.",
+      "short": "King tells ministers stay; Umno refuses",
+      "event_date": "2026-12-24",
+      "sowhat": "The defence ministry's leadership is in limbo for now, so SAF engagement with Malaysia should expect delays until the portfolio settles.",
+      "url": "https://aljazeera.com/news/2026/12/24/malaysia-king-orders-ministers-who-resigned-to-stay-on-amid-political-row",
+      "publisher": "Al Jazeera",
+      "tier": "press",
+      "auto": true
+    },
     {
       "date": "2026-12",
       "headline": "Defence Minister Mohamed Khaled Nordin said on 23 Dec 2026 he will resign from the post effective 24 Dec, complying with Umno's directive that its ministers leave the unity government after Barisan Nasional withdrew support from PM Anwar; he also declined the deputy prime minister post Anwar had offered him. No successor has been named.",

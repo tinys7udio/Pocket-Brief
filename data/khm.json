@@ -9,7 +9,7 @@
   "status": "draft",
   "reviewed_by": null,
   "last_reviewed": null,
-  "last_refresh": "2026-12-25",
+  "last_refresh": "2026-12-26",
   "sources": [
     {
       "id": "s1",
@@ -5308,6 +5308,16 @@
       "sowhat": "Hun Sen's hard line from outside the cabinet complicates the government's push for talks and keeps the border economy frozen.",
       "url": "https://khaosodenglish.com/news/asean/2026/12/13/border-closed-for-500-years-hun-sen-says-cambodia-wont-die",
       "publisher": "Khaosod English",
+      "tier": "press",
+      "auto": true
+    },
+    {
+      "date": "2026-12",
+      "headline": "Russia acknowledged that dozens of Cambodians are serving in its military and said they knowingly signed contracts, after Phnom Penh opened an investigation into claims that Cambodians were lured into fighting in Ukraine.",
+      "short": "Russia admits dozens of Cambodians serving",
+      "sowhat": "Confirmed Southeast Asian recruitment into Russia's army is a human-security and diplomatic issue across ASEAN.",
+      "url": "https://www.khmertimeskh.com/502079325/russia-acknowledges-dozens-of-cambodians-serving-in-its-military-says-they-knowingly-signed-contracts",
+      "publisher": "Khmer Times",
       "tier": "press",
       "auto": true
     },
