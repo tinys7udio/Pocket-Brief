@@ -9,7 +9,7 @@
   "status": "draft",
   "reviewed_by": null,
   "last_reviewed": null,
-  "last_refresh": "2026-12-25",
+  "last_refresh": "2026-12-26",
   "sources": [
     {
       "id": "s1",
@@ -8224,6 +8224,17 @@
     ]
   },
   "signals": [
+    {
+      "date": "2026-12",
+      "headline": "On 25 Dec 2026 the cabinet approved a record FY2027 draft defence budget of about ¥13.39 trillion (about US$82.7bn), up from ¥9.04 trillion in the initial FY2026 budget and the first year of the new Defense Buildup Program. It funds hypersonic missiles, unmanned systems and ¥43.3bn for vertical-launch submarine research and infrastructure; the Diet must still pass it.",
+      "short": "Record ¥13.4T FY2027 defence draft",
+      "event_date": "2026-12-25",
+      "sowhat": "Year one of the build-up nearly matches the old plan's growth in a single step, so Japanese capability will expand fast from April 2027.",
+      "url": "https://thedefensepost.com/2026/12/25/japan-approves-record-82-7-billion-defense-budget-for-fiscal-2027/",
+      "publisher": "The Defense Post",
+      "tier": "press",
+      "auto": true
+    },
     {
       "date": "2026-12",
       "headline": "The Defense Ministry said the GSDF officer's death was handled as a serious incident and that Koizumi was sent three briefing emails (25 Sept to 19 Oct). Polls show support for the Takaichi cabinet holding steady; in a Nikkei survey 51% saw no problem with Koizumi's handling of the case and 40% did.",
