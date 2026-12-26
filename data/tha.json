@@ -9,7 +9,7 @@
   "status": "draft",
   "reviewed_by": null,
   "last_reviewed": null,
-  "last_refresh": "2026-12-26",
+  "last_refresh": "2026-12-27",
   "sources": [
     {
       "id": "s1",
@@ -5181,6 +5181,18 @@
     ]
   },
   "signals": [
+    {
+      "date": "2026-12",
+      "headline": "Anutin to meet Hun Manet and Li Qiang in Guilin on border peace at Lancang-Mekong summit",
+      "short": "China-Thai-Cambodia talks in Guilin",
+      "event_date": "2026-12-27",
+      "event_end": "2026-12-29",
+      "sowhat": "Demarcation and maritime resources on the agenda; Anutin says crossings stay shut until disputes are settled.",
+      "url": "https://www.bangkokpost.com/thailand/general/3378826/china-thailand-and-cambodia-to-discuss-path-to-peace",
+      "publisher": "Bangkok Post",
+      "tier": "press",
+      "auto": true
+    },
     {
       "date": "2026-12",
       "headline": "PM Anutin, with Defence Minister Adul, inspected the Cambodian silt-trap dam at Ban Hat Lek, Trat, on 23 Dec 2026 under heavy marine guard; he said Thailand cannot remove it unilaterally and will seek a negotiated solution, and that the border closure hurts Thai trade more than Cambodia's.",

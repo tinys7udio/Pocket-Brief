@@ -11,7 +11,7 @@
       "file": "brn.json",
       "flag": "img/sym-flag-brn.svg",
       "status": "draft",
-      "last_refresh": "2026-12-26",
+      "last_refresh": "2026-12-27",
       "sources": 196,
       "coverage": 9,
       "engagement": {
@@ -167,7 +167,7 @@
       "file": "idn.json",
       "flag": "img/sym-flag-idn.svg",
       "status": "draft",
-      "last_refresh": "2026-12-26",
+      "last_refresh": "2026-12-27",
       "sources": 276,
       "coverage": 9,
       "engagement": {
@@ -350,7 +350,7 @@
       "file": "jpn.json",
       "flag": "img/sym-flag-jpn.svg",
       "status": "draft",
-      "last_refresh": "2026-12-26",
+      "last_refresh": "2026-12-27",
       "sources": 492,
       "coverage": 9,
       "engagement": {
@@ -411,6 +411,11 @@
         }
       ],
       "signals": [
+        {
+          "date": "2026-12",
+          "short": "Koizumi admits failures in GSDF death case",
+          "event_date": "2026-12-25"
+        },
         {
           "date": "2026-12",
           "short": "Record ¥13.4T FY2027 defence draft",
@@ -578,7 +583,7 @@
       "file": "khm.json",
       "flag": "img/sym-flag-khm.svg",
       "status": "draft",
-      "last_refresh": "2026-12-26",
+      "last_refresh": "2026-12-27",
       "sources": 269,
       "coverage": 9,
       "engagement": {
@@ -641,6 +646,12 @@
         }
       ],
       "signals": [
+        {
+          "date": "2026-12",
+          "short": "Border feud goes to Guilin talks",
+          "event_date": "2026-12-27",
+          "event_end": "2026-12-29"
+        },
         {
           "date": "2026-12",
           "short": "Cambodia denies new mines at Preah Vihear",
@@ -772,7 +783,7 @@
       "file": "lao.json",
       "flag": "img/sym-flag-lao.svg",
       "status": "draft",
-      "last_refresh": "2026-12-26",
+      "last_refresh": "2026-12-27",
       "sources": 214,
       "coverage": 9,
       "engagement": {
@@ -912,7 +923,7 @@
       "file": "mmr.json",
       "flag": "img/sym-flag-mmr.svg",
       "status": "draft",
-      "last_refresh": "2026-12-26",
+      "last_refresh": "2026-12-27",
       "sources": 233,
       "coverage": 9,
       "engagement": {
@@ -1099,7 +1110,7 @@
       "file": "mys.json",
       "flag": "img/sym-flag-mys.svg",
       "status": "draft",
-      "last_refresh": "2026-12-26",
+      "last_refresh": "2026-12-27",
       "sources": 256,
       "coverage": 9,
       "engagement": {
@@ -1283,7 +1294,7 @@
       "file": "phl.json",
       "flag": "img/sym-flag-phl.svg",
       "status": "draft",
-      "last_refresh": "2026-12-26",
+      "last_refresh": "2026-12-27",
       "sources": 313,
       "coverage": 9,
       "engagement": {
@@ -1484,7 +1495,7 @@
       "file": "pol.json",
       "flag": "img/sym-flag-pol.svg",
       "status": "draft",
-      "last_refresh": "2026-12-26",
+      "last_refresh": "2026-12-27",
       "sources": 243,
       "coverage": 9,
       "engagement": {
@@ -1545,6 +1556,11 @@
         }
       ],
       "signals": [
+        {
+          "date": "2026-12",
+          "short": "Finland missile 'a signal to all of NATO'",
+          "event_date": "2026-12-26"
+        },
         {
           "date": "2026-12",
           "short": "2,000 hand-launched interceptor drones",
@@ -1701,7 +1717,7 @@
       "file": "tha.json",
       "flag": "img/sym-flag-tha.svg",
       "status": "draft",
-      "last_refresh": "2026-12-26",
+      "last_refresh": "2026-12-27",
       "sources": 223,
       "coverage": 9,
       "engagement": {
@@ -1764,6 +1780,12 @@
         }
       ],
       "signals": [
+        {
+          "date": "2026-12",
+          "short": "China-Thai-Cambodia talks in Guilin",
+          "event_date": "2026-12-27",
+          "event_end": "2026-12-29"
+        },
         {
           "date": "2026-12",
           "short": "Anutin at Trat dam: no unilateral action",
@@ -1889,7 +1911,7 @@
       "file": "tls.json",
       "flag": "img/sym-flag-tls.svg",
       "status": "draft",
-      "last_refresh": "2026-12-26",
+      "last_refresh": "2026-12-27",
       "sources": 187,
       "coverage": 9,
       "engagement": {
@@ -2029,7 +2051,7 @@
       "file": "vnm.json",
       "flag": "img/sym-flag-vnm.svg",
       "status": "draft",
-      "last_refresh": "2026-12-26",
+      "last_refresh": "2026-12-27",
       "sources": 244,
       "coverage": 9,
       "engagement": {

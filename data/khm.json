@@ -9,7 +9,7 @@
   "status": "draft",
   "reviewed_by": null,
   "last_reviewed": null,
-  "last_refresh": "2026-12-26",
+  "last_refresh": "2026-12-27",
   "sources": [
     {
       "id": "s1",
@@ -5289,6 +5289,18 @@
     ]
   },
   "signals": [
+    {
+      "date": "2026-12",
+      "headline": "Thailand and Cambodia take border feud to China-hosted talks at Guilin Lancang-Mekong summit",
+      "short": "Border feud goes to Guilin talks",
+      "event_date": "2026-12-27",
+      "event_end": "2026-12-29",
+      "sowhat": "Beijing's mediating role grows a year after the ceasefire; Phnom Penh had not confirmed the trilateral by 26 Dec.",
+      "url": "https://www.intellinews.com/thailand-and-cambodia-carry-their-border-feud-to-chinas-table-in-guilin/",
+      "publisher": "bne IntelliNews",
+      "tier": "press",
+      "auto": true
+    },
     {
       "date": "2026-12",
       "headline": "Cambodia's military rejected Thai allegations that its troops had laid new landmines around Preah Vihear temple.",

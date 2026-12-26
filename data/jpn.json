@@ -9,7 +9,7 @@
   "status": "draft",
   "reviewed_by": null,
   "last_reviewed": null,
-  "last_refresh": "2026-12-26",
+  "last_refresh": "2026-12-27",
   "sources": [
     {
       "id": "s1",
@@ -8224,6 +8224,17 @@
     ]
   },
   "signals": [
+    {
+      "date": "2026-12",
+      "headline": "Koizumi admits communication failures as GSDF death inquiry finds he never asked chiefs about the case",
+      "short": "Koizumi admits failures in GSDF death case",
+      "event_date": "2026-12-25",
+      "sowhat": "All SDF deaths outside illness now go straight to the minister; opposition calls for resignation keep pressure on Koizumi.",
+      "url": "https://www.washingtontimes.com/news/2026/dec/25/japans-defense-minister-shinjiro-koizumi-admits-communication/",
+      "publisher": "The Washington Times (AP)",
+      "tier": "press",
+      "auto": true
+    },
     {
       "date": "2026-12",
       "headline": "On 25 Dec 2026 the cabinet approved a record FY2027 draft defence budget of about ¥13.39 trillion (about US$82.7bn), up from ¥9.04 trillion in the initial FY2026 budget and the first year of the new Defense Buildup Program. It funds hypersonic missiles, unmanned systems and ¥43.3bn for vertical-launch submarine research and infrastructure; the Diet must still pass it.",
