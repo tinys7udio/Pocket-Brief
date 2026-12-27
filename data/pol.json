@@ -4,7 +4,7 @@
   "status": "draft",
   "reviewed_by": null,
   "last_reviewed": null,
-  "last_refresh": "2026-12-27",
+  "last_refresh": "2026-12-28",
   "sources": [
     {
       "id": "s1",
@@ -4919,6 +4919,17 @@
     ]
   },
   "signals": [
+    {
+      "date": "2026-12",
+      "headline": "Russian drone crashes near Hrubieszów after 2.5 minutes in Polish airspace; Mi-8 also breaches border",
+      "short": "Russian drone crashes near Hrubieszów",
+      "event_date": "2026-12-26",
+      "sowhat": "Preliminary finding blames Ukrainian EW for the diversion; another test of Poland's low-altitude detection on the eastern border.",
+      "url": "https://www.aljazeera.com/news/2026/12/26/poland-and-finland-report-new-russian-military-airspace-violations",
+      "publisher": "Al Jazeera",
+      "tier": "press",
+      "auto": true
+    },
     {
       "date": "2026-12",
       "headline": "Kosiniak-Kamysz calls Russian cruise missile shot down over Finland a signal to all of NATO",

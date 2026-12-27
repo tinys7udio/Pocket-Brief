@@ -11,7 +11,7 @@
       "file": "brn.json",
       "flag": "img/sym-flag-brn.svg",
       "status": "draft",
-      "last_refresh": "2026-12-27",
+      "last_refresh": "2026-12-28",
       "sources": 196,
       "coverage": 9,
       "engagement": {
@@ -167,7 +167,7 @@
       "file": "idn.json",
       "flag": "img/sym-flag-idn.svg",
       "status": "draft",
-      "last_refresh": "2026-12-27",
+      "last_refresh": "2026-12-28",
       "sources": 276,
       "coverage": 9,
       "engagement": {
@@ -350,7 +350,7 @@
       "file": "jpn.json",
       "flag": "img/sym-flag-jpn.svg",
       "status": "draft",
-      "last_refresh": "2026-12-27",
+      "last_refresh": "2026-12-28",
       "sources": 492,
       "coverage": 9,
       "engagement": {
@@ -583,7 +583,7 @@
       "file": "khm.json",
       "flag": "img/sym-flag-khm.svg",
       "status": "draft",
-      "last_refresh": "2026-12-27",
+      "last_refresh": "2026-12-28",
       "sources": 269,
       "coverage": 9,
       "engagement": {
@@ -783,7 +783,7 @@
       "file": "lao.json",
       "flag": "img/sym-flag-lao.svg",
       "status": "draft",
-      "last_refresh": "2026-12-27",
+      "last_refresh": "2026-12-28",
       "sources": 214,
       "coverage": 9,
       "engagement": {
@@ -923,7 +923,7 @@
       "file": "mmr.json",
       "flag": "img/sym-flag-mmr.svg",
       "status": "draft",
-      "last_refresh": "2026-12-27",
+      "last_refresh": "2026-12-28",
       "sources": 233,
       "coverage": 9,
       "engagement": {
@@ -1110,7 +1110,7 @@
       "file": "mys.json",
       "flag": "img/sym-flag-mys.svg",
       "status": "draft",
-      "last_refresh": "2026-12-27",
+      "last_refresh": "2026-12-28",
       "sources": 256,
       "coverage": 9,
       "engagement": {
@@ -1294,7 +1294,7 @@
       "file": "phl.json",
       "flag": "img/sym-flag-phl.svg",
       "status": "draft",
-      "last_refresh": "2026-12-27",
+      "last_refresh": "2026-12-28",
       "sources": 313,
       "coverage": 9,
       "engagement": {
@@ -1355,6 +1355,11 @@
         }
       ],
       "signals": [
+        {
+          "date": "2026-12",
+          "short": "AFP chief visits Rizal Reef and Balabac",
+          "event_date": "2026-12-24"
+        },
         {
           "date": "2026-12",
           "short": "AFP at 91: Teodoro reads Marcos speech",
@@ -1495,7 +1500,7 @@
       "file": "pol.json",
       "flag": "img/sym-flag-pol.svg",
       "status": "draft",
-      "last_refresh": "2026-12-27",
+      "last_refresh": "2026-12-28",
       "sources": 243,
       "coverage": 9,
       "engagement": {
@@ -1556,6 +1561,11 @@
         }
       ],
       "signals": [
+        {
+          "date": "2026-12",
+          "short": "Russian drone crashes near Hrubieszów",
+          "event_date": "2026-12-26"
+        },
         {
           "date": "2026-12",
           "short": "Finland missile 'a signal to all of NATO'",
@@ -1717,7 +1727,7 @@
       "file": "tha.json",
       "flag": "img/sym-flag-tha.svg",
       "status": "draft",
-      "last_refresh": "2026-12-27",
+      "last_refresh": "2026-12-28",
       "sources": 223,
       "coverage": 9,
       "engagement": {
@@ -1911,7 +1921,7 @@
       "file": "tls.json",
       "flag": "img/sym-flag-tls.svg",
       "status": "draft",
-      "last_refresh": "2026-12-27",
+      "last_refresh": "2026-12-28",
       "sources": 187,
       "coverage": 9,
       "engagement": {
@@ -2051,7 +2061,7 @@
       "file": "vnm.json",
       "flag": "img/sym-flag-vnm.svg",
       "status": "draft",
-      "last_refresh": "2026-12-27",
+      "last_refresh": "2026-12-28",
       "sources": 244,
       "coverage": 9,
       "engagement": {
