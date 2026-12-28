@@ -11,7 +11,7 @@
       "file": "brn.json",
       "flag": "img/sym-flag-brn.svg",
       "status": "draft",
-      "last_refresh": "2026-12-28",
+      "last_refresh": "2026-12-29",
       "sources": 196,
       "coverage": 9,
       "engagement": {
@@ -167,7 +167,7 @@
       "file": "idn.json",
       "flag": "img/sym-flag-idn.svg",
       "status": "draft",
-      "last_refresh": "2026-12-28",
+      "last_refresh": "2026-12-29",
       "sources": 276,
       "coverage": 9,
       "engagement": {
@@ -350,7 +350,7 @@
       "file": "jpn.json",
       "flag": "img/sym-flag-jpn.svg",
       "status": "draft",
-      "last_refresh": "2026-12-28",
+      "last_refresh": "2026-12-29",
       "sources": 492,
       "coverage": 9,
       "engagement": {
@@ -583,7 +583,7 @@
       "file": "khm.json",
       "flag": "img/sym-flag-khm.svg",
       "status": "draft",
-      "last_refresh": "2026-12-28",
+      "last_refresh": "2026-12-29",
       "sources": 269,
       "coverage": 9,
       "engagement": {
@@ -646,6 +646,11 @@
         }
       ],
       "signals": [
+        {
+          "date": "2026-12",
+          "short": "Guilin trilateral: keep talking",
+          "event_date": "2026-12-28"
+        },
         {
           "date": "2026-12",
           "short": "Border feud goes to Guilin talks",
@@ -783,7 +788,7 @@
       "file": "lao.json",
       "flag": "img/sym-flag-lao.svg",
       "status": "draft",
-      "last_refresh": "2026-12-28",
+      "last_refresh": "2026-12-29",
       "sources": 214,
       "coverage": 9,
       "engagement": {
@@ -923,7 +928,7 @@
       "file": "mmr.json",
       "flag": "img/sym-flag-mmr.svg",
       "status": "draft",
-      "last_refresh": "2026-12-28",
+      "last_refresh": "2026-12-29",
       "sources": 233,
       "coverage": 9,
       "engagement": {
@@ -986,6 +991,12 @@
         }
       ],
       "signals": [
+        {
+          "date": "2026-12",
+          "short": "Min Aung Hlaing at Guilin Mekong summit",
+          "event_date": "2026-12-27",
+          "event_end": "2026-12-29"
+        },
         {
           "date": "2026-12",
           "short": "36-hour Christmas pause in offensives",
@@ -1110,7 +1121,7 @@
       "file": "mys.json",
       "flag": "img/sym-flag-mys.svg",
       "status": "draft",
-      "last_refresh": "2026-12-28",
+      "last_refresh": "2026-12-29",
       "sources": 256,
       "coverage": 9,
       "engagement": {
@@ -1294,7 +1305,7 @@
       "file": "phl.json",
       "flag": "img/sym-flag-phl.svg",
       "status": "draft",
-      "last_refresh": "2026-12-28",
+      "last_refresh": "2026-12-29",
       "sources": 313,
       "coverage": 9,
       "engagement": {
@@ -1500,7 +1511,7 @@
       "file": "pol.json",
       "flag": "img/sym-flag-pol.svg",
       "status": "draft",
-      "last_refresh": "2026-12-28",
+      "last_refresh": "2026-12-29",
       "sources": 243,
       "coverage": 9,
       "engagement": {
@@ -1561,6 +1572,11 @@
         }
       ],
       "signals": [
+        {
+          "date": "2026-12",
+          "short": "Hrubieszów drone likely armed jet UAV",
+          "event_date": "2026-12-28"
+        },
         {
           "date": "2026-12",
           "short": "Russian drone crashes near Hrubieszów",
@@ -1727,7 +1743,7 @@
       "file": "tha.json",
       "flag": "img/sym-flag-tha.svg",
       "status": "draft",
-      "last_refresh": "2026-12-28",
+      "last_refresh": "2026-12-29",
       "sources": 223,
       "coverage": 9,
       "engagement": {
@@ -1790,6 +1806,11 @@
         }
       ],
       "signals": [
+        {
+          "date": "2026-12",
+          "short": "Guilin talks: dialogue, no reopening",
+          "event_date": "2026-12-28"
+        },
         {
           "date": "2026-12",
           "short": "China-Thai-Cambodia talks in Guilin",
@@ -1921,7 +1942,7 @@
       "file": "tls.json",
       "flag": "img/sym-flag-tls.svg",
       "status": "draft",
-      "last_refresh": "2026-12-28",
+      "last_refresh": "2026-12-29",
       "sources": 187,
       "coverage": 9,
       "engagement": {
@@ -2061,7 +2082,7 @@
       "file": "vnm.json",
       "flag": "img/sym-flag-vnm.svg",
       "status": "draft",
-      "last_refresh": "2026-12-28",
+      "last_refresh": "2026-12-29",
       "sources": 244,
       "coverage": 9,
       "engagement": {
