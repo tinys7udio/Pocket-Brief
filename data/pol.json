@@ -4,7 +4,7 @@
   "status": "draft",
   "reviewed_by": null,
   "last_reviewed": null,
-  "last_refresh": "2026-12-28",
+  "last_refresh": "2026-12-29",
   "sources": [
     {
       "id": "s1",
@@ -4919,6 +4919,17 @@
     ]
   },
   "signals": [
+    {
+      "date": "2026-12",
+      "headline": "Investigators say object that hit near Hrubieszów was likely a Russian jet-powered attack drone with a warhead",
+      "short": "Hrubieszów drone likely armed jet UAV",
+      "event_date": "2026-12-28",
+      "sowhat": "Sikorski promises a response within 48 hours; raises the bar for Poland's case to allies on drone interception.",
+      "url": "https://notesfrompoland.com/2026/12/28/object-that-hit-poland-likely-russian-jet-powered-attack-drone-armed-with-warhead-say-investigators/",
+      "publisher": "Notes from Poland",
+      "tier": "press",
+      "auto": true
+    },
     {
       "date": "2026-12",
       "headline": "Russian drone crashes near Hrubieszów after 2.5 minutes in Polish airspace; Mi-8 also breaches border",

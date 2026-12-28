@@ -9,7 +9,7 @@
   "status": "draft",
   "reviewed_by": null,
   "last_reviewed": null,
-  "last_refresh": "2026-12-28",
+  "last_refresh": "2026-12-29",
   "sources": [
     {
       "id": "s1",
@@ -5289,6 +5289,17 @@
     ]
   },
   "signals": [
+    {
+      "date": "2026-12",
+      "headline": "Cambodia and Thailand reaffirm dialogue and border security after trilateral with Li Qiang in Guilin",
+      "short": "Guilin trilateral: keep talking",
+      "event_date": "2026-12-28",
+      "sowhat": "Process kept alive under Chinese sponsorship; demarcation and maritime claims still unresolved.",
+      "url": "https://www.nst.com.my/world/region/2026/12/1608019/thailand-cambodia-agree-maintain-dialogue-ease-border-tensions",
+      "publisher": "New Straits Times",
+      "tier": "press",
+      "auto": true
+    },
     {
       "date": "2026-12",
       "headline": "Thailand and Cambodia take border feud to China-hosted talks at Guilin Lancang-Mekong summit",

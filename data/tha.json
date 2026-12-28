@@ -9,7 +9,7 @@
   "status": "draft",
   "reviewed_by": null,
   "last_reviewed": null,
-  "last_refresh": "2026-12-28",
+  "last_refresh": "2026-12-29",
   "sources": [
     {
       "id": "s1",
@@ -5181,6 +5181,17 @@
     ]
   },
   "signals": [
+    {
+      "date": "2026-12",
+      "headline": "Thailand and Cambodia agree in China-hosted Guilin talks to keep up dialogue and tighten border security",
+      "short": "Guilin talks: dialogue, no reopening",
+      "event_date": "2026-12-28",
+      "sowhat": "No border deal or reopening date; Beijing's mediator role grows while crossings stay shut.",
+      "url": "https://www.nst.com.my/world/region/2026/12/1608019/thailand-cambodia-agree-maintain-dialogue-ease-border-tensions",
+      "publisher": "New Straits Times",
+      "tier": "press",
+      "auto": true
+    },
     {
       "date": "2026-12",
       "headline": "Anutin to meet Hun Manet and Li Qiang in Guilin on border peace at Lancang-Mekong summit",
