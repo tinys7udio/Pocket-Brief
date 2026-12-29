@@ -11,7 +11,7 @@
       "file": "brn.json",
       "flag": "img/sym-flag-brn.svg",
       "status": "draft",
-      "last_refresh": "2026-12-29",
+      "last_refresh": "2026-12-30",
       "sources": 196,
       "coverage": 9,
       "engagement": {
@@ -167,7 +167,7 @@
       "file": "idn.json",
       "flag": "img/sym-flag-idn.svg",
       "status": "draft",
-      "last_refresh": "2026-12-29",
+      "last_refresh": "2026-12-30",
       "sources": 276,
       "coverage": 9,
       "engagement": {
@@ -234,6 +234,11 @@
         }
       ],
       "signals": [
+        {
+          "date": "2026-12",
+          "short": "DPR open to 'Panglima Angkatan' rename",
+          "event_date": "2026-12-28"
+        },
         {
           "date": "2026-12",
           "short": "Court lets serving officers hold civil posts",
@@ -350,7 +355,7 @@
       "file": "jpn.json",
       "flag": "img/sym-flag-jpn.svg",
       "status": "draft",
-      "last_refresh": "2026-12-29",
+      "last_refresh": "2026-12-30",
       "sources": 492,
       "coverage": 9,
       "engagement": {
@@ -425,6 +430,11 @@
           "date": "2026-12",
           "short": "Polls split on Koizumi; cabinet steady",
           "event_date": "2026-12-21"
+        },
+        {
+          "date": "2026-12",
+          "short": "Fighter base planned on Iwo Jima",
+          "event_date": "2026-12-19"
         },
         {
           "date": "2026-12",
@@ -583,7 +593,7 @@
       "file": "khm.json",
       "flag": "img/sym-flag-khm.svg",
       "status": "draft",
-      "last_refresh": "2026-12-29",
+      "last_refresh": "2026-12-30",
       "sources": 269,
       "coverage": 9,
       "engagement": {
@@ -788,7 +798,7 @@
       "file": "lao.json",
       "flag": "img/sym-flag-lao.svg",
       "status": "draft",
-      "last_refresh": "2026-12-29",
+      "last_refresh": "2026-12-30",
       "sources": 214,
       "coverage": 9,
       "engagement": {
@@ -928,7 +938,7 @@
       "file": "mmr.json",
       "flag": "img/sym-flag-mmr.svg",
       "status": "draft",
-      "last_refresh": "2026-12-29",
+      "last_refresh": "2026-12-30",
       "sources": 233,
       "coverage": 9,
       "engagement": {
@@ -1121,7 +1131,7 @@
       "file": "mys.json",
       "flag": "img/sym-flag-mys.svg",
       "status": "draft",
-      "last_refresh": "2026-12-29",
+      "last_refresh": "2026-12-30",
       "sources": 256,
       "coverage": 9,
       "engagement": {
@@ -1305,7 +1315,7 @@
       "file": "phl.json",
       "flag": "img/sym-flag-phl.svg",
       "status": "draft",
-      "last_refresh": "2026-12-29",
+      "last_refresh": "2026-12-30",
       "sources": 313,
       "coverage": 9,
       "engagement": {
@@ -1511,7 +1521,7 @@
       "file": "pol.json",
       "flag": "img/sym-flag-pol.svg",
       "status": "draft",
-      "last_refresh": "2026-12-29",
+      "last_refresh": "2026-12-30",
       "sources": 243,
       "coverage": 9,
       "engagement": {
@@ -1743,7 +1753,7 @@
       "file": "tha.json",
       "flag": "img/sym-flag-tha.svg",
       "status": "draft",
-      "last_refresh": "2026-12-29",
+      "last_refresh": "2026-12-30",
       "sources": 223,
       "coverage": 9,
       "engagement": {
@@ -1806,6 +1816,11 @@
         }
       ],
       "signals": [
+        {
+          "date": "2026-12",
+          "short": "Guilin Declaration; Viet Nam next co-chair",
+          "event_date": "2026-12-28"
+        },
         {
           "date": "2026-12",
           "short": "Guilin talks: dialogue, no reopening",
@@ -1942,7 +1957,7 @@
       "file": "tls.json",
       "flag": "img/sym-flag-tls.svg",
       "status": "draft",
-      "last_refresh": "2026-12-29",
+      "last_refresh": "2026-12-30",
       "sources": 187,
       "coverage": 9,
       "engagement": {
@@ -2082,7 +2097,7 @@
       "file": "vnm.json",
       "flag": "img/sym-flag-vnm.svg",
       "status": "draft",
-      "last_refresh": "2026-12-29",
+      "last_refresh": "2026-12-30",
       "sources": 244,
       "coverage": 9,
       "engagement": {

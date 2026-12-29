@@ -9,7 +9,7 @@
   "status": "draft",
   "reviewed_by": null,
   "last_reviewed": null,
-  "last_refresh": "2026-12-29",
+  "last_refresh": "2026-12-30",
   "sources": [
     {
       "id": "s1",
@@ -6192,6 +6192,17 @@
     ]
   },
   "signals": [
+    {
+      "date": "2026-12",
+      "headline": "DPR open to revising TNI law if service chiefs are renamed 'Panglima Angkatan'; TNI awaits official decision",
+      "short": "DPR open to 'Panglima Angkatan' rename",
+      "event_date": "2026-12-28",
+      "sowhat": "Would change the titles of the counterparts SAF chiefs meet; no bill yet, and Sjafrie denied a change in November.",
+      "url": "https://nasional.kompas.com/read/2026/12/28/16140491/kabar-ubah-nomenklatur-kepala-staf-jadi-panglima-angkatan-tni-tunggu",
+      "publisher": "Kompas",
+      "tier": "press",
+      "auto": true
+    },
     {
       "date": "2026-12",
       "headline": "On 22 Dec 2026 Indonesia's Constitutional Court rejected an NGO petition to bar active-duty officers from key civilian government posts; the revised TNI law had expanded the ministries and agencies where serving soldiers can work from 10 to 14.",
