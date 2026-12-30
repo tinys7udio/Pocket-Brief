@@ -9,7 +9,7 @@
   "status": "draft",
   "reviewed_by": null,
   "last_reviewed": null,
-  "last_refresh": "2026-12-30",
+  "last_refresh": "2026-12-31",
   "sources": [
     {
       "id": "s1",
@@ -5181,6 +5181,17 @@
     ]
   },
   "signals": [
+    {
+      "date": "2026-12",
+      "headline": "Thai teams cleared 3,162 explosive devices, mostly anti-personnel mines, along the Cambodian border in 2026",
+      "short": "3,162 border explosives cleared in 2026",
+      "event_date": "2026-12-30",
+      "sowhat": "Demining is the working track of the truce and carries on into FY2027; mine clearance is a possible area for SAF engineer exchange.",
+      "url": "https://nationthailand.com/news/asean/40075242",
+      "publisher": "The Nation Thailand",
+      "tier": "press",
+      "auto": true
+    },
     {
       "date": "2026-12",
       "headline": "Lancang-Mekong leaders adopt Guilin Declaration and MLC 2.0 plan; Viet Nam takes co-chair for 2027–28",
