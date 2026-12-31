@@ -9,7 +9,7 @@
   "status": "draft",
   "reviewed_by": null,
   "last_reviewed": null,
-  "last_refresh": "2026-12-31",
+  "last_refresh": "2027-01-01",
   "sources": [
     {
       "id": "s1",
@@ -4741,6 +4741,17 @@
     ]
   },
   "signals": [
+    {
+      "date": "2026-12",
+      "headline": "Junta claims recapture of Mindat, Kanpetlet and Kyindwe in southern Chin State",
+      "short": "Junta claims 3 Chin towns retaken",
+      "event_date": "2026-12-31",
+      "sowhat": "Junta's claim, not independently confirmed; analysts read it as cutting resistance supply routes into Rakhine ahead of the February peace conference.",
+      "url": "https://eng.mizzima.com/2026/12/31/42500",
+      "publisher": "Mizzima",
+      "tier": "press",
+      "auto": true
+    },
     {
       "date": "2026-12",
       "headline": "Min Aung Hlaing in Guilin for Lancang-Mekong summit ahead of February 2027 Naypyidaw peace conference",

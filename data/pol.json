@@ -4,7 +4,7 @@
   "status": "draft",
   "reviewed_by": null,
   "last_reviewed": null,
-  "last_refresh": "2026-12-31",
+  "last_refresh": "2027-01-01",
   "sources": [
     {
       "id": "s1",
@@ -4949,6 +4949,17 @@
       "sowhat": "Poland uses the Finnish incident to press allies on eastern-flank air defence; expect it in Warsaw's 2027 NATO asks.",
       "url": "https://www.ukrinform.net/rubric-polytics/4199155-poland-calls-for-stronger-nato-eastern-flank-defense-following-incident-in-finland.html",
       "publisher": "Ukrinform",
+      "tier": "press",
+      "auto": true
+    },
+    {
+      "date": "2026-12",
+      "headline": "Polish fighters intercept Russian Su-24MR reconnaissance jet 70 km north of Koszalin over the Baltic",
+      "short": "Su-24MR intercepted off Koszalin",
+      "event_date": "2026-12-23",
+      "sowhat": "Transponder off over international waters, no airspace breach; part of a December run of Baltic recon flights probing the eastern flank.",
+      "url": "https://www.timesofdefence.com.tr/polish-f-16c-ds-intercept-russian-su-24mr-reconnaissance-aircraft-over-baltic-sea-amid-recurring-qra-scrambles/",
+      "publisher": "Times of Defence",
       "tier": "press",
       "auto": true
     },
