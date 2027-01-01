@@ -4,7 +4,7 @@
   "status": "draft",
   "reviewed_by": null,
   "last_reviewed": null,
-  "last_refresh": "2027-01-01",
+  "last_refresh": "2027-01-02",
   "sources": [
     {
       "id": "s1",
@@ -4949,6 +4949,17 @@
       "sowhat": "Poland uses the Finnish incident to press allies on eastern-flank air defence; expect it in Warsaw's 2027 NATO asks.",
       "url": "https://www.ukrinform.net/rubric-polytics/4199155-poland-calls-for-stronger-nato-eastern-flank-defense-following-incident-in-finland.html",
       "publisher": "Ukrinform",
+      "tier": "press",
+      "auto": true
+    },
+    {
+      "date": "2026-12",
+      "headline": "Border Guard signs PLN 200m contract for a drone detection system along 1,200 km of the Russian, Belarusian and Ukrainian borders",
+      "short": "Border drone detection: PLN 200m, 1,200 km",
+      "event_date": "2026-12-23",
+      "sowhat": "Due operational by end-2027; a gap-filler for the low, slow drones like the 26 Dec Geran-5 that crossed without being engaged.",
+      "url": "https://militarnyi.com/en/news/poland-to-deploy-drone-detection-system-along-borders-with-russia-belarus-and-ukraine/",
+      "publisher": "Militarnyi",
       "tier": "press",
       "auto": true
     },

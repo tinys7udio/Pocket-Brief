@@ -11,7 +11,7 @@
       "file": "brn.json",
       "flag": "img/sym-flag-brn.svg",
       "status": "draft",
-      "last_refresh": "2027-01-01",
+      "last_refresh": "2027-01-02",
       "sources": 196,
       "coverage": 9,
       "engagement": {
@@ -167,7 +167,7 @@
       "file": "idn.json",
       "flag": "img/sym-flag-idn.svg",
       "status": "draft",
-      "last_refresh": "2027-01-01",
+      "last_refresh": "2027-01-02",
       "sources": 276,
       "coverage": 9,
       "engagement": {
@@ -355,7 +355,7 @@
       "file": "jpn.json",
       "flag": "img/sym-flag-jpn.svg",
       "status": "draft",
-      "last_refresh": "2027-01-01",
+      "last_refresh": "2027-01-02",
       "sources": 501,
       "coverage": 9,
       "engagement": {
@@ -598,7 +598,7 @@
       "file": "khm.json",
       "flag": "img/sym-flag-khm.svg",
       "status": "draft",
-      "last_refresh": "2027-01-01",
+      "last_refresh": "2027-01-02",
       "sources": 269,
       "coverage": 9,
       "engagement": {
@@ -803,7 +803,7 @@
       "file": "lao.json",
       "flag": "img/sym-flag-lao.svg",
       "status": "draft",
-      "last_refresh": "2027-01-01",
+      "last_refresh": "2027-01-02",
       "sources": 214,
       "coverage": 9,
       "engagement": {
@@ -943,7 +943,7 @@
       "file": "mmr.json",
       "flag": "img/sym-flag-mmr.svg",
       "status": "draft",
-      "last_refresh": "2027-01-01",
+      "last_refresh": "2027-01-02",
       "sources": 233,
       "coverage": 9,
       "engagement": {
@@ -1141,7 +1141,7 @@
       "file": "mys.json",
       "flag": "img/sym-flag-mys.svg",
       "status": "draft",
-      "last_refresh": "2027-01-01",
+      "last_refresh": "2027-01-02",
       "sources": 260,
       "coverage": 9,
       "engagement": {
@@ -1325,7 +1325,7 @@
       "file": "phl.json",
       "flag": "img/sym-flag-phl.svg",
       "status": "draft",
-      "last_refresh": "2027-01-01",
+      "last_refresh": "2027-01-02",
       "sources": 313,
       "coverage": 9,
       "engagement": {
@@ -1531,7 +1531,7 @@
       "file": "pol.json",
       "flag": "img/sym-flag-pol.svg",
       "status": "draft",
-      "last_refresh": "2027-01-01",
+      "last_refresh": "2027-01-02",
       "sources": 243,
       "coverage": 9,
       "engagement": {
@@ -1606,6 +1606,11 @@
           "date": "2026-12",
           "short": "Finland missile 'a signal to all of NATO'",
           "event_date": "2026-12-26"
+        },
+        {
+          "date": "2026-12",
+          "short": "Border drone detection: PLN 200m, 1,200 km",
+          "event_date": "2026-12-23"
         },
         {
           "date": "2026-12",
@@ -1768,7 +1773,7 @@
       "file": "tha.json",
       "flag": "img/sym-flag-tha.svg",
       "status": "draft",
-      "last_refresh": "2027-01-01",
+      "last_refresh": "2027-01-02",
       "sources": 223,
       "coverage": 9,
       "engagement": {
@@ -1977,7 +1982,7 @@
       "file": "tls.json",
       "flag": "img/sym-flag-tls.svg",
       "status": "draft",
-      "last_refresh": "2027-01-01",
+      "last_refresh": "2027-01-02",
       "sources": 187,
       "coverage": 9,
       "engagement": {
@@ -2117,7 +2122,7 @@
       "file": "vnm.json",
       "flag": "img/sym-flag-vnm.svg",
       "status": "draft",
-      "last_refresh": "2027-01-01",
+      "last_refresh": "2027-01-02",
       "sources": 244,
       "coverage": 9,
       "engagement": {
