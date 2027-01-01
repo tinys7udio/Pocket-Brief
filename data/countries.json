@@ -356,7 +356,7 @@
       "flag": "img/sym-flag-jpn.svg",
       "status": "draft",
       "last_refresh": "2027-01-01",
-      "sources": 492,
+      "sources": 501,
       "coverage": 9,
       "engagement": {
         "level": 6,
@@ -1142,7 +1142,7 @@
       "flag": "img/sym-flag-mys.svg",
       "status": "draft",
       "last_refresh": "2027-01-01",
-      "sources": 256,
+      "sources": 260,
       "coverage": 9,
       "engagement": {
         "level": 6,
@@ -1169,7 +1169,7 @@
         {
           "name": "Mohamed Khaled Nordin",
           "short": "Khaled",
-          "role": "Defence Minister",
+          "role": "Former Defence Minister",
           "photo": "img/kdl-mys-khaled.jpg"
         },
         {

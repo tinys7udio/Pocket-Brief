@@ -2027,6 +2027,38 @@
       "tier": "press",
       "publisher": "South China Morning Post",
       "date": "2019"
+    },
+    {
+      "id": "s257",
+      "title": "Khaled Nordin to resign as defence minister in compliance with Umno decision",
+      "url": "https://www.malaymail.com/news/malaysia/2026/12/23/khaled-nordin-to-resign-as-defence-minister-in-compliance-with-umno-decision/248227",
+      "tier": "press",
+      "publisher": "Malay Mail",
+      "date": "2026-12-23"
+    },
+    {
+      "id": "s258",
+      "title": "Khaled Nordin to resign as defence minister on Thursday, turns down DPM appointment",
+      "url": "https://theedgemalaysia.com/node/830810",
+      "tier": "press",
+      "publisher": "The Edge Malaysia",
+      "date": "2026-12-23"
+    },
+    {
+      "id": "s259",
+      "title": "My last day as defence minister, says Khaled",
+      "url": "https://www.freemalaysiatoday.com/category/nation/2026/12/23/my-last-day-as-defence-minister-today-says-khaled",
+      "tier": "press",
+      "publisher": "Free Malaysia Today",
+      "date": "2026-12-23"
+    },
+    {
+      "id": "s260",
+      "title": "Malaysia king orders ministers who resigned to stay on amid political row",
+      "url": "https://aljazeera.com/news/2026/12/24/malaysia-king-orders-ministers-who-resigned-to-stay-on-amid-political-row",
+      "tier": "press",
+      "publisher": "Al Jazeera",
+      "date": "2026-12-24"
     }
   ],
   "snapshot": {
@@ -2120,11 +2152,14 @@
           101.6895
         ],
         "note": {
-          "text": "MINDEF, under Minister Mohamed Khaled Nordin, sets policy and budget; the Chief of Defence Force commands the three services from MAF HQ. Gen Malek Razak Sulaiman has been CDF since 1 February 2026.",
+          "text": "MINDEF sets policy and budget; the Chief of Defence Force commands the three services from MAF HQ. Gen Malek Razak Sulaiman has been CDF since 1 February 2026. The minister's post has been vacant since Mohamed Khaled Nordin resigned on 24 December 2026.",
           "confidence": "claimed",
           "sourceIds": [
             "s15",
-            "s25"
+            "s25",
+            "s257",
+            "s258",
+            "s259"
           ]
         }
       },
@@ -2875,17 +2910,19 @@
       "name": "Mohamed Khaled Nordin",
       "short_name": "Khaled",
       "name_local": "Mohamed Khaled bin Nordin",
-      "appointment": "Minister of Defence (Menteri Pertahanan)",
-      "role_short": "Defence Minister",
-      "since": "2023-12-12",
+      "appointment": "Minister of Defence (Menteri Pertahanan), 12 December 2023 to 24 December 2026",
+      "role_short": "Former Defence Minister",
       "born": "1958",
       "bio": {
-        "text": "UMNO politician and former Chief Minister (Menteri Besar) of Johor, appointed Defence Minister in Prime Minister Anwar Ibrahim's reshuffle of 12 December 2023, replacing Mohamad Hasan, who moved to Foreign Affairs.",
+        "text": "UMNO politician and former Chief Minister (Menteri Besar) of Johor, appointed Defence Minister in Prime Minister Anwar Ibrahim's reshuffle of 12 December 2023, replacing Mohamad Hasan, who moved to Foreign Affairs. He resigned on 24 December 2026, complying with Umno's order that its ministers leave the unity government after Barisan Nasional withdrew support from PM Anwar, and declined the deputy prime minister post Anwar had offered him.",
         "confidence": "claimed",
         "sourceIds": [
           "s25",
           "s96",
-          "s97"
+          "s97",
+          "s257",
+          "s258",
+          "s259"
         ]
       },
       "career": [
@@ -2958,10 +2995,11 @@
           "kind": "political"
         },
         {
-          "years": "2023–present",
+          "years": "2023–2026",
           "start": "2023-12",
-          "role": "Minister of Defence (from 12 December 2023)",
-          "kind": "political"
+          "role": "Minister of Defence (12 December 2023 to 24 December 2026)",
+          "kind": "political",
+          "end": "2026-12"
         }
       ],
       "careerSourceIds": [
@@ -2969,7 +3007,10 @@
         "s221",
         "s222",
         "s25",
-        "s96"
+        "s96",
+        "s257",
+        "s258",
+        "s259"
       ],
       "education": [],
       "positions": [
@@ -3074,64 +3115,18 @@
       "family": null,
       "hooks": [
         {
-          "text": "Minister-level rapport with Singapore is regular: he hosted Minister Chan's first introductory visit in August 2025 and met him at DSA in April 2026 and at the SLD in May 2026.",
+          "text": "Out of office since 24 December 2026. The ties these hooks rested on (Minister Chan's August 2025 visit, the Johor-Singapore Special Economic Zone, defence-industry dialogue) belong to the ministry, not to him: carry them to his successor once one is named.",
           "confidence": "assessed",
           "sourceIds": [
-            "s107",
-            "s108",
-            "s109"
-          ]
-        },
-        {
-          "text": "A former Johor Chief Minister: cross-border links such as the Johor-Singapore Special Economic Zone, which Minister Chan raised in Kuala Lumpur, are a natural opening.",
-          "confidence": "assessed",
-          "sourceIds": [
-            "s25",
-            "s110"
-          ]
-        },
-        {
-          "text": "His push for local defence industry and supply-chain roles makes defence-technology and industry dialogue an area he is likely to welcome.",
-          "confidence": "assessed",
-          "sourceIds": [
-            "s105",
-            "s106"
+            "s257",
+            "s258",
+            "s259"
           ]
         }
       ],
       "photo": "kdl-mys-khaled",
-      "gifts": [
-        {
-          "idea": "A framed photograph of his meeting with Minister Chan Chun Sing at the 23rd Shangri-La Dialogue (30 May 2026), signed by Minister Chan",
-          "text": "He and Minister Chan keep a regular minister-level channel: he hosted Chan's introductory visit in August 2025 and they met again at DSA in April 2026 and at the SLD in May 2026. A signed photograph marks that rapport and has no resale value.",
-          "confidence": "assessed",
-          "sourceIds": [
-            "s107",
-            "s108",
-            "s109"
-          ]
-        },
-        {
-          "idea": "A recent ISEAS-Yusof Ishak Institute or RSIS publication on Johor-Singapore links, inscribed by Singapore's Minister for Defence",
-          "text": "A former Menteri Besar of Johor (2013–2018) and twice Minister of Higher Education, he knows the cross-border economy first-hand, and Minister Chan raised the Johor-Singapore Special Economic Zone in his Kuala Lumpur speech. A serious book on it suits him better than a plate.",
-          "confidence": "assessed",
-          "sourceIds": [
-            "s25",
-            "s220",
-            "s221",
-            "s110"
-          ]
-        },
-        {
-          "idea": "A Singapore pewter paperweight bearing the crests of both defence ministries, presented ministry to ministry",
-          "text": "Malaysia's MINDEF bars its officers and staff from accepting personal gifts, so a modest institutional memento, handed over openly and addressed to the ministry, is the safe form for the minister-to-minister relationship.",
-          "confidence": "assessed",
-          "sourceIds": [
-            "s251",
-            "s107"
-          ]
-        }
-      ]
+      "gifts": [],
+      "note": "Resigned 24 Dec 2026; no successor named by 1 Jan 2027"
     },
     {
       "name": "Malek Razak Sulaiman",
@@ -4903,7 +4898,7 @@
         "name": "Shangri-La Dialogue",
         "kind": "conference",
         "url": "https://www.mindef.gov.sg/news-and-events/latest-releases/30may26-nr4/",
-        "note": "Malaysia's Defence Minister attends; he met Minister Chan and FPDA counterparts there in May 2026.",
+        "note": "Malaysia's Defence Minister attends; Khaled Nordin met Minister Chan and FPDA counterparts there in May 2026.",
         "partner_access": "stated",
         "sourceIds": [
           "s109",
@@ -5340,7 +5335,7 @@
           "safti-military-institute-safti-mi"
         ],
         "counterparts": [
-          "Minister of Defence Mohamed Khaled Nordin",
+          "Minister of Defence (vacant since 24 Dec 2026)",
           "Secretary-General, MINDEF Malaysia",
           "MAF Defence College",
           "PUSPAHANAS"
@@ -6797,7 +6792,7 @@
       },
       {
         "kind": "avoid",
-        "text": "Avoid comparing budgets or suggesting Malaysia must choose between the US and China. Khaled Nordin says the spending rise is not aimed at any country, and Malaysia trains with both.",
+        "text": "Avoid comparing budgets or suggesting Malaysia must choose between the US and China. Khaled Nordin, defence minister until December 2026, said the spending rise was not aimed at any country, and Malaysia trains with both.",
         "why": "Malaysia's hedging is deliberate; pushing on it costs goodwill.",
         "sourceIds": [
           "s103",
@@ -6829,6 +6824,14 @@
     {
       "part": "leaders",
       "text": "The careers and interests added in December 2026 rest on search extracts IREO could not open. Check Zulhelmy's 1981–1985 schooling and his Brest course (2005–2009), Norazlan's cadet years (1985–1987), and Tengku Fauzi's dates at 3rd Division, Training and Doctrine Command and Western Field Command, which come from Wikipedia extracts."
+    },
+    {
+      "part": "leaders",
+      "text": "Khaled Nordin resigned as Defence Minister on 24 December 2026 (Malay Mail, The Edge, Free Malaysia Today). The King asked the ministers who resigned to stay on and Umno refused, and PM Anwar has put new appointments on hold (Al Jazeera). Confirm the resignation took effect and add the successor when one is named. His gift ideas and hooks were withdrawn; his record is kept."
+    },
+    {
+      "part": "engage",
+      "text": "Barisan Nasional's withdrawal from the unity government in December 2026 leaves PM Anwar's majority and the defence portfolio unsettled. Check the engagement lines' timing and minister-level counterparts before use."
     }
   ]
 }

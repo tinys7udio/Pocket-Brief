@@ -3875,6 +3875,78 @@
       "url": "https://www.nippon.com/en/guide-to-japan/gu020008/gift-giving-etiquette-in-japan.html",
       "tier": "press",
       "publisher": "Nippon.com (Nippon Communications Foundation)"
+    },
+    {
+      "id": "s493",
+      "title": "防衛力の変革に向けた予算：令和9年度予算案の概要 (FY2027 draft defence budget overview)",
+      "url": "https://www.mod.go.jp/j/budget/yosan_gaiyo/fy2027/yosan_20261225.pdf",
+      "tier": "official",
+      "publisher": "Ministry of Defense, Japan",
+      "date": "2026-12-25"
+    },
+    {
+      "id": "s494",
+      "title": "令和9年度概算要求の概要 (FY2027 defence budget request overview)",
+      "url": "https://www.mod.go.jp/j/budget/yosan_gaiyo/fy2027/yosan_20260831.pdf",
+      "tier": "official",
+      "publisher": "Ministry of Defense, Japan",
+      "date": "2026-08-31"
+    },
+    {
+      "id": "s495",
+      "title": "Japan revises national security documents",
+      "url": "https://www.japantimes.co.jp/news/2026/12/18/japan/politics/japan-revises-national-security-documents/",
+      "tier": "press",
+      "publisher": "The Japan Times",
+      "date": "2026-12-18"
+    },
+    {
+      "id": "s496",
+      "title": "Japan approves record $82.7 billion defense budget for fiscal 2027",
+      "url": "https://thedefensepost.com/2026/12/25/japan-approves-record-82-7-billion-defense-budget-for-fiscal-2027/",
+      "tier": "press",
+      "publisher": "The Defense Post",
+      "date": "2026-12-25"
+    },
+    {
+      "id": "s497",
+      "title": "Japan security overhaul",
+      "url": "https://thedefensepost.com/2026/12/17/japan-security-overhaul/",
+      "tier": "press",
+      "publisher": "The Defense Post",
+      "date": "2026-12-17"
+    },
+    {
+      "id": "s498",
+      "title": "Drones, arms exports: What's in Japan's new national security strategy?",
+      "url": "https://aljazeera.com/news-analysis/2026/12/18/drones-arms-exports-whats-in-japans-new-national-security-strategy",
+      "tier": "press",
+      "publisher": "Al Jazeera",
+      "date": "2026-12-18"
+    },
+    {
+      "id": "s499",
+      "title": "Japan Revises Security Strategies, Introduces Industrial Base Strategy",
+      "url": "https://news.usni.org/2026/12/23/japan-revises-security-strategies-introduces-industrial-base-strategy",
+      "tier": "press",
+      "publisher": "USNI News",
+      "date": "2026-12-23"
+    },
+    {
+      "id": "s500",
+      "title": "Japan adopts security strategy to boost the country's defense capability and weapons industry",
+      "url": "https://www.wsbtv.com/news/business/japan-adopts/TFS72D6FDA4CHO42SBZFSZVYFA/",
+      "tier": "press",
+      "publisher": "Associated Press (via WSB-TV)",
+      "date": "2026-12-18"
+    },
+    {
+      "id": "s501",
+      "title": "National Security Strategy of Japan, December 2026 (provisional translation)",
+      "url": "https://www.cas.go.jp/jp/siryou/anzenhoshou/261218/national_security_strategy.pdf",
+      "tier": "official",
+      "publisher": "Cabinet Secretariat, Japan",
+      "date": "2026-12-18"
     }
   ],
   "snapshot": {
@@ -3898,22 +3970,24 @@
         ]
       },
       {
-        "text": "The FY2026 defence budget is a record ¥9.04 trillion (about US$58B) including US-realignment costs. With Coast Guard and other 'related' spending it reaches ¥10.6 trillion, which Japan counts as 1.9% of GDP (on its FY2022 base). On a current-GDP basis it is nearer 1.5%.",
+        "text": "The FY2026 defence budget is a record ¥9.04 trillion (about US$58B) including US-realignment costs. With Coast Guard and other 'related' spending it reaches ¥10.6 trillion, which Japan counts as 1.9% of GDP (on its FY2022 base). On a current-GDP basis it is nearer 1.5%. The FY2027 draft, approved by the cabinet on 25 December 2026, is ¥13.39 trillion on the same basis and still needs the Diet's approval.",
         "confidence": "claimed",
         "sourceIds": [
           "s1",
           "s3",
-          "s11"
+          "s11",
+          "s493",
+          "s496"
         ]
       },
       {
-        "text": "The 2022 strategy documents ended Japan's reliance on the US for all strike: they adopted 'counterstrike' with stand-off missiles and set the doubling of spending. PM Takaichi Sanae's government is rewriting all three documents for cabinet approval by the end of 2026.",
+        "text": "The 2022 strategy documents ended Japan's reliance on the US for all strike: they adopted 'counterstrike' with stand-off missiles and set the doubling of spending. Their successors, adopted on 18 December 2026 a year early, set about ¥66.3 trillion of core defence spending for FY2027-31 and put unmanned systems first among four priority capabilities.",
         "confidence": "claimed",
         "sourceIds": [
           "s26",
           "s27",
-          "s18",
-          "s17"
+          "s495",
+          "s493"
         ]
       },
       {
@@ -4472,7 +4546,7 @@
         ]
       },
       "pct_gdp": {
-        "text": "Two measures. (1) The core MOD budget (¥9.04T) is about 1.3% of current GDP (our estimate). (2) Japan's official 'defence and related' measure adds Coast Guard, defence-relevant R&D and public infrastructure: ¥10.6T in FY2026, which Japan calls 1.9% of FY2022 GDP (the base it uses) and is about 1.5% of projected FY2026 GDP. The 2% goal (about ¥11T), originally set for FY2027, was declared met in FY2025 through a ¥1.1T defence top-up in the supplementary budget. No new target is set yet: the LDP's June 2026 proposal cited countries aiming at 3-3.5% without fixing a number, Washington has urged 3.5%, and the revised documents due by end-2026 are where any new goal would appear.",
+        "text": "Two measures. (1) The core MOD budget (¥9.04T) is about 1.3% of current GDP (our estimate). (2) Japan's official 'defence and related' measure adds Coast Guard, defence-relevant R&D and public infrastructure: ¥10.6T in FY2026, which Japan calls 1.9% of FY2022 GDP (the base it uses) and is about 1.5% of projected FY2026 GDP. The 2% goal (about ¥11T), originally set for FY2027, was declared met in FY2025 through a ¥1.1T defence top-up in the supplementary budget. The December 2026 documents set the next level: about ¥20 trillion a year by FY2031, which The Japan Times and AP put at about 3% of GDP (Al Jazeera ties the 3% to the wider security-related measure). Washington had urged 3.5%.",
         "confidence": "assessed",
         "sourceIds": [
           "s11",
@@ -4483,17 +4557,21 @@
           "s85",
           "s15",
           "s16",
-          "s17"
+          "s17",
+          "s495",
+          "s500",
+          "s498"
         ]
       },
       "notes": [
         {
-          "text": "The ¥43 trillion Defense Buildup Program (FY2023-2027) ends next year. The FY2027 request of ¥8.89T is only 0.9% above FY2026 and is expected to grow once the documents are revised. Watch the size of the successor five-year envelope.",
-          "confidence": "assessed",
+          "text": "The FY2027 draft budget, approved by the cabinet on 25 December 2026, is the first year of the new Defense Buildup Program: ¥12.6987 trillion for the plan's own costs (expenditure basis), or ¥13.3891 trillion with US force realignment and related costs. On that wider basis it is about 48% above FY2026's ¥9.0353 trillion (our arithmetic), against an August request of about ¥8.9 trillion. The new plan sets about ¥66.3 trillion of core spending over FY2027-31, against ¥43 trillion for FY2023-27. The Diet must still pass the budget.",
+          "confidence": "claimed",
           "sourceIds": [
-            "s5",
-            "s6",
-            "s28"
+            "s493",
+            "s494",
+            "s1",
+            "s495"
           ]
         },
         {
@@ -4703,7 +4781,18 @@
     },
     "doctrine": [
       {
-        "text": "The three security documents of 16 December 2022 are the NSS (the first revision in nine years), the National Defense Strategy (replacing the NDPG) and the Defense Buildup Program. They call the environment 'as severe and complex as it has ever been since the end of WWII', adopt counterstrike capabilities and set defence and related spending at 2% of GDP.",
+        "text": "New versions of the National Security Strategy, National Defense Strategy and Defense Buildup Program were adopted by the cabinet on 18 December 2026, a year before the 2022 plan ran out. The defence strategy names four priority capabilities (unmanned assets, stand-off defence, integrated air and missile defence, and sustainment) and four foundations (decision superiority, people, the defence industrial base and the SDF's operating base), and tells the SDF to adopt within five years the 'new ways of fighting' already seen in war. The documents set FY2027 as the deadline to decide on nuclear-powered submarines, call US extended deterrence 'centering on nuclear deterrence' indispensable, and come with a new Defense Industrial Base Strategy.",
+        "confidence": "claimed",
+        "sourceIds": [
+          "s501",
+          "s493",
+          "s495",
+          "s497",
+          "s499"
+        ]
+      },
+      {
+        "text": "The three security documents of 16 December 2022 were the NSS (the first revision in nine years), the National Defense Strategy (replacing the NDPG) and the Defense Buildup Program. They called the environment 'as severe and complex as it has ever been since the end of WWII', adopted counterstrike capabilities and set defence and related spending at 2% of GDP.",
         "confidence": "claimed",
         "sourceIds": [
           "s26",
@@ -4835,10 +4924,10 @@
     ],
     "emerging": [
       {
-        "text": "More long-range strike: the FY2027 request includes about US$1B for hypersonic missiles and ground equipment, and Tomahawk will spread across the Aegis destroyer fleet after Chokai.",
+        "text": "More long-range strike: the FY2027 draft budget has ¥97.9 billion to develop and ¥166.0 billion to buy hypersonic guided missiles, plus ¥21.9 billion to develop a version fired from submarines with vertical launch systems. Tomahawk will spread across the Aegis destroyer fleet after Chokai.",
         "confidence": "claimed",
         "sourceIds": [
-          "s5",
+          "s493",
           "s39"
         ]
       },
@@ -4858,20 +4947,23 @@
         ]
       },
       {
-        "text": "Unmanned systems at scale: SHIELD coastal drone defence (¥100.1B in FY2026), five wide-area surveillance UAVs (¥11.1B), and 17 MQ-9B SeaGuardians (about US$1.8B) in the FY2027 request.",
+        "text": "Unmanned systems at scale: SHIELD coastal drone defence (¥100.1B in FY2026), five wide-area surveillance UAVs (¥11.1B), and 3 MQ-9B SeaGuardians (¥60.6B) in the FY2027 draft budget, down from 17 (¥292.2B) in the August request.",
         "confidence": "claimed",
         "sourceIds": [
           "s1",
           "s46",
-          "s5"
+          "s5",
+          "s493",
+          "s494"
         ]
       },
       {
-        "text": "AI, space and cyber are named priorities in the FY2027 request. Active cyber defence operations began on 1 October 2026 under a law passed in May 2025.",
+        "text": "AI, space and cyber are named priorities in the FY2027 request, and the December draft budget gives AI its own heading. Active cyber defence operations began on 1 October 2026 under a law passed in May 2025.",
         "confidence": "claimed",
         "sourceIds": [
           "s5",
-          "s49"
+          "s49",
+          "s493"
         ]
       }
     ]
@@ -5140,12 +5232,13 @@
           ]
         },
         {
-          "text": "Japan is rewriting its three strategic documents by end-2026, and he has said the revision matters for the whole region. A Singapore and Southeast Asian perspective offered through policy channels before the drafts close is timely and low-cost.",
+          "text": "Japan adopted its new strategic documents on 18 December 2026, and he has said the revision matters for the whole region. A Singapore and Southeast Asian reading of the new documents, offered through policy channels while they are put into effect, is timely and low-cost.",
           "confidence": "assessed",
           "sourceIds": [
             "s101",
             "s102",
-            "s103"
+            "s103",
+            "s495"
           ]
         }
       ],
@@ -6691,11 +6784,12 @@
           ]
         },
         {
-          "text": "His appointment was linked to leading the revision of the three strategic documents (National Security Strategy, National Defense Strategy, Defense Buildup Program), which the government wants finished by end-2026.",
+          "text": "His appointment was linked to leading the revision of the three strategic documents (National Security Strategy, National Defense Strategy, Defense Buildup Program), which the cabinet adopted on 18 December 2026.",
           "confidence": "claimed",
           "sourceIds": [
             "s167",
-            "s101"
+            "s101",
+            "s495"
           ]
         },
         {
@@ -6717,11 +6811,11 @@
       "family": null,
       "hooks": [
         {
-          "text": "He runs the NSS while it coordinates Japan's three-document revision, due by end-2026. A Singapore and ASEAN perspective offered through MFA or MINDEF channels before the drafts close is timely.",
+          "text": "He runs the NSS, which now oversees putting the December 2026 documents into effect. A Singapore and ASEAN reading of the new strategy, offered through MFA or MINDEF channels, is a timely way in.",
           "confidence": "assessed",
           "sourceIds": [
             "s167",
-            "s101"
+            "s495"
           ]
         },
         {
@@ -6954,7 +7048,7 @@
       "url": "https://www.mod.go.jp/en/d_policy/basis/strategy/index.html",
       "kind": "official",
       "lang": "en",
-      "note": "Official English texts of the strategy documents. Watch it for the end-2026 revisions."
+      "note": "Official English texts of the 2022 strategy documents. The December 2026 texts are published by the Cabinet Secretariat."
     },
     {
       "name": "The Japan Times",
@@ -8682,7 +8776,7 @@
       "How Japan fields, bases and governs long-range counterstrike missiles within its legal limits and with local consent.",
       "How Japan plans to use drones and AI at scale (SHIELD) to offset a shortage of people, and what it is learning from Ukraine.",
       "What has worked in reversing the recruitment slide (pay, allowances, careers, women) as the youth cohort shrinks. This bears directly on the SAF's own demographic outlook.",
-      "What the end-2026 rewrite of the three security documents changes, plus named counterparts and venues for SAF engagement."
+      "What the December 2026 rewrite of the three security documents changes, plus named counterparts and venues for SAF engagement."
     ],
     "dont_want": [
       "A shopping list. Japan's purchases answer a different threat, scale and budget.",
@@ -8992,6 +9086,27 @@
         ],
         "date": "2026-04-27",
         "headline": "Review of strategy documents begins"
+      },
+      {
+        "text": "The cabinet adopted a revised NSS, NDS and Defense Buildup Program a year early. Core defence spending is about ¥66.3 trillion over FY2027-31 (about ¥90 trillion with related security spending), about half as much again as the ¥43 trillion plan, rising to roughly ¥20 trillion a year by FY2031. A decision on nuclear-powered submarines is due in FY2027.",
+        "confidence": "claimed",
+        "sourceIds": [
+          "s495",
+          "s500",
+          "s498"
+        ],
+        "date": "2026-12-18",
+        "headline": "New strategy documents adopted"
+      },
+      {
+        "text": "The cabinet approved a FY2027 draft defence budget of ¥13.3891 trillion including US force realignment costs (¥12.6987 trillion for the new plan's own costs), the plan's first year. It funds hypersonic missiles, including ¥21.9 billion to develop a version launched from submarines, and ¥43.3 billion for facilities to build submarines with vertical launch systems.",
+        "confidence": "claimed",
+        "sourceIds": [
+          "s493",
+          "s496"
+        ],
+        "date": "2026-12-25",
+        "headline": "Record FY2027 draft budget"
       }
     ],
     "relations": [
@@ -9098,7 +9213,7 @@
     "supplier_mix": null,
     "direction": {
       "budget": {
-        "text": "Up every year since 2022 and still climbing, but more slowly in the core budget. On SIPRI's measure, spending rose from $46.0bn (about 1.1% of GDP) in 2022 to $62.2bn (1.4%) in 2025, 61% above 2016 and the highest burden since 1958. Yen growth outpaces dollar growth because the yen has weakened. On Japan's wider definition, 2% of GDP was reached in FY2025 through a supplementary budget, two years early. The FY2026 initial budget is a record ¥9.04 trillion but grew only 3.8%, so expect further increases to come partly through supplementary budgets until a successor plan to the FY2023-27 programme is set.",
+        "text": "Up every year since 2022 and still climbing, but more slowly in the core budget. On SIPRI's measure, spending rose from $46.0bn (about 1.1% of GDP) in 2022 to $62.2bn (1.4%) in 2025, 61% above 2016 and the highest burden since 1958. Yen growth outpaces dollar growth because the yen has weakened. On Japan's wider definition, 2% of GDP was reached in FY2025 through a supplementary budget, two years early. The FY2026 initial budget was a record ¥9.04 trillion but grew only 3.8%. The successor plan adopted in December 2026 changes the pace: about ¥66.3 trillion of core spending over FY2027-31, and a FY2027 draft of ¥13.39 trillion, about 48% above FY2026 on the same basis (our arithmetic). Expect the rise to continue towards roughly ¥20 trillion a year by FY2031.",
         "confidence": "assessed",
         "sourceIds": [
           "s177",
@@ -9108,7 +9223,9 @@
           "s211",
           "s206",
           "s207",
-          "s209"
+          "s209",
+          "s493",
+          "s495"
         ]
       },
       "personnel": {
@@ -9124,13 +9241,14 @@
         ]
       },
       "conops": {
-        "text": "Since the December 2022 documents, the buildup has favoured long-range stand-off strike and unmanned systems. The FY2026 budget funds hypersonic guided missiles (¥192.7bn) and the drone-based 'SHIELD' coastal-defence concept (~¥100bn). This judgement rests mainly on budget documents. Doctrinal milestones (collective self-defence, the 2015 legislation, the Joint Operations Command, counterstrike deployments) were not verified in this pass.",
+        "text": "Since the December 2022 documents, the buildup has favoured long-range stand-off strike and unmanned systems. The FY2026 budget funds hypersonic guided missiles (¥192.7bn) and the drone-based 'SHIELD' coastal-defence concept (~¥100bn). The December 2026 strategy makes this explicit: unmanned assets now head its four priority capabilities, ahead of stand-off defence, and the FY2027 draft budget puts about ¥373.6 billion into unmanned-asset defence. This judgement rests mainly on budget documents. Doctrinal milestones (collective self-defence, the 2015 legislation, the Joint Operations Command, counterstrike deployments) were not verified in this pass.",
         "confidence": "assessed",
         "sourceIds": [
           "s206",
           "s209",
           "s212",
-          "s177"
+          "s177",
+          "s493"
         ]
       },
       "relations": {
@@ -10007,7 +10125,7 @@
     },
     {
       "part": "doctrine",
-      "text": "The expert panel's autumn 2026 recommendations and the content of the revised documents were not found. Check in December 2026, and check for any new GDP target or change to the non-nuclear principles."
+      "text": "The official texts of the December 2026 documents (Cabinet Secretariat) could not be opened from IREO's environment, so their content here rests on MOD's FY2027 budget papers and press reports. Still to check in the texts: the wording on the three non-nuclear principles, the FY2031 spending level and the measure it uses, and the nuclear-powered submarine decision."
     },
     {
       "part": "facts",
@@ -10190,31 +10308,32 @@
     "as_of": "2026-10-14",
     "items": [
       {
-        "text": "After winning a two-thirds lower-house majority on 8 February 2026, PM Takaichi's government is rewriting the 2022 National Security Strategy, National Defense Strategy and Defense Buildup Program for approval by the end of 2026. On the table: how much to spend and how to pay, drones and AI, the defence industry, the non-nuclear principles and nuclear-powered submarines. Defence Minister Koizumi was kept on to lead it.",
+        "text": "After winning a two-thirds lower-house majority on 8 February 2026, PM Takaichi's government rewrote the 2022 National Security Strategy, National Defense Strategy and Defense Buildup Program, and the cabinet adopted the new documents on 18 December 2026, a year early. They set about ¥66.3 trillion of core defence spending for FY2027-31, put unmanned systems first among four priority capabilities and set FY2027 as the deadline to decide on nuclear-powered submarines. Defence Minister Koizumi was kept on to lead the rewrite.",
         "confidence": "claimed",
         "sourceIds": [
           "s23",
           "s22",
           "s88",
           "s18",
-          "s19",
-          "s17",
-          "s15",
-          "s20",
-          "s21"
+          "s495",
+          "s493",
+          "s497"
         ],
-        "headline": "Rewriting the strategy",
+        "headline": "Strategy rewritten",
         "when": "Apr-Dec 2026"
       },
       {
-        "text": "Defence and related spending reached about ¥11 trillion in FY2025, which Japan counts as 2% of GDP, two years early. The FY2026 MOD budget is a record ¥9.04 trillion, and Washington is pressing for 3.5%.",
+        "text": "Defence and related spending reached about ¥11 trillion in FY2025, which Japan counts as 2% of GDP, two years early. The FY2026 MOD budget was a record ¥9.04 trillion; the FY2027 draft of ¥13.39 trillion, approved by the cabinet on 25 December 2026, is about half as much again. The new plan aims at about 3% of GDP by FY2031, short of the 3.5% Washington pressed for.",
         "confidence": "claimed",
         "sourceIds": [
           "s13",
           "s1",
           "s5",
           "s6",
-          "s17"
+          "s17",
+          "s493",
+          "s495",
+          "s500"
         ],
         "headline": "Record budgets, 2% hit early",
         "when": "FY2025-FY2027"
@@ -10247,14 +10366,16 @@
         "when": "2025-2026"
       },
       {
-        "text": "Unmanned at scale: ¥100.1 billion in FY2026 for SHIELD, a layered coastal drone defence due by FY2027, and 17 MQ-9B SeaGuardians in the FY2027 request. Since 1 October 2026 the SDF and police can neutralise attacking servers under the active cyber defence law.",
+        "text": "Unmanned at scale: ¥100.1 billion in FY2026 for SHIELD, a layered coastal drone defence due by FY2027, and about ¥373.6 billion for unmanned-asset defence in the FY2027 draft budget, which buys 3 MQ-9B SeaGuardians (¥60.6 billion) against 17 in the August request. Since 1 October 2026 the SDF and police can neutralise attacking servers under the active cyber defence law.",
         "confidence": "claimed",
         "sourceIds": [
           "s1",
           "s46",
           "s5",
           "s49",
-          "s9"
+          "s9",
+          "s493",
+          "s494"
         ],
         "headline": "Drones, AI and active cyber",
         "when": "2026-2028"
@@ -10414,6 +10535,10 @@
     {
       "part": "leaders",
       "text": "Endo's commissioning year (1991) is inferred: his official career table opens with his first unit posting in October 1991 but does not print the commissioning date. Arai's (1990) is confirmed by the 3rd Division's official career table."
+    },
+    {
+      "part": "leaders",
+      "text": "Koizumi and Ichikawa's entries now describe the December 2026 documents as adopted. Check their hooks against the official texts once they can be opened, and Koizumi's standing after the GSDF hazing inquiry."
     }
   ]
 }
