@@ -2549,14 +2549,17 @@
           "s8",
           "s9",
           "s56"
-        ]
+        ],
+        "figure": "RM22.11 billion",
+        "figure_note": "Budget 2027"
       },
       "usd": {
         "text": "About US$5.4 billion, as reported by Janes.",
         "confidence": "assessed",
         "sourceIds": [
           "s57"
-        ]
+        ],
+        "figure": "~US$5.4 billion"
       },
       "pct_gdp": {
         "text": "SIPRI puts 2025 spending at 1.04% of GDP (US$4.93 billion), against 1.50% in 2015. The government's stated aim is 1.5% of GDP by 2030; Budget 2027 does not move far towards it.",
@@ -2565,7 +2568,9 @@
           "s1",
           "s10",
           "s7"
-        ]
+        ],
+        "figure": "1.04%",
+        "figure_note": "2025, SIPRI"
       },
       "notes": [
         {
@@ -6572,7 +6577,7 @@
   "gaps": [
     {
       "part": "force",
-      "text": "The shared web-search budget ran out mid-pass, and several Malaysian official sites (mod.gov.my, mafhq.mil.my) were not opened directly. Many claims rest on press reports and Singapore MINDEF releases. Open the Malaysian official pages before validation."
+      "text": "Many claims rest on press reports and MINDEF (Singapore) releases. The Malaysian official sites (mod.gov.my, mafhq.mil.my) have not been read directly: open them before sign-off."
     },
     {
       "part": "manpower",
@@ -6600,7 +6605,7 @@
     },
     {
       "part": "scholars",
-      "text": "Only four scholars were captured (target 8-14), and some scholarship takeaways are drawn from titles and abstracts. Add Malaysian university and think-tank authors (e.g. ISIS Malaysia, UKM, UM) on a later pass."
+      "text": "Only four scholars are listed, and some takeaways rest on titles and abstracts. Malaysian university and think-tank authors (for example at ISIS Malaysia, UKM and UM) are still to be added."
     },
     {
       "part": "ties",
@@ -6608,7 +6613,7 @@
     },
     {
       "part": "scholars",
-      "text": "Official websites for MiDAS and PUSPAHANAS were not captured; MiDAS links to a press report."
+      "text": "Official websites for MiDAS and PUSPAHANAS are not confirmed; the MiDAS link goes to a press report."
     },
     {
       "part": "capabilities",
@@ -6823,7 +6828,7 @@
     },
     {
       "part": "leaders",
-      "text": "The careers and interests added in December 2026 rest on search extracts IREO could not open. Check Zulhelmy's 1981–1985 schooling and his Brest course (2005–2009), Norazlan's cadet years (1985–1987), and Tengku Fauzi's dates at 3rd Division, Training and Doctrine Command and Western Field Command, which come from Wikipedia extracts."
+      "text": "The careers and interests added in December 2026 rest on search-result summaries, not the full pages. Check Zulhelmy's 1981–1985 schooling and his Brest course (2005–2009), Norazlan's cadet years (1985–1987), and Tengku Fauzi's dates at 3rd Division, Training and Doctrine Command and Western Field Command, which come from Wikipedia."
     },
     {
       "part": "leaders",

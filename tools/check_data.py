@@ -15,6 +15,10 @@ MONTH = re.compile(r"^\d{4}-\d{2}(-\d{2})?$")
 WHEN = re.compile(r"^\d{4}(-(0[1-9]|1[0-2]))?$")  # career and promotion dates: a year, or a year and month
 KINDS = {"command", "staff", "education", "overseas", "political", "other"}
 SHORT_MAX = 48
+FIGURE_MAX = 30  # a budget card shows its figure large; the detail belongs in the claim's text
+# How the research was done is not the reader's business: notes say what is unconfirmed and what to check.
+WORKING = re.compile(r"\b(WebFetch|this (?:research )?pass|(?:next|later|further) pass|this session|(?:build|research) environment"
+                     r"|search budget|search extracts?|supplier_mix|hq_geo|name_fix)\b", re.I)
 # The section ids the app renders (web/index.html STAGES); a review flag on any other id would never be seen.
 PARTS = {"bluf", "now", "talk", "frame", "facts", "signals", "force", "doctrine", "capabilities", "leaders", "ties", "scholars",
          "budget", "manpower", "conops", "relations", "learn", "engage", "units", "venues", "trade"}
@@ -130,8 +134,22 @@ def check_country(repo, f, today):
         known = [src[i] for i in ids if i in src]
         if known and all(flagged(s) for s in known):
             p.append(f"{path}: rests on state media alone")
+        if WORKING.search(str(c.get("text", ""))):
+            p.append(f"{path}: describes the research process ({WORKING.search(c['text']).group(0)!r}); say what is unconfirmed instead")
         if c["confidence"] == "claimed" and not ids:
             p.append(f"{path}: a claimed fact needs at least one source")
+
+    if not isinstance((d.get("snapshot") or {}).get("so_what_saf"), str):
+        p.append(f"{iso}.snapshot.so_what_saf: must be plain text, or the brief shows [object Object]")
+    budget = (d.get("force") or {}).get("budget") or {}
+    for k in ("pct_gdp", "local", "usd"):
+        if k in budget and not 0 < len(str(budget[k].get("figure") or "")) <= FIGURE_MAX:
+            p.append(f"{iso}.force.budget.{k}: needs a short figure for its card (at most {FIGURE_MAX} characters)")
+    for k in ("gaps", "review"):
+        for i, g in enumerate(d.get(k) or []):
+            m = WORKING.search(str(g.get("text", "")))
+            if m:
+                p.append(f"{iso}.{k}[{i}]: describes the research process ({m.group(0)!r}); say what is unconfirmed instead")
 
     urls = set()
     for i, g in enumerate(d.get("signals", [])):

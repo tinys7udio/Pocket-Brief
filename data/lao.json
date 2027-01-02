@@ -1813,17 +1813,7 @@
         ]
       }
     ],
-    "so_what_saf": {
-      "text": "IREO judgement: Laos matters to Singapore less as a military partner than as an ASEAN vote, a 2024 ADMM chair with fresh experience, and a test of how far China's military presence will reach into mainland Southeast Asia. The realistic way in is modest and practical: ADMM work under Singapore's 2027 chair, HADR through Changi RHCC, English and staff courses, military medicine, and learning from Laos's huge humanitarian clearance of unexploded bombs. Watch Ban Keun, but do not make it the subject of the relationship.",
-      "confidence": "assessed",
-      "sourceIds": [
-        "s27",
-        "s26",
-        "s3",
-        "s28",
-        "s7"
-      ]
-    }
+    "so_what_saf": "Laos matters to Singapore less as a military partner than as an ASEAN vote, a 2024 ADMM chair with fresh experience, and a test of how far China's military presence will reach into mainland Southeast Asia. The realistic way in is modest and practical: ADMM work under Singapore's 2027 chair, HADR through Changi RHCC, English and staff courses, military medicine, and learning from Laos's huge humanitarian clearance of unexploded bombs. Watch Ban Keun, but do not make it the subject of the relationship."
   },
   "force": {
     "summary": {
@@ -2180,7 +2170,9 @@
           "s10",
           "s12",
           "s11"
-        ]
+        ],
+        "figure": "~LAK 197 billion",
+        "figure_note": "2013"
       },
       "usd": {
         "text": "About US$22.8 million in 2013 at current prices (US$14.0 million in 2009). No SIPRI or official figure exists for any later year.",
@@ -2188,7 +2180,9 @@
         "sourceIds": [
           "s10",
           "s13"
-        ]
+        ],
+        "figure": "~US$22.8 million",
+        "figure_note": "2013"
       },
       "pct_gdp": {
         "text": "About 0.19% of GDP in 2013 (0.78% of government spending), down from 0.27% in 2008; the Australian Army's profile still uses 0.19%. SIPRI described Laos's spending as the lowest in Southeast Asia and, as a share of GDP, lower than almost any country.",
@@ -2197,7 +2191,9 @@
           "s10",
           "s12",
           "s11"
-        ]
+        ],
+        "figure": "~0.19%",
+        "figure_note": "2013, the last published figure"
       },
       "notes": [
         {
@@ -5666,11 +5662,11 @@
   "gaps": [
     {
       "part": "force",
-      "text": "Access: only MINDEF (Singapore) releases, SIPRI's spending database and papers, and Wikimedia Commons file pages were opened in full. Most other claims rest on search-result extracts of the cited pages (KPL, Vientiane Times, Vietnamese and Chinese state media, Reuters and AP copies on partner sites). Open them before validation."
+      "text": "Most claims rest on search-result summaries of the cited pages, not the full pages. MINDEF (Singapore) releases and SIPRI's spending database were read in full. Open the other cited pages before sign-off."
     },
     {
       "part": "facts",
-      "text": "State media: KPL, Vientiane Times, Tourism Laos pages that republish KPL, and The Star (Malaysia) and Asia News Network pages that carry Lao or Chinese state-media copy are all flagged as state media and never stand alone. The Laotian Times is treated as press but works under Lao press rules. Some source titles are short descriptions because the page title was not captured (Bernama, the Thai embassy record, MFA Singapore 2023 and 2024, the Chinese foreign ministry readouts, Laotian Times 2025 floods, Profile.ru)."
+      "text": "Lao and Chinese state media (KPL, Vientiane Times, and partner sites that republish them) are flagged as state media and never stand alone. The Laotian Times is treated as press but works under Lao press rules. Some sources carry a short description because their exact page title is not confirmed."
     },
     {
       "part": "facts",
@@ -5726,7 +5722,7 @@
     },
     {
       "part": "scholars",
-      "text": "Affiliations were not captured for Soulatha Sayalath, Simon Creak and Anoulak Kittikhoun; the publication date of Lowy's 'Trapped in debt' was not confirmed. No Lao-language scholarship or Party and army journals were searched."
+      "text": "Current affiliations are not confirmed for Soulatha Sayalath, Simon Creak and Anoulak Kittikhoun, nor is the publication date of Lowy's 'Trapped in debt'. Lao-language scholarship and Party and army journals have not been searched."
     }
   ],
   "overview": {
@@ -5932,7 +5928,7 @@
     },
     {
       "part": "leaders",
-      "text": "The gift rules rest on a law firm's summary of the 2012 Anti-Corruption Law and on press reports, not the official text, and no exemption for gifts from a foreign government was found. Careers are still thin before about 2017–2021, Vongxay's earlier career was not found, and most steps added in December 2026 rest on search extracts IREO could not open."
+      "text": "The gift rules rest on a law firm's summary of the 2012 Anti-Corruption Law and on press reports, not the official text, and no exemption for gifts from a foreign government was found. Careers are thin before about 2017–2021, Vongxay's earlier career was not found, and most steps added in December 2026 rest on search-result summaries, not the full pages."
     }
   ],
   "gift_protocol": {

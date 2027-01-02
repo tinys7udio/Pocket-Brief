@@ -2225,7 +2225,9 @@
           "s10",
           "s11",
           "s62"
-        ]
+        ],
+        "figure": "~THB 203.3 billion",
+        "figure_note": "FY2027"
       },
       "usd": {
         "text": "About US$6.1 billion (Fulcrum's conversion of the THB 203.4 billion request). SIPRI's measure gave US$6.0 billion for 2025.",
@@ -2233,7 +2235,8 @@
         "sourceIds": [
           "s63",
           "s9"
-        ]
+        ],
+        "figure": "~US$6.1 billion"
       },
       "pct_gdp": {
         "text": "About 1.0% of GDP in 2025 by SIPRI's measure, down from 1.5% in 2020 and the lowest share in SIPRI's data since at least 2014. The ministry takes about 5.4% of the fiscal 2027 national budget.",
@@ -2241,7 +2244,9 @@
         "sourceIds": [
           "s9",
           "s11"
-        ]
+        ],
+        "figure": "~1.0%",
+        "figure_note": "2025, SIPRI"
       },
       "notes": [
         {
@@ -3826,7 +3831,7 @@
       "url": "https://www.navy.mi.th/",
       "kind": "mil-site",
       "lang": "th",
-      "note": "Navy news, command changes and Navy Day statements. The army (RTA), air force (RTAF) and RTARF HQ run their own .mi.th sites, which could not be checked from this session."
+      "note": "Navy news, command changes and Navy Day statements. The army (RTA), air force (RTAF) and RTARF HQ run their own .mi.th sites, whose addresses have not been checked."
     },
     {
       "name": "Royal Thai Government (thailand.go.th)",
@@ -6515,7 +6520,7 @@
   "gaps": [
     {
       "part": "force",
-      "text": "Thai military and ministry websites (rtarf.mi.th, rta.mi.th, navy.mi.th, rtaf.mi.th, mod.go.th, isoc.go.th, dti.or.th, ndc.ac.th) could not be reached from this session, and WebFetch was blocked for most news sites. Most claims rest on search-result extracts of the cited pages; MINDEF (Singapore) releases and the SIPRI fact sheet were read in full. Only navy.mi.th was confirmed as an official address in a search result; check the other military homepages before validation."
+      "text": "Most claims rest on search-result summaries of the cited pages, not the full pages. MINDEF (Singapore) releases and the SIPRI fact sheet were read in full. The Thai military and ministry sites have not been read directly, and only navy.mi.th is confirmed as an official address: open and check the others before sign-off."
     },
     {
       "part": "manpower",
@@ -6773,7 +6778,7 @@
   "review": [
     {
       "part": "leaders",
-      "text": "Career checks: Sakesan's October 2024 start as Assistant Commander-in-Chief still rests on one Asian Defence Journal list, and Sarun's October 2025 start as Deputy Permanent Secretary on two reshuffle reports but not the Royal Gazette. Adul's 2007–2009 steps and Pana's 11th Infantry Division dates rest on Thai Wikipedia extracts. Nares's and Sarun's careers before 2025 were not found."
+      "text": "Career checks: Sakesan's October 2024 start as Assistant Commander-in-Chief rests on one Asian Defence Journal list, and Sarun's October 2025 start as Deputy Permanent Secretary on two reshuffle reports but not the Royal Gazette. Adul's 2007–2009 steps and Pana's 11th Infantry Division dates rest on Thai Wikipedia. Nares's and Sarun's careers before 2025 were not found."
     }
   ]
 }

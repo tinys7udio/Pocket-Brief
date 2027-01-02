@@ -1942,7 +1942,9 @@
           "s9",
           "s10",
           "s11"
-        ]
+        ],
+        "figure": "BND 796.3 million",
+        "figure_note": "FY2024/25"
       },
       "usd": {
         "text": "About US$594 million at the time of the budget debate (Defense News). SIPRI, which records Brunei's adopted budget, gives US$0.56 billion for calendar 2024.",
@@ -1950,14 +1952,17 @@
         "sourceIds": [
           "s11",
           "s1"
-        ]
+        ],
+        "figure": "~US$594 million"
       },
       "pct_gdp": {
         "text": "3.65% of GDP in 2024 (SIPRI), high by regional standards. The share moves with oil-driven GDP: 2.61% in 2022, 3.63% in 2020.",
         "confidence": "assessed",
         "sourceIds": [
           "s1"
-        ]
+        ],
+        "figure": "3.65%",
+        "figure_note": "2024, SIPRI"
       },
       "trend": [
         {
@@ -5774,7 +5779,7 @@
     },
     {
       "part": "facts",
-      "text": "mindef.gov.bn, Borneo Bulletin and The Star could not be opened directly and were read through search extracts; Pelita Brunei and RTB pages were not captured. Open them before validation."
+      "text": "The ministry's site (mindef.gov.bn), Borneo Bulletin and The Star were read through search-result summaries, and Pelita Brunei and RTB pages were not found. Open them before sign-off."
     },
     {
       "part": "relations",
@@ -5995,11 +6000,11 @@
   "review": [
     {
       "part": "leaders",
-      "text": "The gift rules now cite Brunei's Prevention of Corruption Act and the Public Service Department's guide to the General Orders, but IREO could not open either page in this pass, nor confirm whether the General Orders gift rules cover RBAF officers. Open both before the gift ideas are used."
+      "text": "The gift rules now cite Brunei's Prevention of Corruption Act and the Public Service Department's guide to the General Orders, but neither page has been read in full, nor is it confirmed whether the General Orders gift rules cover RBAF officers. Open both before the gift ideas are used."
     },
     {
       "part": "leaders",
-      "text": "Not yet found: the Air Force commander's earlier career and the dates of the Sultan's honorary RAF and British Army ranks. Halbi's 2010 posts (High Commissioner to Malaysia, Deputy Minister of Home Affairs) rest on Wikipedia, and Sahibul's January 2025 start on Wikipedia and an Asian Defence Journal report IREO could not open."
+      "text": "Not yet found: the Air Force commander's earlier career and the dates of the Sultan's honorary RAF and British Army ranks. Halbi's 2010 posts (High Commissioner to Malaysia, Deputy Minister of Home Affairs) rest on Wikipedia. Sahibul's January 2025 start rests on Wikipedia and one Asian Defence Journal report that has not been read in full."
     }
   ]
 }

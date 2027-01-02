@@ -2036,17 +2036,7 @@
         ]
       }
     ],
-    "so_what_saf": {
-      "text": "IREO judgement: Viet Nam is the ASEAN partner whose army most resembles a large, territorial, party-led force, and whose navy and air force face China at sea every day. The SAF can learn from its disaster mobilisation, its drive to build drones and counter-drone systems at home and its island engineering, and can offer professional military education, HADR coordination, maritime information sharing and submarine rescue. Expect slow, consensus-bound progress: build on dialogue and courses, and do not push for combined exercises that Hanoi would read as alignment.",
-      "confidence": "assessed",
-      "sourceIds": [
-        "s17",
-        "s18",
-        "s13",
-        "s14",
-        "s3"
-      ]
-    }
+    "so_what_saf": "Viet Nam is the ASEAN partner whose army most resembles a large, territorial, party-led force, and whose navy and air force face China at sea every day. The SAF can learn from its disaster mobilisation, its drive to build drones and counter-drone systems at home and its island engineering, and can offer professional military education, HADR coordination, maritime information sharing and submarine rescue. Expect slow, consensus-bound progress: build on dialogue and courses, and do not push for combined exercises that Hanoi would read as alignment."
   },
   "force": {
     "summary": {
@@ -2489,7 +2479,9 @@
         "sourceIds": [
           "s7",
           "s5"
-        ]
+        ],
+        "figure": "~VND 272.7 trillion",
+        "figure_note": "2025, SIPRI"
       },
       "usd": {
         "text": "About US$10.5 billion in 2025 by SIPRI's measure (US$8.6 billion in 2024). The IISS's own estimate for 2025 was lower, at US$7.83 billion.",
@@ -2498,7 +2490,9 @@
           "s1",
           "s7",
           "s5"
-        ]
+        ],
+        "figure": "~US$10.5 billion",
+        "figure_note": "2025"
       },
       "pct_gdp": {
         "text": "About 2.2% of GDP in 2025, up from 1.8% in 2024 but below the 2.5% of 2016; military spending was 9.9% of government spending in 2024.",
@@ -2506,7 +2500,9 @@
         "sourceIds": [
           "s1",
           "s7"
-        ]
+        ],
+        "figure": "~2.2%",
+        "figure_note": "2025"
       },
       "notes": [
         {
@@ -4261,7 +4257,7 @@
       "org": "Carnegie Endowment for International Peace",
       "url": "https://carnegieendowment.org/china/posts/2026/04/why-vietnam-is-swinging-in-chinas-direction",
       "date": "2026-04",
-      "takeaway": "Argues, as its title says, that Hanoi moved closer to Beijing in 2026. The argument in detail and the author were not captured in this pass.",
+      "takeaway": "Argues, as its title says, that Hanoi moved closer to Beijing in 2026. Based on the title only; the author is not named.",
       "tier": "think-tank"
     },
     {
@@ -6554,7 +6550,7 @@
   "gaps": [
     {
       "part": "force",
-      "text": "WebFetch was blocked for most sites, and the Vietnamese official sites were not opened. Only MINDEF (Singapore) releases, SIPRI pages and Wikimedia Commons file pages were opened in full; every other claim rests on search-result extracts of the cited pages. Open the official Vietnamese pages before validation."
+      "text": "Most claims rest on search-result summaries of the cited pages, not the full pages. MINDEF (Singapore) releases and SIPRI pages were read in full. Open the official Vietnamese pages before sign-off."
     },
     {
       "part": "facts",
@@ -6590,7 +6586,7 @@
     },
     {
       "part": "relations",
-      "text": "SIPRI's arms-transfer database could not be opened (403), so the supplier mix shows only Russia's share for 2015-21 as cited by ISEAS Fulcrum. Ties with France and Israel are thinly covered."
+      "text": "The supplier mix shows only Russia's share for 2015–21, as cited by ISEAS Fulcrum; SIPRI's own table has not been checked. Ties with France and Israel are thinly covered."
     },
     {
       "part": "ties",
@@ -6602,7 +6598,7 @@
     },
     {
       "part": "scholars",
-      "text": "Several scholarship takeaways were drafted from titles and abstracts rather than full texts, and the author of the Carnegie piece was not captured. Read the works before quoting them."
+      "text": "Several scholarship takeaways rest on titles and abstracts rather than full texts, and the author of the Carnegie piece is not named. Read the works before quoting them."
     },
     {
       "part": "force",

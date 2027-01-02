@@ -2327,7 +2327,9 @@
         "confidence": "claimed",
         "sourceIds": [
           "s11"
-        ]
+        ],
+        "figure": "~10.53 trillion kyat",
+        "figure_note": "FY2026–27"
       },
       "usd": {
         "text": "About US$5.01 billion at the official exchange rate. SIPRI's estimate for 2024, which it marks as highly uncertain, is also about US$5.0 billion; SIPRI has no figure for 2025.",
@@ -2335,14 +2337,18 @@
         "sourceIds": [
           "s11",
           "s12"
-        ]
+        ],
+        "figure": "~US$5.0 billion",
+        "figure_note": "official rate"
       },
       "pct_gdp": {
         "text": "About 6.6% of GDP in 2024 by SIPRI's uncertain estimate, up from 2.05% in 2019 and 4.41% in 2021, the year of the coup.",
         "confidence": "claimed",
         "sourceIds": [
           "s12"
-        ]
+        ],
+        "figure": "~6.6%",
+        "figure_note": "2024, SIPRI; uncertain"
       },
       "notes": [
         {
@@ -3690,7 +3696,7 @@
       "url": "https://www.myawady.net.mm/",
       "kind": "mil-site",
       "lang": "my",
-      "note": "Military-owned newspaper and website, published by the military's directorate of public relations and psychological warfare since 2011. Address from a reference source; it could not be opened from this session."
+      "note": "Military-owned newspaper and website, published by the military's directorate of public relations and psychological warfare since 2011. The address comes from a reference source and has not been checked."
     },
     {
       "name": "Ministry of Foreign Affairs, Myanmar",
@@ -5973,7 +5979,7 @@
   "gaps": [
     {
       "part": "force",
-      "text": "Many key sites could not be opened from this session (The Irrawaddy, Singapore's foreign ministry, Wikipedia, UN pages, most think tanks and the ASEAN Secretariat), so many claims rest on search-result extracts of the cited pages. MINDEF releases and SIPRI data were read in full."
+      "text": "Most claims rest on search-result summaries of the cited pages, not the full pages. This covers The Irrawaddy, Singapore's foreign ministry, UN pages, most think tanks and the ASEAN Secretariat. MINDEF (Singapore) releases and SIPRI data were read in full. Open the others before sign-off."
     },
     {
       "part": "force",

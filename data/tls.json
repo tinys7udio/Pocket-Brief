@@ -1764,21 +1764,27 @@
           "s2",
           "s9",
           "s36"
-        ]
+        ],
+        "figure": "US$48 million",
+        "figure_note": "Timor-Leste uses the US dollar"
       },
       "usd": {
         "text": "US$0.048 billion in 2025 (SIPRI, current US dollars), up from US$0.043 billion in 2024; the peak was US$0.055 billion in 2023.",
         "confidence": "claimed",
         "sourceIds": [
           "s2"
-        ]
+        ],
+        "figure": "US$48 million",
+        "figure_note": "2025"
       },
       "pct_gdp": {
         "text": "2.25% of GDP in 2025 (SIPRI). The share is high for a force this small because GDP is small; it has swung between 1.08% (2021) and 2.65% (2023).",
         "confidence": "assessed",
         "sourceIds": [
           "s2"
-        ]
+        ],
+        "figure": "2.25%",
+        "figure_note": "2025, SIPRI"
       },
       "trend": [
         {
@@ -5559,7 +5565,7 @@
     },
     {
       "part": "force",
-      "text": "Several sites (Tatoli, Wikipedia, pmo.gov.sg, mfa.gov.sg) could not be opened from the build environment; claims citing them rest on search-result extracts. Open them before validation."
+      "text": "Claims citing Tatoli, Wikipedia and the Singapore Prime Minister's Office and foreign ministry rest on search-result summaries, not the full pages. Open them before sign-off."
     },
     {
       "part": "capabilities",
@@ -5585,7 +5591,7 @@
     },
     {
       "part": "leaders",
-      "text": "The careers added in December 2026 rest on search extracts IREO could not open: Falur's dates come from his CV on Portugal's defence ministry site, and Coliati's and Trix's from a mirror of the Indonesian Wikipedia (Trix's promotions rest on it alone). No published value limit for gifts to Timorese officials was found; check Law No. 7/2020 and the CAC and civil service codes."
+      "text": "The careers added in December 2026 rest on search-result summaries, not the full pages: Falur's dates come from his CV on Portugal's defence ministry site, and Coliati's and Trix's from a copy of the Indonesian Wikipedia (Trix's promotions rest on it alone). No published value limit for gifts to Timorese officials was found; check Law No. 7/2020 and the CAC and civil service codes."
     }
   ],
   "overview": {

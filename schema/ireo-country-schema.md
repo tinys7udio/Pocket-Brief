@@ -73,9 +73,11 @@ Claim       = { text: string, confidence: Confidence, sourceIds: string[], asOf?
                  "hq"?: string, "note"?: Claim, "children"?: [ ...same shape ] } ],
     "budget": {
       "year": number,
-      "local": Claim,                     // e.g. "~200 billion zloty"
-      "usd": Claim,                       // e.g. "~$53-55B"
-      "pct_gdp": Claim,                   // e.g. "4.8%"
+      // Each is a Claim + { figure, figure_note? }: the card shows `figure` large (at most 30 characters, e.g.
+      // "PLN 198.1 billion"), `figure_note` small under it (the year and basis, e.g. "2025, SIPRI"), then `text`.
+      "local": Claim,
+      "usd": Claim,
+      "pct_gdp": Claim,
       "trend"?: [ { "year": number, "pct_gdp"?: number, "usd_bn"?: number } ],
       "notes"?: Claim[]
     }

@@ -1876,16 +1876,73 @@
       "url": "https://www.euroflorist.pl/en/blog/kwiatowy-savoir-vivre",
       "tier": "reference",
       "publisher": "Euroflorist Poland (blog)"
+    },
+    {
+      "id": "s244",
+      "title": "Budżet na 2027 rok: Sejm uchwalił ustawę",
+      "url": "https://www.pap.pl/aktualnosci/budzet-na-2027-rok-sejm-uchwalil-ustawe",
+      "tier": "press",
+      "publisher": "Polish Press Agency (PAP)",
+      "date": "2026-12-04"
+    },
+    {
+      "id": "s245",
+      "title": "Prezydent podpisał ustawę budżetową na rok 2027",
+      "url": "https://www.prezydent.pl/aktualnosci/wydarzenia/prezydent-podpisal-ustawe-budzetowa-na-rok-2027,135779",
+      "tier": "official",
+      "publisher": "President of the Republic of Poland",
+      "date": "2026-12-23"
+    },
+    {
+      "id": "s246",
+      "title": "Sejm przyjął budżet na 2027 r.: niemal 200 mld zł na obronność",
+      "url": "https://defence24.pl/polityka-obronna/sejm-przyjal-budzet-na-2027-r-niemal-200-mld-zl-na-obronnosc",
+      "tier": "press",
+      "publisher": "Defence24.pl",
+      "date": "2026-12"
+    },
+    {
+      "id": "s247",
+      "title": "Strategia gen. Kukuły: jak Wojsko Polskie planuje pokonać Rosję",
+      "url": "https://defence24.pl/polityka-obronna/strategia-gen-kukuly-jak-wojsko-polskie-planuje-pokonac-rosje",
+      "tier": "press",
+      "publisher": "Defence24.pl",
+      "date": "2026-12-01"
+    },
+    {
+      "id": "s248",
+      "title": "Wicepremier W. Kosiniak-Kamysz o naruszeniu polskiej przestrzeni powietrznej",
+      "url": "https://www.gov.pl/web/obrona-narodowa/wicepremier-w-kosiniak-kamysz-o-naruszeniu-polskiej-przestrzeni-powietrznej",
+      "tier": "official",
+      "publisher": "Ministry of National Defence (gov.pl)",
+      "date": "2026-11-20"
+    },
+    {
+      "id": "s249",
+      "title": "Object that hit Poland likely Russian jet-powered attack drone armed with warhead, say investigators",
+      "url": "https://notesfrompoland.com/2026/12/28/object-that-hit-poland-likely-russian-jet-powered-attack-drone-armed-with-warhead-say-investigators/",
+      "tier": "press",
+      "publisher": "Notes from Poland",
+      "date": "2026-12-28"
+    },
+    {
+      "id": "s250",
+      "title": "Narodowe Święto Niepodległości",
+      "url": "https://www.gov.pl/web/obrona-narodowa/narodowe-swieto-niepodleglosci4",
+      "tier": "official",
+      "publisher": "Ministry of National Defence (gov.pl)",
+      "date": "2026-11-11"
     }
   ],
   "snapshot": {
     "bluf": {
-      "text": "Poland is building the largest land army in the EU, funded at a record ~4.8% of GDP, postured for homeland and forward defence of NATO's eastern flank and absorbing Western and South Korean kit at exceptional speed.",
+      "text": "Poland is building the largest land army in the EU and spends about 4.5–4.8% of GDP on defence, among the highest shares in NATO. It is postured for homeland and forward defence of NATO's eastern flank and is absorbing Western and South Korean kit at exceptional speed.",
       "confidence": "assessed",
       "sourceIds": [
         "s1",
         "s6",
-        "s10"
+        "s10",
+        "s244"
       ]
     },
     "key_facts": [
@@ -1897,9 +1954,12 @@
         ]
       },
       {
-        "text": "2026 defence budget is a record ~200 billion złoty (~$53–55B), ~4.8% of GDP — approaching the NATO 5% goal.",
+        "text": "The 2027 budget, signed into law on 23 December 2026, was passed by the Sejm with PLN 198.1 billion for defence, or 4.51% of GDP. That is close to the record level of 2026 (~200 billion złoty, ~4.8% of GDP).",
         "confidence": "claimed",
         "sourceIds": [
+          "s244",
+          "s245",
+          "s246",
           "s1",
           "s2"
         ]
@@ -2014,29 +2074,41 @@
       }
     ],
     "budget": {
-      "year": 2026,
+      "year": 2027,
       "local": {
-        "text": "~200 billion złoty (record).",
+        "text": "PLN 198.1 billion in the 2027 budget as the Sejm passed it on 4 December 2026; the President signed the budget into law on 23 December. The 2026 budget was a record ~200 billion złoty.",
         "confidence": "claimed",
         "sourceIds": [
+          "s244",
+          "s245",
           "s1"
-        ]
+        ],
+        "figure": "PLN 198.1 billion",
+        "figure_note": "2027 budget"
       },
       "usd": {
-        "text": "~$53–55B (varies by source/FX).",
-        "confidence": "claimed",
+        "text": "About US$52–55 billion, converted at the rate press used for the 2026 budget (~200 billion złoty, about US$53–55 billion). This is our arithmetic.",
+        "confidence": "assessed",
         "sourceIds": [
+          "s244",
           "s1",
           "s2"
-        ]
+        ],
+        "figure": "~US$52–55 billion",
+        "figure_note": "our conversion"
       },
       "pct_gdp": {
-        "text": "~4.8% of GDP.",
+        "text": "The 2027 budget puts defence at 4.51% of GDP, counting the off-budget Armed Forces Support Fund. The 2026 budget planned about 4.8%; NATO's own estimate for 2026 is 4.68%.",
         "confidence": "claimed",
         "sourceIds": [
+          "s244",
+          "s246",
           "s1",
-          "s2"
-        ]
+          "s2",
+          "s27"
+        ],
+        "figure": "4.51%",
+        "figure_note": "2027 budget"
       },
       "trend": [
         {
@@ -2179,7 +2251,7 @@
           "usd_bn": 55,
           "estimate": true,
           "basis": "NATO",
-          "note": "4.68 is NATO's 2026 estimate (constant 2021 prices) as reported by ICDS; NATO's 2014-2026 edition itself was not retrieved. The national 2026 budget plans 4.8% of GDP, about $55bn.",
+          "note": "4.68 is NATO's 2026 estimate (constant 2021 prices) as reported by ICDS; NATO's own 2014-2026 table has not been checked. The national 2026 budget plans 4.8% of GDP, about $55bn.",
           "sourceIds": [
             "s27",
             "s26",
@@ -2190,9 +2262,10 @@
       ],
       "notes": [
         {
-          "text": "Fiscal strain is real — public-finance deficit could be among the EU's largest; watch the enacted budget law vs the draft.",
+          "text": "Fiscal strain is real. The 2027 budget allows a deficit of up to PLN 281.2 billion, and the President's office asked the government for a credible plan to repair public finances when he signed it.",
           "confidence": "assessed",
           "sourceIds": [
+            "s245",
             "s1"
           ]
         }
@@ -2208,6 +2281,13 @@
       ]
     },
     "doctrine": [
+      {
+        "text": "On 1 December 2026 Gen. Kukuła presented the General Staff's 'Theory of Victory'. It puts deterrence first and holds that Russian aggression can be defeated by conventional means, with allies or alone if necessary. It is the clearest public statement yet of how Poland would fight.",
+        "confidence": "claimed",
+        "sourceIds": [
+          "s247"
+        ]
+      },
       {
         "text": "Shift since 2014 away from post-Cold-War expeditionary posture back to territorial defence.",
         "confidence": "assessed",
@@ -2968,7 +3048,7 @@
       ],
       "education": [
         {
-          "text": "Not established in this session. A press profile headline ('Z Collegium Humanum do sztabu generalnego') links him to Collegium Humanum, a private university. Its content was NOT verified, so check before using it in an engagement context.",
+          "text": "Not established. A press profile headline ('Z Collegium Humanum do sztabu generalnego') links him to Collegium Humanum, a private university. Its content was NOT verified, so check before using it in an engagement context.",
           "confidence": "claimed",
           "sourceIds": [
             "s98"
@@ -3194,7 +3274,7 @@
       ],
       "education": [
         {
-          "text": "Holds a doctorate (styled 'dr' in the official DORSZ announcement). Institution and field not retrieved.",
+          "text": "Holds a doctorate (styled 'dr' in the official DORSZ announcement). Institution and field not found.",
           "confidence": "claimed",
           "sourceIds": [
             "s101"
@@ -4965,6 +5045,17 @@
     },
     {
       "date": "2026-12",
+      "headline": "President Nawrocki signed the 2027 budget into law on 23 Dec 2026, after the Sejm settled the Senate's amendments on 18 Dec. He has no power to veto a budget, and his office criticised the deficit of up to PLN 281.2bn.",
+      "short": "2027 budget signed into law",
+      "event_date": "2026-12-23",
+      "sowhat": "Poland's 2027 defence money, about 4.5% of GDP in the bill the Sejm passed, now has legal force; the deficit is the long-term risk to the build-up.",
+      "url": "https://www.prezydent.pl/aktualnosci/wydarzenia/prezydent-podpisal-ustawe-budzetowa-na-rok-2027,135779",
+      "publisher": "President of the Republic of Poland",
+      "tier": "official",
+      "auto": true
+    },
+    {
+      "date": "2026-12",
       "headline": "Border Guard signs PLN 200m contract for a drone detection system along 1,200 km of the Russian, Belarusian and Ukrainian borders",
       "short": "Border drone detection: PLN 200m, 1,200 km",
       "event_date": "2026-12-23",
@@ -5577,7 +5668,7 @@
     "supplier_mix": null,
     "direction": {
       "budget": {
-        "text": "defence spending as a share of GDP has roughly doubled since 2022, from about 2.2-2.4% to about 4.5% in 2025 and about 4.7-4.8% in 2026, and real spending rose by about $17bn between 2022 and 2025. Growth is likely to level off near 5%, because Baltic allies now match or pass Poland's share and NATO's cash-basis accounting front-loads advance payments on multi-year orders.",
+        "text": "Defence spending as a share of GDP has roughly doubled since 2022, from about 2.2-2.4% to about 4.5% in 2025 and about 4.7-4.8% in 2026, and the 2027 budget plans 4.51%; real spending rose by about $17bn between 2022 and 2025. Growth is likely to level off near 5%, because Baltic allies now match or pass Poland's share and NATO's cash-basis accounting front-loads advance payments on multi-year orders.",
         "confidence": "assessed",
         "sourceIds": [
           "s23",
@@ -5585,7 +5676,8 @@
           "s27",
           "s28",
           "s1",
-          "s39"
+          "s39",
+          "s244"
         ]
       },
       "personnel": {
@@ -5598,7 +5690,7 @@
         ]
       },
       "conops": {
-        "text": "the posture has moved from about 2% of GDP to a legislated, equipment-heavy rearmament (a 3% floor in law and the Alliance's highest equipment share in 2025). Poland is on track to stay well above NATO's 3.5% core target long before 2035, so the main question now is absorbing and crewing the new equipment rather than funding it. This judgement rests on the spending data; force-structure sources were not collected.",
+        "text": "The posture has moved from about 2% of GDP to a legislated, equipment-heavy rearmament (a 3% floor in law and the Alliance's highest equipment share in 2025). Poland is on track to stay well above NATO's 3.5% core target long before 2035, so the main question now is absorbing and crewing the new equipment rather than funding it. This judgement rests on spending data, not on a study of the force structure.",
         "confidence": "assessed",
         "sourceIds": [
           "s45",
@@ -5607,7 +5699,7 @@
         ]
       },
       "relations": {
-        "text": "Poland uses its top-spender status as leverage inside NATO, pressing allies for higher targets (3% in 2025) and backing the Hague 5% commitment, and NATO itself presents Poland as a burden-sharing model. Expect Warsaw to keep pushing Alliance spending norms upward. Bilateral supplier and treaty relationships were not verified in this pass.",
+        "text": "Poland uses its top-spender status as leverage inside NATO, pressing allies for higher targets (3% in 2025) and backing the Hague 5% commitment, and NATO itself presents Poland as a burden-sharing model. Expect Warsaw to keep pushing Alliance spending norms upward.",
         "confidence": "assessed",
         "sourceIds": [
           "s42",
@@ -6334,15 +6426,15 @@
   "gaps": [
     {
       "part": "leaders",
-      "text": "Profiles rest on search-result extracts; open the official pages before validation. Portraits are pending because Wikimedia is blocked in this build environment."
+      "text": "Profiles rest mainly on search-result summaries of the cited pages. Open the official pages before sign-off."
     },
     {
       "part": "ties",
-      "text": "UK, France, Germany, Nordic–Baltic, Bucharest Nine, Weimar Triangle and EU SAFE ties are not researched yet. Only partners with a source in this draft are shown."
+      "text": "Not yet researched: ties with the UK, France, Germany, the Nordic–Baltic states, the Bucharest Nine, the Weimar Triangle and EU SAFE. The October 2026 UK–Poland defence plan is listed under signals only."
     },
     {
       "part": "budget",
-      "text": "The series mixes NATO (2014, 2022–2026) and SIPRI (2015–2021) figures, and NATO revises earlier years between editions. Replace with one NATO 2014–2026 table."
+      "text": "The chart mixes NATO figures (2014, 2022–2026) with SIPRI figures (2015–2021), and NATO revises earlier years between editions. The 2027 defence figure (PLN 198.1 billion, 4.51% of GDP) is from the Sejm's vote of 4 December; check whether the Senate's amendments of 17–18 December changed it."
     },
     {
       "part": "manpower",
@@ -6366,16 +6458,18 @@
     }
   ],
   "overview": {
-    "as_of": "2026-10-13",
+    "as_of": "2027-01-02",
     "items": [
       {
-        "text": "Defence spending has roughly doubled since 2022 to about 4.5–4.8% of GDP, the highest share in NATO. The 2026 budget is a record ~200 billion złoty (~$55B).",
+        "text": "Defence spending has roughly doubled since 2022 to about 4.5–4.8% of GDP, among the highest shares in NATO. The 2026 budget was a record ~200 billion złoty (~$55B), and the 2027 budget, signed on 23 December 2026, was passed with PLN 198.1 billion (4.51% of GDP).",
         "confidence": "claimed",
         "sourceIds": [
           "s1",
           "s2",
           "s23",
-          "s27"
+          "s27",
+          "s244",
+          "s245"
         ],
         "headline": "Rearming at record pace",
         "when": "Since 2022"
@@ -6394,14 +6488,16 @@
         "when": "2024–2026"
       },
       {
-        "text": "Russian drones crossed into Polish airspace in September 2025. Poland is building the ~€2B Eastern Shield barrier and buying 18 counter-drone batteries, and its top general warns that Russia is building the capacity for war with NATO.",
+        "text": "Russian drones crossed into Polish airspace in September 2025. In November 2026 a Kh-101 cruise missile came down at Nowy Lipowiec, and on 26 December a Russian jet-powered attack drone, probably armed, crashed near Hrubieszów. Poland is building the ~€2B Eastern Shield barrier and buying 18 counter-drone batteries.",
         "confidence": "claimed",
         "sourceIds": [
           "s11",
           "s13",
           "s214",
           "s50",
-          "s53"
+          "s53",
+          "s248",
+          "s249"
         ],
         "headline": "A live threat on the border",
         "when": "Since Sep 2025"
@@ -6420,12 +6516,13 @@
         "when": "Since 2022"
       },
       {
-        "text": "Gen. Kukuła was reappointed Chief of the General Staff for three more years from October 2026. Maj Gen Ireneusz Nowak became Operational Commander in June 2026, and Bartosz Grodecki took over the President's National Security Bureau in May 2026.",
+        "text": "Gen. Kukuła began a further three-year term as Chief of the General Staff in October 2026. Ireneusz Nowak, Operational Commander since June 2026, was promoted to lieutenant general on 11 November. Bartosz Grodecki has led the President's National Security Bureau since May 2026.",
         "confidence": "claimed",
         "sourceIds": [
           "s47",
           "s101",
-          "s121"
+          "s121",
+          "s250"
         ],
         "headline": "Steady at the top, new hands below",
         "when": "2026"
@@ -6551,7 +6648,7 @@
   "review": [
     {
       "part": "leaders",
-      "text": "The Register of Benefits covers ministers and deputy ministers, while serving generals file asset declarations instead; both points rest on search extracts. Check the full list of filers in Art. 12 of the 1997 Act (including whether the head of the National Security Bureau is on it) and the value above which a gift must be declared. The customs line (odd numbers of flowers) rests on extracts, one from a florist's blog."
+      "text": "The Register of Benefits covers ministers and deputy ministers, while serving generals file asset declarations instead; neither point has been checked against the full text. Check the list of filers in Art. 12 of the 1997 Act (including whether the head of the National Security Bureau is on it) and the value above which a gift must be declared. The custom of giving flowers in odd numbers rests partly on a florist's blog."
     }
   ]
 }

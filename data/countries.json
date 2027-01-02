@@ -1532,14 +1532,14 @@
       "flag": "img/sym-flag-pol.svg",
       "status": "draft",
       "last_refresh": "2027-01-02",
-      "sources": 243,
+      "sources": 250,
       "coverage": 9,
       "engagement": {
         "level": 1,
         "label": "Knowledge exchange",
         "target": 5
       },
-      "bluf": "Poland is building the largest land army in the EU, funded at a record ~4.8% of GDP, postured for homeland and forward defence of NATO's eastern flank and absorbing Western and South Korean kit at exceptional speed.",
+      "bluf": "Poland is building the largest land army in the EU and spends about 4.5–4.8% of GDP on defence, among the highest shares in NATO. It is postured for homeland and forward defence of NATO's eastern flank and is absorbing Western and South Korean kit at exceptional speed.",
       "spend": {
         "pct_gdp": 4.68,
         "year": 2026,
@@ -1611,6 +1611,11 @@
           "date": "2026-12",
           "short": "Finland missile 'a signal to all of NATO'",
           "event_date": "2026-12-26"
+        },
+        {
+          "date": "2026-12",
+          "short": "2027 budget signed into law",
+          "event_date": "2026-12-23"
         },
         {
           "date": "2026-12",

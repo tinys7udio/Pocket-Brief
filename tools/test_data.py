@@ -51,6 +51,18 @@ class CheckData(Repo):
         d = self.load("jpn"); d["snapshot"]["bluf"]["confidence"] = "certain"; self.save("jpn", d)
         self.assertTrue(any("confidence must be" in p for p in self.problems()))
 
+    def test_so_what_is_plain_text(self):
+        d = self.load("jpn"); d["snapshot"]["so_what_saf"] = {"text": "x", "confidence": "assessed", "sourceIds": []}; self.save("jpn", d)
+        self.assertTrue(any("so_what_saf: must be plain text" in p for p in self.problems()))
+
+    def test_budget_cards_need_a_short_figure(self):
+        d = self.load("jpn"); b = d["force"]["budget"]; del b["usd"]["figure"]; b["local"]["figure"] = b["local"]["text"]; self.save("jpn", d)
+        self.assertEqual(2, sum("needs a short figure" in p for p in self.problems()))
+
+    def test_notes_do_not_describe_the_research_process(self):
+        d = self.load("jpn"); d["gaps"][0]["text"] = "WebFetch was blocked in this pass."; d["snapshot"]["bluf"]["text"] += " Not verified in this pass."; self.save("jpn", d)
+        self.assertEqual(2, sum("describes the research process" in p for p in self.problems()))
+
     def test_future_sweep_date_is_caught(self):
         d = self.load("jpn"); d["last_refresh"] = (TODAY + datetime.timedelta(days=90)).isoformat(); self.save("jpn", d)
         self.assertTrue(any("in the future" in p for p in self.problems()))

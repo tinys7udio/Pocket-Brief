@@ -3963,10 +3963,12 @@
     },
     "key_facts": [
       {
-        "text": "About 220,000 uniformed personnel against an authorised 247,154 (89%, March 2025). The Ground Self-Defense Force has about 131,000 of them.",
+        "text": "217,701 uniformed personnel on 31 March 2026 against an authorised 247,154 (88.1%), down from 220,252 a year earlier. The Ground Self-Defense Force has about 129,000 of them.",
         "confidence": "claimed",
         "sourceIds": [
-          "s7"
+          "s214",
+          "s215",
+          "s213"
         ]
       },
       {
@@ -4014,7 +4016,7 @@
   },
   "force": {
     "summary": {
-      "text": "The JSDF has three services under the Joint Staff, and since March 2025 the JJOC commands them in operations. The Ground Self-Defense Force is the largest: about 131,000 personnel in the Ground Component Command and five regional armies, with 9 divisions, 6 combined brigades and national units (airborne, amphibious, helicopter, special forces). Its weight is moving from heavy armour in Hokkaido to anti-ship missiles, amphibious forces, electronic warfare and island garrisons in Kyushu and the Southwest Islands.",
+      "text": "The JSDF has three services under the Joint Staff, and since March 2025 the JJOC commands them in operations. The Ground Self-Defense Force is the largest: about 129,000 personnel in the Ground Component Command and five regional armies, with 9 divisions, 6 combined brigades and national units (airborne, amphibious, helicopter, special forces). Its weight is moving from heavy armour in Hokkaido to anti-ship missiles, amphibious forces, electronic warfare and island garrisons in Kyushu and the Southwest Islands.",
       "confidence": "assessed",
       "sourceIds": [
         "s57",
@@ -4022,14 +4024,16 @@
         "s7",
         "s31",
         "s53",
-        "s34"
+        "s34",
+        "s214"
       ]
     },
     "active_personnel": {
-      "text": "As of 31 March 2025: 220,252 actual against 247,154 authorised (89.1%). GSDF 131,293 of 149,767 (87.7%); MSDF 41,818 of 45,452 (92.0%); ASDF 42,608 of 47,007 (90.6%); Joint Staff and others 4,533 of 4,928. Hiring rose 14.9% to 11,177 in FY2025.",
+      "text": "As of 31 March 2026: 217,701 actual against 247,154 authorised (88.1%). GSDF 129,176 (86.5% filled); MSDF 41,463 (91.2%); ASDF 42,324 (89.8%); Joint Staff and others 4,738 (91.9%). Hiring rose 14.9% to 11,177 in FY2025, but strength still fell.",
       "confidence": "claimed",
       "sourceIds": [
-        "s7",
+        "s214",
+        "s215",
         "s8"
       ]
     },
@@ -4534,7 +4538,9 @@
           "s1",
           "s3",
           "s83"
-        ]
+        ],
+        "figure": "¥9.04 trillion",
+        "figure_note": "FY2026"
       },
       "usd": {
         "text": "About US$58B at December 2025 rates (about ¥156/$), as reported by AP and Al Jazeera. At the roughly ¥160/$ implied by USNI's August 2026 conversion of the FY2027 request it is about US$56.5B (our arithmetic).",
@@ -4543,7 +4549,8 @@
           "s3",
           "s4",
           "s5"
-        ]
+        ],
+        "figure": "~US$58 billion"
       },
       "pct_gdp": {
         "text": "Two measures. (1) The core MOD budget (¥9.04T) is about 1.3% of current GDP (our estimate). (2) Japan's official 'defence and related' measure adds Coast Guard, defence-relevant R&D and public infrastructure: ¥10.6T in FY2026, which Japan calls 1.9% of FY2022 GDP (the base it uses) and is about 1.5% of projected FY2026 GDP. The 2% goal (about ¥11T), originally set for FY2027, was declared met in FY2025 through a ¥1.1T defence top-up in the supplementary budget. The December 2026 documents set the next level: about ¥20 trillion a year by FY2031, which The Japan Times and AP put at about 3% of GDP (Al Jazeera ties the 3% to the wider security-related measure). Washington had urged 3.5%.",
@@ -4561,7 +4568,9 @@
           "s495",
           "s500",
           "s498"
-        ]
+        ],
+        "figure": "~1.3%",
+        "figure_note": "core budget; 1.9% on Japan's own wider measure"
       },
       "notes": [
         {
@@ -4626,7 +4635,7 @@
           "usd_bn": 46.1,
           "estimate": false,
           "basis": "SIPRI",
-          "note": "Ranked 8th. The US$ figure is the April 2017 fact-sheet table row, read from a search extract only.",
+          "note": "Ranked 8th. The US$ figure is the April 2017 fact-sheet table row, read from a summary of the table, not the original.",
           "sourceIds": [
             "s200",
             "s201",
@@ -4665,7 +4674,7 @@
           "usd_bn": 47.6,
           "estimate": false,
           "basis": "SIPRI",
-          "note": "The fact-sheet share was not captured, so the later SIPRI/WDI share is shown.",
+          "note": "The original fact-sheet share was not found, so SIPRI's later figure is shown.",
           "sourceIds": [
             "s194",
             "s195",
@@ -4802,11 +4811,13 @@
         ]
       },
       {
-        "text": "The NDS names seven capability fields: stand-off defence, integrated air and missile defence, unmanned defence, cross-domain operations (space, cyber, electromagnetic), command and control with intelligence, mobile deployment with civil protection, and sustainability and resiliency.",
+        "text": "The 2022 defence strategy named seven capability fields: stand-off defence, integrated air and missile defence, unmanned defence, cross-domain operations (space, cyber, electromagnetic), command and control with intelligence, mobile deployment with civil protection, and sustainability and resiliency. The December 2026 strategy narrows the focus to four priorities, with unmanned systems first.",
         "confidence": "claimed",
         "sourceIds": [
           "s27",
-          "s28"
+          "s28",
+          "s493",
+          "s495"
         ]
       },
       {
@@ -4820,7 +4831,7 @@
         ]
       },
       {
-        "text": "Southwest Islands defence means distributed island garrisons with anti-ship missiles, electronic warfare and an amphibious brigade, backed by rapid-deployment divisions from Kyushu. Keen Sword 2026 rehearses this as multi-island sea denial alongside US Marine anti-ship units.",
+        "text": "Southwest Islands defence means distributed island garrisons with anti-ship missiles, electronic warfare and an amphibious brigade, backed by rapid-deployment divisions from Kyushu. Exercise Keen Sword (19–29 October 2026) was planned around this, as multi-island sea denial alongside US Marine anti-ship units.",
         "confidence": "assessed",
         "sourceIds": [
           "s53",
@@ -5268,7 +5279,7 @@
           "date": "2026-06",
           "venue": "IISS Japan Memo podcast (special edition)",
           "sourceTier": "think-tank",
-          "note": "Content not reviewed in this pass."
+          "note": "Not watched in full."
         },
         {
           "type": "doc",
@@ -7095,7 +7106,7 @@
       "org": "Journal of Indo-Pacific Affairs, US Air University",
       "url": "https://www.airuniversity.af.edu/JIPA/Display/Article/3089775/japans-self-imposed-one-percent-does-it-really-matter/",
       "date": "2022-07-11",
-      "takeaway": "Asks whether Japan's long-observed 1%-of-GDP defence ceiling matters in practice. Written months before the 2022 documents replaced it with a 2% goal. Only the title was captured; the argument was not reviewed.",
+      "takeaway": "Asks whether Japan's long-observed 1%-of-GDP defence ceiling matters in practice. Written months before the 2022 documents replaced it with a 2% goal. Based on the title only.",
       "tier": "academic"
     },
     {
@@ -7104,7 +7115,7 @@
       "org": "National Maritime Foundation (India)",
       "url": "https://maritimeindia.org/defence-of-japan-2024-digest-a-critical-review/",
       "date": "2024-08",
-      "takeaway": "An Indian maritime think tank's critical reading of Japan's 2024 white paper digest, useful as a non-US partner's view. Only the title was captured; the content was not reviewed.",
+      "takeaway": "An Indian maritime think tank's critical reading of Japan's 2024 white paper digest, useful as a non-US partner's view. Based on the title only.",
       "tier": "think-tank"
     },
     {
@@ -7171,7 +7182,7 @@
       "org": "Journal of Japanese Studies 50(1)",
       "url": "https://wrap.warwick.ac.uk/view/author_id/7377.html",
       "date": "2024",
-      "takeaway": "Argues that the 2022 documents continue and harden a long-running, radical turn in Japan's military posture rather than marking a sudden break. Only the title and listing were captured.",
+      "takeaway": "Argues that the 2022 documents continue and harden a long-running, radical turn in Japan's military posture rather than marking a sudden break. Based on the title and listing only.",
       "tier": "academic"
     },
     {
@@ -9241,7 +9252,7 @@
         ]
       },
       "conops": {
-        "text": "Since the December 2022 documents, the buildup has favoured long-range stand-off strike and unmanned systems. The FY2026 budget funds hypersonic guided missiles (¥192.7bn) and the drone-based 'SHIELD' coastal-defence concept (~¥100bn). The December 2026 strategy makes this explicit: unmanned assets now head its four priority capabilities, ahead of stand-off defence, and the FY2027 draft budget puts about ¥373.6 billion into unmanned-asset defence. This judgement rests mainly on budget documents. Doctrinal milestones (collective self-defence, the 2015 legislation, the Joint Operations Command, counterstrike deployments) were not verified in this pass.",
+        "text": "Since the December 2022 documents, the buildup has favoured long-range stand-off strike and unmanned systems. The FY2026 budget funds hypersonic guided missiles (¥192.7bn) and the drone-based 'SHIELD' coastal-defence concept (~¥100bn). The December 2026 strategy makes this explicit: unmanned assets now head its four priority capabilities, ahead of stand-off defence, and the FY2027 draft budget puts about ¥373.6 billion into unmanned-asset defence. This judgement rests mainly on budget documents.",
         "confidence": "assessed",
         "sourceIds": [
           "s206",
@@ -9252,7 +9263,7 @@
         ]
       },
       "relations": {
-        "text": "SIPRI reads part of Japan's spending growth as a hedge against uncertainty over US support. Japan still funds US-forces realignment inside its own defence budget, so expect the alliance to stay central while Japan builds more independent capacity. Ties with Australia, the UK, Italy, the Philippines and others were not verified in this pass.",
+        "text": "SIPRI reads part of Japan's spending growth as a hedge against uncertainty over US support. Japan still funds US-forces realignment inside its own defence budget, so expect the alliance to stay central while Japan builds more independent capacity.",
         "confidence": "assessed",
         "sourceIds": [
           "s178",
@@ -9805,7 +9816,7 @@
           "publisher": "RSIS"
         }
       ],
-      "takeaway": "A Singapore-based analyst who follows how Tokyo's security outreach lands in Southeast Asia, and an easy contact for IREO. Only the title of her 2026 paper was captured.",
+      "takeaway": "A Singapore-based analyst who follows how Tokyo's security outreach lands in Southeast Asia, and an easy contact for IREO. Her 2026 paper has not been read in full.",
       "tier": "think-tank"
     },
     {
@@ -9992,7 +10003,7 @@
       "name": "National Institute for Defense Studies (NIDS)",
       "url": "https://www.nids.mod.go.jp/english/publication/commentary/pdf/commentary445e.pdf",
       "kind": "think-tank",
-      "note": "MOD's own research institute; publishes English commentaries. The link is one sample commentary (No. 445); its topic was not captured in this pass.",
+      "note": "MOD's own research institute; publishes English commentaries. The link is one sample commentary (No. 445).",
       "gov_linked": true
     },
     {
@@ -10055,7 +10066,7 @@
       "name": "The Japan Institute of International Affairs (JIIA)",
       "url": "https://www.jiia.or.jp/eng/staff/kotani-tetsuo.html",
       "kind": "think-tank",
-      "note": "Tokyo's long-standing foreign-policy institute. Kotani Tetsuo (senior fellow since 2014; also Meikai University) covers the US-Japan alliance and maritime security, and Thomas Wilkins was formerly a visiting fellow. The link is a staff page; the homepage URL was not captured.",
+      "note": "Tokyo's long-standing foreign-policy institute. Kotani Tetsuo (senior fellow since 2014; also Meikai University) covers the US-Japan alliance and maritime security, and Thomas Wilkins was formerly a visiting fellow. The link goes to a staff page.",
       "gov_linked": true
     },
     {
@@ -10097,215 +10108,111 @@
   "gaps": [
     {
       "part": "force",
-      "text": "WebFetch was blocked for every site (mod.go.jp, usni.org, nippon.com), and the shared web-search budget ran out before the pass was complete. All claims rest on search-result extracts of the cited pages. Open the official pages before validation."
-    },
-    {
-      "part": "manpower",
-      "text": "The latest verified strength is 31 March 2025 (Brookings, citing MOD). A March 2026 figure (217,701 actual, 88.1%) appeared in one secondary extract but could not be tied to a source, so it is left out. The FY2025 hiring achievement rate against target was not captured."
-    },
-    {
-      "part": "units",
-      "text": "The 15th Division and Special Operations Brigade are planned within FY2026; formal activation dates are not confirmed. The unit designation of the Type 25 glide-weapon unit at Camp Fuji was not verified, so it is not listed in the ORBAT. The timing of the EW units for Ishigaki and Yonaguni rests on a Ryukyu Shimpo editorial."
-    },
-    {
-      "part": "units",
-      "text": "HQ locations for the 1st, 2nd, 4th, 7th and 10th Divisions and the 5th, 11th and 12th Brigades rest on the MOD garrison list, the 2019 and 2026 white-paper charts and regional-army pages, seen only as search extracts. Notes on the 7th Division (armour), 1st Helicopter Brigade and Central Readiness Regiment lean on Wikipedia and GlobalSecurity. The 7th SSM Regiment's March 2024 date is from Janes and Wikipedia without the year visible in the extract. Coordinates are city centres."
+      "text": "Most claims rest on search-result summaries of the cited pages, not the full pages. The Ministry of Defense's FY2027 budget papers were read directly. Open the other official pages before sign-off."
     },
     {
       "part": "force",
-      "text": "Not checked this pass: the planned renaming of the ASDF to the Air and Space Self-Defense Force, MSDF fleet reorganisation, and the current Chief of Staff, Joint Staff and service chiefs."
-    },
-    {
-      "part": "budget",
-      "text": "Enactment date of the FY2026 budget (after the 8 February 2026 snap election) not verified. Press reported a 9.4% year-on-year rise while MOD figures imply about 3.9%; the MOD figure is used. US$ conversions and the 1.3%-of-GDP figure for the core budget are our arithmetic. A Japan Times report (21 July 2026) on a 'hint of a new defence spending target in the fiscal blueprint' was seen only as a headline."
-    },
-    {
-      "part": "capabilities",
-      "text": "Headline inventory counts not verified this pass, with no IISS Military Balance 2026 access: destroyers, submarines, tanks, MV-22s, PAC-3 and Type 03 batteries. The number of F-35s delivered as of October 2026 is unknown. ASEV sources disagree on commissioning (2027-28 vs March 2028/2029)."
-    },
-    {
-      "part": "doctrine",
-      "text": "The official texts of the December 2026 documents (Cabinet Secretariat) could not be opened from IREO's environment, so their content here rests on MOD's FY2027 budget papers and press reports. Still to check in the texts: the wording on the three non-nuclear principles, the FY2031 spending level and the measure it uses, and the nuclear-powered submarine decision."
-    },
-    {
-      "part": "facts",
-      "text": "No 2026 status was found for the US Forces Japan joint force headquarters upgrade beyond the August 2025 milestone."
-    },
-    {
-      "part": "leaders",
-      "text": "The research pass was cut short. The shared web-search budget ran out partway through, and WebFetch could not reach any site (DNS failure for mod.go.jp, mindef.gov.sg, j-defense and Wikipedia). Every profile therefore rests on search-result extracts, not opened pages. Open the official pages before validation."
-    },
-    {
-      "part": "leaders",
-      "text": "Recent changes: the JJOC commander changed on 23 Mar 2026 (Gen. Nagumo retired; Adm. Tawara is the second commander), and the GCC commander changed on 3 Aug 2026 (Lt. Gen. Kobayashi retired; Lt. Gen. Endo). Koizumi was retained in the September 2026 reshuffle. No change was found for the Chief of Staff, Joint Staff, the GSDF Chief of Staff or the NSS Secretary General. Wikidata shows an unexplained '10 October 2026' date against Gen. Uchikura, but no other source indicates a change, so re-check before publishing."
-    },
-    {
-      "part": "leaders",
-      "text": "Gen. Arai: no official biography was reached, so birth year, education and career before the Western Army are not verified. His career list has only two steps."
-    },
-    {
-      "part": "leaders",
-      "text": "Lt. Gen. Endo: the English romanisation 'Endo Mitsuru' and the 'Lt. Gen.' rendering are not confirmed on an official English page. No birth year, stated positions or speeches were found (he took post on 3 Aug 2026), and his career comes from Japanese Wikipedia and local press."
-    },
-    {
-      "part": "leaders",
-      "text": "Ichikawa: career dates, birth year and education were not captured, and he makes few on-record statements, so only two positions are listed. Japanese Wikipedia carries a conflicting note that he left soon after appointment to become ambassador to Indonesia. The official Cabinet Secretariat page and reporting from Feb and Sep 2026 show him in post, so treat that note as an error but check it."
-    },
-    {
-      "part": "leaders",
-      "text": "Koizumi: Japanese media cite X account @shinjirokoiz as his own, but its verification badge was not checked. No official family statement was found, so family is null. His leadership-race details and Environment Minister dates come from Wikipedia, cross-checked against the Cabinet biography."
-    },
-    {
-      "part": "leaders",
-      "text": "Gen. Uchikura: only two of his five appointment pillars (Intensity, Innovation) were captured. His birth date comes from Wikipedia and is consistent with the age (60) reported in July 2025."
-    },
-    {
-      "part": "leaders",
-      "text": "Adm. Tawara: dates of his NDA Training Department and Oceanography/ASW Support Group posts were not captured, and no Singapore engagement was found. Birth year (Feb 1967) comes from Wikidata and is consistent with the age (59) Jiji reported in March 2026."
-    },
-    {
-      "part": "leaders",
-      "text": "Portraits are pending. The only Wikimedia Commons file seen is for Gen. Uchikura. Wikipedia and Wikidata are labelled 'reference' tier here but were used only to cross-check dates."
-    },
-    {
-      "part": "leaders",
-      "text": "Pass B2 also rests on search-result extracts. WebFetch and curl could not reach mod.go.jp or cas.go.jp (DNS failure or proxy 403), so no official page was opened. Open the cited pages before validation, especially the MOD personnel PDFs (f3, f5, f7, f14, f15) and the Western Army career profile (f1)."
-    },
-    {
-      "part": "leaders",
-      "text": "Gen. Arai: born 9 May 1967 in Kanagawa Prefecture, NDA 34th class (international relations). This comes from an official MOD/GSDF profile, either the Western Army message page (f1) or the GSDF chief's greeting page (f2); the extract did not say which. The c. 1990 commissioning year is inferred from the NDA class pattern (31st class = 1987, 33rd = 1989). Dates for his 2nd Tank Regiment, Western Army deputy chief of staff and Tokyo Provincial Cooperation Office posts were not captured. No staff-college or foreign study was found."
-    },
-    {
-      "part": "leaders",
-      "text": "Endo: US Army and DVIDS captions (Aug 2025) and English Wikipedia render 遠藤充 as 'Makoto Endo', not 'Mitsuru'. Part B's 'Mitsuru' was unsourced, so name_fix proposes 'Lt. Gen. Endo Makoto'. No Japanese MOD or GSDF English page was found to confirm it, so check the reading before publishing. Birth year, his 7th Division start date, earlier posts and any statement since he took over the Ground Component Command (3 Aug 2026) were not found."
-    },
-    {
-      "part": "leaders",
-      "text": "Ichikawa: no official birth year was found. Press ages (54 in 2020, Bunshun; 56 in Aug 2022, Jiji) point to about 1966, which is not used. Education and early career come from press (Bunshun, Jiji), not an official biography. The date he became Assistant Chief Cabinet Secretary was not captured; he was in post by Sep 2023. A Nov 2025 Japan Foreign Trade Council notice styles him 'Secretary General, NSS, and Special Adviser to the Cabinet'; confirm that title on the Cabinet page. An undated NHK item has him stressing that Japan's defence build-up will keep serving international peace and stability; it was not used."
-    },
-    {
-      "part": "leaders",
-      "text": "Gen. Uchikura: no source for the Wikidata '10 Oct 2026' date was found. No change of Chief of Staff, Joint Staff was reported up to 14 Oct 2026. His last official activity seen is a 16 Sep 2026 video call with India's CDS, and English Wikipedia lists him as incumbent. The date may be a mis-entry (the Joint Staff announced his US trip on 10 Jul 2026), but this is unconfirmed. Re-check the Joint Staff topics page before publishing."
-    },
-    {
-      "part": "scholars",
-      "text": "No scholar profiles collected. The shared WebSearch budget (200 calls per turn across all agents) ran out mid-task, and WebFetch fails DNS for every host in this environment. Next pass should verify recent works and URLs for: Ken Jimbo (Keio), Michito Tsuruoka (Keio), Tomohiko Satake and Sugio Takahashi (NIDS), Yoko Iwama and Narushige Michishita (GRIPS), Tetsuo Kotani (JIIA), Masashi Murano (Hudson), Kei Koga (NTU Singapore), Christopher Hughes (Warwick), Adam Liff (Indiana), Jeffrey Hornung (RAND), Sheila Smith (CFR), Thomas Wilkins (Sydney) and Robert Ward (IISS)."
-    },
-    {
-      "part": "scholars",
-      "text": "Institutions: JIIA, Keio, Waseda, GRIPS, Sasakawa Peace Foundation (Tokyo), API, RIPS, Canon Institute for Global Studies, Nakasone Peace Institute and the National Defense Academy are not yet listed, because no URLs were seen. Several institution links point to a sample publication, not the homepage. The NIDS sample commentary's topic was not captured."
-    },
-    {
-      "part": "scholars",
-      "text": "Scholarship: authors were not captured for the SIPRI, Stimson/EAF, DLRI, House of Councillors and Asia Times items. Only the surname 'Wright' is known for the JIPA article. Takeaways for the JIPA and NMF items rest on titles only, and the TERCOM paper is undated. RAND, IISS, CSIS, NIDS East Asian Strategic Review and Lowy reports on the 2022 documents remain to be added."
-    },
-    {
-      "part": "leaders",
-      "text": "Outlets: the Joint Staff, GSDF/MSDF/ASDF sites, MOD's official X/YouTube accounts, NHK World, Nikkei Asia, Japan Times, Kyodo, Asahi, Yomiuri and Asagumo Shimbun are not listed, because no URLs were seen. Kantei, MOFA and MOD English links are the root URLs named in the research brief. Several outlet links are sample articles, and the Naval News author archive is not confirmed as a named correspondent's."
-    },
-    {
-      "part": "ties",
-      "text": "Partners: only the United States is shown. Australia (RAA, special strategic partnership), UK (RAA, GCAP), Italy (GCAP), Philippines (RAA), India, South Korea and the Quad need verified sources and agreement names/years. US agreements are left blank pending verification."
-    },
-    {
-      "part": "relations",
-      "text": "No relations milestones verified. Still needed, with dates: the 2014 Three Principles on equipment transfer, the 2015 US-Japan Guidelines, the Japan-Australia RAA (signed 2022, in force 2023), the Japan-UK RAA (2023), the GCAP launch and treaty, the Japan-Philippines RAA (2024), the 2024 US-Japan command-and-control upgrade and USFJ joint force HQ, export-rule revisions (2023-24) and Australia's 2025 frigate selection."
-    },
-    {
-      "part": "conops",
-      "text": "The conops timeline is budget-led. Still to verify: the 2013 NSS and NSC; the 1 July 2014 cabinet decision on collective self-defence; the 2015 Legislation for Peace and Security; the 2018 NDPG and the ARDB/Ground Component Command (March 2018); counterstrike/Tomahawk decisions (2023-24); the March 2025 Joint Operations Command; and any 2026 revision of the three documents under PM Takaichi."
-    },
-    {
-      "part": "relations",
-      "text": "supplier_mix is null because SIPRI arms-transfer shares for Japan (e.g. 2021-2025) could not be verified in this pass."
-    },
-    {
-      "part": "budget",
-      "text": "SIPRI US$ values are as first published in each April fact sheet (current US$ of that year). SIPRI revises its series; for example, 2023 later became ~$48.2bn and 2016 ~$46.5bn per Statista. Shares of GDP for 2014-2022 are the later SIPRI series via World Bank WDI, rounded to one decimal, so they sometimes differ from the fact sheets (noted per row). No fact-sheet PDF was opened; values come from search extracts and press reproductions."
-    },
-    {
-      "part": "budget",
-      "text": "Reports on the FY2026 budget disagree. MOF gives ¥9,035.3bn (+3.8%); AP describes the draft as up 9.4% from 2025; RANE cites ¥8.89 trillion. The FX conversion (~¥156/US$) is inferred from Bloomberg's figures; use MOD's own budget exchange rate if one is published."
+      "text": "Not covered: the renaming of the Air Self-Defense Force to the Air and Space Self-Defense Force, and the reorganisation of the MSDF fleet."
     },
     {
       "part": "manpower",
-      "text": "Actual strength for 31 March 2024 and for years before 2023 was not captured. The white paper CSV tables exist (e.g. 2024 資料67) but could not be opened. The FY2024 recruiting figure (9,724) rests on Akahata, the JCP daily, and is consistent with MOD's FY2025 '+1,453' statement. Akahata's claim that strength fell below 220,000 for the first time since FY1981 is single-sourced and is left out."
+      "text": "Actual strength is missing for 31 March 2024 and for the years before 2023. The FY2024 recruiting figure (9,724) rests on Akahata, the Japanese Communist Party's daily, though it fits the ministry's later statement. Check the March 2026 figures against the 2026 white paper."
     },
     {
-      "part": "scholars",
-      "text": "Several scholar 'works' are talks, event listings or author/profile listing pages, not the written work itself: Jimbo (two 2026 talks; no 2022-26 written work verified), Sahashi (Sep 2025 lecture report), Michishita (May 2025 DSEI session), Tsuruoka (the 2025 SPF column's exact Japanese title was not captured), Wilkins (2025 IINA piece linked via his author page), and Hughes (2024 and 2025 articles linked via his Warwick and WRAP listings). Liff's Nov 2025 IU commentary page title was not captured."
+      "part": "units",
+      "text": "The 15th Division and the Special Operations Brigade are planned within FY2026, but their start dates are not confirmed. The timing of the electronic-warfare units for Ishigaki and Yonaguni rests on a Ryukyu Shimpo editorial."
     },
     {
-      "part": "scholars",
-      "text": "Not profiled because no 2022-26 work or current role was verified: Kotani Tetsuo (JIIA/Meikai; testified at the USCC hearing of 21 Mar 2024 per his USCC bio, title of testimony not found), Hosoya Yuichi (Keio/API/IOG), Ohara Bonji (SPF senior fellow Apr 2022-Mar 2024; current title unclear), Kanehara Nobukatsu, Matsuda Yasuhiro, Richard Samuels, Corey Wallace and Bhubhindar Singh (RSIS; latest Japan book found is from 2020). Takahashi Sugio's 2026 NIDS title, Tom Le's exact rank, and Sarah Soh's paper content were not verified."
+      "part": "units",
+      "text": "Headquarters of the older divisions and brigades rest on the ministry's garrison list and white-paper charts. Notes on the 7th Division, 1st Helicopter Brigade and Central Readiness Regiment lean on Wikipedia and GlobalSecurity. Map points are city centres."
     },
     {
-      "part": "scholars",
-      "text": "Institutions: the JIIA, SPF, NPI, JFIR and RSIS links are staff or expert pages; homepage URLs were not seen. GRIPS, RIPS, the National Defense Academy and the Canon Institute for Global Studies are not listed (no URL seen). 'gov_linked' for JIIA and RSIS is a judgement from general knowledge, not verified this pass. The API/IOG/International House of Japan relationship is described only as IOG's own bios state it."
+      "part": "budget",
+      "text": "Reports on FY2026 growth differ: press gave 9.4%, while ministry figures give about 3.9%, which is used here. US dollar conversions and the 1.3%-of-GDP share for the core budget are our arithmetic."
+    },
+    {
+      "part": "budget",
+      "text": "SIPRI's US dollar values are as first published each April; SIPRI later revises them (2023 became about $48.2bn). Shares of GDP for 2014–2022 come from its later series, so they can differ slightly from the original fact sheets."
+    },
+    {
+      "part": "capabilities",
+      "text": "Totals for destroyers, submarines, tanks, MV-22s and air-defence batteries have not been checked against the IISS Military Balance. The number of F-35s delivered is not known, and sources disagree on when the Aegis ships enter service (2027–28, or March 2028 and 2029)."
+    },
+    {
+      "part": "doctrine",
+      "text": "The December 2026 strategy documents have not been read in the original. What is said here rests on the ministry's FY2027 budget papers and press reports. Still to check: the wording on the three non-nuclear principles, the FY2031 spending level and how it is measured, and the decision on nuclear-powered submarines."
     },
     {
       "part": "leaders",
-      "text": "Outlets: NHK World, Kyodo, Asahi, Yomiuri, the ASDF site, and MOD's official X/YouTube accounts are not listed (no URLs seen). Asagumo Shimbun is described only by DSEI Japan's media-partner page, so it was left out. The GSDF press URL is as printed on a 2022 GSDF notice and was not opened."
+      "text": "Lt. Gen. Endo's given name is read 'Makoto' in US Army captions; no Japanese official English page confirms it. His birth year, and any statement since he took command in August 2026, were not found."
+    },
+    {
+      "part": "leaders",
+      "text": "Ichikawa's birth year and education rest on press reports, not an official biography, and he makes few on-record statements. One notice also calls him 'Special Adviser to the Cabinet'; confirm the title before using it."
+    },
+    {
+      "part": "leaders",
+      "text": "Koizumi's X account (@shinjirokoiz) is cited as his own by Japanese media but was not checked for verification. His party-election details come from Wikipedia, checked against the Cabinet biography. Only two of Gen. Uchikura's five stated themes (Intensity and Innovation) were found."
+    },
+    {
+      "part": "leaders",
+      "text": "The outlet list leaves out NHK World, Kyodo, Asahi, Yomiuri, Asagumo Shimbun and the ASDF site, because their addresses are not confirmed."
+    },
+    {
+      "part": "scholars",
+      "text": "Several listed works are talks, event pages or author pages rather than the written work (Jimbo, Sahashi, Michishita, Tsuruoka, Wilkins, Hughes). Takahashi's 2026 title and Tom Le's exact rank are not confirmed."
+    },
+    {
+      "part": "scholars",
+      "text": "Not profiled because no recent work or current role is confirmed: Kotani Tetsuo, Hosoya Yuichi, Ohara Bonji, Kanehara Nobukatsu, Matsuda Yasuhiro, Richard Samuels, Corey Wallace and Bhubhindar Singh. GRIPS, RIPS, the National Defense Academy and the Canon Institute are not yet listed, and some institution links go to a staff page or a sample paper."
     },
     {
       "part": "ties",
-      "text": "Partners: the Japan-ROK GSOMIA history (2016 signing, 2019 crisis, 2023 normalisation) and the US-Japan-ROK Trilateral Security Cooperation Framework (reportedly signed July 2024) were not verified by a strong source. The Japan-Italy strategic partnership (Jan 2023) appeared only in low-tier press and was left out. India's bilateral exercise names (Dharma Guardian, JIMEX, Veer Guardian) and the 2015 Japan-India equipment-transfer agreement were not verified. The Italian Senate ratification bill's own date was not captured. Several MOFA press releases (e8, e12, e23) are cited by URL with search-summary content, not opened."
+      "text": "Not confirmed by a strong source: the history of the Japan–South Korea intelligence-sharing pact, the trilateral security framework with the US and South Korea (reportedly July 2024), the 2015 equipment-transfer agreement with India, and the names of Japan's exercises with India. The 2023 Japan–Italy strategic partnership is left out for the same reason."
     },
     {
       "part": "ties",
-      "text": "US agreements: sources disagree on the 1960 Treaty's entry-into-force date (19 May vs 23 Jun 1960), so only the year is given. Other US-Japan instruments (ACSA, GSOMIA 2007, the host-nation-support Special Measures Agreement) were not verified this pass. us_agreements_sourceIds lists the sources for the US agreements."
+      "text": "Sources disagree on the day the 1960 security treaty took effect, so only the year is given. Other US–Japan agreements (logistics, intelligence sharing and host-nation support) are not confirmed here."
+    },
+    {
+      "part": "ties",
+      "text": "With Singapore: no public record names Singaporean officers at Japanese staff colleges or Japanese officers at our staff college. Not confirmed: the date of the 19th Policy Talks, and whether the MSDF has a liaison officer at the Information Fusion Centre. Check the March 2026 joint statement's wording against the official text."
+    },
+    {
+      "part": "ties",
+      "text": "Only Janes calls Exercise Singapan the first edition; MINDEF does not. Reports differ on how many countries receive Japan's Official Security Assistance in FY2026 (10, or about 12). Singapore is on no list seen."
     },
     {
       "part": "relations",
-      "text": "OSA's launch month is inferred from 'FY2023' (which began in April 2023); the NSC decision date was not captured. The exact day of the 2024 US-Japan 2+2 announcement (reported as 28 Jul 2024) was not confirmed by a captured source, so the date is given as 2024-07. GIGO's 10 Dec 2024 entry into force rests on one MOFA release whose own date was not captured. FlightGlobal dates the GCAP export-guideline approval to 25 Mar 2024, while others give 26 Mar."
+      "text": "Supplier shares are not shown. Press reports of SIPRI data put Japan at 3.9% of world arms imports in 2021–25, with one source saying about 95% came from the US; neither is confirmed from SIPRI itself."
+    },
+    {
+      "part": "relations",
+      "text": "Some dates are approximate: the launch month of Official Security Assistance is inferred from the fiscal year, the 2024 US–Japan command announcement is given as July 2024, and reports differ by a day on the 2024 export-rule change for the GCAP fighter."
     },
     {
       "part": "conops",
-      "text": "The ARDB milestone (27 Mar 2018) rests on undated INDOPACOM and Grey Dynamics pages. The 2026 review panel's reported chair (Sasae Kenichiro, 15 members) comes from one report and is left out. Defence-of-Japan and Bluebook sources were cited from search extracts, not opened."
-    },
-    {
-      "part": "relations",
-      "text": "supplier_mix is null. Secondary coverage of SIPRI's March 2026 fact sheet says Japan's share of global major-arms imports rose from 2.5% (2016-20) to 3.9% (2021-25), after a 76% rise, and one secondary source claims about 95% of Japan's imports come from the US. Neither the US share nor any other supplier share was confirmed from SIPRI itself, so no shares are given."
-    },
-    {
-      "part": "ties",
-      "text": "mod.go.jp, mofa.go.jp, pmo.gov.sg and the Japanese embassy site could not be opened from this build environment. The Japanese MOD readouts (May 2025, Nov 2025, the March 2026 Policy Talks, May 2026) and the March 2026 joint statement rest on search-result extracts. The joint statement's wording on a regular SLD ministers' meeting and on exchanges covering common platforms, lean-manning and unmanned systems comes from one search extract, so check it against the PMO/MOFA text before validation."
-    },
-    {
-      "part": "ties",
-      "text": "No public record was found of named Singaporean officers at Japanese staff colleges, or of JSDF officers at GKS CSC. MINDEF cites 'cross-attendance of courses' without detail, and the number of Singaporean cadets at Japan's NDA is not given."
-    },
-    {
-      "part": "ties",
-      "text": "Not confirmed: the date of the 19th Policy Talks (Military-to-Military Dialogue), and whether the JMSDF has an International Liaison Officer at the IFC."
-    },
-    {
-      "part": "ties",
-      "text": "Only Janes calls Exercise Singapan the 'inaugural' edition; MINDEF does not. Earlier RSN–JMSDF bilateral drills (2018 passage exercise off Yokosuka, later goodwill exercises) were not branded Singapan."
-    },
-    {
-      "part": "ties",
-      "text": "Reports differ on OSA recipient numbers for FY2026 (10 against about 12). Singapore appears in no list seen."
+      "text": "The date the amphibious brigade stood up (27 March 2018) rests on undated pages."
     },
     {
       "part": "venues",
-      "text": "Tokyo Defense Forum, DSEI Japan and NIDS international events (International Forum on War History, security symposium) were not sourced in this pass because the shared web-search budget ran out. JSC notice dates are inferred from the Japanese era codes in their URLs (H26 = 2014, R7 = 2025). The JMSDF staff college's international HADR planning course is sourced only to 2016."
+      "text": "Not yet covered: the Tokyo Defense Forum, DSEI Japan and the events of the National Institute for Defense Studies. The MSDF staff college's international disaster-relief course is sourced only to 2016."
     },
     {
       "part": "learn",
-      "text": "The FY2025 recruitment figure (11,177) and staffing figure (about 217,700 against ~247,000 in March 2026) come from secondary reporting; check them against the 2026 Defense of Japan white paper. Reports put SHIELD's completion at the end of FY2027 or in March 2028. The Australian liaison officer at JJOC is reported by Wikipedia and in search extracts only."
+      "text": "The FY2025 recruiting figure (11,177) comes from secondary reports; check it against the 2026 white paper. Reports put the SHIELD drone defence's completion at the end of FY2027 or in March 2028. The Australian liaison officer at the joint command is not confirmed by an official source."
     },
     {
       "part": "trade",
-      "text": "No source lists the 17 countries now eligible for Japanese lethal exports. Breaking Defense says they are the countries with defence equipment and technology transfer agreements, which would include Singapore (agreement signed 2023). Another outlet describes them as countries with security confidentiality agreements. Confirm before use."
+      "text": "No source lists the 17 countries that may now buy lethal equipment from Japan. Breaking Defense says they are the countries with equipment-transfer agreements, which would include Singapore (signed 2023); another outlet says countries with security-confidentiality agreements. Confirm before use."
     },
     {
       "part": "engage",
-      "text": "Holders of some Japanese posts were not re-checked after August 2026 (e.g. the JGSDF Chief of Staff, and whether Koizumi is still Minister of Defense). Lines and talking points name people only as of their dated sources."
+      "text": "People are named as of their dated sources. Check who holds each Japanese post before a meeting."
     }
   ],
   "overview": {
-    "as_of": "2026-10-14",
+    "as_of": "2027-01-02",
     "items": [
       {
         "text": "After winning a two-thirds lower-house majority on 8 February 2026, PM Takaichi's government rewrote the 2022 National Security Strategy, National Defense Strategy and Defense Buildup Program, and the cabinet adopted the new documents on 18 December 2026, a year early. They set about ¥66.3 trillion of core defence spending for FY2027-31, put unmanned systems first among four priority capabilities and set FY2027 as the deadline to decide on nuclear-powered submarines. Defence Minister Koizumi was kept on to lead the rewrite.",
@@ -10351,7 +10258,7 @@
         "when": "Mar-Oct 2026"
       },
       {
-        "text": "The JJOC has commanded all three services in operations since March 2025. The 15th Brigade on Okinawa is due to become a division within FY2026. Keen Sword (19–29 October 2026) rehearses multi-island sea denial, with US Marine anti-ship missiles on Yonaguni for the first time.",
+        "text": "The JJOC has commanded all three services in operations since March 2025. The 15th Brigade on Okinawa is due to become a division within FY2026. Exercise Keen Sword (19–29 October 2026) was planned around multi-island sea denial, with US Marine anti-ship missiles on Yonaguni for the first time.",
         "confidence": "claimed",
         "sourceIds": [
           "s31",
@@ -10381,13 +10288,14 @@
         "when": "2026-2028"
       },
       {
-        "text": "The SDF is at about 89% of its authorised 247,154. Hiring rose about 15% to 11,177 in FY2025 after pay reforms but stayed below target, and MOD expects the recruitable population to shrink about 30% by FY2045.",
+        "text": "The SDF is at 88.1% of its authorised 247,154 (March 2026). Hiring rose about 15% to 11,177 in FY2025 after pay reforms but stayed below target, and MOD expects the recruitable population to shrink about 30% by FY2045.",
         "confidence": "claimed",
         "sourceIds": [
           "s7",
           "s8",
           "s79",
-          "s78"
+          "s78",
+          "s214"
         ],
         "headline": "Too few people",
         "when": "Ongoing"
@@ -10530,7 +10438,7 @@
   "review": [
     {
       "part": "leaders",
-      "text": "The gift rules' ¥5,000 reporting threshold is confirmed in Ministry of Defense documents, but the civil-service side rests on a search extract of a National Personnel Authority page and the customs line (no sets of four or nine) on an extract of a nippon.com article. Check both before the gift ideas are used."
+      "text": "The ¥5,000 reporting threshold in the gift rules is confirmed in Ministry of Defense documents. The civil-service rule and the custom of avoiding sets of four or nine rest on search-result summaries. Check both before the gift ideas are used."
     },
     {
       "part": "leaders",
@@ -10538,7 +10446,7 @@
     },
     {
       "part": "leaders",
-      "text": "Koizumi and Ichikawa's entries now describe the December 2026 documents as adopted. Check their hooks against the official texts once they can be opened, and Koizumi's standing after the GSDF hazing inquiry."
+      "text": "Koizumi's and Ichikawa's entries describe the December 2026 documents as adopted. Check their conversation hooks against the official texts, and Koizumi's standing after the inquiry into the GSDF officer's death."
     }
   ]
 }

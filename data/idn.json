@@ -2736,7 +2736,9 @@
           "s56",
           "s57",
           "s58"
-        ]
+        ],
+        "figure": "Rp187.1 trillion",
+        "figure_note": "2026"
       },
       "usd": {
         "text": "About US$10.5-11.5 billion for the ministry line, depending on the exchange rate (IREO conversion; Katadata put the 2027 figure of Rp189 trillion at US$10.65 billion). SIPRI's broader measure gave US$15.0 billion for 2025.",
@@ -2744,7 +2746,8 @@
         "sourceIds": [
           "s59",
           "s2"
-        ]
+        ],
+        "figure": "~US$10.5–11.5 billion"
       },
       "pct_gdp": {
         "text": "About 1.0% of GDP in 2025 by SIPRI's measure, up from 0.8% in 2016 and the highest share in SIPRI's data since at least 2014.",
@@ -2752,7 +2755,9 @@
         "sourceIds": [
           "s2",
           "s60"
-        ]
+        ],
+        "figure": "~1.0%",
+        "figure_note": "2025, SIPRI"
       },
       "notes": [
         {
@@ -4992,7 +4997,7 @@
       "org": "RSIS",
       "url": "https://rsis.edu.sg/rsis-publication/idss/ip25059-an-early-assessment-of-indonesias-defence-policy-under-prabowo-stylistic-changes-directional-continuity/",
       "date": "2025-05",
-      "takeaway": "Its title gives the argument: Prabowo's first months changed the style of defence policy more than its direction. Only the title and a search extract were captured; read it before quoting.",
+      "takeaway": "Its title gives the argument: Prabowo's first months changed the style of defence policy more than its direction. Based on the title and a summary; read it before quoting.",
       "tier": "think-tank"
     },
     {
@@ -5024,7 +5029,7 @@
       "title": "Expansion of the Indonesian Army: A creeping dual function?",
       "org": "Fulcrum (ISEAS-Yusof Ishak Institute)",
       "url": "https://fulcrum.sg/article/commentaries/expansion-of-the-indonesian-army-a-creeping-dual-function/",
-      "takeaway": "Asks whether the army's expansion amounts to a creeping return of dwifungsi, the Suharto-era doctrine that gave the military a political and social role. Only the title and a search extract were captured.",
+      "takeaway": "Asks whether the army's expansion amounts to a creeping return of dwifungsi, the Suharto-era doctrine that gave the military a political and social role. Based on the title and a summary only.",
       "tier": "think-tank"
     },
     {
@@ -5032,14 +5037,14 @@
       "org": "Indonesia at Melbourne (University of Melbourne)",
       "url": "https://indonesiaatmelbourne.unimelb.edu.au/will-the-new-military-law-bring-back-soehartos-dual-function/",
       "date": "2025-03",
-      "takeaway": "Asks whether the March 2025 TNI law revives dwifungsi. Read with the HRW and UGM criticism of the same law. Only the title and a search extract were captured.",
+      "takeaway": "Asks whether the March 2025 TNI law revives dwifungsi. Read with the HRW and UGM criticism of the same law. Based on the title and a summary only.",
       "tier": "academic"
     },
     {
       "title": "How Prabowo is expanding the military's civilian role as an instrument of presidential rule",
       "org": "Indonesia at Melbourne (University of Melbourne)",
       "url": "https://indonesiaatmelbourne.unimelb.edu.au/how-prabowo-is-expanding-the-militarys-civilian-role-as-an-instrument-of-presidential-rule/",
-      "takeaway": "Argues, as its title says, that the military's growing civilian role serves as an instrument of presidential rule. Only the title and a search extract were captured.",
+      "takeaway": "Argues, as its title says, that the military's growing civilian role serves as an instrument of presidential rule. Based on the title and a summary only.",
       "tier": "academic"
     },
     {
@@ -5047,7 +5052,7 @@
       "org": "East Asia Forum",
       "url": "https://eastasiaforum.org/2026/02/16/indonesias-hard-charging-defence-minister-delivers-politics-not-reform/",
       "date": "2026-02-16",
-      "takeaway": "Judges, as its title says, that Defence Minister Sjafrie delivers politics rather than reform. Useful as a critical outside view of the minister; only the title was captured.",
+      "takeaway": "Judges, as its title says, that Defence Minister Sjafrie delivers politics rather than reform. Useful as a critical outside view of the minister; based on the title only.",
       "tier": "academic"
     },
     {
@@ -5063,7 +5068,7 @@
       "org": "RSIS",
       "url": "https://rsis.edu.sg/rsis-publication/idss/ip22063-new-defence-structures-in-riau-islands-implications-and-challenges/",
       "date": "2022-11-08",
-      "takeaway": "Looks at the new defence structures being set up in the Riau Islands, next to Singapore, and what they mean for the region. Directly relevant to the SAF; only the title and a search extract were captured.",
+      "takeaway": "Looks at the new defence structures being set up in the Riau Islands, next to Singapore, and what they mean for the region. Directly relevant to the SAF; based on the title and a summary only.",
       "tier": "think-tank"
     },
     {
@@ -7475,7 +7480,7 @@
   "gaps": [
     {
       "part": "force",
-      "text": "WebFetch was blocked for almost every site, and the shared web-search budget ran out before the pass was complete. Most claims rest on search-result extracts of the cited pages; only MINDEF (Singapore) releases and SIPRI fact sheets were opened in full. Open the Indonesian official pages before validation."
+      "text": "Most claims rest on search-result summaries of the cited pages, not the full pages. Only MINDEF (Singapore) releases and SIPRI fact sheets were read in full. Open the Indonesian official pages before sign-off."
     },
     {
       "part": "manpower",
@@ -7511,7 +7516,7 @@
     },
     {
       "part": "scholars",
-      "text": "Scholars, outlets and institutions were compiled from material already found when the search budget ran out: the scholars list is SIPRI- and RSIS-heavy, and leading Indonesian analysts (for example at CSIS Jakarta, Lab 45 or Unhan) are missing. Several scholarship takeaways rest only on titles and are marked so."
+      "text": "The scholar list leans on SIPRI and RSIS. Leading Indonesian analysts (for example at CSIS Jakarta, Lab 45 and Unhan) are still missing, and several takeaways rest on titles only and say so."
     },
     {
       "part": "relations",

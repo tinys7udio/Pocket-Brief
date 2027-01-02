@@ -2898,7 +2898,9 @@
           "s12",
           "s13",
           "s95"
-        ]
+        ],
+        "figure": "₱305.87 billion",
+        "figure_note": "2026"
       },
       "usd": {
         "text": "About US$5.3bn. Janes converted the ₱299.3bn executive proposal to about US$5.2bn; the enacted figure is slightly higher.",
@@ -2906,7 +2908,8 @@
         "sourceIds": [
           "s96",
           "s3"
-        ]
+        ],
+        "figure": "~US$5.3 billion"
       },
       "pct_gdp": {
         "text": "SIPRI: 1.30% of GDP in 2025 (US$6.4bn). SIPRI's figure is broader than the DND budget because it includes military pensions, which the Philippine budget carries separately.",
@@ -2914,7 +2917,9 @@
         "sourceIds": [
           "s14",
           "s15"
-        ]
+        ],
+        "figure": "1.30%",
+        "figure_note": "2025, SIPRI"
       },
       "notes": [
         {
@@ -4135,7 +4140,7 @@
           ]
         },
         {
-          "text": "The DND said on his appointment that he brings 'operational urgency and strategic direction' to the Navy. He set out four priorities on taking command, but they were not captured in this pass.",
+          "text": "The DND said on his appointment that he brings 'operational urgency and strategic direction' to the Navy. He set out four priorities on taking command; they have not been found in print.",
           "confidence": "claimed",
           "sourceIds": [
             "s197",
@@ -4613,7 +4618,7 @@
       "url": "https://www.dnd.gov.ph/",
       "kind": "official",
       "lang": "en",
-      "note": "Statements and press releases of the Secretary and the DND. Not reachable from the research environment in this pass."
+      "note": "Statements and press releases of the Secretary and the DND. Address not checked."
     },
     {
       "name": "Department of Budget and Management: budget documents",
@@ -4648,7 +4653,7 @@
       "url": "https://navy.mil.ph/",
       "kind": "mil-site",
       "lang": "en",
-      "note": "Navy news and fleet announcements. Not reachable from the research environment in this pass."
+      "note": "Navy news and fleet announcements. Address not checked."
     },
     {
       "name": "Philippine Daily Inquirer (Global Nation and News)",
@@ -4771,14 +4776,14 @@
       "org": "Lowy Institute, The Interpreter",
       "url": "https://www.lowyinstitute.org/the-interpreter/between-highlands-and-the-high-sea-what-awaits-the-next-philippine-military-chief",
       "date": "2026-07",
-      "takeaway": "Frames the new AFP chief's task as balancing the remaining internal-security mission on land with the external maritime mission (topic as given in the title; full text not read in this pass).",
+      "takeaway": "Frames the new AFP chief's task as balancing the remaining internal-security mission on land with the external maritime mission (topic as given in the title; full text not read).",
       "tier": "think-tank"
     },
     {
       "title": "The Philippines needs an air power strategy, not just new fighters",
       "org": "Fulcrum (ISEAS)",
       "url": "https://fulcrum.sg/article/commentaries/the-philippines-needs-an-air-power-strategy-not-just-new-fighters/",
-      "takeaway": "Argues that the multirole fighter decision should follow from an air-power strategy rather than drive it (as the title states; full text not read in this pass).",
+      "takeaway": "Argues that the multirole fighter decision should follow from an air-power strategy rather than drive it (as the title states; full text not read).",
       "tier": "think-tank"
     },
     {
@@ -4786,7 +4791,7 @@
       "org": "Fulcrum (ISEAS)",
       "url": "https://fulcrum.sg/article/commentaries/france-philippines-new-defence-agreement-a-pivotal-step/",
       "date": "2026",
-      "takeaway": "Treats the March 2026 visiting-forces agreement, the Philippines' first with a European state, as a pivotal widening of its partners (full text not read in this pass).",
+      "takeaway": "Treats the March 2026 visiting-forces agreement, the Philippines' first with a European state, as a pivotal widening of its partners (full text not read).",
       "tier": "think-tank"
     },
     {
@@ -4801,14 +4806,14 @@
       "title": "Between silence and spotlight: strategic rethinking of regional transparency in the South China Sea (YL Blog 126)",
       "org": "Pacific Forum",
       "url": "https://pacforum.org/publications/yl-blog-126-between-silence-and-spotlight-strategic-rethinking-regional-transparency-in-the-south-china-sea",
-      "takeaway": "A Young Leaders essay on when and how regional states should publicise incidents at sea (full text not read in this pass).",
+      "takeaway": "A Young Leaders essay on when and how regional states should publicise incidents at sea (full text not read).",
       "tier": "think-tank"
     },
     {
       "title": "Occupational risk: Chinese presence surges at Scarborough Shoal",
       "org": "Asia Maritime Transparency Initiative, CSIS",
       "url": "https://amti.csis.org/occupational-risk-chinese-presence-surges-at-scarborough-shoal/",
-      "takeaway": "Tracks a surge in Chinese government and militia presence at Scarborough Shoal using open-source ship data (as the title states; full text not read in this pass).",
+      "takeaway": "Tracks a surge in Chinese government and militia presence at Scarborough Shoal using open-source ship data (as the title states; full text not read).",
       "tier": "think-tank"
     },
     {
@@ -7106,11 +7111,11 @@
   "gaps": [
     {
       "part": "force",
-      "text": "Direct fetches of Philippine government, military, news and think-tank sites were blocked from the research environment, and the shared web-search budget ran out before the pass was complete. Most claims rest on search-result extracts of the cited pages; MINDEF releases, SIPRI files and Commons pages were read in full. Open the cited pages before validation."
+      "text": "Most claims rest on search-result summaries of the cited pages, not the full pages. MINDEF (Singapore) releases and SIPRI files were read in full. Open the Philippine official and press pages before sign-off."
     },
     {
       "part": "force",
-      "text": "ORBAT: headquarters locations come from Wikipedia and press extracts, and hq_geo coordinates are approximate (town or city centre, not the camp gate). Not listed because their headquarters were not confirmed: 4th, 8th, 9th, 10th and 11th Infantry Divisions, the Philippine Marine Corps headquarters and brigades, the Western Naval Command, Special Operations Command and the Joint Task Force-National Capital Region."
+      "text": "Headquarters locations come from Wikipedia and press reports, and the map points are approximate (town or city centre, not the camp gate). Not listed because their headquarters are not confirmed: 4th, 8th, 9th, 10th and 11th Infantry Divisions, the Philippine Marine Corps headquarters and brigades, the Western Naval Command, Special Operations Command and the Joint Task Force-National Capital Region."
     },
     {
       "part": "manpower",
@@ -7126,7 +7131,7 @@
     },
     {
       "part": "leaders",
-      "text": "Birth years were confirmed only for Secretary Teodoro (1964; birthplace reported inconsistently). Teodoro's Harvard LL.M. (1997) rests on a search extract of a Manila Bulletin page IREO could not open. Still undated: Nafarrete's J3 post and his 2015–2020 posts, Gumiran's 7th Infantry Battalion command, Madriaga's 302nd Brigade command, and Javier's Western Naval Command and Chief of Naval Staff posts. Gumiran's 602nd Brigade and Javier's Naval Forces Western Mindanao start years are worked back from reported durations (marked c.). Javier's PMA class and education, his four priorities on taking command, and Madriaga's appointment date were not found."
+      "text": "Birth years are confirmed only for Secretary Teodoro (1964; reports of the birthplace differ). Teodoro's Harvard LL.M. (1997) rests on a Manila Bulletin summary. Still undated: Nafarrete's J3 post and 2015–2020 posts, Gumiran's 7th Infantry Battalion command, Madriaga's 302nd Brigade command, and Javier's Western Naval Command and Chief of Naval Staff posts. Gumiran's 602nd Brigade and Javier's Naval Forces Western Mindanao start years are worked back from reported durations (marked c.). Javier's PMA class, education and four priorities on taking command, and Madriaga's appointment date, were not found."
     },
     {
       "part": "leaders",
@@ -7142,11 +7147,11 @@
     },
     {
       "part": "ties",
-      "text": "EDCA (2014) and its nine sites, the US-Japan-Australia-Philippines 'Squad' ministers' format, and Exercises KAMANDAG, Sama Sama and Alon were not researched in this pass. The EDCA year is listed from general reference and needs a source."
+      "text": "Not yet researched: EDCA (2014) and its nine sites, the US-Japan-Australia-Philippines 'Squad' ministers' format, and Exercises KAMANDAG, Sama Sama and Alon. The EDCA year still needs a source."
     },
     {
       "part": "ties",
-      "text": "South China Sea incidents are described from Philippine and US accounts; Chinese statements were not captured except where press quotes them. A reported violent clash near Second Thomas Shoal on 20 July 2026 appears only in a Manila Times extract with no usable URL and is left out."
+      "text": "South China Sea incidents are described from Philippine and US accounts; Chinese statements appear only where press quotes them. A reported violent clash near Second Thomas Shoal on 20 July 2026 rests on one Manila Times report that could not be confirmed, so it is left out."
     },
     {
       "part": "ties",
@@ -7162,7 +7167,7 @@
     },
     {
       "part": "scholars",
-      "text": "Only seven named scholars could be confirmed, four of them SIPRI arms-transfer staff writing on the region generally. Authors of the Lowy, Fulcrum, Diplomat, Pacific Forum and AMTI pieces were not captured, and several scholarship takeaways rest on titles only (marked). Philippine academics (for example at the University of the Philippines or the Stratbase ADR Institute) need a further pass."
+      "text": "Only seven named scholars are confirmed, four of them SIPRI arms-transfer staff who write on the region generally. Authors of the Lowy, Fulcrum, Diplomat, Pacific Forum and AMTI pieces are not named, and several takeaways rest on titles only and say so. Philippine academics (for example at the University of the Philippines or the Stratbase ADR Institute) are still to be added."
     },
     {
       "part": "capabilities",
@@ -7170,7 +7175,7 @@
     },
     {
       "part": "outlets",
-      "text": "The AFP (afp.mil.ph) and Philippine Air Force websites were not reached and are not listed. Several outlets were not reachable from the research environment."
+      "text": "The AFP (afp.mil.ph) and Philippine Air Force websites are not listed because their pages have not been checked. Several other outlets' addresses are also unchecked."
     }
   ],
   "overview": {
@@ -7387,7 +7392,7 @@
   "review": [
     {
       "part": "leaders",
-      "text": "Most career steps added in December 2026 rest on search extracts IREO could not open, and two cite blog reposts (the 1101st Brigade handover and Madriaga's retirement). Nafarrete's Presidential Security Group years are 2010–2015 here but 2011–2015 in another copy, and no promotion date to lieutenant general was found for him. Check before quoting."
+      "text": "Most career steps added in December 2026 rest on search-result summaries, not the full pages, and two cite blog reposts (the 1101st Brigade handover and Madriaga's retirement). Nafarrete's Presidential Security Group years are 2010–2015 here but 2011–2015 in another copy, and no date for promotion to lieutenant general was found. Check before quoting."
     }
   ]
 }
