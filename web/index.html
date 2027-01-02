@@ -52,10 +52,10 @@
     color-scheme: light;
     --bg: #f3f5f7; --bg-raised: #ffffff; --bg-raised-2: #f7f9fa; --bg-sunk: #e9edf0; --bg-hover: #eef2f5;
     --line: rgba(16, 26, 36, .08); --line-strong: rgba(16, 26, 36, .17);
-    --fg: #17212b; --fg-2: #47545f; --fg-3: #63707b;
+    --fg: #17212b; --fg-2: #47545f; --fg-3: #59656f;
     --accent: #1f5fb8; --accent-wash: rgba(31, 95, 184, .09);
     --solid-bg: #1f2c37; --solid-fg: #ffffff;
-    --good: #157a3d; --good-wash: rgba(21, 122, 61, .09);
+    --good: #11682f; --good-wash: rgba(21, 122, 61, .09);
     --warn: #8f5b00; --warn-wash: rgba(176, 112, 0, .11);
     --bad: #b3322f; --bad-wash: rgba(179, 50, 47, .09);
     --bar: #b8c5cf;
@@ -69,10 +69,10 @@
   color-scheme: light;
   --bg: #f3f5f7; --bg-raised: #ffffff; --bg-raised-2: #f7f9fa; --bg-sunk: #e9edf0; --bg-hover: #eef2f5;
   --line: rgba(16, 26, 36, .08); --line-strong: rgba(16, 26, 36, .17);
-  --fg: #17212b; --fg-2: #47545f; --fg-3: #63707b;
+  --fg: #17212b; --fg-2: #47545f; --fg-3: #59656f;
   --accent: #1f5fb8; --accent-wash: rgba(31, 95, 184, .09);
   --solid-bg: #1f2c37; --solid-fg: #ffffff;
-  --good: #157a3d; --good-wash: rgba(21, 122, 61, .09);
+  --good: #11682f; --good-wash: rgba(21, 122, 61, .09);
   --warn: #8f5b00; --warn-wash: rgba(176, 112, 0, .11);
   --bad: #b3322f; --bad-wash: rgba(179, 50, 47, .09);
   --bar: #b8c5cf;
@@ -219,9 +219,9 @@ a.ibtn { text-decoration: none; }
 .claim-title { font: 600 17px/1.3 var(--font-body); margin: 0 0 4px; }
 .claim-text { margin: 0; text-wrap: pretty; }
 .claim-text.lead { font: 500 21px/1.48 var(--font-body); letter-spacing: -.005em; }
-.claim-text.stat { font: 700 26px/1.15 var(--font-display); }
+.claim-fig { margin: 0 0 8px; font: 700 28px/1.15 var(--font-display); text-wrap: balance; }
+.claim-fig small { display: block; margin-top: 4px; font: 500 13px/1.35 var(--font-body); color: var(--fg-3); }
 .num { font-family: var(--font-display); font-weight: 700; font-size: 1.1em; color: var(--fg); }
-.claim-text.stat .num { font-size: 1em; }
 .claim-meta { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 10px; margin-top: 10px; width: 100%; min-height: 32px; border-radius: 6px; }
 .claim-chev { margin-left: auto; color: var(--fg-3); display: inline-flex; transition: transform .2s; }
 .is-open > .claim-meta .claim-chev { transform: rotate(180deg); }
@@ -814,14 +814,7 @@ button.rail-country[aria-expanded="true"] { box-shadow: 0 0 0 1.5px var(--accent
 .pal-t mark { background: var(--accent-wash); color: var(--fg); box-shadow: inset 0 -2px 0 var(--accent); border-radius: 2px; padding: 0 1px; }
 .pal-empty { padding: 18px 14px; color: var(--fg-3); font-size: 14px; }
 .pal-foot { display: flex; gap: 14px; padding: 8px 14px; box-shadow: 0 -1px 0 var(--line); font-size: 12px; color: var(--fg-3); }
-.proto { position: fixed; z-index: 41; right: 10px; left: 10px; bottom: calc(var(--tab-h) + 10px + env(safe-area-inset-bottom, 0px)); max-height: 78vh; overflow: auto; padding: 16px; border-radius: 16px; background: var(--bg-raised); box-shadow: var(--shadow), 0 0 0 1px var(--line-strong); animation: up .2s cubic-bezier(.2, .8, .2, 1); }
-.proto-tag { font: 500 11px/1.3 var(--font-mono); letter-spacing: .06em; text-transform: uppercase; color: var(--warn); }
-.proto p.lede { margin: 6px 0 14px; font-size: 13.5px; color: var(--fg-2); }
-.proto label { display: block; font-size: 14px; font-weight: 600; margin-bottom: 6px; }
-.proto input[type=range] { width: 100%; accent-color: var(--accent); height: 28px; }
-.pgroup { padding: 12px 0; box-shadow: 0 -1px 0 var(--line); }
-.readout { display: grid; grid-template-columns: auto 1fr; gap: 6px 10px; align-items: center; font-size: 13px; color: var(--fg-2); margin-top: 8px; }
-.readout code { font: 500 11.5px/1.35 var(--font-mono); color: var(--fg); }
+.cpanel { position: fixed; z-index: 41; right: 10px; left: 10px; bottom: calc(var(--tab-h) + 10px + env(safe-area-inset-bottom, 0px)); max-height: 78vh; overflow: auto; padding: 16px; border-radius: 16px; background: var(--bg-raised); box-shadow: var(--shadow), 0 0 0 1px var(--line-strong); animation: up .2s cubic-bezier(.2, .8, .2, 1); }
 .pbtn { height: 38px; padding: 0 14px; border-radius: 9px; box-shadow: inset 0 0 0 1px var(--line-strong); font-size: 14px; font-weight: 600; display: inline-flex; align-items: center; gap: 8px; justify-content: center; }
 .pbtn:hover { background: var(--bg-hover); }
 .boot { padding: 48px var(--gutter); text-align: center; color: var(--fg-2); }
@@ -839,7 +832,7 @@ button.rail-country[aria-expanded="true"] { box-shadow: 0 0 0 1.5px var(--accent
   .hero .ph { aspect-ratio: 21 / 9; }
   .hero-over h1 { font-size: 60px; }
   .hero-map { grid-template-columns: minmax(0, 1fr) 150px; } .hero-map svg { width: 150px; } .hero-map h1 { font-size: 64px; }
-  .proto { left: auto; width: 370px; }
+  .cpanel { left: auto; width: 370px; }
   .palette { top: 10vh; }
   .acts li { grid-template-columns: 170px minmax(0, 1fr); gap: 12px; align-items: baseline; }
 }
@@ -870,7 +863,7 @@ button.rail-country[aria-expanded="true"] { box-shadow: 0 0 0 1.5px var(--accent
   .hero { margin: 18px 0 0; border-radius: 18px; }
   .tabbar { display: none; }
   .totop { bottom: 24px; right: 24px; }
-  .proto { right: auto; left: calc(var(--rail-w) + 16px); bottom: 16px; }
+  .cpanel { right: auto; left: calc(var(--rail-w) + 16px); bottom: 16px; }
 }
 @media (min-width: 1360px) {
   .app { display: grid; grid-template-columns: minmax(0, 1fr) 344px; }
@@ -1066,7 +1059,6 @@ button.rail-country:hover { background: var(--bg-hover); }
 @media (max-width: 639px) { .hm-pg-w { display: none; } .hm-pl { display: flex; } .hm-pan .hm-canvas { width: 780px; } .hm-map { padding: 12px 12px 8px; } .hm-title h1 { font-size: 30px; } .hm-pg { --rh: 92px; } .hm-rh { font-size: 15px; } }
 @media (min-width: 1024px) { .hm-brand { margin-right: 12px; } .hm-crumbs { order: 0; width: auto; margin-right: auto; } .hm-main { padding-top: 20px; gap: 16px; } }
 @media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation-duration: .001ms !important; transition-duration: .001ms !important; scroll-behavior: auto !important; } }
-@media (max-width: 639px) { .osx { display: none; } }
 @media (max-width: 420px) { .quick ol { grid-template-columns: 1fr; } .quick a { min-height: 0; flex-direction: row; align-items: baseline; gap: 8px; } }
 @media (max-width: 370px) { .tab { font-size: 10.5px; } .hdr-state { grid-template-columns: 1fr; } .lcards { grid-template-columns: 1fr; } }
 </style>
@@ -1140,7 +1132,6 @@ button.rail-country:hover { background: var(--bg-hover); }
     target: '<circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="6"/><circle cx="12" cy="12" r="2"/>',
     book: '<path d="M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H20v20H6.5a2.5 2.5 0 0 1 0-5H20"/>',
     swap: '<path d="M8 3 4 7l4 4"/><path d="M4 7h16"/><path d="m16 21 4-4-4-4"/><path d="M20 17H4"/>',
-    sliders: '<path d="M4 21v-7M4 10V3M12 21v-9M12 8V3M20 21v-5M20 12V3M2 14h4M10 8h4M18 16h4"/>',
     refresh: '<path d="M3 12a9 9 0 0 1 9-9 9.75 9.75 0 0 1 6.74 2.74L21 8"/><path d="M21 3v5h-5"/><path d="M21 12a9 9 0 0 1-9 9 9.75 9.75 0 0 1-6.74-2.74L3 16"/><path d="M8 16H3v5"/>',
     badge: '<path d="M3.85 8.62a4 4 0 0 1 4.78-4.77 4 4 0 0 1 6.74 0 4 4 0 0 1 4.78 4.78 4 4 0 0 1 0 6.74 4 4 0 0 1-4.77 4.78 4 4 0 0 1-6.75 0 4 4 0 0 1-4.78-4.77 4 4 0 0 1 0-6.76Z"/><path d="m9 12 2 2 4-4"/>',
     pencil: '<path d="M12 20h9"/><path d="M16.38 3.62a1 1 0 0 1 3 3L7.37 18.64a2 2 0 0 1-.86.5l-2.87.84a.5.5 0 0 1-.62-.62l.84-2.87a2 2 0 0 1 .5-.86z"/>',
@@ -1184,8 +1175,9 @@ button.rail-country:hover { background: var(--bg-hover); }
   const isFlagged = s => !!(s && (s.flagged || s.tier === 'state-media'));
   const bars = t => { const x = TIERS[t] || { bars: 0 }; return `<span class="bars b${x.bars}${x.flagged ? ' flagged' : ''}" aria-hidden="true"><i></i><i></i><i></i><i></i></span>`; };
   const conf = c => (c === 'assessed' ? `<span class="conf conf-assessed" title="Assessed: what we judge">${DIAMOND_FILL}Assessed</span>` : `<span class="conf conf-claimed" title="Claimed: what they say">${DIAMOND_LINE}Claimed</span>`);
-  const NUM_RE = /(?<![\w\-–\/.#&])((?:~|≈)?[$€£]?\d[\d,]*(?:\.\d+)?(?:\s?[–-]\s?[$€£]?\d[\d,]*(?:\.\d+)?)?(?:\s?(?:%|B|bn|billion|k)(?![\w]))?\+?)(?![\w])/g;
-  const emph = text => esc(text).replace(NUM_RE, m => (/^(19|20)\d\d([–-](19|20)\d\d)?$/.test(m) ? m : `<b class="num">${m}</b>`));
+  const NUM_RE = /(?<![\w\-–\/.#&$¥₱])((?:~|≈)?(?:US\$|S\$|A\$|RM|Rp|[$€£¥₱])?\d[\d,]*(?:\.\d+)?(?:\s?[–-]\s?(?:US\$|[$€£¥₱])?\d[\d,]*(?:\.\d+)?)?(?:\s?(?:%|bn|[BTMk]|billion|trillion|million)(?![\w]))?\+?)(?!\w|\.\d)/g;
+  // Years, day numbers ("26 December") and list markers ("(1)") stay plain; only quantities are emphasised.
+  const emph = text => esc(text).replace(NUM_RE, (m, _g, at, all) => (/^(19|20)\d\d([–-](19|20)\d\d)?$/.test(m) || (/^\d{1,2}([–-]\d{1,2})?$/.test(m) && (/^\s(Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec)/.test(all.slice(at + m.length)) || (all[at - 1] === '(' && all[at + m.length] === ')'))) ? m : `<b class="num">${m}</b>`));
   const initials = name => { const w = String(name).split(/\s+/).filter(x => x && !/[.)]$/.test(x) && !/^[(a-z]/.test(x) && !/^(gen|lt|maj|col|brig|adm|vadm|radm|cdr|capt|dr|prof|mr|ms)$/i.test(x)); const last = w.length > 1 ? w[w.length - 1].split('-').map(x => x[0]).join('') : ''; return (((w[0] || '')[0] || '') + last).toUpperCase(); };
 
   /* ===== preserved core logic (mirrors lib/freshness.ts in the build) ===== */
@@ -1195,14 +1187,14 @@ button.rail-country:hover { background: var(--bg-hover); }
   function validation(c, now) { if (c.status !== 'validated' || !c.last_reviewed) return { state: 'draft' }; return { state: 'validated', by: c.reviewed_by, on: c.last_reviewed, age: Math.max(0, daysBetween(parseISO(c.last_reviewed), now)) }; }
 
   /* ===== state ===== */
-  const freshState = () => ({ d: null, geo: null, stage: 'brief', part: null, scrollPos: {}, showAll: false, open: new Set(), closed: new Set(), active: null, simDays: 0, simValid: null, explain: null, theme: null, overlay: null, palQ: '', palSel: 0, year: null, pYear: null, measure: 'pct', obSel: null, orbatOpen: new Set(), orbatType: 'all', capTab: 'all', mediaType: 'all', learnDomain: 'all', tie: 0, unitSel: null, srcTier: 'all' });
+  const freshState = () => ({ d: null, geo: null, stage: 'brief', part: null, scrollPos: {}, showAll: false, open: new Set(), closed: new Set(), active: null, explain: null, theme: null, overlay: null, palQ: '', palSel: 0, year: null, pYear: null, measure: 'pct', obSel: null, orbatOpen: new Set(), orbatType: 'all', capTab: 'all', mediaType: 'all', learnDomain: 'all', tie: 0, unitSel: null, srcTier: 'all' });
   const S = freshState();
   let MANIFEST = { countries: [] };
   let VIEW = 'brief', WORLD = null; // VIEW: 'home' (world or region overview) or 'brief'
   const HOME = { region: null };
   let SRC = new Map(), CITES = new Map(), LINKED = new Set(), INDEX = [], PART_CLAIMS = {}, PART_REFS = {}, INTEGRITY = null, PHOTOS = new Map();
-  const today = () => { const n = new Date(); return new Date(Date.UTC(n.getFullYear(), n.getMonth(), n.getDate()) + S.simDays * 864e5); };
-  const country = () => (S.simValid ? Object.assign({}, S.d, { status: 'validated', reviewed_by: 'Reviewing officer (demo)', last_reviewed: S.simValid }) : S.d);
+  const today = () => { const n = new Date(); return new Date(Date.UTC(n.getFullYear(), n.getMonth(), n.getDate())); };
+  const country = () => S.d;
   const stageById = id => STAGES.find(s => s.id === id);
 
   /* ===== data walking ===== */
@@ -1359,8 +1351,9 @@ button.rail-country:hover { background: var(--bg-hover); }
     const ids = c.sourceIds || [], srcs = ids.map(x => SRC.get(x)).filter(Boolean).sort((a, b) => tierRank(a.tier) - tierRank(b.tier)), unknown = ids.filter(x => !SRC.has(x));
     const best = srcs[0], flagged = srcs.some(isFlagged), open = isOpen(id), fmt = t => (o.emph ? emph(t) : esc(t)), title = o.title || c.headline;
     let body = title ? `<h3 class="claim-title">${esc(title)}</h3><p class="claim-text">${fmt(c.text)}</p>` : '';
-    if (!body && o.split) { const m = c.text.match(/^([^:]{2,44}):\s+([\s\S]+)$/); if (m) body = `<h3 class="claim-title">${esc(m[1])}</h3><p class="claim-text">${fmt(m[2])}</p>`; }
-    if (!body) body = `<p class="claim-text${o.lead ? ' lead' : ''}${o.stat ? ' stat' : ''}">${fmt(c.text)}</p>`;
+    if (!body && o.split) { const m = c.text.match(/^([^:]{2,44}):\s+([\s\S]+)$/); if (m) body = `<h3 class="claim-title">${esc(m[1])}</h3><p class="claim-text">${fmt(m[2].charAt(0).toUpperCase() + m[2].slice(1))}</p>`; }
+    if (!body) body = `<p class="claim-text${o.lead ? ' lead' : ''}">${fmt(c.text)}</p>`;
+    if (c.figure) body = `<p class="claim-fig">${esc(c.figure)}${c.figure_note ? `<small>${esc(c.figure_note)}</small>` : ''}</p>${body}`;
     const cid = 'cs-' + id.replace(/[^\w-]/g, '_'), label = o.label || (c.date ? fmtDate(c.date) : '');
     return `<div class="claim claim--${o.variant || 'row'}${open ? ' is-open' : ''}${S.active === id ? ' is-active' : ''}" data-claim="${esc(id)}" data-anchor="${esc(id)}">
       ${label ? `<div class="claim-label">${esc(label)}</div>` : ''}${body}
@@ -1436,14 +1429,13 @@ button.rail-country:hover { background: var(--bg-hover); }
     let ex = '';
     if (S.explain === 'currency') ex = `<div class="explain"><b>Currency</b> is how recently open sources were swept: last sweep <b>${esc(fmtDate(c.last_refresh))}</b>, ${ago(f.age)}. Fresh up to ${FRESH_DAYS} days, aging up to ${AGING_DAYS}, stale after that. Officer sign-off never changes it.</div>`;
     if (S.explain === 'validation') ex = v.state === 'validated' ? `<div class="explain"><b>Validation</b> is officer sign-off. Signed by <b>${esc(v.by)}</b> on <b>${esc(fmtDate(v.on))}</b>, ${ago(v.age)}. A newer sweep never changes it, so check currency separately.</div>` : `<div class="explain"><b>Validation</b> is officer sign-off. This brief was drafted by AI from open sources and <b>no officer has signed it off yet</b>. Treat every line as draft. A newer sweep never changes this.</div>`;
-    $('#hdr').innerHTML = `<div class="osbar"><b>Open sources only</b> · Public information<span class="osx"> · Interactive prototype</span></div>
+    $('#hdr').innerHTML = `<div class="osbar"><b>Open sources only</b> · Public information</div>
       <div class="hdr-in"><a class="hdr-id${MANIFEST.countries.length > 1 ? ' has-sw' : ''}" href="#brief" data-act="stage" data-id="brief" data-top="1">${flagMark('', true)}<span class="hdr-name"><span class="eyebrow"><span class="lng">IREO Pocket Brief</span><span class="sht">IREO · open sources only</span></span><strong>${esc(c.name)}</strong></span></a>${MANIFEST.countries.length > 1 ? `<button class="hdr-id hdr-sw" data-act="countries" aria-haspopup="dialog" aria-expanded="false" aria-label="${esc(c.name)}: switch country">${flagMark('', true)}<span class="hdr-name"><span class="eyebrow">IREO · open sources only</span><strong>${esc(c.name)}${icon('chevDown')}</strong></span></button>` : ''}
         <div class="hdr-state">
           <button class="state" data-act="explain" data-k="currency" aria-expanded="${S.explain === 'currency'}"><span class="state-k">${icon('refresh')}Currency</span><span class="chip st-${f.level}">${icon('clock')}${fl} · swept ${ago(f.age)}</span></button>
           <button class="state" data-act="explain" data-k="validation" aria-expanded="${S.explain === 'validation'}"><span class="state-k">${icon('badge')}Validation</span>${vChip}</button></div>
         <div class="hdr-act"><a class="ibtn" href="./" data-act="home" aria-label="World overview">${icon('globe')}<span class="lbl">World</span></a>
           <button class="ibtn" data-act="search" aria-label="Search this brief">${icon('search')}<span class="lbl">Search</span><span class="kbd">/</span></button>
-          <button class="ibtn only-m" data-act="proto" aria-label="Prototype controls">${icon('sliders')}</button>
           <button class="ibtn" data-act="theme" aria-label="Switch to ${isDark() ? 'light' : 'dark'} mode">${icon(isDark() ? 'sun' : 'moon')}</button></div></div>${ex}<div class="hdr-prog" aria-hidden="true"><i></i></div>`;
     measureHeader();
   }
@@ -1458,7 +1450,7 @@ button.rail-country:hover { background: var(--bg-hover); }
       ${(() => { const inner = `${flagMark('', true)}<div><strong>${esc(c.name)}</strong><small>${plural(c.sources.length, 'open source')}</small></div>${symbols('forces').slice(-1).map(s => symImg(s, 'emb')).join('')}`; return MANIFEST.countries.length > 1 ? `<button class="rail-country" data-act="countries" aria-haspopup="dialog" aria-expanded="false" aria-label="${esc(c.name)}: switch country (C)">${inner}<span class="rc-chev">${icon('chevDown')}</span></button>` : `<div class="rail-country">${inner}</div>`; })()}
       <ol class="toc">${STAGES.map(st => `<li><a href="#${st.id}" data-act="stage" data-id="${st.id}" data-top="1"${S.stage === st.id ? ' aria-current="page"' : ''}><span class="n">${st.n || icon('book')}</span><span>${esc(st.title)}</span></a>
         ${stageParts(st).length ? `<ol>${stageParts(st).map(p => `<li><a href="#${p.id}" data-act="part" data-part="${p.id}"${S.stage === st.id && S.part === p.id ? ' aria-current="true"' : ''}>${esc(p.title)}</a></li>`).join('')}</ol>` : ''}</li>`).join('')}</ol>
-      <div class="rail-foot"><div class="rail-keys"><span class="kbd">1</span>–<span class="kbd">5</span> stages · <span class="kbd">/</span> search${MANIFEST.countries.length > 1 ? ' · <span class="kbd">C</span> country' : ''}</div><button class="pbtn" data-act="proto">${icon('sliders')}Prototype controls</button></div>`;
+      <div class="rail-foot"><div class="rail-keys"><span class="kbd">1</span>–<span class="kbd">5</span> stages · <span class="kbd">/</span> search${MANIFEST.countries.length > 1 ? ' · <span class="kbd">C</span> country' : ''}</div></div>`;
   }
   function renderTabbar() { $('#tabbar').innerHTML = STAGES.map(st => `<a class="tab" href="#${st.id}" data-act="stage" data-id="${st.id}"${S.stage === st.id ? ' aria-current="page"' : ''}>${icon(st.icon)}<span>${esc(st.tab)}</span></a>`).join(''); }
   function setHash(h) { try { history.replaceState(null, '', '#' + h); } catch (e) { /* sandboxed frame */ } }
@@ -1557,7 +1549,7 @@ button.rail-country:hover { background: var(--bg-hover); }
     const done = () => { if (btn) { btn.innerHTML = `${icon('check')}Copied`; setTimeout(() => { const b = $('#copyTp'); if (b) b.innerHTML = `${icon('copy')}Copy talking points`; }, 2000); } };
     const fallback = () => {
       S.overlay = 'copy';
-      $('#overlay').innerHTML = `<div class="scrim" data-act="close"></div><div class="proto" role="dialog" aria-label="Copy talking points"><div class="panel-h"><h2>Talking points</h2><button class="ibtn" data-act="close" aria-label="Close">${icon('x')}</button></div><p class="lede" style="margin:0 0 10px;color:var(--fg-2);font-size:13.5px">Your browser blocked copying. The text is selected: copy it from here.</p><textarea id="tpText" readonly style="width:100%;min-height:280px;font:14px/1.5 var(--font-body);color:var(--fg);background:var(--bg-sunk);border:0;border-radius:10px;padding:12px">${esc(text)}</textarea></div>`;
+      $('#overlay').innerHTML = `<div class="scrim" data-act="close"></div><div class="cpanel" role="dialog" aria-label="Copy talking points"><div class="panel-h"><h2>Talking points</h2><button class="ibtn" data-act="close" aria-label="Close">${icon('x')}</button></div><p class="lede" style="margin:0 0 10px;color:var(--fg-2);font-size:13.5px">Your browser blocked copying. The text is selected: copy it from here.</p><textarea id="tpText" readonly style="width:100%;min-height:280px;font:14px/1.5 var(--font-body);color:var(--fg);background:var(--bg-sunk);border:0;border-radius:10px;padding:12px">${esc(text)}</textarea></div>`;
       const ta = $('#tpText'); ta.focus(); ta.select();
     };
     try { navigator.clipboard.writeText(text).then(done, fallback); } catch (e) { fallback(); }
@@ -1620,7 +1612,7 @@ button.rail-country:hover { background: var(--bg-hover); }
         ${types.map(t => `<button class="fchip" data-act="orbat-type" data-v="${t}" aria-pressed="${S.orbatType === t}">${UNIT_TYPE[t].plural} <span class="c">${f.orbat.filter(n => n.type === t).length}</span></button>`).join('')}
         <span class="end"><button class="tbtn" data-act="orbat-all" data-v="1" aria-label="Expand all">${icon('expand')}</button><button class="tbtn" data-act="orbat-all" data-v="0" aria-label="Collapse all">${icon('collapse')}</button></span></div>
         ${types.filter(t => S.orbatType === 'all' || S.orbatType === t).map(t => { const g = shown.filter(x => x.n.type === t); return g.length ? `<div class="og"><div class="og-h"><span>${UNIT_TYPE[t].plural}</span><span class="n">${g.length}</span></div>${g.map(x => unitEl(x.n, String(x.i))).join('')}</div>` : ''; }).join('')}</div></div></div>
-      <div>${blkH(`Budget ${b.year}`)}<div class="btiles">${claimEl(b.pct_gdp, 'budget.pct', { variant: 'card', label: 'Share of GDP', stat: true, emph: true })}${claimEl(b.local, 'budget.local', { variant: 'card', label: 'Local currency', stat: true, emph: true })}${claimEl(b.usd, 'budget.usd', { variant: 'card', label: 'US dollars', stat: true, emph: true })}</div>
+      <div>${blkH(`Budget ${b.year}`)}<div class="btiles">${claimEl(b.pct_gdp, 'budget.pct', { variant: 'card', label: 'Share of GDP', emph: true })}${claimEl(b.local, 'budget.local', { variant: 'card', label: 'Local currency', emph: true })}${claimEl(b.usd, 'budget.usd', { variant: 'card', label: 'US dollars', emph: true })}</div>
         <a class="golink" href="#budget" data-act="part" data-part="budget">See how spending has changed since ${trendPts(d)[0] ? trendPts(d)[0].year : ''}${icon('arrowRight')}</a></div></div>`;
   };
   R.doctrine = d => { const o = d.conops; return `<div class="blocks">${claimEl(o.posture, 'conops.posture', { variant: 'hero', lead: true, label: 'Posture' })}<div>${blkH('Doctrine', o.doctrine.length)}<div class="list">${o.doctrine.map((c, i) => claimEl(c, `conops.doctrine.${i}`, { variant: 'row' })).join('')}</div></div>${(o.programmes || []).length ? `<div>${blkH('Programmes that express it', o.programmes.length)}<div class="cards">${o.programmes.map((c, i) => pcard(c, `conops.prog.${i}`)).join('')}</div></div>` : ''}<a class="golink" href="#conops" data-act="part" data-part="conops">How the concept of operations has shifted${icon('arrowRight')}</a></div>`; };
@@ -1713,27 +1705,27 @@ button.rail-country:hover { background: var(--bg-hover); }
     const max = ladder.length - 1, pos = l => `${(l / max) * 100}%`, short = l => (ladder[l] || {}).short || l;
     return `<div class="lad" role="group" aria-label="Engagement ladder: where each line of effort is today and where it aims to be in three years">
       <div class="lad-scale" aria-hidden="true">${ladder.map(r => `<span style="left:${pos(r.level)}"><b>${r.level}</b>${esc(r.short || r.label)}</span>`).join('')}</div>
-      ${lines.map((l, i) => `<div class="lad-row"><div class="lad-name">L${i + 1} · ${esc(l.name)}<span>${esc(short(l.level_now))} → ${esc(short(l.level_target))}</span></div><div class="lad-track">${ladder.map(r => `<i class="lad-tick" style="left:${pos(r.level)}"></i>`).join('')}<i class="lad-seg" style="left:${pos(l.level_now)};width:${((l.level_target - l.level_now) / max) * 100}%"></i><i class="lad-now" style="left:${pos(l.level_now)}"></i><i class="lad-tgt" style="left:${pos(l.level_target)}"></i></div></div>`).join('')}
+      ${lines.map((l, i) => `<div class="lad-row"><div class="lad-name">LOE ${i + 1} · ${esc(l.name)}<span>${esc(short(l.level_now))} → ${esc(short(l.level_target))}</span></div><div class="lad-track">${ladder.map(r => `<i class="lad-tick" style="left:${pos(r.level)}"></i>`).join('')}<i class="lad-seg" style="left:${pos(l.level_now)};width:${((l.level_target - l.level_now) / max) * 100}%"></i><i class="lad-now" style="left:${pos(l.level_now)}"></i><i class="lad-tgt" style="left:${pos(l.level_target)}"></i></div></div>`).join('')}
       <div class="lad-key"><span><i class="k-now"></i>Today</span><span><i class="k-tgt"></i>Aim in 3 years</span>${ladder.map(r => `<span><b class="muted">${r.level}</b>&nbsp;${esc(r.label)}</span>`).join('')}</div></div>`;
   }
   R.engage = d => {
     const e = d.engagement, units = new Map((e.saf_units || []).map(u => [u.id, u]));
     return `<p class="part-sub">How to move from a cold start to working ties, one rung at a time. Every line is IREO judgement for the reviewing officer to test.</p>
       <div class="blocks">${e.ladder ? ladderChart(e.lines, e.ladder) : ''}
-      ${e.lines.map((l, i) => `<article class="loe" data-anchor="loeh.${i}"><div class="loe-h"><span class="loe-n">L${i + 1}</span><div><h3>${esc(l.name)}</h3><span class="hz">${esc(l.horizon || '')}${e.ladder ? ` · ${esc((e.ladder[l.level_now] || {}).label || '')} → ${esc((e.ladder[l.level_target] || {}).label || '')}` : ''}</span></div></div>
+      ${e.lines.map((l, i) => `<article class="loe" data-anchor="loeh.${i}"><div class="loe-h"><span class="loe-n" aria-hidden="true">${i + 1}</span><div><h3>${esc(l.name)}</h3><span class="hz">Line of effort ${i + 1}${l.horizon ? ` · ${esc(l.horizon)}` : ''}${e.ladder ? ` · ${esc((e.ladder[l.level_now] || {}).label || '')} → ${esc((e.ladder[l.level_target] || {}).label || '')}` : ''}</span></div></div>
         ${claimEl(l.basis, `loe.${i}`, { variant: 'row', label: 'Objective' })}
         ${(l.activities || []).length ? `<div class="kv"><span>Activities</span><ul class="acts">${l.activities.map(a => `<li><span class="tag">${esc(a.kind)}</span><span>${esc(a.text)}</span></li>`).join('')}</ul></div>` : ''}
         ${(l.saf_units || []).length ? `<div class="kv"><span>SAF lead</span><div class="unitchips">${l.saf_units.map(id => units.get(id)).filter(Boolean).map(u => `<a class="chip sm" href="#units" data-act="unit" data-v="${esc(u.id)}">${esc(u.short || u.name)}</a>`).join('')}</div></div>` : ''}
         ${(l.counterparts || []).length ? `<div class="kv"><span>${esc(S.d.demonym || S.d.name)} counterparts</span><ul class="bul">${l.counterparts.map(t => `<li>${esc(t)}</li>`).join('')}</ul></div>` : ''}
         ${(l.we_offer || []).length ? `<div class="kv"><span>What the SAF brings</span><ul class="bul">${l.we_offer.map(t => `<li>${esc(t)}</li>`).join('')}</ul></div>` : ''}</article>`).join('')}
-      ${(e.precedents || []).length ? `<div>${blkH('How the SAF works with European militaries today', e.precedents.length)}<p class="part-sub" style="margin-bottom:6px">Precedents that show what is realistic for ${esc(S.d.name)}.</p>${timeline(e.precedents, 'prec')}</div>` : ''}</div>`;
+      ${(e.precedents || []).length ? `<div>${blkH('How the SAF already works with other militaries', e.precedents.length)}<p class="part-sub" style="margin-bottom:6px">Precedents that show what is realistic for ${esc(S.d.name)}.</p>${timeline(e.precedents, 'prec')}</div>` : ''}</div>`;
   };
   R.units = d => {
     const e = d.engagement, lines = e.lines || [], used = (e.saf_units || []).filter(u => lines.some(l => (l.saf_units || []).includes(u.id))), sel = used.find(u => u.id === S.unitSel);
     return `<p class="part-sub">Which SAF and MINDEF bodies would own each line of effort, based on their published roles. Tap a row for the role and its source.</p>
-      <div class="blocks"><div class="mx-wrap"><table class="mx"><thead><tr><th scope="col">Unit</th>${lines.map((l, i) => `<th scope="col" title="${esc(l.name)}">L${i + 1}</th>`).join('')}</tr></thead>
+      <div class="blocks"><div class="mx-wrap"><table class="mx"><thead><tr><th scope="col">Unit</th>${lines.map((l, i) => `<th scope="col" title="${esc(l.name)}">LOE ${i + 1}</th>`).join('')}</tr></thead>
         <tbody>${used.map(u => `<tr class="${S.unitSel === u.id ? 'sel' : ''}" data-act="unit" data-v="${esc(u.id)}" data-anchor="unit.${esc(u.id)}"><td>${esc(u.short || u.name)}<small>${esc(u.service || '')}</small></td>${lines.map(l => `<td>${(l.saf_units || []).includes(u.id) ? '<span class="dot" role="img" aria-label="leads"></span>' : ''}</td>`).join('')}</tr>`).join('')}</tbody></table></div>
-      <div class="mx-key">${lines.map((l, i) => `<span><b>L${i + 1}</b>${esc(l.name)}</span>`).join('')}</div>
+      <div class="mx-key">${lines.map((l, i) => `<span><b>LOE ${i + 1}</b>${esc(l.name)}</span>`).join('')}</div>
       ${sel ? `<div class="tdet"><h3>${esc(sel.name)}</h3><p style="margin:0">${esc(sel.role)}</p>${(sel.sourceIds || []).length ? `<ul class="srclist">${sel.sourceIds.map(x => SRC.get(x)).filter(Boolean).map(s => srcItem(s)).join('')}</ul>` : ''}</div>` : ''}</div>`;
   };
   R.venues = d => {
@@ -1764,8 +1756,7 @@ button.rail-country:hover { background: var(--bg-hover); }
       <div>${blkH('Reading the chips')}<dl class="legend"><div><dt>Confidence</dt><dd><span>${conf('assessed')} what we judge</span><span>${conf('claimed')} what they say</span></dd></div>
         <div><dt>Source tier</dt><dd>${['official', 'reference', 'press'].map(t => `<span>${bars(t)}${esc(tierLabel(t))}</span>`).join('')}<span>${bars('state-media')}<span class="chip sm st-flag">${icon('flag')}State media</span></span></dd></div>
         <div><dt>Currency</dt><dd><span class="chip sm st-fresh">Fresh ≤ ${FRESH_DAYS}d</span><span class="chip sm st-aging">Aging ≤ ${AGING_DAYS}d</span><span class="chip sm st-stale">Stale</span><span>since the last sweep</span></dd></div>
-        <div><dt>Validation</dt><dd><span class="chip sm st-draft">${icon('pencil')}Draft</span><span class="chip sm st-valid">${icon('badge')}Validated</span><span>officer, named and dated</span></dd></div></dl></div>
-      <button class="pbtn only-m" data-act="proto">${icon('sliders')}Prototype controls</button></div></section>`;
+        <div><dt>Validation</dt><dd><span class="chip sm st-draft">${icon('pencil')}Draft</span><span class="chip sm st-valid">${icon('badge')}Validated</span><span>officer, named and dated</span></dd></div></dl></div></div></section>`;
   };
   function renderAside(scrollToHl) {
     const a = $('#aside'); if (!hasAside() || !S.d) { a.innerHTML = ''; return; }
@@ -1946,23 +1937,10 @@ button.rail-country:hover { background: var(--bg-hover); }
     let t = $('#toast'); if (!t) { t = document.createElement('div'); t.id = 'toast'; t.className = 'toast'; t.setAttribute('role', 'status'); document.body.appendChild(t); }
     t.textContent = msg; t.classList.add('on'); clearTimeout(toast.h); toast.h = setTimeout(() => t.classList.remove('on'), 4200);
   }
-  function openProto() { S.overlay = 'proto'; $('#overlay').innerHTML = `<div class="proto" role="dialog" aria-label="Prototype controls" id="protoPanel"></div>`; renderProto(); }
-  function renderProto() {
-    const p = $('#protoPanel'); if (!p) return;
-    const c = country(), now = today(), f = freshness(c.last_refresh, now), v = validation(c, now);
-    p.innerHTML = `<div class="panel-h" style="margin-bottom:4px"><span class="proto-tag">Prototype controls · not part of the app</span><button class="ibtn" data-act="close" aria-label="Close">${icon('x')}</button></div>
-      <p class="lede">Test the currency and validation rules. Each chip reads only its own date, so moving one never moves the other.</p>
-      <div class="pgroup"><label for="simDays">Jump ahead in time: +${S.simDays} days</label><input id="simDays" type="range" min="0" max="60" step="1" value="${S.simDays}">
-        <div class="readout"><span>Today</span><code>${esc(fmtDate(isoOf(now)))}</code><span>Currency</span><code>last_refresh ${esc(fmtDate(c.last_refresh))} → ${f.age}d → ${f.level.toUpperCase()}</code><span>Validation</span><code>last_reviewed ${v.state === 'validated' ? esc(fmtDate(v.on)) + ` → ${v.age}d` : '—'} → ${v.state.toUpperCase()}</code></div></div>
-      <div class="pgroup"><button class="pbtn" data-act="sim-valid">${S.simValid ? 'Revert to draft' : 'Sign off as validated (demo)'}</button></div>
-      <div class="pgroup" style="padding-bottom:0"><label>Theme</label><span class="seg"><button data-act="set-theme" data-v="" aria-pressed="${!S.theme}">System</button><button data-act="set-theme" data-v="dark" aria-pressed="${S.theme === 'dark'}">Dark</button><button data-act="set-theme" data-v="light" aria-pressed="${S.theme === 'light'}">Light</button></span></div>`;
-    $('#simDays').addEventListener('input', e => { S.simDays = +e.target.value; refreshTime(); });
-  }
-  function refreshTime() { const y = window.scrollY; renderHeader(); renderStage(false); window.scrollTo({ top: y, behavior: 'instant' }); renderAside(); const r = $('#simDays'), focused = document.activeElement === r; renderProto(); if (focused) $('#simDays').focus(); }
 
   /* ===== theme ===== */
   function isDark() { const t = document.documentElement.getAttribute('data-theme'); return t ? t === 'dark' : !matchMedia('(prefers-color-scheme: light)').matches; }
-  function setTheme(t) { S.theme = t || null; if (t) document.documentElement.setAttribute('data-theme', t); else document.documentElement.removeAttribute('data-theme'); try { if (t) localStorage.setItem('pb-theme', t); else localStorage.removeItem('pb-theme'); } catch (e) { /* storage blocked */ } if (S.d) renderHeader(); if (VIEW === 'home') renderHome(); renderProto(); }
+  function setTheme(t) { S.theme = t || null; if (t) document.documentElement.setAttribute('data-theme', t); else document.documentElement.removeAttribute('data-theme'); try { if (t) localStorage.setItem('pb-theme', t); else localStorage.removeItem('pb-theme'); } catch (e) { /* storage blocked */ } if (S.d) renderHeader(); if (VIEW === 'home') renderHome(); }
 
   /* ===== scroll: progress, scrollspy, back-to-top ===== */
   let ticking = false;
@@ -2029,9 +2007,6 @@ button.rail-country:hover { background: var(--bg-hover); }
       case 'lib-status': S.libStatus = v; renderLib(); break;
       case 'close': closeOverlay(); break;
       case 'theme': setTheme(isDark() ? 'light' : 'dark'); break;
-      case 'set-theme': setTheme(v); break;
-      case 'proto': if (S.overlay === 'proto') closeOverlay(); else openProto(); break;
-      case 'sim-valid': S.simValid = S.simValid ? null : isoOf(today()); refreshTime(); break;
       case 'pal': choosePal(+v); break;
       case 'totop': window.scrollTo({ top: 0, behavior: reduceMotion() ? 'auto' : 'smooth' }); break;
       case 'year': S.year = +v; rerenderPart('budget'); break;
@@ -2198,7 +2173,7 @@ button.rail-country:hover { background: var(--bg-hover); }
     // Briefs that share a sub-region (three or more) become one pin at world scale; the region view shows each of them.
     const groups = new Map(); shown.forEach(c => { const k = c.sub_region || c.ISO; if (!groups.has(k)) groups.set(k, []); groups.get(k).push(c); });
     const pins = [...groups].map(([sub, cs]) => {
-      if (cs.length < 3) return cs.map(c => { const p = m.points[c.ISO]; return `<span class="hm-halo" style="${pos(m, p)}"></span><button class="hm-pin${p[0] / m.w > 0.7 ? ' l' : ''}" style="${pos(m, p)}" data-act="home" data-v="${esc(c.rid || '')}" aria-label="${esc(c.name)}: open ${esc(c.region || 'the region')}" title="${esc(c.name)}">${cFlag(c)}<span class="nm">${esc(c.ISO)}</span>${c.engagement ? `<span class="lv">L${c.engagement.level}</span>` : ''}</button>`; }).join('');
+      if (cs.length < 3) return cs.map(c => { const p = m.points[c.ISO]; return `<span class="hm-halo" style="${pos(m, p)}"></span><button class="hm-pin${p[0] / m.w > 0.7 ? ' l' : ''}" style="${pos(m, p)}" data-act="home" data-v="${esc(c.rid || '')}" aria-label="${esc(c.name)}: open ${esc(c.region || 'the region')}" title="${esc(c.name)}">${cFlag(c)}<span class="nm">${esc(c.ISO)}</span>${c.engagement ? `<span class="lv" title="SAF engagement level ${esc(c.engagement.level)} of 6">Level ${esc(c.engagement.level)}</span>` : ''}</button>`; }).join('');
       const pts = cs.map(c => m.points[c.ISO]), p = [pts.reduce((s, q) => s + q[0], 0) / pts.length, pts.reduce((s, q) => s + q[1], 0) / pts.length], names = cs.map(c => c.name).join(', ');
       return pts.map(q => `<span class="hm-halo sm" style="${pos(m, q)}"></span>`).join('') + `<button class="hm-pin clu${p[0] / m.w > 0.7 ? ' l' : ''}" style="${pos(m, p)}" data-act="home" data-v="${esc(cs[0].rid || '')}" aria-label="${esc(sub)}: ${cs.length} briefs (${esc(names)}). Open ${esc(cs[0].region || 'the region')}" title="${esc(names)}"><span class="fls">${cs.slice(0, 3).map(c => cFlag(c)).join('')}</span><span class="nm">${esc(sub)}</span><span class="lv">${cs.length}</span></button>`;
     }).join('');
@@ -2256,7 +2231,7 @@ button.rail-country:hover { background: var(--bg-hover); }
     const edge = far.map(c => { const p = m.points[c.ISO], cx = m.w / 2, cy = m.h / 2, dx = p[0] - cx, dy = p[1] - cy, t = Math.min(Math.abs((cx - m.w * 0.06) / (dx || 1e-6)), Math.abs((cy - m.h * 0.07) / (dy || 1e-6)));
       const q = [cx + dx * t, cy + dy * t], deg = Math.atan2(dy, dx) * 180 / Math.PI, tx = q[0] > m.w * 0.6 ? '-100%' : q[0] < m.w * 0.4 ? '0%' : '-50%', ty = q[1] > m.h * 0.6 ? '-100%' : q[1] < m.h * 0.4 ? '0%' : '-50%';
       return `<button class="hm-far" style="${pos(m, q)};transform:translate(${tx},${ty})" data-act="open-brief" data-v="${esc(c.iso3)}" aria-label="${esc(c.name)}, off this map: open the brief">${cFlag(c)}<span>${esc(c.name)}</span><span class="ar" style="transform:rotate(${deg.toFixed(0)}deg)">${icon('arrowRight')}</span></button>`; }).join('');
-    const pins = shown.map(c => { const p = m.points[c.ISO]; return `<span class="hm-halo big" style="${pos(m, p)}"></span><button class="hm-pin big${p[0] / m.w > 0.62 ? ' l' : ''}" style="${pos(m, p)}" data-act="open-brief" data-v="${esc(c.iso3)}" aria-label="${esc(c.name)}: open the brief" title="${esc(c.name)}">${cFlag(c)}<span class="nm">${esc(c.name)}</span>${c.engagement ? `<span class="lv">L${c.engagement.level}</span>` : ''}</button>`; }).join('');
+    const pins = shown.map(c => { const p = m.points[c.ISO]; return `<span class="hm-halo big" style="${pos(m, p)}"></span><button class="hm-pin big${p[0] / m.w > 0.62 ? ' l' : ''}" style="${pos(m, p)}" data-act="open-brief" data-v="${esc(c.iso3)}" aria-label="${esc(c.name)}: open the brief" title="${esc(c.name)}">${cFlag(c)}<span class="nm">${esc(c.name)}</span>${c.engagement ? `<span class="lv" title="SAF engagement level ${esc(c.engagement.level)} of 6">Level ${esc(c.engagement.level)}</span>` : ''}</button>`; }).join('');
     let home = '';
     if (sgpIn) home = `<span class="hm-sgp" style="${pos(m, sgp)}"></span><span class="hm-sgp-l" style="${pos(m, sgp)}">Singapore</span>`;
     else {
@@ -2265,7 +2240,7 @@ button.rail-country:hover { background: var(--bg-hover); }
       home = `<span class="hm-edge" style="${pos(m, [x, y])};transform:translate(${tx},${ty})"><i></i>Singapore</span>`;
     }
     // On a phone every brief in the region is one tap away, straight under the map.
-    const idx = `<nav class="hm-idx" aria-label="Briefs in ${esc(reg.name)}">${B.map(c => `<button data-act="open-brief" data-v="${esc(c.iso3)}">${cFlag(c)}<span>${esc(c.name)}</span>${c.engagement ? `<span class="lv">L${esc(c.engagement.level)}</span>` : ''}</button>`).join('')}</nav>`;
+    const idx = `<nav class="hm-idx" aria-label="Briefs in ${esc(reg.name)}">${B.map(c => `<button data-act="open-brief" data-v="${esc(c.iso3)}">${cFlag(c)}<span>${esc(c.name)}</span>${c.engagement ? `<span class="lv" title="SAF engagement level ${esc(c.engagement.level)} of 6">Level ${esc(c.engagement.level)}</span>` : ''}</button>`).join('')}</nav>`;
     const side = B.length ? B.map(homeCard).join('') : `<div class="hm-empty">${icon('globe')}<b>No brief here yet</b><p>IREO adds a country only after it has been researched in full.</p><button class="pbtn" data-act="library">All briefs ${icon('arrowRight')}</button></div>`;
     return `<div class="hm-title"><a class="hm-back" href="./" data-act="home">${icon('arrowLeft')}World</a><h1>${esc(reg.name)}</h1>${B.length ? `<span class="hm-count"><i></i>${plural(B.length, 'brief')} live</span>` : ''}</div>
       <div class="hm-reg"><section class="hm-map${cr ? ' zoomed' : ''}" aria-label="${esc(reg.name)} map"><div class="hm-canvas">${svg}${pins}${home}${edge}</div>${B.length > 3 ? idx : ''}<p class="hm-note">${esc(WORLD.note)}</p></section><div class="hm-side">${side}</div></div>`;
@@ -2277,7 +2252,7 @@ button.rail-country:hover { background: var(--bg-hover); }
     const stats = [
       sp ? `<div class="hm-stat"><svg viewBox="0 0 120 68" aria-hidden="true"><path class="g-bg" d="M10 60A50 50 0 0 1 110 60"/><path class="g-v" d="${gauge(sp.pct_gdp)}"/></svg><b>${esc(sp.pct_gdp)}%</b><small>of GDP · ${esc([sp.basis, sp.year].filter(Boolean).join(' '))}${sp.estimate ? ' est.' : ''}</small></div>` : '',
       pe ? `<div class="hm-stat">${icon('user')}<b>${esc(fmtK(pe.value))}</b><small>personnel · ${esc(pe.year)}</small></div>` : '',
-      e ? `<div class="hm-stat"><span class="hm-bars" aria-hidden="true">${[1, 2, 3, 4, 5, 6].map(i => `<i class="${i <= e.level ? 'on' : ''}${e.target > e.level && i === e.target ? ' tg' : ''}" style="height:${(6 + i * 4.6).toFixed(1)}px"></i>`).join('')}</span><b>L${e.level}${e.target > e.level ? ` <span>→ L${e.target}</span>` : ''}</b><small>SAF · ${esc(e.label)}</small></div>` : '',
+      e ? `<div class="hm-stat"><span class="hm-bars" aria-hidden="true">${[1, 2, 3, 4, 5, 6].map(i => `<i class="${i <= e.level ? 'on' : ''}${e.target > e.level && i === e.target ? ' tg' : ''}" style="height:${(6 + i * 4.6).toFixed(1)}px"></i>`).join('')}</span><b>${e.level} of 6${e.target > e.level ? ` <span>→ ${e.target}</span>` : ''}</b><small>SAF level · ${esc(e.label)}</small></div>` : '',
     ].join('');
     const faces = (c.leaders || []).map(L => `<button class="hm-face" data-act="open-brief" data-v="${esc(c.iso3)}" data-part="leaders" aria-label="${esc(L.name)}, ${esc(L.role || '')}" title="${esc(L.name)} · ${esc(L.role || '')}">${L.photo ? `<img src="data/${esc(L.photo)}" alt="" loading="lazy">` : `<span class="hm-mono" aria-hidden="true">${esc(initials(L.name))}</span>`}<span aria-hidden="true">${esc(L.short || shortName(L.name, c.lang))}</span></button>`).join('');
     const sigs = (c.signals || []).slice().sort((a, b) => sk(b).localeCompare(sk(a))).slice(0, 3).map(s => sigChip(c, s, !!s.event_date && s.event_date > iso)).join('');
