@@ -4920,6 +4920,17 @@
   },
   "signals": [
     {
+      "date": "2027-01",
+      "headline": "Poland sends Russia a protest note with photographs of the attack drone that crashed on 26 December",
+      "short": "Protest note to Russia over drone",
+      "event_date": "2027-01-01",
+      "sowhat": "Warsaw answers Putin's denial with evidence and reserves further measures; so far the reported response is diplomatic.",
+      "url": "https://www.pravda.com.ua/eng/news/2027/01/01/8070371/",
+      "publisher": "Ukrainska Pravda",
+      "tier": "press",
+      "auto": true
+    },
+    {
       "date": "2026-12",
       "headline": "Investigators say object that hit near Hrubieszów was likely a Russian jet-powered attack drone with a warhead",
       "short": "Hrubieszów drone likely armed jet UAV",

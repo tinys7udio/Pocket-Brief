@@ -1593,6 +1593,11 @@
       ],
       "signals": [
         {
+          "date": "2027-01",
+          "short": "Protest note to Russia over drone",
+          "event_date": "2027-01-01"
+        },
+        {
           "date": "2026-12",
           "short": "Hrubieszów drone likely armed jet UAV",
           "event_date": "2026-12-28"
