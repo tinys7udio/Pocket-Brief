@@ -2183,11 +2183,27 @@
       "url": "https://commisceo-global.com/country-guides/indonesia-guide/",
       "tier": "reference",
       "publisher": "Commisceo Global"
+    },
+    {
+      "id": "s277",
+      "title": "Court lets serving officers hold civil posts",
+      "url": "https://www.malaymail.com/news/world/2026/12/22/indonesia-court-rejects-bid-to-bar-active-duty-soldiers-from-govt-jobs/248133",
+      "tier": "press",
+      "publisher": "Malay Mail",
+      "date": "2026-12-22"
+    },
+    {
+      "id": "s278",
+      "title": "DPR open to revising TNI law if service chiefs are renamed 'Panglima Angkatan'; TNI awaits official decision",
+      "url": "https://nasional.kompas.com/read/2026/12/28/16140491/kabar-ubah-nomenklatur-kepala-staf-jadi-panglima-angkatan-tni-tunggu",
+      "tier": "press",
+      "publisher": "Kompas",
+      "date": "2026-12-28"
     }
   ],
   "snapshot": {
     "bluf": {
-      "text": "Indonesia is growing a much larger, territorially spread army and buying French, Italian and Turkish jets and ships, while giving the military more civilian roles. For the SAF it is the oldest and most practised partner in the region, but the tie rests on personal trust and Indonesian sensitivity about sovereignty.",
+      "text": "Indonesia is building a much larger, spread-out army and buying French, Italian and Turkish jets and ships. It is the SAF's oldest and most practised partner, but the tie rests on personal trust.",
       "confidence": "assessed",
       "sourceIds": [
         "s1",
@@ -2244,7 +2260,77 @@
         ]
       }
     ],
-    "so_what_saf": "IREO judgement: Indonesia is the SAF's closest training partner and the neighbour whose forces matter most around the Singapore Strait. Its new commands in the Riau Islands, its bigger navy and its new suppliers will change who the SAF works with next door. The SAF should invest in the personal and staff ties that make the DCA work, learn from how Indonesia runs large multinational exercises, and watch where its spending and China ties lead."
+    "so_what_saf": "New commands in the Riau Islands, a bigger navy and new suppliers will change who we work with next door. Keep the personal ties strong, because the rest depends on them."
+  },
+  "front": {
+    "as_of": "2027-01-02",
+    "next": {
+      "do": "Offer early visits to the new army chief, Gen Tandyo Budi Revita, and the deputy TNI commander, Gen Maruli Simanjuntak.",
+      "why": "Both took up these posts in October, and Gen Maruli visited Singapore as army chief in 2025.",
+      "who": "Defence Policy Office",
+      "line": 0
+    },
+    "changes": [
+      {
+        "date": "2026-12-22",
+        "text": "The Constitutional Court rejected a petition against serving officers holding civilian government posts.",
+        "confidence": "claimed",
+        "sourceIds": [
+          "s277"
+        ],
+        "so": "Expect to meet more serving officers in Indonesian ministries."
+      },
+      {
+        "date": "2026-11-03",
+        "text": "The two air forces flew their first joint fighter patrol along the border.",
+        "confidence": "claimed",
+        "sourceIds": [
+          "s158"
+        ],
+        "so": "A practical new routine on our doorstep. The next aim is to make it regular."
+      },
+      {
+        "date": "2026-10-05",
+        "text": "President Prabowo inaugurated 204 new units, taking the army to 27 regional commands.",
+        "confidence": "claimed",
+        "sourceIds": [
+          "s1",
+          "s11"
+        ],
+        "so": "The army is spreading across the islands, with a new command due in the Riau Islands."
+      }
+    ],
+    "ahead": [
+      {
+        "when": "2027",
+        "until": "2027-12-31",
+        "text": "Singapore hosts the fourth Defence Cooperation Committee with Indonesia.",
+        "confidence": "claimed",
+        "sourceIds": [
+          "s17"
+        ],
+        "engage": true
+      },
+      {
+        "when": "2027",
+        "until": "2027-12-31",
+        "text": "Indonesia and China are due to start making ammunition and rockets together.",
+        "confidence": "claimed",
+        "sourceIds": [
+          "s109",
+          "s228"
+        ]
+      },
+      {
+        "when": "Undecided",
+        "until": "2027-12-31",
+        "text": "Parliament may reopen the TNI law, which could rename the service chiefs' posts.",
+        "confidence": "claimed",
+        "sourceIds": [
+          "s278"
+        ]
+      }
+    ]
   },
   "force": {
     "summary": {

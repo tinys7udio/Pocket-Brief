@@ -2,7 +2,7 @@
 
 Every brief is swept once a day so the app's **currency** chip stays honest. A sweep looks for what changed since
 the brief's `last_refresh`, adds new **signals**, and records that the sweep ran. It is AI-drafted: it never
-validates anything, and it never rewrites a sourced claim. An officer still signs off (`status`, `reviewed_by`,
+validates anything, and it never rewrites a sourced claim or the brief's first screen. An officer still signs off (`status`, `reviewed_by`,
 `last_reviewed`), and that stays separate from currency.
 
 Run it at about 06:00 Singapore time so commanders open a fresh app in the morning.
@@ -41,6 +41,8 @@ Run it at about 06:00 Singapore time so commanders open a fresh app in the morni
    pull request.
 4. Apply and check: `python3 -I tools/refresh.py <sweep files>` then
    `python3 -I -m unittest discover -s tools -p 'test_*.py'`. Both must pass; fix the sweep file, never the checks.
+   `refresh.py` prints a `FOR OFFICER REVIEW, first screen` line when a coming event has passed or the screen was
+   written more than 30 days ago. Copy each one into the pull request.
 5. Commit on a branch `refresh/YYYY-MM-DD` as `Daily sweep YYYY-MM-DD: N new signals`, push, and open a pull request
    whose description lists each new signal and anything **for officer review** (below). Do not merge it yourself:
    GitHub's **Checks** workflow (`.github/workflows/checks.yml`) runs the data check and tests and merges a `refresh/`
@@ -60,5 +62,9 @@ Run it at about 06:00 Singapore time so commanders open a fresh app in the morni
 - **People: public role information only.** No family, home or private details.
 - **Do not edit the rest of the brief.** If a key leader has changed or been promoted, a budget or personnel figure is out of date, or
   a signal contradicts a claim, add the signal and list it under **For officer review** in the pull request. Do not
-  change `leadership`, claims, `status`, `reviewed_by` or `last_reviewed`.
+  change `front`, `snapshot`, `leadership`, claims, `status`, `reviewed_by` or `last_reviewed`.
+- **Watch the first screen.** It is what a commander reads first: bottom line, so what, next step, three changes and up to
+  four coming events (`snapshot` and `front`). Read it before each sweep. If news makes any line wrong, overtakes the next
+  step, or matters more than one of the three changes, add the signal and put it at the **top** of **For officer review**:
+  name the line and suggest new wording. Until someone updates it, the app tells readers how many newer reports there are.
 - **No new countries.** The owner adds countries; the sweep covers only the files in `data/`.

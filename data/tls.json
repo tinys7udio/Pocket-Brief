@@ -1476,16 +1476,13 @@
   ],
   "snapshot": {
     "bluf": {
-      "text": "Timor-Leste's F-FDTL is a light force of about 2,000-2,300 people (IISS gives 2,250) on a budget SIPRI puts at US$48 million in 2025, 2.25% of GDP: two infantry battalions, a few patrol boats and two light aircraft, paid for from a Petroleum Fund the IMF says could run out by the end of the 2030s. A full member of ASEAN and the ADMM since October 2025 and ASEAN chair in 2029, it relies on Australia, the US, Portugal and others for training and equipment while also taking Chinese aid; for the SAF it is a former peacekeeping theatre where defence ties must be built almost from zero.",
+      "text": "Timor-Leste has a light force of about 2,000 and spends about US$48 million a year on it. It joined ASEAN in October 2025 and chairs it in 2029. Our defence ties start almost from zero.",
       "confidence": "assessed",
       "sourceIds": [
         "s1",
         "s2",
-        "s3",
-        "s4",
         "s5",
         "s6",
-        "s7",
         "s8"
       ]
     },
@@ -1539,7 +1536,79 @@
         ]
       }
     ],
-    "so_what_saf": "Timor-Leste is not a training host or a capability partner; it is a new ASEAN member that must learn the ADMM fast and will chair ASEAN in 2029, two years after Singapore hosts the 21st ADMM. The SAF's realistic contribution is policy know-how, PME places, HADR coordination through Changi RHCC and maritime awareness through the IFC, offered in step with Australia and Portugal and built on the goodwill from the SAF's 1999-2012 peacekeeping service."
+    "so_what_saf": "It is a new ASEAN member that must learn the system fast, not a capability partner. Offer policy know-how, courses and disaster coordination, in step with Australia and Portugal."
+  },
+  "front": {
+    "as_of": "2027-01-02",
+    "next": {
+      "do": "Ask for a meeting with the defence minister at the Shangri-La Dialogue or the ADMM, and propose first policy talks.",
+      "why": "Prime Minister Wong's visit in July gives political cover, and Singapore hosts the ADMM this year.",
+      "who": "Defence Policy Office",
+      "line": 0
+    },
+    "changes": [
+      {
+        "date": "2026-11-14",
+        "text": "ASEAN confirmed that Timor-Leste will chair the bloc in 2029.",
+        "confidence": "claimed",
+        "sourceIds": [
+          "s6"
+        ],
+        "so": "Dili will need help to run ASEAN and ADMM meetings."
+      },
+      {
+        "date": "2026-10-28",
+        "text": "Minister Chan met Timor-Leste's representatives at the ADMM in Cebu.",
+        "confidence": "claimed",
+        "sourceIds": [
+          "s119"
+        ],
+        "so": "It gives us a base for first policy talks."
+      },
+      {
+        "date": "2026-10-22",
+        "text": "Australia signed a five-year defence framework worth about A$62 million.",
+        "confidence": "claimed",
+        "sourceIds": [
+          "s7"
+        ],
+        "so": "Australia remains the lead partner. Fit our offer around it."
+      }
+    ],
+    "ahead": [
+      {
+        "when": "Mid-2027",
+        "until": "2027-06-30",
+        "text": "Shangri-La Dialogue, where Singapore's defence minister has called on the President.",
+        "confidence": "claimed",
+        "sourceIds": [
+          "s64",
+          "s72",
+          "s73"
+        ],
+        "engage": true
+      },
+      {
+        "when": "2027",
+        "until": "2027-12-31",
+        "text": "Singapore hosts the 21st ASEAN Defence Ministers' Meeting.",
+        "confidence": "claimed",
+        "sourceIds": [
+          "s5",
+          "s120"
+        ],
+        "engage": true
+      },
+      {
+        "when": "2029",
+        "until": "2029-12-31",
+        "text": "Timor-Leste chairs ASEAN for the first time.",
+        "confidence": "claimed",
+        "sourceIds": [
+          "s6"
+        ]
+      }
+    ]
   },
   "force": {
     "summary": {

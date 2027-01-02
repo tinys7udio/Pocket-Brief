@@ -65,7 +65,12 @@ These were hard-won in the prototype. Keep them conceptually even though the cod
   One exception (December 2026, owner's decision): a relative who holds or held public office may be named where
   the relationship is part of the public record of an appointment or succession (e.g. Cambodia's father-to-son
   successions).
-- The app follows IREO's research stages: **Frame → Collect → Analyse → Present**, then Sources.
+- The app follows IREO's research stages: **Frame → Collect → Analyse → Present**, then Sources. Since January 2027
+  (owner's decision) readers see plain tab names, **Brief, The force, Trends, Engage, Sources**, and each page shows its
+  IREO stage as a small tag.
+- **First screen (January 2027, owner's decision):** every brief opens on a one-minute screen: bottom line (at most 35
+  words), so what for the SAF, one recommended next step, three changes and up to four coming events; the rest folds below.
+  Its content is `snapshot` and `front` (see `schema/`), and `tools/check_data.py` enforces the limits.
 
 ## Stack (see HANDOVER.md for the full spec)
 

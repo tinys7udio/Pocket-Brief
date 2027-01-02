@@ -1932,17 +1932,41 @@
       "tier": "official",
       "publisher": "Ministry of National Defence (gov.pl)",
       "date": "2026-11-11"
+    },
+    {
+      "id": "s251",
+      "title": "Poland and Finland report new Russian military airspace violations",
+      "url": "https://www.aljazeera.com/news/2026/12/26/poland-and-finland-report-new-russian-military-airspace-violations",
+      "tier": "press",
+      "publisher": "Al Jazeera",
+      "date": "2026-12-26"
+    },
+    {
+      "id": "s252",
+      "title": "Nawrocki spoke to Trump about a permanent US base",
+      "url": "https://defence24.com/defence-policy/nawrocki-spoke-to-trump-about-a-permanent-us-base-important-statement",
+      "tier": "press",
+      "publisher": "Defence24.com",
+      "date": "2026-12"
+    },
+    {
+      "id": "s253",
+      "title": "Poland to deploy drone detection system along borders with Russia, Belarus and Ukraine",
+      "url": "https://militarnyi.com/en/news/poland-to-deploy-drone-detection-system-along-borders-with-russia-belarus-and-ukraine/",
+      "tier": "press",
+      "publisher": "Militarnyi",
+      "date": "2026-12-23"
     }
   ],
   "snapshot": {
     "bluf": {
-      "text": "Poland is building the largest land army in the EU and spends about 4.5–4.8% of GDP on defence, among the highest shares in NATO. It is postured for homeland and forward defence of NATO's eastern flank and is absorbing Western and South Korean kit at exceptional speed.",
+      "text": "Poland is building the EU's largest land army on about 4.5% of GDP, while Russian missiles and drones keep crossing its border. It can teach us much about modern land war, but ties are thin.",
       "confidence": "assessed",
       "sourceIds": [
         "s1",
-        "s6",
         "s10",
-        "s244"
+        "s244",
+        "s249"
       ]
     },
     "key_facts": [
@@ -1980,7 +2004,88 @@
         ]
       }
     ],
-    "so_what_saf": "Poland is the clearest live laboratory for high-intensity land war, counter-UAS and mass mobilisation in Europe — a cold-start, learn-from partner where the value is method, not materiel."
+    "so_what_saf": "Poland is Europe's best live classroom for land war, counter-drone defence and mass mobilisation. Go for the method, not the equipment."
+  },
+  "front": {
+    "as_of": "2027-01-02",
+    "next": {
+      "do": "Ask for a formal meeting with Poland's deputy defence minister at the Shangri-La Dialogue, and agree terms for regular talks.",
+      "why": "Poland's deputy minister came in 2025 and was listed to speak in 2026. There is no regular defence channel today.",
+      "who": "Defence Policy Office",
+      "line": 0
+    },
+    "changes": [
+      {
+        "date": "2026-12-26",
+        "text": "A Russian jet-powered attack drone, probably armed, crashed near Hrubieszów.",
+        "confidence": "claimed",
+        "sourceIds": [
+          "s249",
+          "s251"
+        ],
+        "so": "Poland's first finding is that Ukrainian jamming pushed it off course. Low, fast drones remain the hard problem."
+      },
+      {
+        "date": "2026-12-23",
+        "text": "The President signed the 2027 budget, which gives defence about 4.5% of GDP.",
+        "confidence": "claimed",
+        "sourceIds": [
+          "s245",
+          "s244"
+        ],
+        "so": "The build-up stays funded. A deficit of up to PLN 281 billion is the long-term risk."
+      },
+      {
+        "date": "2026-12-01",
+        "text": "Gen. Kukuła presented a 'Theory of Victory': defeat Russia by conventional means, alone if necessary.",
+        "confidence": "claimed",
+        "sourceIds": [
+          "s247"
+        ],
+        "so": "The clearest public statement of how Poland would fight, and a natural opener for staff talks."
+      }
+    ],
+    "ahead": [
+      {
+        "when": "Decision due",
+        "until": "2027-06-30",
+        "text": "A permanent US base in Poland, pending a US review of troop levels in Europe.",
+        "confidence": "claimed",
+        "sourceIds": [
+          "s252"
+        ]
+      },
+      {
+        "when": "Mid-2027",
+        "until": "2027-06-30",
+        "text": "Shangri-La Dialogue in Singapore, which Poland's deputy minister attended in 2025.",
+        "confidence": "claimed",
+        "sourceIds": [
+          "s135",
+          "s86"
+        ],
+        "engage": true
+      },
+      {
+        "when": "September",
+        "until": "2027-09-30",
+        "text": "MSPO arms exhibition in Kielce, open to foreign delegations.",
+        "confidence": "claimed",
+        "sourceIds": [
+          "s162"
+        ],
+        "engage": true
+      },
+      {
+        "when": "End 2027",
+        "until": "2027-12-31",
+        "text": "A drone-detection line along 1,200 km of border is due to be working.",
+        "confidence": "claimed",
+        "sourceIds": [
+          "s253"
+        ]
+      }
+    ]
   },
   "force": {
     "summary": {

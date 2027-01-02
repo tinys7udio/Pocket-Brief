@@ -1832,11 +1832,43 @@
       "tier": "official",
       "publisher": "Council of the European Union",
       "date": "2026-04-27"
+    },
+    {
+      "id": "s234",
+      "title": "Junta claims recapture of Mindat, Kanpetlet and Kyindwe in southern Chin State",
+      "url": "https://eng.mizzima.com/2026/12/31/42500",
+      "tier": "press",
+      "publisher": "Mizzima",
+      "date": "2026-12-31"
+    },
+    {
+      "id": "s235",
+      "title": "Min Aung Hlaing urges AA to lay down arms",
+      "url": "https://www.irrawaddy.com/news/politics/min-aung-hlaing-urges-aa-to-abandon-armed-struggle-as-airstrikes-continue.html",
+      "tier": "press",
+      "publisher": "The Irrawaddy",
+      "date": "2026-12-15"
+    },
+    {
+      "id": "s236",
+      "title": "Arakan Army rejects call to disarm",
+      "url": "https://www.narinjara.com/news/detail/6b22c8563d381afddf65fb53",
+      "tier": "press",
+      "publisher": "Narinjara",
+      "date": "2026-12"
+    },
+    {
+      "id": "s237",
+      "title": "Min Aung Hlaing in Guilin for Lancang-Mekong summit ahead of February 2027 Naypyidaw peace conference",
+      "url": "https://english.dvb.no/myanmar-regime-leader-to-visit-china-ahead-of-planned-peace-conference/",
+      "tier": "press",
+      "publisher": "DVB",
+      "date": "2026-12-27"
     }
   ],
   "snapshot": {
     "bluf": {
-      "text": "Myanmar's military has ruled since the February 2021 coup and is fighting a civil war on many fronts that it came close to losing in 2023-24. Conscription, air power, drones and Chinese pressure on its opponents have won back some ground, and in April 2026 its leader became president after an election ASEAN did not recognise. For the SAF, Myanmar is not a defence partner: contact stays inside ASEAN's rules, limited to disaster relief and the threats that reach Singapore, and the war is studied from open sources.",
+      "text": "Myanmar's military still rules and is fighting a civil war on many fronts, winning back some of the ground it lost by 2024. It is not a defence partner: contact stays inside ASEAN's rules.",
       "confidence": "assessed",
       "sourceIds": [
         "s1",
@@ -1897,7 +1929,77 @@
         ]
       }
     ],
-    "so_what_saf": "IREO judgement: Myanmar matters to the SAF less as a partner than as a problem Singapore must manage as ASEAN and ADMM chair in 2027, and as a source of threats that reach Singapore: scam compounds, methamphetamine, refugee boats in the Andaman Sea and disasters that call for ASEAN relief. Contact should stay multilateral and humanitarian, at the level ASEAN allows. The war, above all its drone war, holds hard lessons for any modern force, but the SAF should learn them by studying the war from open sources, not from the Tatmadaw."
+    "so_what_saf": "As ASEAN and ADMM chair in 2027, Singapore must manage Myanmar's place at the table. What reaches us directly is scams, drugs, refugee boats and disasters."
+  },
+  "front": {
+    "as_of": "2027-01-02",
+    "next": {
+      "do": "Agree with ASEAN partners how Myanmar is invited, and at what level, before the first ADMM officials' meeting of 2027.",
+      "why": "ASEAN still limits Myanmar to non-political representation, but in November it opened a path to gradual return.",
+      "who": "Defence Policy Office",
+      "line": 0
+    },
+    "changes": [
+      {
+        "date": "2026-12-31",
+        "text": "The military claimed it has retaken three towns in southern Chin State.",
+        "confidence": "claimed",
+        "sourceIds": [
+          "s234"
+        ],
+        "so": "Not independently confirmed. Analysts see a move to cut resistance supply routes into Rakhine."
+      },
+      {
+        "date": "2026-12-15",
+        "text": "Min Aung Hlaing urged the Arakan Army to give up armed struggle, as air strikes continued.",
+        "confidence": "claimed",
+        "sourceIds": [
+          "s235",
+          "s236"
+        ],
+        "so": "The Arakan Army refused. Expect the fighting in Rakhine to go on."
+      },
+      {
+        "date": "2026-11-15",
+        "text": "ASEAN leaders kept Myanmar to non-political representation but opened a path to gradual return.",
+        "confidence": "claimed",
+        "sourceIds": [
+          "s6"
+        ],
+        "so": "Every ADMM invitation in 2027 will be read as a signal."
+      }
+    ],
+    "ahead": [
+      {
+        "when": "February",
+        "until": "2027-02-28",
+        "text": "The military plans a peace conference in Naypyidaw. Two of the strongest armed groups had not been invited by December.",
+        "confidence": "claimed",
+        "sourceIds": [
+          "s237",
+          "s236"
+        ]
+      },
+      {
+        "when": "April",
+        "until": "2027-04-30",
+        "text": "EU sanctions on Myanmar's top commanders come up for renewal.",
+        "confidence": "claimed",
+        "sourceIds": [
+          "s233"
+        ]
+      },
+      {
+        "when": "2027",
+        "until": "2027-12-31",
+        "text": "Singapore chairs ASEAN and the ADMM.",
+        "confidence": "claimed",
+        "sourceIds": [
+          "s17",
+          "s18"
+        ]
+      }
+    ]
   },
   "force": {
     "summary": {
@@ -6217,6 +6319,10 @@
     ]
   },
   "review": [
+    {
+      "part": "bluf",
+      "text": "The next step is an IREO draft. Before acting on it, confirm that it stays within ASEAN's latest decision on Myanmar's representation (15 November 2026)."
+    },
     {
       "part": "engage",
       "text": "Every line of effort is an IREO draft. Confirm that each stays within ASEAN's decision on non-political representation (15 November 2026) and Singapore's stated position, including the arms ban, and clear it with Defence Policy Office and the Ministry of Foreign Affairs before use."

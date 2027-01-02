@@ -1975,11 +1975,35 @@
       "url": "https://www.vietnam-briefing.com/news/business-etiquette-vietnam-customs-and-tips.html/",
       "tier": "press",
       "publisher": "Vietnam Briefing (Dezan Shira & Associates)"
+    },
+    {
+      "id": "s245",
+      "title": "Expo pitches for arms supply-chain role",
+      "url": "https://www.usnews.com/news/world/articles/2026-12-09/vietnam-opens-its-biggest-defence-fair-to-seek-bigger-role-in-arms-supply-chains",
+      "tier": "press",
+      "publisher": "Reuters (via US News)",
+      "date": "2026-12-09"
+    },
+    {
+      "id": "s246",
+      "title": "Logistics pact signed with the Philippines",
+      "url": "https://mb.com.ph/2026/12/09/first-asean-logistics-pact-signed-as-ph-vietnam-deepen-defense-cooperation",
+      "tier": "press",
+      "publisher": "Manila Bulletin",
+      "date": "2026-12-09"
+    },
+    {
+      "id": "s247",
+      "title": "IMDEX Asia 2027: 5-7 May 2027, Changi Exhibition Centre, Singapore",
+      "url": "https://www.imdexasia.com",
+      "tier": "reference",
+      "publisher": "IMDEX Asia (organiser)",
+      "date": "2026"
     }
   ],
   "snapshot": {
     "bluf": {
-      "text": "Viet Nam runs one of Asia's largest armies under tight Communist Party control. It is modernising slowly away from Russian equipment, building up a domestic arms industry and expanding its Spratly outposts fast. For the SAF it is a friendly, steady but cautious partner: ties are warm and growing under the 2025 Comprehensive Strategic Partnership, but Hanoi's 'four nos' keep them to dialogue, training, HADR and maritime information, and to multinational HADR drills rather than bilateral combat exercises.",
+      "text": "Viet Nam is slowly moving one of Asia's largest armies off Russian equipment, building its own arms industry and expanding its Spratly outposts fast. It is a warm but cautious partner.",
       "confidence": "assessed",
       "sourceIds": [
         "s1",
@@ -2036,7 +2060,80 @@
         ]
       }
     ],
-    "so_what_saf": "Viet Nam is the ASEAN partner whose army most resembles a large, territorial, party-led force, and whose navy and air force face China at sea every day. The SAF can learn from its disaster mobilisation, its drive to build drones and counter-drone systems at home and its island engineering, and can offer professional military education, HADR coordination, maritime information sharing and submarine rescue. Expect slow, consensus-bound progress: build on dialogue and courses, and do not push for combined exercises that Hanoi would read as alignment."
+    "so_what_saf": "Expect steady progress, by consensus, through dialogue, courses and disaster relief. Do not push for combined combat exercises: Hanoi would read them as taking sides."
+  },
+  "front": {
+    "as_of": "2027-01-02",
+    "next": {
+      "do": "Offer a return visit to Hanoi by the Chief of Defence Force this year.",
+      "why": "Viet Nam's Chief of the General Staff visited Singapore in November, which opened the channel.",
+      "who": "SAF Joint Staff",
+      "line": 1
+    },
+    "changes": [
+      {
+        "date": "2026-12-09",
+        "text": "Viet Nam opened its largest international arms fair, with about 370 companies registered.",
+        "confidence": "claimed",
+        "sourceIds": [
+          "s245"
+        ],
+        "so": "Hanoi wants partners and technology to cut its reliance on Russian arms."
+      },
+      {
+        "date": "2026-12-09",
+        "text": "Viet Nam and the Philippines signed an agreement on mutual logistics support.",
+        "confidence": "claimed",
+        "sourceIds": [
+          "s246"
+        ],
+        "so": "Two South China Sea claimants are now building practical military links."
+      },
+      {
+        "date": "2026-11-04",
+        "text": "Gen Nguyen Tan Cuong, Chief of the General Staff, made an introductory visit to Singapore.",
+        "confidence": "claimed",
+        "sourceIds": [
+          "s4"
+        ],
+        "so": "It opens a direct channel between the two defence chiefs."
+      }
+    ],
+    "ahead": [
+      {
+        "when": "5–7 May",
+        "until": "2027-05-07",
+        "text": "IMDEX Asia in Singapore, which Vietnamese warships have joined before.",
+        "confidence": "claimed",
+        "sourceIds": [
+          "s247",
+          "s150"
+        ],
+        "engage": true
+      },
+      {
+        "when": "Mid-2027",
+        "until": "2027-06-30",
+        "text": "Shangri-La Dialogue, where the two defence ministers regularly meet.",
+        "confidence": "claimed",
+        "sourceIds": [
+          "s113",
+          "s114"
+        ],
+        "engage": true
+      },
+      {
+        "when": "2027",
+        "until": "2027-12-31",
+        "text": "Singapore chairs the ASEAN defence ministers' meetings, with Viet Nam's public backing.",
+        "confidence": "claimed",
+        "sourceIds": [
+          "s144",
+          "s16"
+        ],
+        "engage": true
+      }
+    ]
   },
   "force": {
     "summary": {

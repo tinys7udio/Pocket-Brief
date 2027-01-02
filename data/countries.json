@@ -12,14 +12,14 @@
       "flag": "img/sym-flag-brn.svg",
       "status": "draft",
       "last_refresh": "2027-01-02",
-      "sources": 196,
+      "sources": 197,
       "coverage": 9,
       "engagement": {
         "level": 6,
         "label": "Exercise participant",
         "target": 6
       },
-      "bluf": "Brunei keeps a small, professional force of about 7,000 (no official figure) on a budget SIPRI puts at 3.65% of GDP in 2024 (US$0.56 billion): a light infantry brigade, a patrol navy and an air force of helicopters, transports and drones, with no combat aircraft. It gets its security from partners as much as from its own forces, hosting a British Gurkha battalion and five decades of SAF training while exercising with the US, Australia and China, and in 2026 it launched a white paper update, Force 2035 and a joint Special Operations Command.",
+      "bluf": "Brunei is our most valuable training host: a small, professional force of about 7,000 with no combat aircraft. It is now building Force 2035 and widening its ties with the US, Australia and China.",
       "spend": {
         "pct_gdp": 3.65,
         "year": 2024,
@@ -168,14 +168,14 @@
       "flag": "img/sym-flag-idn.svg",
       "status": "draft",
       "last_refresh": "2027-01-02",
-      "sources": 276,
+      "sources": 278,
       "coverage": 9,
       "engagement": {
         "level": 6,
         "label": "Exercise participant",
         "target": 6
       },
-      "bluf": "Indonesia is growing a much larger, territorially spread army and buying French, Italian and Turkish jets and ships, while giving the military more civilian roles. For the SAF it is the oldest and most practised partner in the region, but the tie rests on personal trust and Indonesian sensitivity about sovereignty.",
+      "bluf": "Indonesia is building a much larger, spread-out army and buying French, Italian and Turkish jets and ships. It is the SAF's oldest and most practised partner, but the tie rests on personal trust.",
       "spend": {
         "pct_gdp": 1.04,
         "year": 2025,
@@ -356,14 +356,14 @@
       "flag": "img/sym-flag-jpn.svg",
       "status": "draft",
       "last_refresh": "2027-01-02",
-      "sources": 501,
+      "sources": 504,
       "coverage": 9,
       "engagement": {
         "level": 6,
         "label": "Exercise participant",
         "target": 6
       },
-      "bluf": "Japan is in its biggest military build-up since 1945: 2% of GDP reached two years early, its first long-range counterstrike missiles fielded in 2026, all three services under one joint command, and ground forces shifting to the Southwest Islands.",
+      "bluf": "Japan is in its biggest military build-up since 1945. New strategy documents put unmanned systems first and plan about ¥66 trillion of core spending over FY2027–31. People are the limit: 12% of posts are empty.",
       "spend": {
         "pct_gdp": 1.4,
         "year": 2025,
@@ -599,14 +599,14 @@
       "flag": "img/sym-flag-khm.svg",
       "status": "draft",
       "last_refresh": "2027-01-02",
-      "sources": 269,
+      "sources": 274,
       "coverage": 9,
       "engagement": {
         "level": 3,
         "label": "Staff talks",
         "target": 4
       },
-      "bluf": "Cambodia's Royal Cambodian Armed Forces (RCAF) are a land-heavy force of about 124,000 active troops, built for border defence and regime security, with no combat aircraft and a small coastal navy. Two rounds of fighting with Thailand in July and December 2025 changed its priorities: conscription is back, drones and air defence matter more, and an ASEAN Observer Team watches the ceasefire. China remains the closest military partner (the rebuilt Ream Naval Base, a gifted corvette, the Golden Dragon exercises), but Phnom Penh is widening its circle to the US, Japan, Australia and India. Ties with the SAF are warm but thin, and in 2027 Singapore leads the observer team on a border where it is friends with both sides.",
+      "bluf": "Cambodia's army is rebuilding for border defence after two rounds of fighting with Thailand in 2025. Conscription is back, and China is its closest military partner. Ties with us are warm but thin.",
       "spend": {
         "pct_gdp": 1.45,
         "year": 2025,
@@ -811,7 +811,7 @@
         "label": "Knowledge exchange",
         "target": 5
       },
-      "bluf": "Laos fields a small, poorly funded, Party-run army of about 30,000 regulars backed by some 100,000 village militia, built for internal security, border control, unexploded-ordnance clearance and disaster relief rather than for conventional war. The big change is China: a China-Laos air training centre opened at Ban Keun in September 2026, on top of Laos's heavy debt to Beijing, while Viet Nam stays the closest military partner and Russia a supplier and trainer. For the SAF this is a thin, friendly, ASEAN-based relationship with practical openings in disaster relief, military medicine, courses and mine action.",
+      "bluf": "Laos has a small, poorly funded army built for internal security, bomb clearance and disaster relief. The big change is China, which announced an air training centre there in September 2026.",
       "spend": {
         "pct_gdp": 0.19,
         "year": 2013,
@@ -944,14 +944,14 @@
       "flag": "img/sym-flag-mmr.svg",
       "status": "draft",
       "last_refresh": "2027-01-02",
-      "sources": 233,
+      "sources": 237,
       "coverage": 9,
       "engagement": {
         "level": 1,
         "label": "Knowledge exchange",
         "target": 2
       },
-      "bluf": "Myanmar's military has ruled since the February 2021 coup and is fighting a civil war on many fronts that it came close to losing in 2023-24. Conscription, air power, drones and Chinese pressure on its opponents have won back some ground, and in April 2026 its leader became president after an election ASEAN did not recognise. For the SAF, Myanmar is not a defence partner: contact stays inside ASEAN's rules, limited to disaster relief and the threats that reach Singapore, and the war is studied from open sources.",
+      "bluf": "Myanmar's military still rules and is fighting a civil war on many fronts, winning back some of the ground it lost by 2024. It is not a defence partner: contact stays inside ASEAN's rules.",
       "spend": {
         "pct_gdp": 6.6,
         "year": 2024,
@@ -1142,14 +1142,14 @@
       "flag": "img/sym-flag-mys.svg",
       "status": "draft",
       "last_refresh": "2027-01-02",
-      "sources": 260,
+      "sources": 261,
       "coverage": 9,
       "engagement": {
         "level": 6,
         "label": "Exercise participant",
         "target": 6
       },
-      "bluf": "Malaysia runs a small, ageing, maritime-first force on about 1% of GDP and is rebuilding it slowly and under strain: a procurement graft probe changed its top commanders in early 2026 and Norway's missile ban stalled its late frigates, while new drones, light fighters and corvettes arrive through 2027. It hedges carefully, putting diplomacy first in the South China Sea and spreading its partners across the FPDA, the US, China, Türkiye, Korea and France.",
+      "bluf": "Malaysia has no settled defence minister: Khaled Nordin resigned on 24 December as the coalition split. The armed forces are rebuilding slowly on 1% of GDP, but train with the SAF in all three services.",
       "spend": {
         "pct_gdp": 1.04,
         "year": 2025,
@@ -1326,14 +1326,14 @@
       "flag": "img/sym-flag-phl.svg",
       "status": "draft",
       "last_refresh": "2027-01-02",
-      "sources": 313,
+      "sources": 316,
       "coverage": 9,
       "engagement": {
         "level": 6,
         "label": "Exercise participant",
         "target": 6
       },
-      "bluf": "The Armed Forces of the Philippines are moving, with real friction, from a counter-insurgency army to a maritime, missile-armed archipelagic defence force, under daily Chinese pressure at sea and with the densest web of allied access deals in Southeast Asia. Ambition outruns money: modernisation funding is small, pensions are large and the 2027 capital budget was cut hard.",
+      "bluf": "The Philippine military is turning from fighting insurgents to defending its islands and sea lanes, with missiles and allied help, under daily Chinese pressure. Its plans are running ahead of its money.",
       "spend": {
         "pct_gdp": 1.3,
         "year": 2025,
@@ -1532,14 +1532,14 @@
       "flag": "img/sym-flag-pol.svg",
       "status": "draft",
       "last_refresh": "2027-01-02",
-      "sources": 250,
+      "sources": 253,
       "coverage": 9,
       "engagement": {
         "level": 1,
         "label": "Knowledge exchange",
         "target": 5
       },
-      "bluf": "Poland is building the largest land army in the EU and spends about 4.5–4.8% of GDP on defence, among the highest shares in NATO. It is postured for homeland and forward defence of NATO's eastern flank and is absorbing Western and South Korean kit at exceptional speed.",
+      "bluf": "Poland is building the EU's largest land army on about 4.5% of GDP, while Russian missiles and drones keep crossing its border. It can teach us much about modern land war, but ties are thin.",
       "spend": {
         "pct_gdp": 4.68,
         "year": 2026,
@@ -1784,14 +1784,14 @@
       "flag": "img/sym-flag-tha.svg",
       "status": "draft",
       "last_refresh": "2027-01-02",
-      "sources": 223,
+      "sources": 227,
       "coverage": 9,
       "engagement": {
         "level": 6,
         "label": "Exercise participant",
         "target": 6
       },
-      "bluf": "Thailand's armed forces fought two short border wars with Cambodia in 2025 and are now re-arming around drones, air defence and a more joint command, while keeping a strong hand in Thai politics. For the SAF, Thailand is the most important overseas training host, a US treaty ally that also buys heavily from China, and a partner whose ceasefire Singapore will help monitor in 2027.",
+      "bluf": "Thailand is rearming around drones, air defence and joint command after two short border wars with Cambodia in 2025. It is our most important overseas training host, and its military stays strong in politics.",
       "spend": {
         "pct_gdp": 1.04,
         "year": 2025,
@@ -2000,7 +2000,7 @@
         "label": "Knowledge exchange",
         "target": 5
       },
-      "bluf": "Timor-Leste's F-FDTL is a light force of about 2,000-2,300 people (IISS gives 2,250) on a budget SIPRI puts at US$48 million in 2025, 2.25% of GDP: two infantry battalions, a few patrol boats and two light aircraft, paid for from a Petroleum Fund the IMF says could run out by the end of the 2030s. A full member of ASEAN and the ADMM since October 2025 and ASEAN chair in 2029, it relies on Australia, the US, Portugal and others for training and equipment while also taking Chinese aid; for the SAF it is a former peacekeeping theatre where defence ties must be built almost from zero.",
+      "bluf": "Timor-Leste has a light force of about 2,000 and spends about US$48 million a year on it. It joined ASEAN in October 2025 and chairs it in 2029. Our defence ties start almost from zero.",
       "spend": {
         "pct_gdp": 2.25,
         "year": 2025,
@@ -2133,14 +2133,14 @@
       "flag": "img/sym-flag-vnm.svg",
       "status": "draft",
       "last_refresh": "2027-01-02",
-      "sources": 244,
+      "sources": 247,
       "coverage": 9,
       "engagement": {
         "level": 6,
         "label": "Exercise participant",
         "target": 6
       },
-      "bluf": "Viet Nam runs one of Asia's largest armies under tight Communist Party control. It is modernising slowly away from Russian equipment, building up a domestic arms industry and expanding its Spratly outposts fast. For the SAF it is a friendly, steady but cautious partner: ties are warm and growing under the 2025 Comprehensive Strategic Partnership, but Hanoi's 'four nos' keep them to dialogue, training, HADR and maritime information, and to multinational HADR drills rather than bilateral combat exercises.",
+      "bluf": "Viet Nam is slowly moving one of Asia's largest armies off Russian equipment, building its own arms industry and expanding its Spratly outposts fast. It is a warm but cautious partner.",
       "spend": {
         "pct_gdp": 2.15,
         "year": 2025,

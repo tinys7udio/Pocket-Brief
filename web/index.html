@@ -13,7 +13,7 @@
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Semi+Condensed:wght@500;600;700&family=Barlow:ital,wght@0,400;0,500;0,600;1,400&family=JetBrains+Mono:wght@400;500&display=swap">
 <style>
 /* Layout: fixed status header; desktop = contents rail · stage page · sources aside; phone = one column,
-   sticky stage sub-nav, five bottom tabs (Brief · Collect · Analyse · Present · Sources). Dark-first, soft contrast. */
+   sticky stage sub-nav, five bottom tabs (Brief · Force · Trends · Engage · Sources). Dark-first, soft contrast. */
 :root {
   color-scheme: dark;
   --bg: #10161c;
@@ -277,18 +277,6 @@ a.ibtn { text-decoration: none; }
 @media (min-width: 1024px) { .faces { grid-auto-flow: row; grid-template-columns: repeat(6, minmax(0, 1fr)); grid-auto-columns: auto; overflow: visible; margin-inline: 0; padding-inline: 0; } }
 
 /* ---------- hero ---------- */
-.hero { position: relative; margin: 0 calc(-1 * var(--gutter)); overflow: hidden; background: var(--bg-sunk); }
-.hero .ph { aspect-ratio: 16 / 10; max-height: 52vh; }
-.hero::after { content: ""; position: absolute; inset: 0; background: linear-gradient(180deg, rgba(6, 10, 14, 0) 30%, rgba(6, 10, 14, .85) 100%); pointer-events: none; }
-.hero-over { position: absolute; left: var(--gutter); right: var(--gutter); bottom: 16px; z-index: 1; color: #fff; }
-.hero-over span { font: 500 13px/1.2 var(--font-body); opacity: .85; }
-.hero-over h1 { font: 700 46px/1 var(--font-display); margin: 4px 0 0; }
-.hero .cr { top: 10px; bottom: auto; z-index: 2; }
-.hero-map { position: relative; padding: 2px 0 6px; display: grid; grid-template-columns: minmax(0, 1fr) 112px; gap: 12px; align-items: end; }
-.hero-map h1 { font: 700 50px/1 var(--font-display); margin: 4px 0 0; }
-.hero-map span { font-size: 13.5px; color: var(--fg-3); }
-.hero-map svg { width: 112px; height: auto; display: block; }
-/* Insignia: national flag and the forces' flag/emblems, each credited to its source file. Three across; text beside the image from 640px. */
 .insig { display: grid; grid-template-columns: repeat(var(--n, 3), minmax(0, 1fr)); gap: 8px; margin: 14px 0 20px; padding: 0; list-style: none; }
 .insig li { display: flex; flex-direction: column; align-items: center; gap: 7px; min-width: 0; padding: 10px 6px 9px; text-align: center; border-radius: 12px; background: var(--bg-raised); box-shadow: 0 0 0 1px var(--line); }
 .insig .im { flex: none; width: 54px; height: 36px; display: grid; place-items: center; }
@@ -309,17 +297,7 @@ a.ibtn { text-decoration: none; }
 .sym-badge b { display: block; color: var(--fg); font: 600 14px/1.2 var(--font-body); }
 .sym-badge a { color: inherit; }
 
-/* ---------- the 3-minute layer ---------- */
-.quick { display: grid; gap: 10px; padding: 14px 16px; border-radius: var(--radius); background: var(--accent-wash); box-shadow: inset 0 0 0 1px color-mix(in srgb, var(--accent) 35%, transparent); margin: 0 0 14px; }
-.quick-h { display: flex; align-items: center; gap: 8px; font: 700 19px/1.2 var(--font-display); }
-.quick-h .ic { color: var(--accent); }
-.quick-h span { margin-left: auto; font: 500 12.5px/1.2 var(--font-body); color: var(--fg-2); }
-.quick ol { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 6px; }
-.quick a { display: flex; flex-direction: column; gap: 3px; height: 100%; padding: 9px 11px; border-radius: 10px; background: var(--bg-raised); text-decoration: none; font-size: 14px; font-weight: 600; line-height: 1.25; min-height: 56px; }
-.quick a:hover { background: var(--bg-raised-2); }
-.quick a small { font: 500 11px/1 var(--font-mono); color: var(--fg-3); }
-.sn .q { width: 13px; height: 13px; color: var(--accent); }
-.sn[aria-current="true"] .q { color: var(--bg); }
+/* ---------- situation and talking points ---------- */
 .now { display: grid; gap: 10px; }
 .tp-head { display: flex; flex-wrap: wrap; gap: 10px 14px; align-items: center; justify-content: space-between; margin-bottom: 14px; }
 .tp-ctx { margin: 0; color: var(--fg-2); font-size: 14.5px; max-width: 62ch; flex: 1 1 280px; }
@@ -338,9 +316,55 @@ a.ibtn { text-decoration: none; }
 .tp-src summary::-webkit-details-marker { display: none; }
 .tp-src summary .ic { width: 14px; height: 14px; transition: transform .2s; }
 .tp-src[open] summary .ic { transform: rotate(180deg); }
-.end3 { margin-top: 18px; padding: 12px 16px; border-radius: var(--radius); box-shadow: inset 0 0 0 1px var(--line-strong); display: flex; flex-wrap: wrap; gap: 4px 18px; align-items: center; font-size: 14.5px; }
-.end3 > .ic { color: var(--good); }
-.end3 b { font-weight: 600; }
+
+/* ---------- the brief's first screen ---------- */
+.front { padding-top: 18px; }
+.front h2, .folds > h2 { margin: 0 0 8px; font: 600 15px/1.2 var(--font-body); color: var(--fg-2); }
+.f1 { display: grid; gap: 26px; }
+.fr-a, .fr-b { display: grid; gap: 24px; align-content: start; min-width: 0; }
+.fr-bl .claim-text.lead { font: 600 23px/1.34 var(--font-display); letter-spacing: 0; text-wrap: pretty; }
+.fr-so { margin: 0 calc(-1 * var(--gutter)); padding: 16px var(--gutter) 18px; background: var(--accent-wash); }
+.fr-so h2 { color: var(--accent); }
+.fr-so p { margin: 0; font: 500 18px/1.45 var(--font-body); text-wrap: pretty; }
+.fr-next { padding: 18px 18px 16px; border-radius: 14px; background: var(--solid-bg); color: var(--solid-fg); }
+.fr-next h2 { color: inherit; opacity: .82; }
+.fr-next p { margin: 0; text-wrap: pretty; }
+.fr-next .nx { font: 600 20px/1.35 var(--font-display); }
+.fr-next .ny { margin-top: 8px; font-size: 15px; line-height: 1.45; opacity: .88; }
+.fr-next .nw { display: flex; align-items: center; gap: 7px; margin-top: 10px; font-size: 14.5px; font-weight: 600; }
+.fr-next .nw .ic { width: 16px; height: 16px; }
+.nb { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 14px; }
+.nb a { display: inline-flex; align-items: center; justify-content: center; gap: 7px; min-height: 44px; padding: 0 16px; border-radius: 10px; font-weight: 600; font-size: 15px; text-decoration: none; color: inherit; box-shadow: inset 0 0 0 1.5px color-mix(in srgb, currentColor 45%, transparent); }
+.nb .nb-1 { background: var(--bg); color: var(--fg); box-shadow: none; }
+.nb a .ic { width: 16px; height: 16px; }
+.fr-b ol { margin: 0; padding: 0; list-style: none; }
+.claim.fi { display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: center; column-gap: 10px; padding: 8px 0 14px; border-top: 1px solid var(--line-strong); border-radius: 0; }
+.fi-w { display: flex; align-items: center; gap: 8px; font: 600 14px/1.2 var(--font-body); color: var(--accent); }
+.fi > .claim-meta { width: auto; margin: 0; min-height: 44px; flex-wrap: nowrap; gap: 8px; font-size: 13px; color: var(--fg-3); }
+.fi > .claim-meta .claim-chev { margin: 0; } .fi > .claim-meta .claim-chev .ic { width: 16px; height: 16px; }
+.fi-t, .fi-s, .fi > .claim-src { grid-column: 1 / -1; margin: 0; text-wrap: pretty; }
+.fi-t { font-size: 17px; line-height: 1.38; font-weight: 600; }
+.fi-s { margin-top: 3px; font-size: 15.5px; line-height: 1.45; color: var(--fg-2); }
+.h-lab { display: flex; align-items: center; justify-content: space-between; gap: 10px; }
+.claim.fa { border-top: 1px solid var(--line-strong); border-radius: 0; }
+.fa > .fa-b.claim-meta { display: grid; grid-template-columns: 92px minmax(0, 1fr) 16px; align-items: start; gap: 12px; width: 100%; margin: 0; padding: 12px 0; min-height: 48px; text-align: left; font: 400 16px/1.4 var(--font-body); color: var(--fg); }
+.fa-w { font-weight: 600; font-size: 14px; line-height: 22px; color: var(--accent); }
+.fa-b .claim-chev { margin: 3px 0 0; } .fa-b .claim-chev .ic { width: 16px; height: 16px; }
+.fa-t em { display: block; margin-top: 2px; font: 600 13.5px/1.3 var(--font-body); color: var(--good); }
+.fr-note { margin: 22px 0 26px; font-size: 13.5px; line-height: 1.5; color: var(--fg-3); } .fr-note .conf { margin-right: 6px; vertical-align: 1px; }
+.folds { margin-top: 30px; }
+.part.fold { margin: 0; padding: 0; border-top: 1px solid var(--line-strong); } .part.fold:last-child { border-bottom: 1px solid var(--line-strong); }
+.fold h3 { margin: 0; }
+.fold h3 button { display: flex; align-items: center; justify-content: space-between; gap: 12px; width: 100%; min-height: 64px; padding: 10px 2px; text-align: left; }
+.fold h3 b { display: block; font: 600 19px/1.25 var(--font-display); } .fold h3 small { display: block; margin-top: 2px; font-size: 14px; color: var(--fg-3); }
+.fold h3 .ic { flex: none; transition: transform .2s; } .fold h3 [aria-expanded=true] .ic { transform: rotate(180deg); }
+.fold-b { padding: 6px 0 28px; }
+@media (min-width: 640px) { .fr-so { margin-inline: 0; padding-inline: 18px; border-radius: 14px; } }
+@media (min-width: 900px) {
+  .f1 { grid-template-columns: minmax(0, 1.08fr) minmax(0, 1fr); gap: 40px; }
+  .front { padding-top: 30px; } .fr-bl .claim-text.lead { font-size: 25px; }
+}
+.fr-newer { margin-top: 4px; }
 
 /* ---------- brief ---------- */
 .stats { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
@@ -829,9 +853,6 @@ button.rail-country[aria-expanded="true"] { box-shadow: 0 0 0 1.5px var(--accent
   .lcards { grid-template-columns: repeat(3, minmax(0, 1fr)); }
   .legend > div { grid-template-columns: 120px minmax(0, 1fr); align-items: center; }
   .stage-title { font-size: 44px; }
-  .hero .ph { aspect-ratio: 21 / 9; }
-  .hero-over h1 { font-size: 60px; }
-  .hero-map { grid-template-columns: minmax(0, 1fr) 150px; } .hero-map svg { width: 150px; } .hero-map h1 { font-size: 64px; }
   .cpanel { left: auto; width: 370px; }
   .palette { top: 10vh; }
   .acts li { grid-template-columns: 170px minmax(0, 1fr); gap: 12px; align-items: baseline; }
@@ -860,7 +881,6 @@ button.rail-country[aria-expanded="true"] { box-shadow: 0 0 0 1.5px var(--accent
   .main { padding: 8px var(--gutter) 88px; }
   .subnav { display: none; }
   .part { scroll-margin-top: calc(var(--hdr-cmp) + 20px); }
-  .hero { margin: 18px 0 0; border-radius: 18px; }
   .tabbar { display: none; }
   .totop { bottom: 24px; right: 24px; }
   .cpanel { right: auto; left: calc(var(--rail-w) + 16px); bottom: 16px; }
@@ -1059,7 +1079,6 @@ button.rail-country:hover { background: var(--bg-hover); }
 @media (max-width: 639px) { .hm-pg-w { display: none; } .hm-pl { display: flex; } .hm-pan .hm-canvas { width: 780px; } .hm-map { padding: 12px 12px 8px; } .hm-title h1 { font-size: 30px; } .hm-pg { --rh: 92px; } .hm-rh { font-size: 15px; } }
 @media (min-width: 1024px) { .hm-brand { margin-right: 12px; } .hm-crumbs { order: 0; width: auto; margin-right: auto; } .hm-main { padding-top: 20px; gap: 16px; } }
 @media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation-duration: .001ms !important; transition-duration: .001ms !important; scroll-behavior: auto !important; } }
-@media (max-width: 420px) { .quick ol { grid-template-columns: 1fr; } .quick a { min-height: 0; flex-direction: row; align-items: baseline; gap: 8px; } }
 @media (max-width: 370px) { .tab { font-size: 10.5px; } .hdr-state { grid-template-columns: 1fr; } .lcards { grid-template-columns: 1fr; } }
 </style>
 <style>[hidden] { display: none !important; }</style>
@@ -1081,14 +1100,15 @@ button.rail-country:hover { background: var(--bg-hover); }
   'use strict';
 
   /* ===== Component config: labels and layout only. No country facts live in code. ===== */
+  // title and tab are the readers' names; ireo is IREO's research stage, shown as a small tag. The ids stay, so old links work.
   const STAGES = [
-    { id: 'brief', n: 1, title: 'Frame', tab: 'Brief', icon: 'crosshair', sub: 'The 20-second read, and the question this brief sets out to answer.',
-      parts: [{ id: 'bluf', title: 'Bottom line', quick: true }, { id: 'now', title: "What's happening", quick: true }, { id: 'talk', title: 'Talking points', quick: true }, { id: 'frame', title: 'The question' }, { id: 'facts', title: 'Key facts' }, { id: 'signals', title: 'Latest signals' }] },
-    { id: 'collect', n: 2, title: 'Collect', tab: 'Collect', icon: 'layers', sub: 'What open sources say about the force, its leaders, its partners and the people who study it.',
+    { id: 'brief', n: 1, title: 'Brief', ireo: 'Frame', tab: 'Brief', icon: 'crosshair',
+      parts: [{ id: 'bluf', title: 'Bottom line' }, { id: 'now', title: "What's happening" }, { id: 'talk', title: 'Talking points' }, { id: 'frame', title: 'The question' }, { id: 'facts', title: 'Key facts' }, { id: 'signals', title: 'Latest signals' }] },
+    { id: 'collect', n: 2, title: 'The force', ireo: 'Collect', tab: 'Force', icon: 'layers', sub: 'What open sources say about the force, its leaders, its partners and the people who study it.',
       parts: [{ id: 'force', title: 'Force' }, { id: 'doctrine', title: 'Doctrine' }, { id: 'capabilities', title: 'Capabilities' }, { id: 'leaders', title: 'Key decision personnel' }, { id: 'ties', title: 'Defence ties' }, { id: 'scholars', title: 'Scholars & outlets' }] },
-    { id: 'analyse', n: 3, title: 'Analyse', tab: 'Analyse', icon: 'trend', sub: 'What has changed, how fast, and where it is heading.',
+    { id: 'analyse', n: 3, title: 'Trends', ireo: 'Analyse', tab: 'Trends', icon: 'trend', sub: 'What has changed, how fast, and where it is heading.',
       parts: [{ id: 'budget', title: 'Budget' }, { id: 'manpower', title: 'Manpower' }, { id: 'conops', title: 'Concept of operations' }, { id: 'relations', title: 'Defence relations' }] },
-    { id: 'present', n: 4, title: 'Present', tab: 'Present', icon: 'target', sub: 'What it means for the SAF: what to learn, how and where to engage, who leads, and what we bring.',
+    { id: 'present', n: 4, title: 'Engage', ireo: 'Present', tab: 'Engage', icon: 'target', sub: 'What it means for the SAF: what to learn, how and where to engage, who leads, and what we bring.',
       parts: [{ id: 'learn', title: 'What we can learn' }, { id: 'engage', title: 'Lines of effort' }, { id: 'units', title: 'SAF owners' }, { id: 'venues', title: 'Where to engage' }, { id: 'trade', title: 'Win-win' }] },
     { id: 'sources', n: null, title: 'Sources', tab: 'Sources', icon: 'book', sub: 'Every open source behind this brief, strongest tier first.', parts: [] },
   ];
@@ -1106,7 +1126,6 @@ button.rail-country:hover { background: var(--bg-hover); }
   const VENUE_KIND = { pme: 'Military education', 'nato-body': 'NATO bodies', exercise: 'Exercises', conference: 'Conferences & fora' };
   const ACCESS = { stated: ['Open to partners', 'access-open'], unclear: ['Access unclear', ''], 'NATO-only': ['NATO only', 'access-nato'] };
   const TP_KIND = { open: ['Open with', 'msg'], ask: ['Ask', 'help'], offer: ['Offer', 'outbound'], avoid: ['Avoid', 'ban'] };
-  const READ_WPM = 200;
   const FRESH_DAYS = 7, AGING_DAYS = 30;
 
   const ICONS = {
@@ -1141,7 +1160,7 @@ button.rail-country:hover { background: var(--bg-hover); }
     expand: '<path d="m7 15 5 5 5-5"/><path d="m7 9 5-5 5 5"/>', collapse: '<path d="m7 20 5-5 5 5"/><path d="m7 4 5 5 5-5"/>',
     clock: '<circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/>', lock: '<rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/>',
     help: '<circle cx="12" cy="12" r="10"/><path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3"/><path d="M12 17h.01"/>', ban: '<circle cx="12" cy="12" r="10"/><path d="m4.9 4.9 14.2 14.2"/>',
-    copy: '<rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/>', timer: '<path d="M10 2h4"/><path d="M12 14l3-3"/><circle cx="12" cy="14" r="8"/>',
+    copy: '<rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/>',
     user: '<circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/>',
     at: '<circle cx="12" cy="12" r="4"/><path d="M16 8v5a3 3 0 0 0 6 0v-1a10 10 0 1 0-4 8"/>',
     gift: '<rect x="3" y="8" width="18" height="4" rx="1"/><path d="M12 8v13"/><path d="M19 12v7a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2v-7"/><path d="M7.5 8a2.5 2.5 0 0 1 0-5C9 3 12 8 12 8s3-5 4.5-5a2.5 2.5 0 0 1 0 5"/>',
@@ -1187,7 +1206,7 @@ button.rail-country:hover { background: var(--bg-hover); }
   function validation(c, now) { if (c.status !== 'validated' || !c.last_reviewed) return { state: 'draft' }; return { state: 'validated', by: c.reviewed_by, on: c.last_reviewed, age: Math.max(0, daysBetween(parseISO(c.last_reviewed), now)) }; }
 
   /* ===== state ===== */
-  const freshState = () => ({ d: null, geo: null, stage: 'brief', part: null, scrollPos: {}, showAll: false, open: new Set(), closed: new Set(), active: null, explain: null, theme: null, overlay: null, palQ: '', palSel: 0, year: null, pYear: null, measure: 'pct', obSel: null, orbatOpen: new Set(), orbatType: 'all', capTab: 'all', mediaType: 'all', learnDomain: 'all', tie: 0, unitSel: null, srcTier: 'all' });
+  const freshState = () => ({ d: null, geo: null, stage: 'brief', part: null, scrollPos: {}, showAll: false, open: new Set(), closed: new Set(), folds: new Set(), active: null, explain: null, theme: null, overlay: null, palQ: '', palSel: 0, year: null, pYear: null, measure: 'pct', obSel: null, orbatOpen: new Set(), orbatType: 'all', capTab: 'all', mediaType: 'all', learnDomain: 'all', tie: 0, unitSel: null, srcTier: 'all' });
   const S = freshState();
   let MANIFEST = { countries: [] };
   let VIEW = 'brief', WORLD = null; // VIEW: 'home' (world or region overview) or 'brief'
@@ -1202,6 +1221,7 @@ button.rail-country:hover { background: var(--bg-hover); }
   function walkClaims(d, cb) {
     const s = d.snapshot, f = d.force, b = f.budget, o = d.conops, t = d.trends || {}, e = d.engagement || {};
     cb(s.bluf, 'bluf', 'snapshot.bluf');
+    d.front.changes.forEach((c, i) => cb(c, 'bluf', `front.c.${i}`)); d.front.ahead.forEach((c, i) => cb(c, 'bluf', `front.a.${i}`));
     s.key_facts.forEach((c, i) => cb(c, 'facts', `kf.${i}`));
     ((d.overview || {}).items || []).forEach((c, i) => cb(c, 'now', `now.${i}`));
     cb(f.active_personnel, 'force', 'force.personnel'); cb(f.summary, 'force', 'force.summary');
@@ -1293,6 +1313,7 @@ button.rail-country:hover { background: var(--bg-hover); }
     const add = (part, id, kind, text, extra) => { if (text) INDEX.push(Object.assign({ part, id, kind, text, n: norm(text) }, extra || {})); };
     walkClaims(d, (c, part, id) => { if (c) add(part, id, 'Claim', [c.headline, c.text].filter(Boolean).join(' — '), { claim: true }); });
     add('bluf', 'snapshot.sowhat', 'So what for the SAF', d.snapshot.so_what_saf);
+    add('bluf', 'front.next', 'Recommended next step', `${d.front.next.do} ${d.front.next.why}`);
     ((d.talking_points || {}).points || []).forEach((p, i) => add('talk', `tp.${i}`, `Talking point · ${TP_KIND[p.kind] ? TP_KIND[p.kind][0] : p.kind}`, p.text));
     if (d.frame) { add('frame', 'frame.q', 'The question', d.frame.question); (d.frame.want || []).forEach((t, i) => add('frame', `want.${i}`, 'We want', t)); (d.frame.dont_want || []).forEach((t, i) => add('frame', `dont.${i}`, "We don't want", t)); }
     (d.signals || []).forEach((g, i) => add('signals', `signal.${i}`, 'OSINT signal', g.headline));
@@ -1459,6 +1480,7 @@ button.rail-country:hover { background: var(--bg-hover); }
     const changed = id !== S.stage;
     if (changed) S.scrollPos[S.stage] = window.scrollY;
     S.stage = id; S.active = null;
+    if (isFold(o.part) && !S.folds.has(o.part)) { S.folds.add(o.part); if (!changed) renderStage(false); }
     if (!o.part) S.part = stageParts(st)[0] ? stageParts(st)[0].id : null;
     if (changed || o.rerender) renderStage(changed);
     renderRail(); renderTabbar();
@@ -1476,44 +1498,77 @@ button.rail-country:hover { background: var(--bg-hover); }
 
   /* ===== stage page ===== */
   function stageHead(st) {
+    if (st.id === 'brief') return '';   // the brief opens on its first screen (frontHtml), not a heading
     const v = validation(country(), today()), parts = stageParts(st), steps = STAGES.filter(x => x.n);
-    return `<div class="stage-head">${st.id === 'brief' ? heroBlock() : ''}
+    return `<div class="stage-head">
       <ol class="stepper" aria-label="Research stages">${steps.map(x => `<li><button data-act="stage" data-id="${x.id}" data-top="1"${x.id === st.id ? ' aria-current="step"' : ''}><span class="n">${x.n}</span>${esc(x.title)}</button></li>`).join('')}</ol>
-      ${st.id === 'brief' ? '' : `<h1 class="stage-title">${st.n ? `<small>Stage ${st.n} of 4</small>` : ''}${esc(st.title)}</h1>`}
-      ${st.id === 'brief' && quickParts(st).length ? quickBanner(st) : `<p class="stage-sub">${esc(st.sub)}</p>`}
+      <h1 class="stage-title">${st.n ? `<small>IREO stage ${st.n} of 4: ${esc(st.ireo)}</small>` : ''}${esc(st.title)}</h1><p class="stage-sub">${esc(st.sub)}</p>
       <div class="stage-meta"><span class="chip sm ${v.state === 'validated' ? 'st-valid' : 'st-draft'}" title="Sections inherit the brief's validation status">${v.state === 'validated' ? icon('badge') + 'Validated' : icon('pencil') + 'Draft'}</span>
         ${st.id === 'sources' ? `<span class="meta">${plural(S.d.sources.length, 'source')}</span>` : `<span class="meta">${plural(stageClaims(st), 'claim')} · ${plural(stageSourceIds(st).size, 'source')}</span><button class="switch" data-act="showall" aria-pressed="${S.showAll}"><span class="sw" aria-hidden="true"></span>Show all sources</button>`}</div>
-      ${parts.length > 1 ? `<nav class="subnav" aria-label="In this stage">${parts.map((p, i) => `<a class="sn" href="#${p.id}" data-act="part" data-part="${p.id}" aria-current="${S.part === p.id}"><span class="k">${st.n}.${i + 1}</span>${esc(p.title)}${p.quick ? icon('timer', 'q') : ''}</a>`).join('')}</nav>` : ''}</div>`;
-  }
-  const quickParts = st => stageParts(st).filter(p => p.quick);
-  function readMinutes(d) {
-    const w = t => (String(t || '').match(/\S+/g) || []).length;
-    const n = w(d.snapshot.bluf.text) + w(d.snapshot.so_what_saf) + ((d.overview || {}).items || []).reduce((a, c) => a + w(c.headline) + w(c.text), 0) + ((d.talking_points || {}).points || []).reduce((a, p) => a + w(p.text), 0);
-    return Math.max(1, Math.ceil(n / READ_WPM));
-  }
-  function quickBanner(st) {
-    const qs = quickParts(st);
-    return `<div class="quick"><div class="quick-h">${icon('timer')}The ${readMinutes(S.d)}-minute brief<span>Read these ${qs.length} first</span></div>
-      <ol>${qs.map((p, i) => `<li><a href="#${p.id}" data-act="part" data-part="${p.id}"><small>${st.n}.${stageParts(st).indexOf(p) + 1}</small>${esc(p.title)}</a></li>`).join('')}</ol></div>`;
-  }
-  function heroBlock() {
-    const d = S.d, key = d.hero_photo;
-    if (key && PHOTOS.has(key)) return `<div class="hero">${photo(key, { eager: true })}<div class="hero-over"><span>IREO country brief · ${esc(d.iso3.toUpperCase())}</span><h1>${esc(d.name)}</h1></div></div>${insignia()}`;
-    return `<div class="hero-map"><div><span>IREO country brief · open sources</span><h1>${esc(d.name)}</h1></div>${S.geo ? miniMap() : ''}</div>${insignia()}`;
+      ${parts.length > 1 ? `<nav class="subnav" aria-label="In this stage">${parts.map((p, i) => `<a class="sn" href="#${p.id}" data-act="part" data-part="${p.id}" aria-current="${S.part === p.id}"><span class="k">${st.n}.${i + 1}</span>${esc(p.title)}</a>`).join('')}</nav>` : ''}</div>`;
   }
   function stageFoot(st) {
     const i = STAGES.indexOf(st), prev = STAGES[i - 1], next = STAGES[i + 1];
     return `<div class="stage-foot">${prev ? `<a class="nextbtn prev" href="#${prev.id}" data-act="stage" data-id="${prev.id}" data-top="1"><small>Back</small><span>${icon('arrowLeft')}${esc(prev.title)}</span></a>` : ''}
-      ${next ? `<a class="nextbtn next" href="#${next.id}" data-act="stage" data-id="${next.id}" data-top="1"><small>${next.n ? `Stage ${next.n}` : 'Reference'}</small><span>${esc(next.title)}${icon('arrowRight')}</span></a>` : `<a class="nextbtn next" href="#brief" data-act="stage" data-id="brief" data-top="1"><small>End of brief</small><span>Back to the start${icon('arrowRight')}</span></a>`}</div>`;
+      ${next ? `<a class="nextbtn next" href="#${next.id}" data-act="stage" data-id="${next.id}" data-top="1"><small>Next</small><span>${esc(next.title)}${icon('arrowRight')}</span></a>` : `<a class="nextbtn next" href="#brief" data-act="stage" data-id="brief" data-top="1"><small>End of brief</small><span>Back to the start${icon('arrowRight')}</span></a>`}</div>`;
+  }
+
+  /* ----- the brief's first screen (data.front): bottom line, so what, next step, what changed, coming up ----- */
+  const FOLD = {
+    now: d => `${d.overview.items.length} points, as of ${fmtDate(d.overview.as_of)}`,
+    talk: d => `${d.talking_points.points.length} points: what to open with, ask, offer and avoid`,
+    frame: () => 'What this brief sets out to answer', facts: d => `${d.snapshot.key_facts.length} figures and claims to know`,
+    signals: d => `${d.signals.length} recent reports, newest first` };
+  const shortDay = s => { const p = s.split('-'); return `${+p[2]} ${MON[+p[1] - 1]}`; };
+  const claimSources = (c, cid) => `<div class="claim-src" id="${cid}"><div class="claim-src-in"><ul class="srclist">${c.sourceIds.map(x => SRC.get(x)).filter(Boolean).sort((a, b) => tierRank(a.tier) - tierRank(b.tier)).map(s => srcItem(s)).join('')}</ul></div></div>`;
+  const claimId = id => 'cs-' + id.replace(/[^\w-]/g, '_');
+  function changedRow(c, id) {
+    const open = isOpen(id), cid = claimId(id);
+    return `<li class="claim fi${open ? ' is-open' : ''}" data-claim="${esc(id)}" data-anchor="${esc(id)}"><div class="fi-w">${esc(shortDay(c.date))}</div>
+      <button class="claim-meta" data-act="claim" aria-expanded="${open}" aria-controls="${cid}">${conf(c.confidence)}<span>${plural(c.sourceIds.length, 'source')}</span><span class="claim-chev">${icon('chevDown')}</span></button>
+      <p class="fi-t">${esc(c.text)}</p><p class="fi-s">${esc(c.so)}</p>${claimSources(c, cid)}</li>`;
+  }
+  function aheadRow(c, id) {
+    const open = isOpen(id), cid = claimId(id);
+    return `<li class="claim fa${open ? ' is-open' : ''}" data-claim="${esc(id)}" data-anchor="${esc(id)}"><button class="claim-meta fa-b" data-act="claim" aria-expanded="${open}" aria-controls="${cid}"><span class="fa-w">${esc(c.when)}</span><span class="fa-t">${esc(c.text)}${c.engage ? ' <em>Chance to engage</em>' : ''}</span><span class="claim-chev">${icon('chevDown')}</span></button>${claimSources(c, cid)}</li>`;
+  }
+  // The sweep adds signals every day but never rewrites the first screen, so the reader is told when newer reports exist.
+  const newerSignals = d => d.signals.filter(g => g.event_date && g.event_date > d.front.as_of && parseISO(g.event_date) <= today()).length;
+  const aheadNow = d => d.front.ahead.map((c, i) => ({ c, i })).filter(x => parseISO(x.c.until) >= today());
+  function frontHtml(d) {
+    const f = d.front, ahead = aheadNow(d), newer = newerSignals(d), rest = stageParts(stageById('brief')).filter(p => p.id !== 'bluf');
+    return `<section class="part front" data-part="bluf"><h1 class="sr">${esc(d.name)}: the one-minute brief</h1><div class="f1">
+      <div class="fr-a"><div class="fr-bl"><h2>Bottom line</h2>${claimEl(d.snapshot.bluf, 'snapshot.bluf', { variant: 'hero', lead: true })}</div>
+        <div class="fr-so" data-anchor="snapshot.sowhat"><h2>So what for the SAF</h2><p>${esc(d.snapshot.so_what_saf)}</p></div>
+        <div class="fr-next" data-anchor="front.next"><h2>Recommended next step</h2><p class="nx">${esc(f.next.do)}</p><p class="ny">${esc(f.next.why)}</p><p class="nw">${icon('user')}Lead: ${esc(f.next.who)}</p>
+          <div class="nb"><a href="#talk" data-act="part" data-part="talk" class="nb-1">Talking points${icon('arrowRight')}</a><a href="#engage" data-act="line" data-v="${f.next.line}">See the plan</a></div></div>${reviewNotes('bluf')}${gapNotes('bluf')}</div>
+      <div class="fr-b"><div><h2>What changed</h2><ol>${f.changes.map((c, i) => changedRow(c, `front.c.${i}`)).join('')}</ol>${newer ? `<a class="golink fr-newer" href="#signals" data-act="part" data-part="signals">${plural(newer, 'newer report')} since ${esc(shortDay(f.as_of))}${icon('arrowRight')}</a>` : ''}</div>
+        ${ahead.length ? `<div><h2 class="h-lab">Coming up ${conf('claimed')}</h2><ol>${ahead.map(x => aheadRow(x.c, `front.a.${x.i}`)).join('')}</ol></div>` : ''}</div></div>
+      <p class="fr-note">${conf('assessed')} The bottom line, the "so what" lines, the next step and the chances to engage are IREO's judgement, drafted by AI on ${esc(fmtDate(f.as_of))}. ${validation(country(), today()).state === 'validated' ? '' : 'No officer has signed them off yet.'}</p>
+      ${facesStrip(d)}</section>
+      <div class="folds"><h2>More detail</h2>${rest.map(p => { const on = S.folds.has(p.id); return `<section class="part fold" data-part="${p.id}"><h3><button data-act="fold" data-v="${p.id}" aria-expanded="${on}"><span><b>${esc(p.title)}</b><small>${esc(FOLD[p.id](d))}</small></span>${icon('chevDown')}</button></h3>${on ? `<div class="fold-b">${reviewNotes(p.id)}${R[p.id](d)}${gapNotes(p.id)}</div>` : ''}</section>`; }).join('')}</div>`;
+  }
+  const isFold = part => PART_STAGE[part] === 'brief' && part !== 'bluf';
+  function rerenderBrief() { const y = window.scrollY; renderStage(false); window.scrollTo({ top: y, behavior: 'instant' }); }
+  function toggleFold(id) {
+    if (S.folds.has(id)) S.folds.delete(id); else S.folds.add(id);
+    rerenderBrief(); const b = $(`[data-act=fold][data-v="${id}"]`); if (b) b.focus({ preventScroll: true });
+  }
+  function goLine(i) {   // opens the line of effort behind the next step, with its heading at the top of the screen
+    goStage('present', { top: true }); S.part = 'engage';
+    requestAnimationFrame(() => requestAnimationFrame(() => {
+      const el = $(`[data-anchor="loeh.${i}"]`); if (!el) return;
+      el.style.scrollMarginTop = 'calc(var(--hdr-cmp) + 76px)'; el.scrollIntoView({ block: 'start', behavior: 'instant' });
+      el.classList.add('flash'); setTimeout(() => el.classList.remove('flash'), 1900);
+    }));
   }
   function partHtml(st, p, i) { return `<section class="part" data-part="${p.id}" aria-labelledby="ph-${p.id}"><h2 class="part-h" id="ph-${p.id}"><span class="k">${st.n}.${i + 1}</span>${esc(p.title)}</h2>${reviewNotes(p.id)}${R[p.id](S.d)}${gapNotes(p.id)}</section>`; }
-  function renderStage(animate) { const st = stageById(S.stage); $('#main').innerHTML = `<div class="stage${animate ? ' enter' : ''}">${stageHead(st)}${st.id === 'sources' ? R.sources(S.d) : stageParts(st).map((p, i) => partHtml(st, p, i)).join('')}${stageFoot(st)}</div>`; syncOnlyDesktop(); }
-  function rerenderPart(id) { const el = $(`.part[data-part="${id}"]`); if (!el) return; const st = stageById(PART_STAGE[id]), ps = stageParts(st), i = ps.findIndex(p => p.id === id); el.outerHTML = partHtml(st, ps[i], i); syncOnlyDesktop(); }
+  function renderStage(animate) { const st = stageById(S.stage); $('#main').innerHTML = `<div class="stage${animate ? ' enter' : ''}">${stageHead(st)}${st.id === 'brief' ? frontHtml(S.d) : st.id === 'sources' ? R.sources(S.d) : stageParts(st).map((p, i) => partHtml(st, p, i)).join('')}${stageFoot(st)}</div>`; syncOnlyDesktop(); }
+  function rerenderPart(id) { if (PART_STAGE[id] === 'brief') { rerenderBrief(); return; } const el = $(`.part[data-part="${id}"]`); if (!el) return; const st = stageById(PART_STAGE[id]), ps = stageParts(st), i = ps.findIndex(p => p.id === id); el.outerHTML = partHtml(st, ps[i], i); syncOnlyDesktop(); }
   function syncOnlyDesktop() { $$('.only-d').forEach(el => { el.style.display = isDesktop() ? '' : 'none'; }); }
 
   /* ===== 1 · Frame ===== */
   const R = {};
-  R.bluf = d => `<div class="blocks">${claimEl(d.snapshot.bluf, 'snapshot.bluf', { variant: 'hero', lead: true })}${statTiles(d)}${facesStrip(d)}<div data-anchor="snapshot.sowhat">${assessBlock('So what for the SAF', esc(d.snapshot.so_what_saf), true)}</div></div>`;
   const hasPhoto = L => !!(L.photo && PHOTOS.has(L.photo));
   const avatar = L => (hasPhoto(L) ? photo(L.photo, { cls: 'av', noCredit: true, fallback: `<span class="av-i" aria-hidden="true">${esc(initials(L.name))}</span>` }) : `<span class="av av-none"><span class="av-i" aria-hidden="true">${esc(initials(L.name))}</span></span>`);
   const portrait = (L, eager) => (hasPhoto(L) ? photo(L.photo, { eager, fallback: `<div class="mono" aria-hidden="true">${esc(initials(L.name))}</div>` }) : `<div class="mono mono-pending" aria-hidden="true">${esc(initials(L.name))}<span class="mono-n">${icon('user')}Photo pending</span></div>`);
@@ -1525,9 +1580,8 @@ button.rail-country:hover { background: var(--bg-hover); }
   function statTiles(d) {
     const pers = ((d.trends || {}).personnel || []).slice().sort((a, b) => a.year - b.year), bud = trendPts(d).filter(p => typeof p.pct_gdp === 'number'), usd = trendPts(d).filter(p => typeof p.usd_bn === 'number'), tiles = [];
     if (bud.length) { const l = bud[bud.length - 1]; tiles.push({ k: 'Defence spending', v: `${l.pct_gdp}%`, s: `of GDP · ${l.year}${l.estimate ? ' estimate' : ''}`, sp: bud.map(p => p.pct_gdp), to: 'budget' }); }
-    if (usd.length > 1) { const a = usd[0], b = usd[usd.length - 1]; tiles.push({ k: 'Spending, US$', v: `$${fmtNum(b.usd_bn)}B`, s: `×${(b.usd_bn / a.usd_bn).toFixed(1)} since ${a.year}`, sp: usd.map(p => p.usd_bn), to: 'budget' }); }
-    if (pers.length) { const l = pers[pers.length - 1]; tiles.push({ k: 'Personnel', v: `${fmtK(l.value)}+`, s: `${l.year} · target ${(((d.trends || {}).personnel_targets || []).find(x => x.value) || {}).value ? fmtK(d.trends.personnel_targets.find(x => x.value).value) : '—'}`, sp: pers.length > 1 ? pers.map(p => p.value) : null, to: 'manpower' }); }
-    tiles.push({ k: 'Divisions', v: countType(d.force.orbat, 'division'), s: `plus ${plural(countType(d.force.orbat, 'brigade'), 'brigade')} listed`, to: 'force' });
+    if (usd.length > 1) { const a = usd[0], b = usd[usd.length - 1]; tiles.push({ k: 'Spending, US$', v: b.usd_bn < 1 ? `$${Math.round(b.usd_bn * 1000)}M` : `$${fmtNum(b.usd_bn)}B`, s: `×${(b.usd_bn / a.usd_bn).toFixed(1)} since ${a.year}`, sp: usd.map(p => p.usd_bn), to: 'budget' }); }
+    if (pers.length) { const l = pers[pers.length - 1]; tiles.push({ k: 'Personnel', v: `~${fmtK(l.value)}`, s: `active, ${l.year}`, sp: pers.length > 1 ? pers.map(p => p.value) : null, to: 'manpower' }); }
     if ((d.partners || []).length) tiles.push({ k: 'Key partners', v: d.partners.length, s: 'mapped under Defence ties', to: 'ties' });
     return `<div class="stats">${tiles.slice(0, 4).map(t => `<a class="stat" href="#${t.to}" data-act="part" data-part="${t.to}"><span class="stat-k">${esc(t.k)}</span><span class="stat-v">${esc(t.v)}</span><span class="stat-s">${esc(t.s)}</span>${t.sp ? spark(t.sp) : ''}</a>`).join('')}</div>`;
   }
@@ -1537,8 +1591,7 @@ button.rail-country:hover { background: var(--bg-hover); }
     const pt = (p, i) => { const srcs = (p.sourceIds || []).map(x => SRC.get(x)).filter(Boolean).sort((a, b) => tierRank(a.tier) - tierRank(b.tier));
       return `<li class="tp" data-anchor="tp.${i}"><p class="tp-t">${esc(p.text)}</p>${p.why ? `<p class="tp-w">${esc(p.why)}</p>` : ''}${srcs.length ? `<details class="tp-src"><summary>${bars(srcs[0].tier)}Backed by ${plural(srcs.length, 'source')}${icon('chevDown')}</summary><ul class="srclist">${srcs.map(s => srcItem(s)).join('')}</ul></details>` : ''}</li>`; };
     return `<div class="tp-head"><p class="tp-ctx">${conf('assessed')} ${esc(tps.context)}</p><button class="pbtn" data-act="copy-tp" id="copyTp">${icon('copy')}Copy talking points</button></div>
-      <div class="tpg">${kinds.map(k => `<section class="tp-group tp-${k}"><h3>${icon(TP_KIND[k][1])}${esc(TP_KIND[k][0])}</h3><ol>${tps.points.map((p, i) => ({ p, i })).filter(x => x.p.kind === k).map(x => pt(x.p, x.i)).join('')}</ol></section>`).join('')}</div>
-      <div class="end3">${icon('check')}<span><b>That's the ${readMinutes(d)}-minute brief.</b> Go deeper when you have time.</span><a class="golink" href="#frame" data-act="part" data-part="frame">The question behind it${icon('arrowRight')}</a><a class="golink" href="#collect" data-act="stage" data-id="collect" data-top="1">Stage 2: Collect${icon('arrowRight')}</a></div>`;
+      <div class="tpg">${kinds.map(k => `<section class="tp-group tp-${k}"><h3>${icon(TP_KIND[k][1])}${esc(TP_KIND[k][0])}</h3><ol>${tps.points.map((p, i) => ({ p, i })).filter(x => x.p.kind === k).map(x => pt(x.p, x.i)).join('')}</ol></section>`).join('')}</div>`;
   };
   function talkingPointsText(d) {
     const tps = d.talking_points, kinds = Object.keys(TP_KIND).filter(k => tps.points.some(p => p.kind === k));
@@ -1559,7 +1612,7 @@ button.rail-country:hover { background: var(--bg-hover); }
     return `<div class="assess-k" style="margin-bottom:12px">${conf('assessed')}<span class="why">IREO framing · for the reviewing officer to confirm or edit</span></div>
       <p class="q" data-anchor="frame.q">${esc(f.question)}</p><div class="wd">${col('want', 'What we want', f.want, 'check', 'want')}${col('dont', "What we don't want", f.dont_want, 'x', 'dont')}</div>`;
   };
-  R.facts = d => `<div class="kf">${d.snapshot.key_facts.map((k, i) => claimEl(k, `kf.${i}`, { variant: 'card', emph: true })).join('')}</div>`;
+  R.facts = d => `<div class="blocks">${statTiles(d)}<div class="kf">${d.snapshot.key_facts.map((k, i) => claimEl(k, `kf.${i}`, { variant: 'card', emph: true })).join('')}</div>${insignia()}</div>`;
   R.signals = d => {
     const v = validation(country(), today()), ok = !INTEGRITY.problems.length, sc = d.sources.filter(isFlagged).length;
     return `<div class="blocks"><div class="two">${(d.signals || []).map((g, i) => `<article class="sig" data-anchor="signal.${i}"><div class="sig-top"><span class="sig-date">${esc(fmtDate(g.event_date || g.date))}${g.publisher ? ` · ${esc(g.publisher)}` : ''}</span>${g.auto ? `<span class="chip sm st-auto" title="Gathered by the automated sweep. Not officer-reviewed.">${icon('signal')}Auto-sweep</span>` : ''}</div><h3>${ext(g.url, esc(g.headline))}</h3><p><b>So what:</b> ${esc(g.sowhat)}</p></article>`).join('')}</div>
@@ -1569,7 +1622,6 @@ button.rail-country:hover { background: var(--bg-hover); }
 
   /* ===== 2 · Collect ===== */
   function proj(lat, lon) { const P = S.geo.projection, l = lon * Math.PI / 180, p = lat * Math.PI / 180; return [P.tx + P.k * l * Math.cos(P.phi0_deg * Math.PI / 180), P.ty - P.k * p]; }
-  function miniMap() { const g = S.geo, f = g.shapes.find(s => s.role === 'focus'); return `<svg viewBox="${g.viewBox.join(' ')}" aria-hidden="true"><path class="map-f" d="${f.d}"/>${S.d.force.orbat.filter(n => n.hq_geo).map(n => { const [x, y] = proj(n.hq_geo[0], n.hq_geo[1]); return `<circle cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" r="14" fill="var(--accent)"/>`; }).join('')}</svg>`; }
   function orbatMap(d) {
     if (!S.geo) return '';
     const g = S.geo, W = g.viewBox[2], H = g.viewBox[3], units = []; walkOrbat(d.force.orbat, (n, p) => { if (n.hq_geo) units.push({ n, p }); });
@@ -1833,7 +1885,7 @@ button.rail-country:hover { background: var(--bg-hover); }
   function renderPal(keep) {
     const box = $('#palRes'); if (!box) return;
     const pq = S.palQ.trim().toLowerCase(), cmatch = pq ? MANIFEST.countries.filter(c => c.iso3 !== S.d.iso3 && cMatch(c, pq)).map(c => ({ country: c.iso3, kind: 'Country brief', html: `Open the ${esc(c.name)} brief` })) : [];
-    PAL = !S.palQ.trim() ? STAGES.map(st => ({ stage: st.id, kind: st.n ? `Stage ${st.n}` : 'Reference', html: esc(st.title) })) : cmatch.concat(search(S.palQ).map(it => ({ it, kind: `${it.kind}${it.part ? ' · ' + PART_TITLE[it.part] : ''}`, html: snippet(it, S.palQ) })));
+    PAL = !S.palQ.trim() ? STAGES.map(st => ({ stage: st.id, kind: st.ireo ? `IREO ${st.ireo}` : 'Reference', html: esc(st.title) })) : cmatch.concat(search(S.palQ).map(it => ({ it, kind: `${it.kind}${it.part ? ' · ' + PART_TITLE[it.part] : ''}`, html: snippet(it, S.palQ) })));
     box.innerHTML = PAL.length ? PAL.map((r, i) => `<button class="pal-item" role="option" data-act="pal" data-v="${i}" aria-selected="${i === S.palSel}"><span class="pal-k">${esc(r.kind)}</span><span class="pal-t">${r.html}</span></button>`).join('') : `<div class="pal-empty">Nothing in this brief matches “${esc(S.palQ)}”. Names work without accents, e.g. kukula, zagan.</div>`;
     if (keep) { const el = $$('.pal-item')[S.palSel]; if (el) el.scrollIntoView({ block: 'nearest' }); }
   }
@@ -1993,6 +2045,8 @@ button.rail-country:hover { background: var(--bg-hover); }
     switch (act) {
       case 'stage': if (e.preventDefault) e.preventDefault(); if (S.overlay) closeOverlay(); if (el.dataset.id === S.stage) window.scrollTo({ top: 0, behavior: reduceMotion() ? 'auto' : 'smooth' }); else goStage(el.dataset.id, { top: !!el.dataset.top }); break;
       case 'part': if (e.preventDefault) e.preventDefault(); if (S.overlay) closeOverlay(); goPart(el.dataset.part); break;
+      case 'fold': toggleFold(v); break;
+      case 'line': if (e.preventDefault) e.preventDefault(); goLine(v); break;
       case 'claim': toggleClaim(el.closest('[data-claim]')); break;
       case 'showall': S.showAll = !S.showAll; S.open.clear(); S.closed.clear(); $$('.switch[data-act="showall"]').forEach(x => x.setAttribute('aria-pressed', S.showAll)); $$('[data-claim]').forEach(c => { c.classList.toggle('is-open', S.showAll); const b = c.querySelector(':scope > .claim-meta'); if (b) b.setAttribute('aria-expanded', S.showAll); }); break;
       case 'explain': S.explain = S.explain === el.dataset.k ? null : el.dataset.k; renderHeader(); break;
@@ -2291,6 +2345,7 @@ button.rail-country:hover { background: var(--bg-hover); }
         if (stageById(h)) S.stage = h; else if (PART_STAGE[h]) S.stage = PART_STAGE[h];
         S.part = PART_STAGE[h] ? h : (stageParts(stageById(S.stage))[0] ? stageParts(stageById(S.stage))[0].id : null); wasDesk = isDesktop();
         if (!o.noHistory) { try { history[o.push ? 'pushState' : 'replaceState'](null, '', `?c=${encodeURIComponent(d.iso3)}#${encodeURIComponent(h || S.stage)}`); } catch (e) { /* sandboxed frame */ } }
+        if (isFold(h)) S.folds.add(h);
         document.title = `${d.name} · Pocket Brief`;
         renderHeader(); renderRail(); renderTabbar(); renderStage(false); renderAside();
         if (PART_STAGE[h]) requestAnimationFrame(() => scrollToPart(h)); else if (!first || o.fromHome) window.scrollTo({ top: 0, behavior: 'instant' });

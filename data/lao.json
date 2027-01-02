@@ -1745,7 +1745,7 @@
   ],
   "snapshot": {
     "bluf": {
-      "text": "Laos fields a small, poorly funded, Party-run army of about 30,000 regulars backed by some 100,000 village militia, built for internal security, border control, unexploded-ordnance clearance and disaster relief rather than for conventional war. The big change is China: a China-Laos air training centre opened at Ban Keun in September 2026, on top of Laos's heavy debt to Beijing, while Viet Nam stays the closest military partner and Russia a supplier and trainer. For the SAF this is a thin, friendly, ASEAN-based relationship with practical openings in disaster relief, military medicine, courses and mine action.",
+      "text": "Laos has a small, poorly funded army built for internal security, bomb clearance and disaster relief. The big change is China, which announced an air training centre there in September 2026.",
       "confidence": "assessed",
       "sourceIds": [
         "s1",
@@ -1813,7 +1813,67 @@
         ]
       }
     ],
-    "so_what_saf": "Laos matters to Singapore less as a military partner than as an ASEAN vote, a 2024 ADMM chair with fresh experience, and a test of how far China's military presence will reach into mainland Southeast Asia. The realistic way in is modest and practical: ADMM work under Singapore's 2027 chair, HADR through Changi RHCC, English and staff courses, military medicine, and learning from Laos's huge humanitarian clearance of unexploded bombs. Watch Ban Keun, but do not make it the subject of the relationship."
+    "so_what_saf": "Laos matters to us as an ASEAN vote, and as a test of how far China's military presence will spread. The way in is modest: disaster relief, military medicine, courses and English."
+  },
+  "front": {
+    "as_of": "2027-01-02",
+    "next": {
+      "do": "Ask for a meeting with Defence Minister Gen Khamlieng at the 2027 ADMM, and propose first staff talks.",
+      "why": "Singapore chairs the ADMM this year, and contact so far runs mainly through ASEAN meetings.",
+      "who": "Defence Policy Office",
+      "line": 0
+    },
+    "changes": [
+      {
+        "date": "2026-11-05",
+        "text": "Viet Nam said military cooperation between China and Laos should support regional stability.",
+        "confidence": "claimed",
+        "sourceIds": [
+          "s22"
+        ],
+        "so": "Hanoi is uneasy but careful. It remains Laos's closest military partner."
+      },
+      {
+        "date": "2026-10-05",
+        "text": "Veteran diplomat Saleumxay Kommasith became Prime Minister.",
+        "confidence": "claimed",
+        "sourceIds": [
+          "s187"
+        ],
+        "so": "A former foreign minister with an international outlook now leads the government."
+      },
+      {
+        "date": "2026-09-29",
+        "text": "China announced a joint training centre and an aviation academy at Ban Keun airport.",
+        "confidence": "claimed",
+        "sourceIds": [
+          "s3"
+        ],
+        "so": "It is a lasting Chinese presence near Viet Nam and Thailand. Watch it, but do not raise it."
+      }
+    ],
+    "ahead": [
+      {
+        "when": "In progress",
+        "until": "2027-12-31",
+        "text": "Building work at Ban Keun, which was still under way in October.",
+        "confidence": "claimed",
+        "sourceIds": [
+          "s21"
+        ]
+      },
+      {
+        "when": "2027",
+        "until": "2027-12-31",
+        "text": "Singapore chairs the ASEAN defence ministers' meetings, where the two sides met in October.",
+        "confidence": "claimed",
+        "sourceIds": [
+          "s27",
+          "s126"
+        ],
+        "engage": true
+      }
+    ]
   },
   "force": {
     "summary": {

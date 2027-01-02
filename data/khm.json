@@ -2128,11 +2128,51 @@
       "url": "https://opendevelopmentcambodia.net/news/acu-lays-out-rules-on-receiving-gifts/",
       "tier": "reference",
       "publisher": "Open Development Cambodia"
+    },
+    {
+      "id": "s270",
+      "title": "Cambodia and Thailand reaffirm dialogue and border security after trilateral with Li Qiang in Guilin",
+      "url": "https://www.nst.com.my/world/region/2026/12/1608019/thailand-cambodia-agree-maintain-dialogue-ease-border-tensions",
+      "tier": "press",
+      "publisher": "New Straits Times",
+      "date": "2026-12-28"
+    },
+    {
+      "id": "s271",
+      "title": "Cambodia's military rejected Thai allegations that its troops had laid new landmines around Preah Vihear temple.",
+      "url": "https://english.cambodiadaily.com/2026/12/22/cambodia-denies-thai-claims-of-new-mines-near-preah-vihear-temple/",
+      "tier": "press",
+      "publisher": "The Cambodia Daily",
+      "date": "2026-12-22"
+    },
+    {
+      "id": "s272",
+      "title": "Golden Dragon ends; Hun Manet urges upgrade",
+      "url": "https://www.khmertimeskh.com/502070162/cambodia-china-golden-dragon-drills-end-with-call-to-modernise-defence",
+      "tier": "press",
+      "publisher": "Khmer Times",
+      "date": "2026-12"
+    },
+    {
+      "id": "s273",
+      "title": "Thailand and Cambodia to resume conciliation on overlapping maritime claims in The Hague",
+      "url": "https://www.nationthailand.com/news/general/40074800",
+      "tier": "press",
+      "publisher": "The Nation (Thailand)",
+      "date": "2026-12"
+    },
+    {
+      "id": "s274",
+      "title": "ASEAN chief looks to Singapore to revive stalled Cambodia-Thailand border talks",
+      "url": "https://asianews.network/asean-chief-looks-to-singapore-to-revive-stalled-cambodia-thailand-border-talks/",
+      "tier": "press",
+      "publisher": "Asia News Network",
+      "date": "2026-11"
     }
   ],
   "snapshot": {
     "bluf": {
-      "text": "Cambodia's Royal Cambodian Armed Forces (RCAF) are a land-heavy force of about 124,000 active troops, built for border defence and regime security, with no combat aircraft and a small coastal navy. Two rounds of fighting with Thailand in July and December 2025 changed its priorities: conscription is back, drones and air defence matter more, and an ASEAN Observer Team watches the ceasefire. China remains the closest military partner (the rebuilt Ream Naval Base, a gifted corvette, the Golden Dragon exercises), but Phnom Penh is widening its circle to the US, Japan, Australia and India. Ties with the SAF are warm but thin, and in 2027 Singapore leads the observer team on a border where it is friends with both sides.",
+      "text": "Cambodia's army is rebuilding for border defence after two rounds of fighting with Thailand in 2025. Conscription is back, and China is its closest military partner. Ties with us are warm but thin.",
       "confidence": "assessed",
       "sourceIds": [
         "s1",
@@ -2199,7 +2239,87 @@
         ]
       }
     ],
-    "so_what_saf": "The SAF's biggest Cambodia task in 2027 is to lead the ASEAN Observer Team on the Thai border fairly, keeping the trust of two partners who tell very different stories about the same incidents. Beyond that, Cambodia has things to teach: twenty years of UN peacekeeping (engineers, deminers and a growing share of women), world-class humanitarian demining, and a live case study of restarting conscription in a hurry. The SAF can offer course places, HADR coordination through Changi RHCC, junior officer exchanges and cyber cooperation, but should expect ties to stay modest while China remains Phnom Penh's main military patron."
+    "so_what_saf": "Our biggest task here in 2027 is to lead the ASEAN observers on the Thai border fairly. Both sides will test our neutrality, so say nothing that favours either."
+  },
+  "front": {
+    "as_of": "2027-01-02",
+    "next": {
+      "do": "Hold working talks with the Cambodian High Command on access, escorts and incident reports for the observer team.",
+      "why": "Singapore leads the team this year, and both sides are trading accusations.",
+      "who": "SAF Joint Staff",
+      "line": 2
+    },
+    "changes": [
+      {
+        "date": "2026-12-28",
+        "text": "Cambodia and Thailand agreed at talks hosted by China to keep talking and tighten border security.",
+        "confidence": "claimed",
+        "sourceIds": [
+          "s270"
+        ],
+        "so": "The process is alive, with Beijing as host. The border itself is unresolved."
+      },
+      {
+        "date": "2026-12-22",
+        "text": "Cambodia rejected Thai claims that its troops laid new landmines near Preah Vihear temple.",
+        "confidence": "claimed",
+        "sourceIds": [
+          "s271"
+        ],
+        "so": "Landmine claims are a likely trigger for the next incident."
+      },
+      {
+        "date": "2026-12-09",
+        "text": "The largest Golden Dragon exercise with China so far ended, with 2,940 personnel.",
+        "confidence": "claimed",
+        "sourceIds": [
+          "s5",
+          "s272"
+        ],
+        "so": "Expect more Chinese equipment and training. Note it, but do not raise it."
+      }
+    ],
+    "ahead": [
+      {
+        "when": "22 January",
+        "until": "2027-01-25",
+        "text": "Cambodia and Thailand resume talks in The Hague on their overlapping sea claims.",
+        "confidence": "claimed",
+        "sourceIds": [
+          "s273"
+        ]
+      },
+      {
+        "when": "From January",
+        "until": "2027-12-31",
+        "text": "Singapore leads the ASEAN observers on the Thai–Cambodian border.",
+        "confidence": "claimed",
+        "sourceIds": [
+          "s7",
+          "s274"
+        ],
+        "engage": true
+      },
+      {
+        "when": "February",
+        "until": "2027-02-28",
+        "text": "The second 5,000 of the first 10,000 conscripts start training.",
+        "confidence": "claimed",
+        "sourceIds": [
+          "s13",
+          "s36"
+        ]
+      },
+      {
+        "when": "2027",
+        "until": "2027-12-31",
+        "text": "The Angkor Sentinel army exercise with the US is due to resume.",
+        "confidence": "claimed",
+        "sourceIds": [
+          "s6"
+        ]
+      }
+    ]
   },
   "force": {
     "summary": {

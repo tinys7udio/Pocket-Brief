@@ -59,10 +59,22 @@ Claim       = { text: string, confidence: Confidence, sourceIds: string[], asOf?
   "last_refresh": "YYYY-MM-DD",           // CURRENCY: when OSINT last swept — drives the freshness chip
   "sources": Source[],                    // the source table; everything references these by id
 
-  "snapshot": {                           // the 20-second BLUF
-    "bluf": Claim,                        // one-line so-what
+  "snapshot": {                           // the bottom line, read first
+    "bluf": Claim,                        // the bottom line: at most 35 words, assessed
     "key_facts": Claim[],                 // 3-5 headline numbers/claims (active strength, budget, posture)
-    "so_what_saf": string                 // why a SAF commander should care (assessed, 1-2 lines)
+    "so_what_saf": string                 // why a SAF commander should care (assessed, at most 32 words)
+  },
+
+  // The first screen (judgement, except the sourced text of changes and ahead). Required: every brief opens on it.
+  "front": {
+    "as_of": "YYYY-MM-DD",                // when the first screen was written; newer signals are counted from here
+    "next": { "do": string,               // the one recommended next step, at most 22 words
+              "why": string, "who": string,   // why now, and the SAF lead
+              "line": number },           // the engagement.lines entry behind it, counted from 0 ("See the plan")
+    "changes": [ Claim + { "date": "YYYY-MM-DD", "so": string } ],        // exactly 3, newest first; so = why it matters
+    "ahead": [ Claim + { "when": string,  // as shown: "22 January", "Mid-2027"
+                         "until": "YYYY-MM-DD",      // the item disappears after this day
+                         "engage"?: true } ]         // up to 4; engage marks a chance to engage (judgement)
   },
 
   // §1 force structure & budget
@@ -143,6 +155,9 @@ Claim       = { text: string, confidence: Confidence, sourceIds: string[], asOf?
 
 ## v2 additions (research stages: Frame → Collect → Analyse → Present)
 
+Readers see plain tab names: Brief (Frame), The force (Collect), Trends (Analyse), Engage (Present). Each page shows its
+IREO stage as a small tag. Stage ids in links stay `brief`, `collect`, `analyse` and `present`.
+
 All additive and optional, so a v1 file still loads. Every factual node keeps `source` + `confidence`;
 fields marked *judgement* are IREO assessment and are styled as such.
 
@@ -164,7 +179,7 @@ fields marked *judgement* are IREO assessment and are styled as such.
                part?: "<part id>" } ],                      // also shown at the top of that part, e.g. "force"
                                                             // SVG symbols must contain no script, event handlers or external links
 
-// 1 · Frame — the 3-minute layer comes first, then the framing (judgement)
+// 1 · Frame — folded under the first screen: the situation, the talking points, then the framing (judgement)
 "overview": { "as_of": "YYYY-MM-DD",
               "items": [ Claim + { headline, when } ] },   // "what's happening": 5-6 sourced points
 "talking_points": { "context": string,                    // who the points are for (judgement)
@@ -224,8 +239,6 @@ engagement += {
                                                              // trade, venues); for judgements an officer must clear before use
 ```
 
-The app derives the reading time of the 3-minute layer (bottom line, so-what, overview, talking
-points) from word count, so the layer stays honest about its length as the data changes.
 
 ### Privacy rule for people (leaders, scholars)
 

@@ -2,7 +2,7 @@
 Exits 1 and lists every problem if any file breaks the COMPASS rules the app depends on:
 every claim cites known sources and carries a confidence label, state media never stands alone,
 currency (last_refresh) and validation (status, last_reviewed) are well formed and kept apart,
-signals carry a source link and a short headline, photos exist and carry a licence, officer-review
+the first screen is short and sourced, signals carry a source link and a short headline, photos exist and carry a licence, officer-review
 flags name a section the app shows, and data/countries.json matches the country files."""
 import datetime, glob, json, os, re, sys
 
@@ -15,6 +15,8 @@ MONTH = re.compile(r"^\d{4}-\d{2}(-\d{2})?$")
 WHEN = re.compile(r"^\d{4}(-(0[1-9]|1[0-2]))?$")  # career and promotion dates: a year, or a year and month
 KINDS = {"command", "staff", "education", "overseas", "political", "other"}
 SHORT_MAX = 48
+FRONT_WORDS = {"bluf": 35, "so": 32, "do": 22}  # the first screen is read in a minute, standing up
+FRONT_LINE = 130  # characters for one change or one coming event
 FIGURE_MAX = 30  # a budget card shows its figure large; the detail belongs in the claim's text
 # How the research was done is not the reader's business: notes say what is unconfirmed and what to check.
 WORKING = re.compile(r"\b(WebFetch|this (?:research )?pass|(?:next|later|further) pass|this session|(?:build|research) environment"
@@ -90,6 +92,41 @@ def career_problems(iso, L, src, flagged):
     return p
 
 
+def front_problems(iso, d):
+    """The brief's first screen: short, complete, and every line sourced. Its bottom line and so-what live in snapshot."""
+    p, f, snap, at = [], d.get("front"), d.get("snapshot") or {}, f"{iso}.front"
+    if not isinstance(f, dict):
+        return [f"{at}: missing; every brief opens on its first screen (see schema)"]
+    nxt = f.get("next") or {}
+    for k, where, text in (("bluf", f"{iso}.snapshot.bluf", (snap.get("bluf") or {}).get("text")), ("so", f"{iso}.snapshot.so_what_saf", snap.get("so_what_saf")), ("do", f"{at}.next.do", nxt.get("do"))):
+        n = len(str(text or "").split())
+        if not 0 < n <= FRONT_WORDS[k]:
+            p.append(f"{where}: {n} words; the first screen needs 1 to {FRONT_WORDS[k]}")
+    if not is_date(f.get("as_of")):
+        p.append(f"{at}.as_of: {f.get('as_of')!r} is not a YYYY-MM-DD date")
+    for k in ("why", "who"):
+        if not str(nxt.get(k) or "").strip():
+            p.append(f"{at}.next: missing {k}")
+    lines = (d.get("engagement") or {}).get("lines") or []
+    if type(nxt.get("line")) is not int or not 0 <= nxt["line"] < len(lines):
+        p.append(f"{at}.next.line: {nxt.get('line')!r} is not one of the {len(lines)} lines of effort")
+    changes, ahead = f.get("changes") or [], f.get("ahead") or []
+    if len(changes) != 3:
+        p.append(f"{at}.changes: needs exactly 3, has {len(changes)}")
+    if not 1 <= len(ahead) <= 4:
+        p.append(f"{at}.ahead: needs 1 to 4, has {len(ahead)}")
+    for name, rows, when, need in (("changes", changes, "date", ("so",)), ("ahead", ahead, "until", ("when",))):
+        for i, c in enumerate(rows):
+            if not is_date(c.get(when)):
+                p.append(f"{at}.{name}[{i}]: {when} {c.get(when)!r} is not a YYYY-MM-DD date")
+            if "confidence" not in c or not c.get("sourceIds"):
+                p.append(f"{at}.{name}[{i}]: needs a confidence label and at least one source")
+            if not 0 < len(str(c.get("text") or "")) <= FRONT_LINE:
+                p.append(f"{at}.{name}[{i}]: text must be 1 to {FRONT_LINE} characters")
+            p += [f"{at}.{name}[{i}]: missing {k}" for k in need if not str(c.get(k) or "").strip()]
+    return p
+
+
 def check_country(repo, f, today):
     p, name = [], os.path.basename(f)
     try:
@@ -141,6 +178,7 @@ def check_country(repo, f, today):
 
     if not isinstance((d.get("snapshot") or {}).get("so_what_saf"), str):
         p.append(f"{iso}.snapshot.so_what_saf: must be plain text, or the brief shows [object Object]")
+    p += front_problems(iso, d)
     budget = (d.get("force") or {}).get("budget") or {}
     for k in ("pct_gdp", "local", "usd"):
         if k in budget and not 0 < len(str(budget[k].get("figure") or "")) <= FIGURE_MAX:

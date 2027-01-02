@@ -55,6 +55,15 @@ class CheckData(Repo):
         d = self.load("jpn"); d["snapshot"]["so_what_saf"] = {"text": "x", "confidence": "assessed", "sourceIds": []}; self.save("jpn", d)
         self.assertTrue(any("so_what_saf: must be plain text" in p for p in self.problems()))
 
+    def test_first_screen_is_required_short_and_sourced(self):
+        d = self.load("jpn"); f = d["front"]
+        d["snapshot"]["bluf"]["text"] = "word " * 36; f["next"]["line"] = 99; f["changes"].pop(); f["ahead"][0]["sourceIds"] = []; f["ahead"][1]["until"] = "April"
+        self.save("jpn", d); found = self.problems()
+        for want in ("snapshot.bluf: 36 words", "next.line: 99", "needs exactly 3, has 2", "ahead[0]: needs a confidence label", "ahead[1]: until 'April'"):
+            self.assertTrue(any(want in p for p in found), want)
+        d = self.load("pol"); del d["front"]; self.save("pol", d)
+        self.assertTrue(any("pol.front: missing" in p for p in self.problems()))
+
     def test_budget_cards_need_a_short_figure(self):
         d = self.load("jpn"); b = d["force"]["budget"]; del b["usd"]["figure"]; b["local"]["figure"] = b["local"]["text"]; self.save("jpn", d)
         self.assertEqual(2, sum("needs a short figure" in p for p in self.problems()))
@@ -134,11 +143,18 @@ class Refresh(Repo):
                          (before["status"], before.get("reviewed_by"), before.get("last_reviewed")))
         added = next(s for s in after["signals"] if s["url"] == SIGNAL["url"])
         self.assertTrue(added["auto"])
+        self.assertEqual((after["front"], after["snapshot"]), (before["front"], before["snapshot"]))  # a sweep never rewrites the first screen
         dates = [refresh.when(s) for s in after["signals"]]
         self.assertEqual(dates, sorted(dates, reverse=True))
         self.assertEqual(len(after["signals"]), len(before["signals"]) + 1)
         m = check_data.read_json(os.path.join(self.dir, "data", "countries.json"))
         self.assertEqual(next(c for c in m["countries"] if c["iso3"] == "pol")["last_refresh"], day)
+
+    def test_a_sweep_reports_a_first_screen_that_needs_an_officer(self):
+        d = self.load("pol"); d["front"]["ahead"][0]["until"] = "2026-01-31"; d["front"]["as_of"] = "2026-01-01"
+        due = refresh.front_due(d, "2026-02-15")
+        self.assertEqual(len(due), 2)
+        self.assertIn("has passed (2026-01-31)", due[0]); self.assertIn("written 45 days ago", due[1])
 
     def test_empty_sweep_still_records_the_sweep(self):
         d = self.load("jpn"); d["last_refresh"] = (TODAY - datetime.timedelta(days=3)).isoformat(); self.save("jpn", d)

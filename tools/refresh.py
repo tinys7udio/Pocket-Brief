@@ -7,6 +7,7 @@ For each sweep this:
     newest first, keeping the latest MAX_SIGNALS and moving older ones to data/archive/<iso3>-signals.json;
   - sets last_refresh to the sweep date: the sweep ran, so currency is fresh even when nothing new was found.
     It never touches status, reviewed_by or last_reviewed: only an officer validates;
+  - lists anything on the brief's first screen that is out of date, for an officer (it never rewrites `front`);
   - rebuilds data/countries.json and runs tools/check_data.py. Nothing is written if a sweep is malformed."""
 import datetime, json, os, sys
 
@@ -14,6 +15,7 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import build_manifest, check_data  # noqa: E402
 
 MAX_SIGNALS = 40
+FRONT_DAYS = 30  # after this the first screen's "What changed" is old news
 ORDER = ("date", "headline", "short", "event_date", "event_end", "sowhat", "url", "publisher", "tier", "auto")
 
 
@@ -48,6 +50,14 @@ def validate(sweep, existing_isos, today):
         if g.get("tier") and g["tier"] not in check_data.TIERS:
             p.append(f"{at}: unknown tier {g['tier']!r}")
     return p
+
+
+def front_due(d, day):
+    """What on the first screen an officer should look at: coming events now past, and a screen written long ago."""
+    f, iso = d["front"], d["iso3"]
+    due = [f"{iso}: FOR OFFICER REVIEW, first screen: '{a['text']}' has passed ({a['until']})" for a in f["ahead"] if a["until"] < day]
+    age = (datetime.date.fromisoformat(day) - datetime.date.fromisoformat(f["as_of"])).days
+    return due + ([f"{iso}: FOR OFFICER REVIEW, first screen: written {age} days ago"] if age > FRONT_DAYS else [])
 
 
 def apply(repo, sweeps, today=None):
@@ -85,6 +95,7 @@ def apply(repo, sweeps, today=None):
             json.dump(d, f, ensure_ascii=False, indent=2)
             f.write("\n")
         report.append(f"{iso}: {len(added)} new signal(s), {len(old)} archived, last_refresh {d['last_refresh']}")
+        report += front_due(d, sw["swept"])
     report += build_manifest.write(repo)
     return check_data.check(repo, today), report
 

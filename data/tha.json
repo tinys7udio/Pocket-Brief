@@ -1773,11 +1773,43 @@
       "tier": "press",
       "publisher": "Thairath",
       "date": "2026-04"
+    },
+    {
+      "id": "s225",
+      "title": "Thai teams cleared 3,162 explosive devices, mostly anti-personnel mines, along the Cambodian border in 2026",
+      "url": "https://nationthailand.com/news/asean/40075242",
+      "tier": "press",
+      "publisher": "The Nation Thailand",
+      "date": "2026-12-30"
+    },
+    {
+      "id": "s226",
+      "title": "Thailand and Cambodia agree in China-hosted Guilin talks to keep up dialogue and tighten border security",
+      "url": "https://www.nst.com.my/world/region/2026/12/1608019/thailand-cambodia-agree-maintain-dialogue-ease-border-tensions",
+      "tier": "press",
+      "publisher": "New Straits Times",
+      "date": "2026-12-28"
+    },
+    {
+      "id": "s227",
+      "title": "Maritime conciliation resumes 22 Jan",
+      "url": "https://www.nationthailand.com/news/general/40074800",
+      "tier": "press",
+      "publisher": "The Nation (Thailand)",
+      "date": "2026-12"
+    },
+    {
+      "id": "s228",
+      "title": "ASEAN chief looks to Singapore to revive stalled Cambodia-Thailand border talks",
+      "url": "https://asianews.network/asean-chief-looks-to-singapore-to-revive-stalled-cambodia-thailand-border-talks/",
+      "tier": "press",
+      "publisher": "Asia News Network",
+      "date": "2026-11"
     }
   ],
   "snapshot": {
     "bluf": {
-      "text": "Thailand's armed forces fought two short border wars with Cambodia in 2025 and are now re-arming around drones, air defence and a more joint command, while keeping a strong hand in Thai politics. For the SAF, Thailand is the most important overseas training host, a US treaty ally that also buys heavily from China, and a partner whose ceasefire Singapore will help monitor in 2027.",
+      "text": "Thailand is rearming around drones, air defence and joint command after two short border wars with Cambodia in 2025. It is our most important overseas training host, and its military stays strong in politics.",
       "confidence": "assessed",
       "sourceIds": [
         "s1",
@@ -1847,7 +1879,88 @@
         ]
       }
     ],
-    "so_what_saf": "IREO judgement: Thailand gives the SAF something no other neighbour does: room to train at scale with all four services. It has also just fought the most serious war between two ASEAN members in decades, with drones, artillery and air strikes, and is reorganising on those lessons. The SAF should keep the relationship broad and personal across the services to protect its training access, learn from Thai drone and counter-drone experience, and stay strictly neutral on the Cambodia dispute while supporting the ASEAN observers, whom Singapore will lead in 2027."
+    "so_what_saf": "Thailand gives us room to train at scale across the services. Protect that access, learn from its drone war, and stay strictly neutral on the Cambodia dispute."
+  },
+  "front": {
+    "as_of": "2027-01-02",
+    "next": {
+      "do": "Meet the Royal Thai Army on how Singapore will run the ASEAN Observer Team this year.",
+      "why": "The Thai army leads the Thai side of the team, and the ceasefire is still tense.",
+      "who": "Defence Policy Office",
+      "line": 5
+    },
+    "changes": [
+      {
+        "date": "2026-12-30",
+        "text": "Thai teams cleared 3,162 explosive devices along the Cambodian border in 2026.",
+        "confidence": "claimed",
+        "sourceIds": [
+          "s225"
+        ],
+        "so": "Mine clearance is the part of the truce that works, and a possible exchange for our engineers."
+      },
+      {
+        "date": "2026-12-28",
+        "text": "Thailand and Cambodia agreed at talks hosted by China to keep talking and tighten border security.",
+        "confidence": "claimed",
+        "sourceIds": [
+          "s226"
+        ],
+        "so": "No border deal and no reopening date. Beijing's role as mediator is growing."
+      },
+      {
+        "date": "2026-11-26",
+        "text": "The navy's choice of Hanwha Ocean for a new frigate was cancelled.",
+        "confidence": "claimed",
+        "sourceIds": [
+          "s24",
+          "s25"
+        ],
+        "so": "The contract must be retendered. The navy aims to sign by September 2027."
+      }
+    ],
+    "ahead": [
+      {
+        "when": "22 January",
+        "until": "2027-01-25",
+        "text": "Thailand and Cambodia resume talks in The Hague on their overlapping sea claims.",
+        "confidence": "claimed",
+        "sourceIds": [
+          "s227"
+        ]
+      },
+      {
+        "when": "From January",
+        "until": "2027-12-31",
+        "text": "Singapore leads the ASEAN observers on the Thai–Cambodian border.",
+        "confidence": "claimed",
+        "sourceIds": [
+          "s8",
+          "s228"
+        ],
+        "engage": true
+      },
+      {
+        "when": "Mid-2027",
+        "until": "2027-06-30",
+        "text": "Shangri-La Dialogue, which Thai defence ministers and defence chiefs attend.",
+        "confidence": "claimed",
+        "sourceIds": [
+          "s101",
+          "s98"
+        ],
+        "engage": true
+      },
+      {
+        "when": "2027",
+        "until": "2027-12-31",
+        "text": "The military plans to cut its personnel by 5%.",
+        "confidence": "claimed",
+        "sourceIds": [
+          "s77"
+        ]
+      }
+    ]
   },
   "force": {
     "summary": {

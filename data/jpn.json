@@ -3947,18 +3947,40 @@
       "tier": "official",
       "publisher": "Cabinet Secretariat, Japan",
       "date": "2026-12-18"
+    },
+    {
+      "id": "s502",
+      "title": "Japan's $82bn war chest can't hide the scandal in its barracks",
+      "url": "https://www.intellinews.com/japans-82bn-war-chest-cant-hide-the-scandal-in-its-barracks/",
+      "tier": "press",
+      "publisher": "bne IntelliNews",
+      "date": "2026-12-29"
+    },
+    {
+      "id": "s503",
+      "title": "Koizumi admits communication failures as GSDF death inquiry finds he never asked chiefs about the case",
+      "url": "https://www.washingtontimes.com/news/2026/dec/25/japans-defense-minister-shinjiro-koizumi-admits-communication/",
+      "tier": "press",
+      "publisher": "The Washington Times (AP)",
+      "date": "2026-12-25"
+    },
+    {
+      "id": "s504",
+      "title": "Fact sheet: Minister Chan Chun Sing's introductory visit to Japan",
+      "url": "https://www.mindef.gov.sg/news-and-events/latest-releases/25nov26-fs/",
+      "tier": "official",
+      "publisher": "MINDEF Singapore",
+      "date": "2026-11-25"
     }
   ],
   "snapshot": {
     "bluf": {
-      "text": "Japan is in its biggest military build-up since 1945: 2% of GDP reached two years early, its first long-range counterstrike missiles fielded in 2026, all three services under one joint command, and ground forces shifting to the Southwest Islands.",
+      "text": "Japan is in its biggest military build-up since 1945. New strategy documents put unmanned systems first and plan about ¥66 trillion of core spending over FY2027–31. People are the limit: 12% of posts are empty.",
       "confidence": "assessed",
       "sourceIds": [
-        "s13",
-        "s11",
-        "s34",
-        "s31",
-        "s18"
+        "s493",
+        "s495",
+        "s214"
       ]
     },
     "key_facts": [
@@ -4012,7 +4034,90 @@
         ]
       }
     ],
-    "so_what_saf": "Japan faces the SAF's problems at larger scale: fewer recruits, the move to unmanned systems and long-range fires, and joint command of island and maritime defence. Its methods matter more to us than its equipment."
+    "so_what_saf": "Japan is working on our problems at larger scale: fewer recruits, drones, long-range fires and joint command. Its methods matter more to us than its equipment."
+  },
+  "front": {
+    "as_of": "2027-01-02",
+    "next": {
+      "do": "Propose a two-year work plan now, for both defence ministers to endorse at the Shangri-La Dialogue.",
+      "why": "The 2026 Strategic Partnership names the areas, but no work plan has been published.",
+      "who": "Defence Policy Office",
+      "line": 0
+    },
+    "changes": [
+      {
+        "date": "2026-12-25",
+        "text": "Cabinet approved a record ¥13.4 trillion draft defence budget for FY2027.",
+        "confidence": "claimed",
+        "sourceIds": [
+          "s493",
+          "s496"
+        ],
+        "so": "About 48% above this year by our own sum. Capability will grow fast from April if the Diet agrees."
+      },
+      {
+        "date": "2026-12-25",
+        "text": "Defence Minister Koizumi admitted communication failures over a GSDF officer's death.",
+        "confidence": "claimed",
+        "sourceIds": [
+          "s502",
+          "s503"
+        ],
+        "so": "Koizumi stays in post, but calls to resign continue. Keep staff-level channels warm."
+      },
+      {
+        "date": "2026-12-18",
+        "text": "New security, defence and build-up plans were adopted a year early.",
+        "confidence": "claimed",
+        "sourceIds": [
+          "s493",
+          "s495",
+          "s497"
+        ],
+        "so": "Unmanned systems now lead, and a decision on nuclear-powered submarines is due by FY2027."
+      }
+    ],
+    "ahead": [
+      {
+        "when": "From January",
+        "until": "2027-01-31",
+        "text": "Koizumi tours SDF bases, taking the reforms to the units.",
+        "confidence": "claimed",
+        "sourceIds": [
+          "s502"
+        ]
+      },
+      {
+        "when": "By end March",
+        "until": "2027-03-31",
+        "text": "The 15th Brigade on Okinawa is due to become a division.",
+        "confidence": "claimed",
+        "sourceIds": [
+          "s53"
+        ]
+      },
+      {
+        "when": "April",
+        "until": "2027-04-30",
+        "text": "DSEI Japan hosts the second Japan–Singapore Defence Industry Day.",
+        "confidence": "claimed",
+        "sourceIds": [
+          "s504"
+        ],
+        "engage": true
+      },
+      {
+        "when": "Mid-2027",
+        "until": "2027-06-30",
+        "text": "Shangri-La Dialogue, where the two ministers meet each year.",
+        "confidence": "claimed",
+        "sourceIds": [
+          "s241",
+          "s99"
+        ],
+        "engage": true
+      }
+    ]
   },
   "force": {
     "summary": {

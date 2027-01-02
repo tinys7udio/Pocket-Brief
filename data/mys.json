@@ -2059,19 +2059,25 @@
       "tier": "press",
       "publisher": "Al Jazeera",
       "date": "2026-12-24"
+    },
+    {
+      "id": "s261",
+      "title": "Anwar agrees to RCI on RMAF drug case",
+      "url": "https://malaymail.com/news/malaysia/2026/12/11/anwar-agrees-to-rci-into-rmaf-drug-smuggling-case-but-says-enforcement-shouldnt-wait/246859",
+      "tier": "press",
+      "publisher": "Malay Mail",
+      "date": "2026-12"
     }
   ],
   "snapshot": {
     "bluf": {
-      "text": "Malaysia runs a small, ageing, maritime-first force on about 1% of GDP and is rebuilding it slowly and under strain: a procurement graft probe changed its top commanders in early 2026 and Norway's missile ban stalled its late frigates, while new drones, light fighters and corvettes arrive through 2027. It hedges carefully, putting diplomacy first in the South China Sea and spreading its partners across the FPDA, the US, China, Türkiye, Korea and France.",
+      "text": "Malaysia has no settled defence minister: Khaled Nordin resigned on 24 December as the coalition split. The armed forces are rebuilding slowly on 1% of GDP, but train with the SAF in all three services.",
       "confidence": "assessed",
       "sourceIds": [
+        "s257",
+        "s260",
         "s1",
-        "s2",
-        "s3",
-        "s4",
-        "s5",
-        "s6"
+        "s31"
       ]
     },
     "key_facts": [
@@ -2119,7 +2125,86 @@
         ]
       }
     ],
-    "so_what_saf": "Malaysia is the SAF's closest neighbour and trains with it in all three services every year (Malapura since 1984, Semangat Bersatu since 1989, SAREX MALSING since 2018) and inside the FPDA. The MAF is now in a reform window: a new top team, a cyber force planned as a fourth service by 2030, and new drones, fighters and corvettes. The SAF can offer practical help on things Malaysia says it needs, such as cyber force-building, unmanned operations, maritime sense-making through the IFC and clean procurement practice, while keeping military ties insulated from bilateral disputes over airspace and waters."
+    "so_what_saf": "Anything that needs a minister will slip, so work through the service channels. The Malaysian forces are now building what we built recently: a cyber service and drone units."
+  },
+  "front": {
+    "as_of": "2027-01-02",
+    "next": {
+      "do": "Offer a DIS briefing on how the SAF raised its fourth service, as Malaysia plans a Cyber Force by 2030.",
+      "why": "It can start at service level, and Malaysia's defence chief was briefed at our cyber test centre on a first visit.",
+      "who": "Digital and Intelligence Service",
+      "line": 3
+    },
+    "changes": [
+      {
+        "date": "2026-12-24",
+        "text": "Defence Minister Khaled Nordin resigned when Barisan Nasional left the government.",
+        "confidence": "claimed",
+        "sourceIds": [
+          "s257",
+          "s260"
+        ],
+        "so": "No successor is named. The King asked ministers to stay on, but Umno refused."
+      },
+      {
+        "date": "2026-12-03",
+        "text": "The defence chief ordered tighter screening and rotation of high-profile posts.",
+        "confidence": "claimed",
+        "sourceIds": [
+          "s117"
+        ],
+        "so": "Expect slower procurement and new faces across the table."
+      },
+      {
+        "date": "2026-12-01",
+        "text": "Anka-S drones began near-24-hour patrols from Labuan.",
+        "confidence": "claimed",
+        "sourceIds": [
+          "s51"
+        ],
+        "so": "Malaysia's picture of the South China Sea is improving: a topic for the Information Fusion Centre."
+      }
+    ],
+    "ahead": [
+      {
+        "when": "Any time",
+        "until": "2027-06-30",
+        "text": "A new defence minister is named.",
+        "confidence": "claimed",
+        "sourceIds": [
+          "s260"
+        ]
+      },
+      {
+        "when": "Date not set",
+        "until": "2027-12-31",
+        "text": "Royal commission on alleged drug smuggling using air force assets.",
+        "confidence": "claimed",
+        "sourceIds": [
+          "s261"
+        ]
+      },
+      {
+        "when": "April",
+        "until": "2027-04-30",
+        "text": "The first Littoral Combat Ship and the first six FA-50M fighters are due.",
+        "confidence": "claimed",
+        "sourceIds": [
+          "s16",
+          "s4"
+        ]
+      },
+      {
+        "when": "2027",
+        "until": "2027-12-31",
+        "text": "Singapore chairs the ASEAN defence ministers' meetings.",
+        "confidence": "claimed",
+        "sourceIds": [
+          "s170"
+        ],
+        "engage": true
+      }
+    ]
   },
   "force": {
     "summary": {

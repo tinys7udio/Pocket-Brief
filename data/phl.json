@@ -2457,11 +2457,35 @@
       "tier": "reference",
       "publisher": "Oxford Business Group",
       "date": "2017"
+    },
+    {
+      "id": "s314",
+      "title": "VP Sara Duterte convicted and removed",
+      "url": "https://www.gmanetwork.com/news/topstories/nation/1012946/senate-reaches-14-votes-to-convict-sara-duterte/story/",
+      "tier": "press",
+      "publisher": "GMA News",
+      "date": "2026-12-17"
+    },
+    {
+      "id": "s315",
+      "title": "China widens ops to PH Rise, north islands",
+      "url": "https://www.gmanetwork.com/news/topstories/nation/1012782/afp-monitors-26-chinese-vessels-in-wps-over-past-week/story/",
+      "tier": "press",
+      "publisher": "GMA News",
+      "date": "2026-12-16"
+    },
+    {
+      "id": "s316",
+      "title": "First ASEAN logistics pact, with Viet Nam",
+      "url": "https://mb.com.ph/2026/12/09/first-asean-logistics-pact-signed-as-ph-vietnam-deepen-defense-cooperation",
+      "tier": "press",
+      "publisher": "Manila Bulletin",
+      "date": "2026-12-09"
     }
   ],
   "snapshot": {
     "bluf": {
-      "text": "The Armed Forces of the Philippines are moving, with real friction, from a counter-insurgency army to a maritime, missile-armed archipelagic defence force, under daily Chinese pressure at sea and with the densest web of allied access deals in Southeast Asia. Ambition outruns money: modernisation funding is small, pensions are large and the 2027 capital budget was cut hard.",
+      "text": "The Philippine military is turning from fighting insurgents to defending its islands and sea lanes, with missiles and allied help, under daily Chinese pressure. Its plans are running ahead of its money.",
       "confidence": "assessed",
       "sourceIds": [
         "s1",
@@ -2521,7 +2545,89 @@
         ]
       }
     ],
-    "so_what_saf": "The AFP is learning in public, under pressure, what the SAF plans for: distributed coastal missiles, unmanned maritime surveillance, information operations against grey-zone coercion and joint command of an island chain, all on a thin budget. It is also the ASEAN partner most tied into US, Japanese and Australian forces, which makes it a useful window on allied practice and a partner whose priorities will not always match Singapore's."
+    "so_what_saf": "The AFP is learning under pressure what we plan for: coastal missiles, unmanned sea surveillance and countering coercion. It also shows us how US, Japanese and Australian forces work."
+  },
+  "front": {
+    "as_of": "2027-01-02",
+    "next": {
+      "do": "Propose a two-year work plan under the 2024 defence MOU, for both ministers to endorse at the Shangri-La Dialogue.",
+      "why": "The MOU is in place, and Singapore has just taken the ADMM chair from Manila.",
+      "who": "Defence Policy Office",
+      "line": 0
+    },
+    "changes": [
+      {
+        "date": "2026-12-17",
+        "text": "The Senate convicted Vice President Sara Duterte, who is now removed from office.",
+        "confidence": "claimed",
+        "sourceIds": [
+          "s314"
+        ],
+        "so": "The defence secretary says the AFP is neutral. Watch for unrest and a legal challenge."
+      },
+      {
+        "date": "2026-12-16",
+        "text": "The AFP said China has widened its operations to the Philippine Rise and the northern islands.",
+        "confidence": "claimed",
+        "sourceIds": [
+          "s315"
+        ],
+        "so": "Pressure is spreading towards the Luzon Strait, where Philippine and US forces are concentrating."
+      },
+      {
+        "date": "2026-12-09",
+        "text": "Manila and Hanoi signed a logistics pact, the Philippines' first with an ASEAN member.",
+        "confidence": "claimed",
+        "sourceIds": [
+          "s316"
+        ],
+        "so": "South China Sea claimants are building practical military links with each other."
+      }
+    ],
+    "ahead": [
+      {
+        "when": "Awaited",
+        "until": "2027-02-28",
+        "text": "The 2027 budget law, with about ₱50 billion proposed for AFP modernisation.",
+        "confidence": "claimed",
+        "sourceIds": [
+          "s3",
+          "s26",
+          "s28"
+        ]
+      },
+      {
+        "when": "Mid-2027",
+        "until": "2027-06-30",
+        "text": "Shangri-La Dialogue, where the two ministers meet each year.",
+        "confidence": "claimed",
+        "sourceIds": [
+          "s176"
+        ],
+        "engage": true
+      },
+      {
+        "when": "2027",
+        "until": "2027-12-31",
+        "text": "The law that funds AFP modernisation expires.",
+        "confidence": "claimed",
+        "sourceIds": [
+          "s103",
+          "s104"
+        ]
+      },
+      {
+        "when": "2027",
+        "until": "2027-12-31",
+        "text": "Singapore chairs the ASEAN defence ministers' meetings.",
+        "confidence": "claimed",
+        "sourceIds": [
+          "s48",
+          "s46"
+        ],
+        "engage": true
+      }
+    ]
   },
   "force": {
     "summary": {
